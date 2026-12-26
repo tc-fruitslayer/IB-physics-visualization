@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="C">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>§C.4 Standing waves and resonance · 驻波与共振 | IB DP Physics · Visual Lab</title>
+<script>(function(){try{var l=localStorage.getItem('ibphys_lang_v1');if(l==='zh'||l==='en')document.documentElement.setAttribute('data-lang',l);}catch(e){}})();</script>
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/ibphys.css">
+</head>
+<body data-theme="C">
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../index.html">
+      <span class="logo">φ</span>
+      <span><span class="bname">IB DP Physics · Visual Lab</span><br><span class="bsub">Theme C · Wave behaviour</span></span>
+    </a>
+    <div class="crumb"><span class="sep">/</span><span>Theme C</span><span class="sep">/</span><b>§C.4</b><span class="en">Standing waves and resonance</span><span class="zh">驻波与共振</span></div>
+    <div class="spacer"></div>
+    <a class="backlink" href="../index.html">← <span class="en">Contents</span><span class="zh">目录</span></a>
+    <div class="langswitch" role="group" aria-label="Language">
+      <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang-btn="zh" aria-pressed="false">中文</button>
+    </div>
+  </div>
+</header>
+
+<div class="page">
+  <aside class="sidebar">
+    <div class="sidebox">
+      <div class="sidelabel"><span class="en">On this page</span><span class="zh">本页目录</span></div>
+      <a href="#formation"><span class="en">1 · Forming a standing wave</span><span class="zh">1 · 驻波的形成</span></a>
+      <a href="#strings"><span class="en">2 · Strings</span><span class="zh">2 · 弦上的驻波</span></a>
+      <a href="#pipes"><span class="en">3 · Pipes</span><span class="zh">3 · 管中的驻波</span></a>
+      <a href="#resonance"><span class="en">4 · Natural frequency, damping &amp; resonance</span><span class="zh">4 · 固有频率、阻尼与共振</span></a>
+      <a href="#lab1"><span class="en">Lab 1 · String harmonics</span><span class="zh">实验 1 · 弦的谐波</span></a>
+      <a href="#lab2"><span class="en">Lab 2 · Open &amp; closed pipes</span><span class="zh">实验 2 · 开管与闭管</span></a>
+      <a href="#lab3"><span class="en">Lab 3 · Resonance curve</span><span class="zh">实验 3 · 共振曲线</span></a>
+      <a href="#lab4"><span class="en">Lab 4 · Resonance tube (speed of sound)</span><span class="zh">实验 4 · 共鸣管测声速</span></a>
+      <a href="#derive"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></a>
+      <a href="#bookex"><span class="en">Book worked examples</span><span class="zh">教材例题精解</span></a>
+      <a href="#exam"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></a>
+      <a href="#practice"><span class="en">Practice questions</span><span class="zh">仿真练习</span></a>
+      <a href="#pastpapers"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></a>
+      <div class="sidefoot">
+        <span class="en">Book §C.4 · pp. 383–399<br>4 interactive labs · 7 exam-style questions</span>
+        <span class="zh">教材 §C.4 · 第 383–399 页<br>4 个互动实验 · 7 道仿真考题</span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="maincol">
+    <section class="thero">
+      <div class="kicker"><span class="chip acc">C.4</span><span class="chip">SL + HL</span><span class="en">When two travelling waves meet head-on</span><span class="zh">两列行波迎头相遇</span></div>
+      <h1><span class="en">Standing waves and resonance</span><span class="zh">驻波与共振</span></h1>
+      <p class="tlead"><span class="en">Two identical waves travelling in opposite directions superpose into a pattern that stands still: nodes never move, antinodes swing hardest. Confining waves to strings and pipes selects special frequencies — and driving a system at its natural frequency produces resonance.</span><span class="zh">两列相同的波反向传播并叠加，形成静止的图样：波节始终不动，波腹振幅最大。把波限制在弦或管中会选出特定频率——在固有频率驱动系统则产生共振。</span></p>
+      <div class="tmeta">
+        <span><i></i><span class="en">Book pp. 383–399</span><span class="zh">教材 p.383–399</span></span>
+        <span><i></i><span class="en">4 labs</span><span class="zh">4 个实验</span></span>
+        <span><i></i><span class="en">6 practice questions</span><span class="zh">6 道练习</span></span>
+        <span><i></i><span class="en">2025 syllabus</span><span class="zh">2025 新大纲</span></span>
+      </div>
+    </section>
+
+    <section class="card" id="formation">
+      <div class="k"><span class="en">01 · Forming a standing wave</span><span class="zh">01 · 驻波的形成</span></div>
+      <h2><span class="en">Superposing two identical waves in opposite directions</span><span class="zh">两列相同波反向叠加</span></h2>
+      <p class="en">Send a wave along a string and reflect it at a fixed end. The reflected wave has the same frequency and wavelength as the incident wave but travels the other way. When they superpose continuously, the resultant displacement is:</p>
+      <p class="zh">让波沿弦传播并在固定端反射，反射波与入射波频率、波长相同但反向传播。两者持续叠加，合位移为：</p>
+      <div class="eq"><span>$$y=2A\sin\!\left(\frac{2\pi x}{\lambda}\right)\cos(\omega t)\qquad\text{(standing wave, nodes at }x=0,\tfrac{\lambda}{2},\lambda,\dots)$$</span><span class="tag">standing wave</span></div>
+      <ul>
+        <li class="en"><strong>Nodes (N)</strong>: points that always have zero displacement. Adjacent nodes are $\lambda/2$ apart.</li>
+        <li class="zh"><strong>波节（N）</strong>：位移始终为零的点。相邻波节相距 $\lambda/2$。</li>
+        <li class="en"><strong>Antinodes (A)</strong>: points halfway between nodes, oscillating with maximum amplitude $2A$.</li>
+        <li class="zh"><strong>波腹（A）</strong>：相邻波节中点，以最大振幅 $2A$ 振动。</li>
+        <li class="en">All points between two nodes vibrate <strong>in phase</strong>; points in adjacent loops are <strong>in antiphase</strong> ($180^\circ$ out of phase).</li>
+        <li class="zh">两波节之间的点<strong>同相</strong>振动；相邻波腹环中的点<strong>反相</strong>（相差 $180^\circ$）。</li>
+        <li class="en">A standing wave does <strong>not transport energy</strong> along the string: energy oscillates between kinetic and elastic forms within each loop.</li>
+        <li class="zh">驻波沿弦<strong>不传递能量</strong>：能量在每个波腹环内动能与弹性势能之间来回转换。</li>
+      </ul>
+      <div class="callout"><b><span class="en">Counting trick</span><span class="zh">数数技巧</span></b>
+        <span class="en"> The distance between two adjacent nodes (or two adjacent antinodes) is $\lambda/2$; the distance from a node to the next antinode is $\lambda/4$. So $n$ loops on a length $L$ means $L=n\lambda/2$.</span>
+        <span class="zh">相邻两波节（或两波腹）间距为 $\lambda/2$；波节到相邻波腹为 $\lambda/4$。所以长度 $L$ 上有 $n$ 个环即 $L=n\lambda/2$。</span>
+      </div>
+    </section>
+
+    <section class="card" id="strings">
+      <div class="k"><span class="en">02 · Standing waves on strings</span><span class="zh">02 · 弦上的驻波</span></div>
+      <h2><span class="en">Both ends fixed → nodes at both ends, all harmonics</span><span class="zh">两端固定 → 两端都是波节，所有谐波都存在</span></h2>
+      <p class="en">A stretched string fixed at both ends can only vibrate with nodes at the ends. If the string has $n$ loops (half-wavelengths), then $L=n\lambda_n/2$ and $f_n=nf_1$:</p>
+      <p class="zh">两端固定的弦只能以两端为波节振动。若弦上有 $n$ 个环（半波长），则 $L=n\lambda_n/2$，$f_n=nf_1$：</p>
+      <div class="eq"><span>$$\lambda_n=\frac{2L}{n},\qquad f_n=\frac{nv}{2L}=nf_1\quad(n=1,2,3,\dots),\qquad f_1=\frac{v}{2L},\qquad v=\sqrt{\frac{T}{\mu}}$$</span><span class="tag">string harmonics</span></div>
+      <p class="en">$f_1$ is the <strong>fundamental</strong> (first harmonic, one loop); $n=2$ is the second harmonic (two loops, one node in the middle), and so on. The wave speed on a stretched string is $v=\sqrt{T/\mu}$, where $T$ is tension and $\mu$ is mass per unit length (kg m⁻¹) — so tightening the string (higher $T$) or using a thinner/lighter string (smaller $\mu$) raises every frequency.</p>
+      <p class="zh">$f_1$ 是<strong>基频</strong>（第一谐波，一个环）；$n=2$ 是第二谐波（两个环，中间一个波节），依此类推。张紧弦上的波速 $v=\sqrt{T/\mu}$，其中 $T$ 为张力、$\mu$ 为线密度（kg m⁻¹）——增大张力 $T$ 或换更细更轻的弦（减小 $\mu$）会使所有频率升高。</p>
+      <div class="callout"><b><span class="en">Worked example</span><span class="zh">例题</span></b>
+        <span class="en"> A 1.00 m string of $\mu=5.00\times10^{-3}$ kg m⁻¹ is at tension 180 N. $v=\sqrt{180/0.005}=190$ m s⁻¹; $f_1=190/(2\times1.00)=94.9$ Hz; $f_3=3f_1=285$ Hz with $\lambda_3=2(1.00)/3=0.667$ m.</span>
+        <span class="zh">长 1.00 m、$\mu=5.00\times10^{-3}$ kg m⁻¹ 的弦张力 180 N。$v=\sqrt{180/0.005}=190$ m s⁻¹；$f_1=94.9$ Hz；$f_3=3f_1=285$ Hz，$\lambda_3=0.667$ m。</span>
+      </div>
+    </section>
+
+    <section class="card" id="pipes">
+      <div class="k"><span class="en">03 · Standing waves in pipes</span><span class="zh">03 · 管中的驻波</span></div>
+      <h2><span class="en">Open ends are antinodes; closed ends are nodes</span><span class="zh">开口端是波腹；闭口端是波节</span></h2>
+      <p class="en">Sound waves in a tube form standing longitudinal waves. The boundary conditions depend on the ends: at an <strong>open end</strong> the air is free to move → displacement <strong>antinode</strong>; at a <strong>closed end</strong> the air cannot move → displacement <strong>node</strong>.</p>
+      <p class="zh">管中声波形成纵向驻波。边界条件取决于端口：<strong>开口端</strong>空气可自由运动 → 位移<strong>波腹</strong>；<strong>闭口端</strong>空气不能动 → 位移<strong>波节</strong>。</p>
+      <table class="tbl">
+        <thead><tr><th><span class="en">Pipe</span><span class="zh">管型</span></th><th><span class="en">Ends</span><span class="zh">两端</span></th><th>$\lambda_n$</th><th>$f_n$</th><th><span class="en">Harmonics present</span><span class="zh">存在的谐波</span></th></tr></thead>
+        <tbody>
+          <tr><td><span class="en">Open at both ends</span><span class="zh">两端开口</span></td><td>A — A</td><td>$\dfrac{2L}{n}$</td><td>$\dfrac{nv}{2L}$</td><td><span class="en">all integers $n=1,2,3,\dots$</span><span class="zh">所有整数 $n=1,2,3,\dots$</span></td></tr>
+          <tr><td><span class="en">Closed at one end</span><span class="zh">一端闭口</span></td><td>N — A</td><td>$\dfrac{4L}{n}$</td><td>$\dfrac{nv}{4L}$</td><td><span class="en">odd only $n=1,3,5,\dots$</span><span class="zh">仅奇数 $n=1,3,5,\dots$</span></td></tr>
+        </tbody>
+      </table>
+      <p class="en">For the closed-open pipe, write $n=1,3,5,\dots$ (equivalently $f_m=(2m-1)v/(4L)$ with $m=1,2,3,\dots$). The fundamental has $L=\lambda_1/4$ (quarter wavelength); only odd harmonics exist because a node–antinode pattern has to fit with a node at one end and an antinode at the other.</p>
+      <p class="zh">一端闭口时 $n=1,3,5,\dots$（也可写 $f_m=(2m-1)v/(4L)$，$m=1,2,3,\dots$）。基频满足 $L=\lambda_1/4$（四分之一波长）；由于一端必须为波节、另一端必须为波腹，只允许奇数谐波。</p>
+      <div class="warnbox"><b><span class="en">Common mistake:</span><span class="zh">常见错误：</span></b>
+        <span class="en"> The "open end" of a real pipe has a small <em>end correction</em> (effective length $L+0.6r$ for one open end), which lowers the frequency slightly. IB questions normally ignore this unless stated.</span>
+        <span class="zh">真实管的开口端有很小的<em>端部修正</em>（一个开口端有效长度 $L+0.6r$），会使频率略降。除非题目说明，IB 通常忽略。</span>
+      </div>
+    </section>
+
+    <section class="card" id="resonance">
+      <div class="k"><span class="en">04 · Natural frequency, damping &amp; resonance</span><span class="zh">04 · 固有频率、阻尼与共振</span></div>
+      <h2><span class="en">Driving a system at its own frequency</span><span class="zh">用系统自身的频率驱动它</span></h2>
+      <p class="en">Every system that can oscillate has one or more <strong>natural frequencies</strong> — the frequencies it vibrates at when disturbed and left alone. A string's natural frequencies are $f_n=nf_1$; for a pendulum or mass–spring system it is its SHM frequency.</p>
+      <p class="zh">每个可振动的系统都有一个或多个<strong>固有频率</strong>——受扰动后自由振动时的频率。弦的固有频率是 $f_n=nf_1$；单摆或弹簧振子则是其简谐运动频率。</p>
+      <p class="en"><strong>Damping</strong> removes energy from an oscillator (drag, friction, viscosity). There are three cases:</p>
+      <p class="zh"><strong>阻尼</strong>使振子损失能量（阻力、摩擦、黏滞）。分三种情形：</p>
+      <ul>
+        <li class="en"><strong>Light damping</strong>: amplitude decays slowly, many oscillations occur; frequency is almost unchanged. Most real oscillators (pendulum, guitar string) are lightly damped.</li>
+        <li class="zh"><strong>轻阻尼</strong>：振幅缓慢衰减，振动很多次；频率几乎不变。多数真实振子（单摆、吉他弦）都是轻阻尼。</li>
+        <li class="en"><strong>Critical damping</strong>: returns to equilibrium in the shortest time <em>without</em> overshooting — ideal for car suspension, door closers and galvanometer needles.</li>
+        <li class="zh"><strong>临界阻尼</strong>：以最短时间回到平衡位置且<em>不越过</em>——最适合汽车悬挂、闭门器与电流计指针。</li>
+        <li class="en"><strong>Heavy (over)damping</strong>: returns to equilibrium very slowly without oscillating (e.g. a pendulum in thick oil).</li>
+        <li class="zh"><strong>过阻尼</strong>：不振动但极缓慢地回到平衡（如浸在稠油中的单摆）。</li>
+      </ul>
+      <p class="en"><strong>Resonance</strong> occurs when a system is driven by a periodic external force whose frequency equals (or is close to) the system's <strong>natural frequency</strong>. Energy is then transferred to the oscillator most efficiently each cycle, so the amplitude becomes a maximum. The frequency at which the maximum occurs is the <strong>resonant frequency</strong> $f_0$.</p>
+      <p class="zh"><strong>共振</strong>发生在周期驱动力频率等于（或接近）系统<strong>固有频率</strong>时：每个周期传递给振子的能量最高，振幅达到最大。振幅最大处的频率称为<strong>共振频率</strong> $f_0$。</p>
+      <div class="eq"><span>$$A(f_d)\propto\frac{1}{\sqrt{(f_0^2-f_d^2)^2+\left(\frac{f_df_0}{Q}\right)^2}}\qquad\text{resonance at }f_d\approx f_0$$</span><span class="tag">frequency response</span></div>
+      <ul>
+        <li class="en">Increasing damping <strong>lowers the maximum amplitude</strong> and <strong>broadens</strong> the resonance peak; with heavier damping the peak also shifts slightly to a <strong>lower</strong> driving frequency (and for very heavy damping there is no clear peak at all).</li>
+        <li class="zh">增大阻尼会<strong>降低最大振幅</strong>并使共振峰<strong>变宽</strong>；阻尼较大时峰值还会略向<strong>更低</strong>的驱动频率移动（阻尼很大时甚至没有明显峰值）。</li>
+        <li class="en">The resonant frequency of a driven system is close to, but in general slightly below, its natural frequency; for light damping they are practically equal.</li>
+        <li class="zh">受迫系统的共振频率接近但一般略低于其固有频率；轻阻尼时二者几乎相等。</li>
+      </ul>
+      <div class="callout"><b><span class="en">Resonance is useful and dangerous</span><span class="zh">共振有利也有害</span></b>
+        <span class="en"> Useful: tuning a radio (electrical resonance), MRI, microwave heating, musical instruments (body resonance). Dangerous: bridges in wind, buildings in earthquakes, aircraft flutter — avoided by damping, changing stiffness/mass or breaking step. A child on a swing is pushed at the natural frequency of the swing — resonance!</span>
+        <span class="zh">有益：收音机调谐（电共振）、核磁共振、微波加热、乐器共鸣（琴体共振）。有害：风中的桥、地震中的建筑、飞机颤振——靠阻尼、改变刚度/质量或便步来避免。荡秋千时按秋千固有频率推——就是共振！</span>
+      </div>
+    </section>
+
+    <!-- LAB 1 -->
+    <section class="lab" id="lab1">
+      <div class="labhead">
+        <div class="labnum">01</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Standing waves on a string</span><span class="zh">互动实验 · 弦上的驻波</span></div>
+          <h3><span class="en">Choose the harmonic, tension and string density — see $f_n=\dfrac{n}{2L}\sqrt{\dfrac{T}{\mu}}$</span><span class="zh">选择谐波、张力与弦密度——观察 $f_n=\dfrac{n}{2L}\sqrt{\dfrac{T}{\mu}}$</span></h3>
+          <p><span class="en">Dots mark the nodes (always still). The faint dashed curves are the envelope; the solid curve is the string at the current instant (animation slowed down).</span><span class="zh">圆点标出波节（始终不动）。虚线为包络；实线为当前时刻的弦形（动画已放慢）。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv1"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b1f">f = 77.5 Hz</span><span class="badge" id="b1n">n = 1</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label><span class="en">harmonic n</span><span class="zh">谐波 n</span></label><input id="l1n" type="range" min="1" max="5" step="1" value="1"><span class="v" id="l1nv">1</span></div>
+        <div class="ctl"><label>$T$ / N</label><input id="l1T" type="range" min="20" max="240" step="5" value="120"><span class="v" id="l1Tv">120</span></div>
+        <div class="ctl"><label>$\mu$ / g m⁻¹</label><input id="l1mu" type="range" min="1" max="20" step="0.5" value="5"><span class="v" id="l1muv">5.0</span></div>
+        <div class="ctl"><label>$L$ / m</label><input id="l1L" type="range" min="0.5" max="2.0" step="0.05" value="1.0"><span class="v" id="l1Lv">1.00</span></div>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$v=\sqrt{T/\mu}$</div><div class="rv" id="l1rv">155 <small>m s⁻¹</small></div></div>
+        <div class="ro"><div class="rl">$\lambda_n=2L/n$</div><div class="rv" id="l1rlam">2.00 <small>m</small></div></div>
+        <div class="ro"><div class="rl">$f_n=nv/2L$</div><div class="rv" id="l1rf">77.5 <small>Hz</small></div></div>
+        <div class="ro accent"><div class="rl">$f_1$ (<span class="en">fundamental</span><span class="zh">基频</span>)</div><div class="rv" id="l1rf1">77.5 <small>Hz</small></div></div>
+      </div>
+      <div class="labnote"><span class="en">Try: double $T$ → $f$ rises by √2; quadruple $T$ → $f$ doubles. Double $n$ → frequency doubles, wavelength halves.</span><span class="zh">试试：$T$ 变 2 倍 → $f$ 升为 √2 倍；$T$ 变 4 倍 → $f$ 翻倍。$n$ 翻倍 → 频率翻倍、波长减半。</span></div>
+    </section>
+
+    <!-- LAB 2 -->
+    <section class="lab" id="lab2">
+      <div class="labhead">
+        <div class="labnum">02</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Open and closed pipes</span><span class="zh">互动实验 · 开管与闭管</span></div>
+          <h3><span class="en">Open end = antinode, closed end = node — this selects the harmonics</span><span class="zh">开口端 = 波腹，闭口端 = 波节——这决定了允许的谐波</span></h3>
+          <p><span class="en">Compare a pipe open at both ends with one closed at the left. In the closed-open pipe only odd harmonics ($m=1,3,5,7$) are allowed; the fundamental is one quarter-wavelength long.</span><span class="zh">比较两端开口与左端闭口的管。闭口-开口管只允许奇数谐波（$m=1,3,5,7$）；基频长为一个四分之一波长。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv2"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b2f">f = 171.5 Hz</span><span class="badge" id="b2l">λ = 2.00 m</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label><span class="en">pipe type</span><span class="zh">管类型</span></label><select id="l2type"><option value="oo">Open – Open</option><option value="co">Closed – Open (closed left)</option></select></div>
+        <div class="ctl"><label><span class="en">mode index</span><span class="zh">模式序号</span></label><input id="l2n" type="range" min="1" max="4" step="1" value="1"><span class="v" id="l2nv">1</span></div>
+        <div class="ctl"><label>$L$ / m</label><input id="l2L" type="range" min="0.2" max="1.2" step="0.05" value="0.5"><span class="v" id="l2Lv">0.50</span></div>
+        <div class="ctl"><label>$v$ / m s⁻¹</label><input id="l2v" type="range" min="300" max="360" step="1" value="343"><span class="v" id="l2vv">343</span></div>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">harmonic number</span><span class="zh">谐波序号</span></div><div class="rv" id="l2rh">1</div></div>
+        <div class="ro"><div class="rl">$\lambda$</div><div class="rv" id="l2rlam">1.00 <small>m</small></div></div>
+        <div class="ro"><div class="rl">$f$</div><div class="rv" id="l2rf">343 <small>Hz</small></div></div>
+        <div class="ro accent"><div class="rl">$f/f_1$</div><div class="rv" id="l2rr">1</div></div>
+      </div>
+      <div class="labnote"><span class="en">Set "Closed – Open" and drag the mode index: only 1, 3, 5, 7 appear. Switch to "Open – Open" and all integers appear.</span><span class="zh">选 "Closed – Open" 拖动模式序号：只出现 1、3、5、7；换回 "Open – Open" 则所有整数都有。</span></div>
+    </section>
+
+    <!-- LAB 3 -->
+    <section class="lab" id="lab3">
+      <div class="labhead">
+        <div class="labnum">03</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Resonance curve</span><span class="zh">互动实验 · 共振曲线</span></div>
+          <h3><span class="en">Drive near $f_0$ and the amplitude peaks — damping flattens and widens it</span><span class="zh">在 $f_0$ 附近驱动振幅最大——阻尼使峰变低变宽</span></h3>
+          <p><span class="en">x-axis: driving-to-natural frequency ratio $f_d/f_0$; y-axis: steady-state amplitude (in units of the static response). Move the driving-frequency slider and change damping $\zeta$.</span><span class="zh">横轴：驱动/固有频率比 $f_d/f_0$；纵轴：稳态振幅（以静态响应为单位）。拖动驱动频率滑块并改变阻尼 $\zeta$。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv3"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b3r">f_d/f_0 = 1.00</span><span class="badge green" id="b3a">A = 4.17</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$f_d/f_0$</label><input id="l3r" type="range" min="0.2" max="2.2" step="0.01" value="1.0"><span class="v" id="l3rv">1.00</span></div>
+        <div class="ctl"><label><span class="en">damping ζ</span><span class="zh">阻尼 ζ</span></label><input id="l3z" type="range" min="0.04" max="0.6" step="0.01" value="0.12"><span class="v" id="l3zv">0.12</span></div>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$A(f_d)$</div><div class="rv" id="l3ra">4.17</div></div>
+        <div class="ro"><div class="rl">$f_{\text{peak}}/f_0$</div><div class="rv" id="l3rp">0.99</div></div>
+        <div class="ro"><div class="rl">$A_{\text{peak}}$</div><div class="rv" id="l3rpk">4.21</div></div>
+        <div class="ro accent"><div class="rl"><span class="en">phase lag</span><span class="zh">相位滞后</span></div><div class="rv" id="l3rph" style="font-size:12px">90°</div></div>
+      </div>
+      <div class="labnote"><span class="en">Compare ζ = 0.05 and ζ = 0.4: larger damping → much lower, broader peak. At $f_d=f_0$ the phase lag is 90°.</span><span class="zh">比较 ζ = 0.05 与 0.4：阻尼越大，峰越低越宽。$f_d=f_0$ 时相位滞后 90°。</span></div>
+    </section>
+
+    <section class="lab" id="lab4">
+      <div class="labhead">
+        <div class="labnum">04</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Required practical: resonance tube</span><span class="zh">互动实验 · 必做实验：共鸣管测声速</span></div>
+          <h3><span class="en">Find two air-column resonances, measure $\Delta L$, get $v=2f\Delta L$</span><span class="zh">找两个空气柱共鸣长度，量 $\Delta L$，得 $v=2f\Delta L$</span></h3>
+          <p><span class="en">A tube closed by water resonates when the air column is $\lambda/4$ or $3\lambda/4$ long (not $\lambda/2$!). The difference $\Delta L=\lambda/2$ eliminates the end correction. Record $\Delta L$ at several tuning-fork frequencies and plot $\Delta L$ against $1/f$: slope $=v/2$.</span><span class="zh">水面封闭的管在空气柱长 $\lambda/4$ 或 $3\lambda/4$ 时共鸣（不是 $\lambda/2$！）。差值 $\Delta L=\lambda/2$ 消去了管口修正。用几个音叉频率测 $\Delta L$，作 $\Delta L$–$1/f$ 图：斜率 $=v/2$。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv4"></canvas>
+          <div class="overlay"><span class="badge amber" id="b4fset">f set</span><span class="badge green" id="b4vfit">v from slope</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$f$ / Hz</label><input id="l4f" type="range" min="420" max="600" step="5" value="500"><span class="v" id="l4fv">500</span></div>
+        <div class="ctl"><label>$L$ / cm</label><input id="l4L" type="range" min="6" max="74" step="0.5" value="42"><span class="v" id="l4Lv">42.0</span></div>
+        <button type="button" class="lbtn amber" id="l4rec">● <span class="en">Record $(1/f,\Delta L)$</span><span class="zh">记录 $(1/f,\Delta L)$</span></button>
+        <button type="button" class="lbtn ghost" id="l4clear">Clear</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">$\lambda/4$ (1st resonance)</span><span class="zh">$\lambda/4$（第一次共鸣）</span></div><div class="rv" id="l4L1">17.2 <small>cm</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">$3\lambda/4$ (2nd)</span><span class="zh">$3\lambda/4$（第二次）</span></div><div class="rv" id="l4L2">51.5 <small>cm</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">$\Delta L=\lambda/2$</span><span class="zh">$\Delta L=\lambda/2$</span></div><div class="rv" id="l4dl">34.3 <small>cm</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">$v=2f\Delta L$</span><span class="zh">$v=2f\Delta L$</span></div><div class="rv" id="l4v">343 <small>m s⁻¹</small></div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> true $v=343$ m s⁻¹. Slide $L$ until the air column hums (marker lights up at $L\approx\lambda/4$ or $3\lambda/4$); the tube is drawn 76 cm tall. <b>Do it yourself:</b> at $f=500$ Hz find both resonance lengths (17.2 cm and 51.5 cm), then record at 420, 480, 560, 600 Hz and check $v=2f\Delta L\approx343$ m s⁻¹ throughout.</span><span class="zh"><b>实验逻辑：</b>真实声速 $v=343$ m s⁻¹。拖动 $L$ 直到空气柱共鸣（在 $L\approx\lambda/4$ 或 $3\lambda/4$ 处指示灯亮）。<b>自己动手：</b>$f=500$ Hz 时找出两共鸣长度（17.2 cm、51.5 cm），再在 420、480、560、600 Hz 记录，检验 $v=2f\Delta L\approx343$ m s⁻¹。</span></div>
+    </section>
+
+    <section class="card" id="derive">
+      <div class="k"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></div>
+      <h2><span class="en">Superposing opposite waves → nodes, harmonics and resonance</span><span class="zh">反向波叠加 → 波节、谐波与共振</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Derivation, line by line</span><span class="zh">逐步推导</span></h4><ol><li><span class="en">Add two equal waves moving in opposite directions: $\sin(kx-\omega t)+\sin(kx+\omega t)=2\sin(kx)\cos(\omega t)$.</span><span class="zh">两列等幅反向波相加：$\sin(kx-\omega t)+\sin(kx+\omega t)=2\sin(kx)\cos(\omega t)$。</span></li><li><span class="en">Nodes where $\sin(kx)=0$: $x=0,\lambda/2,\lambda,\dots$; antinodes halfway between; adjacent nodes are $\lambda/2$ apart.</span><span class="zh">波节 $\sin(kx)=0$：$x=0,\lambda/2,\lambda,\dots$；波腹在相邻波节中点；相邻波节相距 $\lambda/2$。</span></li><li><span class="en">String fixed at both ends: nodes at $x=0$ and $x=L$ → $kL=n\pi$ → $L=n\lambda_n/2$, so $\lambda_n=2L/n$, $f_n=nv/2L$.</span><span class="zh">两端固定弦：$x=0,L$ 为波节 → $kL=n\pi$ → $L=n\lambda_n/2$，$\lambda_n=2L/n$，$f_n=nv/2L$。</span></li><li><span class="en">Closed-open pipe: node at closed end, antinode at open end → $L=(2n-1)\lambda/4$, only odd harmonics $f=(2n-1)v/4L$.</span><span class="zh">闭口-开口管：闭端波节、开端波腹 → $L=(2n-1)\lambda/4$，只有奇次谐波 $f=(2n-1)v/4L$。</span></li></ol></div>
+        <div class="mini"><h4><span class="en">Using the formulas &amp; avoiding slips</span><span class="zh">公式用法与易错点</span></h4><ul><li><span class="en">Count loops: $n$ loops on a string = $n$ half-wavelengths. Node-to-node or antinode-to-antinode $=\lambda/2$; node-to-antinode $=\lambda/4$.</span><span class="zh">数环：弦上 $n$ 个环 = $n$ 个半波长。波节—波节或波腹—波腹 $=\lambda/2$；波节—波腹 $=\lambda/4$。</span></li><li><span class="en">String wave speed $v=\sqrt{T/\mu}$ with $\mu$ in kg m⁻¹; higher tension or lighter string raises every $f_n$.</span><span class="zh">弦波速 $v=\sqrt{T/\mu}$，$\mu$ 用 kg m⁻¹；张力越大或弦越轻，所有 $f_n$ 升高。</span></li><li><span class="en">Open–open pipe: antinodes at both ends, same $f_n=nv/2L$ as a string. Closed pipe fundamental is $v/4L$ — one quarter wavelength.</span><span class="zh">两端开口管：两端波腹，$f_n=nv/2L$ 同弦。闭管基频 $v/4L$——四分之一波长。</span></li><li><span class="en">Resonance: $f_d\approx f_0$ → maximum energy transfer per cycle. Damping lowers and broadens the peak and slightly lowers the resonant frequency.</span><span class="zh">共振：$f_d\approx f_0$ → 每周期能量传递最大。阻尼使峰降低变宽，并使共振频率略降。</span></li></ul></div>
+      </div>
+      <div class="eq"><span>$$\lambda_n=\frac{2L}{n},\quad f_n=\frac{nv}{2L}\ (\text{string/open}),\quad f_m=\frac{(2m-1)v}{4L}\ (\text{closed-open}),\quad v=\sqrt{\frac{T}{\mu}}$$</span><span class="tag">derivation chain</span></div>
+      <p><span class="en">Two quick checks — cover the answer, solve, then compare.</span><span class="zh">两道即时自检——先遮住答案自己算，再对照。</span></p>
+      <div class="qlist"><div class="q"><div class="qhead"><span class="qno">C1</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A string 0.80 m long has wave speed 240 m s⁻¹. Find the fundamental and third-harmonic frequencies and the wavelength of the third harmonic.</span><span class="zh">长 0.80 m 的弦波速 240 m s⁻¹。求基频、第三谐波频率及第三谐波波长。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$f_1=240/(1.60)=150$ Hz; $f_3=450$ Hz; $\lambda_3=2(0.80)/3=0.533$ m.</span><span class="zh">$f_1=150$ Hz；$f_3=450$ Hz；$\lambda_3=0.533$ m。</span></p></div></details></div><div class="q"><div class="qhead"><span class="qno">C2</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A closed-open pipe is 0.60 m long; $v=340$ m s⁻¹. Find its fundamental frequency and the next two allowed harmonics.</span><span class="zh">闭口-开口管长 0.60 m，$v=340$ m s⁻¹。求基频与接下来两个允许的谐波。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$f_1=340/(4\times0.60)=142$ Hz; odd only: $3f_1=425$ Hz, $5f_1=708$ Hz.</span><span class="zh">$f_1=142$ Hz；仅奇数：$3f_1=425$ Hz、$5f_1=708$ Hz。</span></p></div></details></div></div>
+    </section>
+
+        <section class="card bookex" id="bookex">
+      <div class="k"><span class="en">Allum · Worked examples</span><span class="zh">教材例题</span></div>
+      <h2><span class="en">The book's own worked examples</span><span class="zh">书中例题原解</span></h2>
+      <p><span class="en">All three worked examples from <em>Physics for the IB Diploma</em> (Allum, 3rd ed.) for this subtopic, kept in the book's order, data and method — harmonics on a rope, a stretched-string experiment, and a standing wave in a closed tube.</span><span class="zh">《Physics for the IB Diploma》（Allum，第 3 版）本节全部三道例题，保留原书顺序、数据与解法——绳上的谐波、张紧弦实验、闭管中的驻波。</span></p>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example C4.1</span><span class="bexpage">p. 386</span></div>
+        <div class="bexq">
+          <p><span class="en">A stretched rope with two fixed ends has a length of $0.98$ m, and waves travel along it with a speed of $6.7$ m s⁻¹.</span><span class="zh">两端固定的弦长 $0.98$ m，波沿弦以 $6.7$ m s⁻¹ 传播。</span></p>
+          <p><span class="en"><b>a</b> Calculate: <b>i</b> the wavelength of the first harmonic <b>ii</b> the frequency of the first harmonic. <b>b</b> Calculate: <b>i</b> the wavelength of the fourth harmonic <b>ii</b> the frequency of the fourth harmonic. <b>c</b> Explain how your answers would change if the tension in the rope was increased.</span><span class="zh"><b>a</b> 求：<b>i</b> 第一谐波波长 <b>ii</b> 第一谐波频率。<b>b</b> 求：<b>i</b> 第四谐波波长 <b>ii</b> 第四谐波频率。<b>c</b> 若增大绳中张力，答案如何变化？</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a i</span> $\lambda_0=2l=2\times0.98=2.0$ m <span class="en">(1.96 seen on calculator display)</span><span class="zh">（计算器显示 1.96）</span></p>
+          <p><span class="part">a ii</span> $f_0=\dfrac{v}{\lambda_0}=\dfrac{6.7}{1.96}=3.4$ Hz</p>
+          <p><span class="part">b i</span> $\lambda=\dfrac{2l}{4}=\dfrac{\lambda_0}{4}=\dfrac{1.96}{4}=0.49$ m</p>
+          <p><span class="part">b ii</span> $f=4f_0=4\times3.4=14$ Hz</p>
+          <p><span class="part">c</span> <span class="en">The wavelengths would remain the same, but the frequencies would increase because the wave would travel faster if the tension was increased.</span><span class="zh">波长不变，但频率增大，因为张力增大使波速变大。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Fixed both ends: $l=n\lambda_n/2$, so $\lambda_n=2l/n$ and $f_n=nf_0$. Geometry (the boundaries) fixes $\lambda$; tension changes $v$ and therefore $f=v/\lambda$.</span><span class="zh">两端固定：$l=n\lambda_n/2$，故 $\lambda_n=2l/n$、$f_n=nf_0$。边界条件决定 $\lambda$；张力只改变 $v$，从而改变 $f=v/\lambda$。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example C4.2</span><span class="bexpage">p. 388</span></div>
+        <div class="bexq">
+          <p><span class="en">An experiment similar to that shown in Figure C4.9 can be used to determine the speed of a wave along a stretched string. <b>a</b> If the length of the vibrating string was $79.4$ cm and the first harmonic had a frequency of $140$ Hz, calculate the wave speed. <b>b</b> Determine the wavelength and frequency of the fifth harmonic. <b>c</b> A student finds the following formula on the internet: wave speed $=\sqrt{\text{tension}\times\text{length}/\text{mass}}$. If the mass of the vibrating string was $2.6$ g, and the tension was $147$ N, show that use of this formula confirms the answer to part <b>a</b>.</span><span class="zh">仿图 C4.9 的实验可测张紧弦上的波速。<b>a</b> 振动弦长 $79.4$ cm、第一谐波频率 $140$ Hz，求波速。<b>b</b> 求第五谐波的波长与频率。<b>c</b> 网上公式「波速 $=\sqrt{\text{张力}\times\text{长度}/\text{质量}}$」。若振动弦质量 $2.6$ g、张力 $147$ N，证明它与 <b>a</b> 的答案一致。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $v=f_0\lambda_0=140\times(2\times0.794)=222$ m s⁻¹</p>
+          <p><span class="part">b</span> $5f_0=5\times140=700$ Hz</p>
+          <p>$\dfrac{\lambda_0}{5}=\dfrac{1.588}{5}=0.318$ m</p>
+          <p><span class="part">c</span> $v=\sqrt{\dfrac{147\times0.794}{0.0026}}=2.1\times10^2$ m s⁻¹</p>
+          <p><span class="en">This is within 5% of the answer to part <b>a</b>, so the two answers are consistent, within experimental uncertainties.</span><span class="zh">与 <b>a</b> 的答案相差不超过 5%，在实验误差范围内一致。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">In $\sqrt{Tl/m}$, $m$ is the mass of the vibrating string $l$ metres long, so $m/l=\mu$ (kg m⁻¹) and $v=\sqrt{T/\mu}$. Fifth harmonic: $f$ ×5, $\lambda$ ÷5.</span><span class="zh">$\sqrt{Tl/m}$ 中 $m$ 是长 $l$ 的振动弦的质量，$m/l=\mu$（kg m⁻¹），即 $v=\sqrt{T/\mu}$。第五谐波：$f$ 乘 5、$\lambda$ 除 5。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example C4.3</span><span class="bexpage">p. 391</span></div>
+        <div class="bexq">
+          <p><span class="en">Consider Figure C4.16 (a long tube closed at one end, driven by a loudspeaker; powder collects in heaps at the nodes). <b>a</b> State which harmonic is shown in Figure C4.16. <b>b</b> Calculate the wavelength of this standing wave if the length of the tube is $73.5$ cm. <b>c</b> Determine the speed of the sound wave in air if the frequency used by the loudspeaker was $1410$ Hz. <b>d</b> Calculate the theoretical frequencies of the first two observable harmonics if the tube was left open at the end on the right-hand side.</span><span class="zh">图 C4.16：一端封闭的长管由扬声器驱动，粉末在波节堆成堆。<b>a</b> 指出图 C4.16 所示是第几谐波。<b>b</b> 管长 $73.5$ cm，求该驻波波长。<b>c</b> 扬声器频率 $1410$ Hz，求空中声速。<b>d</b> 若右端打开，求最初两个可观察谐波的理论频率。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> <span class="en">sixth</span><span class="zh">第六谐波</span></p>
+          <p><span class="part">b</span> $73.5/3=24.5$ cm</p>
+          <p><span class="part">c</span> $v=f\lambda=1410\times0.245=345$ m s⁻¹ <span class="en">(345.45 seen on calculator display)</span><span class="zh">（计算器显示 345.45）</span></p>
+          <p><span class="part">d</span> <span class="en">See Figure C4.15. The wavelength of the first harmonic will be $4\times$ length of tube $=2.94$ m.</span><span class="zh">见图 C4.15。基频波长为 $4\times$ 管长 $=2.94$ m。</span></p>
+          <p>$f_0=\dfrac{v}{\lambda}=\dfrac{345.45}{2.94}=1.18\times10^2$ Hz <span class="en">(117.5 seen on calculator display)</span><span class="zh">（计算器显示 117.5）</span></p>
+          <p><span class="en">The second harmonic does not occur.</span><span class="zh">第二谐波不出现。</span></p>
+          <p><span class="en">Frequency of third harmonic $=3f_0=3\times117.5=353$ Hz</span><span class="zh">第三谐波频率 $=3f_0=3\times117.5=353$ Hz</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Count <em>antinodes</em> (or half-wavelength loops) to name the harmonic: the powder piles sit at nodes, so the powder-free gaps are half-wavelengths. Closed–open tube supports only <em>odd</em> harmonics, $f=(2n-1)f_0$.</span><span class="zh">数<em>波腹</em>（或半波长段）定谐波：粉末堆在波节，堆与堆之间为半波长。闭–开管只支持<em>奇</em>次谐波 $f=(2n-1)f_0$。</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="exam">
+      <div class="k"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></div>
+      <h2><span class="en">Standing-wave mark-scheme habits</span><span class="zh">驻波题得分习惯</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Do</span><span class="zh">应该</span></h4>
+          <ol>
+            <li class="en">Draw/describe the mode: label nodes N and antinodes A at the correct ends.</li>
+            <li class="en">Use $L=n\lambda/2$ (both ends fixed / both open) or $L=n\lambda/4$ with odd $n$ (one closed end).</li>
+            <li class="en">For strings, compute $v=\sqrt{T/\mu}$ first, then $f_n=nv/(2L)$.</li>
+            <li class="en">State "standing wave = superposition of two waves of the same frequency travelling in opposite directions".</li>
+            <li class="en">For resonance, say driving frequency equals natural frequency → maximum energy transfer per cycle → maximum amplitude; damping lowers/broadens the peak.</li>
+          </ol>
+          <ol class="zh">
+            <li>画/描述模式：在正确位置标波节 N 与波腹 A。</li>
+            <li>两端固定/两端开口用 $L=n\lambda/2$；一端闭口用 $L=n\lambda/4$ 且 $n$ 取奇数。</li>
+            <li>弦先算 $v=\sqrt{T/\mu}$，再 $f_n=nv/(2L)$。</li>
+            <li>写明「驻波 = 同频率、反向传播的两列波的叠加」。</li>
+            <li>共振要写：驱动频率 = 固有频率 → 每周期能量传递最大 → 振幅最大；阻尼使峰降低变宽。</li>
+          </ol></div>
+        <div class="mini"><h4><span class="en">Traps</span><span class="zh">陷阱</span></h4>
+          <ol>
+            <li class="en">Using $f=v/2L$ for a closed pipe (should be $v/4L$ for the fundamental).</li>
+            <li class="en">Allowing even harmonics in a closed-open pipe.</li>
+            <li class="en">Forgetting to convert $\mu$ from g m⁻¹ to kg m⁻¹.</li>
+            <li class="en">Thinking the antinode moves along the string (it doesn't — the pattern is stationary).</li>
+            <li class="en">Saying damping raises the resonant frequency (it lowers it slightly).</li>
+            <li class="en">Confusing $\lambda/2$ between nodes with $\lambda$.</li>
+          </ol>
+          <ol class="zh">
+            <li>闭管基频用 $f=v/2L$（应为 $v/4L$）。</li>
+            <li>闭口-开口管允许偶数谐波。</li>
+            <li>$\mu$ 由 g m⁻¹ 换 kg m⁻¹ 时忘记 ×10⁻³。</li>
+            <li>以为波腹沿弦移动（驻波图样是静止的）。</li>
+            <li>以为阻尼提高共振频率（实际略降低）。</li>
+            <li>把相邻波节的 $\lambda/2$ 当成 $\lambda$。</li>
+          </ol></div>
+      </div>
+      <div class="eq"><span>$$v=\sqrt{\frac{T}{\mu}},\quad f_n=\frac{nv}{2L}\ (\text{string, open pipe}),\quad f_n=\frac{nv}{4L}\ (n\ \text{odd, closed pipe}),\quad \text{N–N}=\frac{\lambda}{2},\quad \text{N–A}=\frac{\lambda}{4}$$</span><span class="tag">formula bank</span></div>
+    </section>
+
+    <section class="card" id="practice">
+      <div class="k"><span class="en">Practice</span><span class="zh">仿真练习</span></div>
+      <h2><span class="en">Six exam-style questions with full solutions</span><span class="zh">六道仿真题（含完整解答与评分点）</span></h2>
+      <div class="qlist">
+        <div class="q">
+          <div class="qhead"><span class="qno">Q1</span><span class="qtag">MCQ · 1 mark</span><span class="qtag ao">AO1</span></div>
+          <div class="qtext">
+            <p class="en">A string of length 1.2 m is fixed at both ends. Waves travel along it at 240 m s⁻¹. What is the fundamental frequency?</p>
+            <p class="zh">长 1.2 m 的弦两端固定，波速 240 m s⁻¹，基频是多少？</p>
+            <ul class="choices"><li><b>A</b> 50 Hz</li><li><b>B</b> 100 Hz</li><li><b>C</b> 200 Hz</li><li><b>D</b> 288 Hz</li></ul>
+          </div>
+          <details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary>
+            <div class="solbody"><p><span class="ansline">Ans B</span></p>
+              <p class="en">$f_1=v/(2L)=240/(2\times1.20)=100$ Hz.</p>
+              <p class="zh">$f_1=240/(2\times1.20)=100$ Hz。</p></div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q2</span><span class="qtag">String · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A string of length 0.80 m and mass per unit length 4.0 g m⁻¹ is stretched with a tension of 64 N. Calculate (a) the wave speed on the string, (b) the fundamental frequency, (c) the frequency and wavelength of the third harmonic.</p>
+            <p class="zh">长 0.80 m、线密度 4.0 g m⁻¹ 的弦张力为 64 N。求 (a) 弦上波速；(b) 基频；(c) 第三谐波的频率与波长。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $\mu=4.0\times10^{-3}$ kg m⁻¹; $v=\sqrt{T/\mu}=\sqrt{64/0.0040}=126.5$ m s⁻¹ ≈ 126 m s⁻¹ [1–2].</p>
+              <p class="en">(b) $f_1=v/(2L)=126.5/(1.60)=79.1$ Hz [1].</p>
+              <p class="en">(c) $f_3=3f_1=237$ Hz; $\lambda_3=2L/3=0.533$ m [1–2].</p>
+              <p class="zh">(a) $v=126$ m s⁻¹；(b) $f_1=79.1$ Hz；(c) $f_3=237$ Hz，$\lambda_3=0.533$ m。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q3</span><span class="qtag">Pipes · 5 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A pipe of length 0.60 m is open at both ends. The speed of sound is 343 m s⁻¹. (a) Calculate the fundamental frequency. (b) Calculate the frequency of the next harmonic. (c) The pipe is now closed at one end. Calculate the new fundamental frequency and the frequency of the next possible harmonic.</p>
+            <p class="zh">长 0.60 m 的两端开口管，声速 343 m s⁻¹。(a) 求基频；(b) 求下一个谐波频率；(c) 现将一端封闭，求新的基频与下一个可能的谐波频率。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $f_1=v/(2L)=343/1.20=285.8$ Hz ≈ 286 Hz [1–2].</p>
+              <p class="en">(b) $f_2=2f_1=571.7$ Hz ≈ 572 Hz [1].</p>
+              <p class="en">(c) Closed-open: $f_1=v/(4L)=343/2.40=142.9$ Hz ≈ 143 Hz; next allowed is $3f_1=428.8$ Hz ≈ 429 Hz (even harmonics are missing) [2].</p>
+              <p class="zh">(a) $f_1=v/2L=286$ Hz；(b) $f_2=572$ Hz；(c) 闭口-开口：$f_1=v/4L=143$ Hz，下一个为 $3f_1=429$ Hz（缺少偶数谐波）。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q4</span><span class="qtag">Closed pipe · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A pipe closed at one end and open at the other has length 0.45 m. Take the speed of sound as 340 m s⁻¹. (a) Determine the wavelength and frequency of the fundamental. (b) Determine the wavelength and frequency of the next highest harmonic. (c) Sketch the displacement pattern for the fundamental, marking nodes and antinodes.</p>
+            <p class="zh">一端闭口、一端开口的管长 0.45 m，声速取 340 m s⁻¹。(a) 求基频的波长与频率；(b) 求下一个最高谐波的波长与频率；(c) 画出基频的位移图样并标出波节、波腹。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $L=\lambda_1/4$ → $\lambda_1=1.80$ m; $f_1=v/\lambda_1=340/1.80=188.9$ Hz ≈ 189 Hz [2].</p>
+              <p class="en">(b) Next is third harmonic: $\lambda_3=4L/3=0.600$ m; $f_3=3f_1=566.7$ Hz ≈ 567 Hz [1–2].</p>
+              <p class="en">(c) Node at the closed end, antinode at the open end; quarter of a wavelength fits in the pipe (shape rises from zero at closed end to maximum at open end; no interior node) [1].</p>
+              <p class="zh">(a) $\lambda_1=4L=1.80$ m，$f_1=188.9$ Hz；(b) 第三谐波 $\lambda_3=4L/3=0.600$ m，$f_3=566.7$ Hz；(c) 闭口端为波节、开口端为波腹，管内正好容纳四分之一波长。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q5</span><span class="qtag">Resonance · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A mass–spring oscillator has a natural frequency of 4.0 Hz. It is driven by a periodic force of variable frequency. (a) State the frequency at which resonance occurs. (b) The damping is now increased. Describe two changes to the frequency–response graph. (c) Explain how the energy transfer at resonance is maximised.</p>
+            <p class="zh">弹簧振子固有频率 4.0 Hz，受频率可变的周期力驱动。(a) 共振发生在什么频率？(b) 现增大阻尼，描述频率响应图的两个变化。(c) 解释共振时能量传递为何最大。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) About 4.0 Hz (driving frequency equals the natural frequency) [1].</p>
+              <p class="en">(b) The maximum amplitude is lower, and the peak is broader; the peak frequency is slightly lower than 4.0 Hz [1–2].</p>
+              <p class="en">(c) At resonance the driving force is in phase with the velocity of the oscillator, so work done by the force each cycle is maximum; energy supplied equals energy dissipated per cycle and the amplitude grows until this balance is reached [1].</p>
+              <p class="zh">(a) 约 4.0 Hz（驱动频率 = 固有频率）；(b) 最大振幅降低、峰变宽、峰位略低于 4.0 Hz；(c) 共振时驱动力与振子速度同相，每周期做功最大；输入能量与耗散能量平衡时振幅达到最大。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q6</span><span class="qtag">Explain · 4 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext">
+            <p class="en">A car suspension is designed to be critically damped. Explain what "critically damped" means for the motion after the car hits a bump, and why light damping or heavy damping would each be undesirable.</p>
+            <p class="zh">汽车悬挂设计为临界阻尼。解释「临界阻尼」指汽车过颠簸后的运动是怎样的，并说明为什么轻阻尼或过阻尼都不合适。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">Critically damped: after a bump the car body returns to its equilibrium height in the <strong>shortest possible time without overshooting</strong> (no oscillation) [1–2].</p>
+              <p class="en">Light damping: the body would keep bouncing up and down for several cycles — uncomfortable and bad for grip. Heavy (over)damping: the body returns to equilibrium very slowly, so the car stays displaced for too long and handles poorly over successive bumps [1–2].</p>
+              <p class="zh">临界阻尼：过颠簸后车身以<strong>最短时间回到平衡高度且不超调</strong>（不振动）。轻阻尼：车身会上下振荡多个周期，不舒适且影响抓地；过阻尼：回到平衡极慢，车身长时间处于偏移位置，连续颠簸时操控差。</p>
+            </div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="pastpapers">
+      <div class="k"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></div>
+      <h2><span class="en">Real IB questions on standing waves and resonance</span><span class="zh">驻波与共振真题</span></h2>
+      <p class="en">New-syllabus questions from the 2025–2026 papers. Click a row to preview the original question-paper PDF right here (full-screen viewer, with a new-tab link inside).</p>
+      <p class="zh">取自 2025–2026 新大纲试卷，点击任意一行即在页面内全屏预览原卷 PDF（查看器右上角也可新标签打开）。</p>
+      <div class="pplist">
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ2 · Q21</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">21. A loudspeaker is directed into a tube that is closed at one end by a movable piston. A standing wave is formed. In this configuration, the tube…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q23</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">23. A first harmonic standing wave is formed in a pipe with one end open and one end closed. What is the phase difference between the middle point of…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ3 · Q21</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">21. A first harmonic standing wave of wavelength 60 cm is set up in a pipe with one closed end and one open end. What is another possible wavelength…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A HL TZ1 · Q21</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">21. A standing sound wave is formed in a pipe of length L that is open at both ends. The standing wave has two nodes. What is the wavelength of the…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A HL TZ3 · Q24</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">24. A string that is fixed at both ends oscillates in the second harmonic with frequency 100 Hz. What other harmonic frequencies, in Hz, can this…</span></a>
+<a class="pp" href="../papers/2025-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-05</span><span class="code">P1A HL TZ1 · Q22</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">22. A pipe of length L is closed at one end. What is the wavelength of the fifth-harmonic standing wave in this pipe? A. 8 5 L B. 5 4 L C. 4 5 L D. 5…</span></a>
+      </div>
+      <p class="pastnote"><span class="en">Tip: sketch the mode first, then write $L$ in terms of $\lambda$ — the algebra becomes one line.</span><span class="zh">提示：先画模式图，再把 $L$ 用 $\lambda$ 表示——代数列式只需一行。</span></p>
+    </section>
+
+    <nav class="pagenav" id="pagenav"><!-- PAGENAV:START -->
+<a class="pv" href="c3-wave-phenomena.html"><small>← Previous · 上一节</small><span class="en">§C.3 Wave phenomena</span><span class="zh">§C.3 波的现象</span></a>
+<a class="pv home" href="../index.html">Contents · 目录</a>
+<a class="pv next" href="c5-doppler-effect.html"><small>Next · 下一节 →</small><span class="en">§C.5 Doppler effect</span><span class="zh">§C.5 多普勒效应</span></a>
+<!-- PAGENAV:END --></nav>
+  </main>
+</div>
+
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../assets/ibphys.js"></script>
+<script>
+IBPInitTopic();
+
+/* ===== LAB 1 · String harmonics ===== */
+(function(){
+  var cv=document.getElementById('cv1'), $=function(id){return document.getElementById(id)};
+  var nEl=$('l1n'), TEl=$('l1T'), muEl=$('l1mu'), LEl=$('l1L');
+  var W=820, H=430;
+  var st={t:0, raf:0, last:0};
+  function P(){return {n:+nEl.value, T:+TEl.value, mu:+muEl.value*1e-3, L:+LEl.value};}
+  function calc(){
+    var p=P(), v=Math.sqrt(p.T/p.mu), lam=2*p.L/p.n, f=p.n*v/(2*p.L), f1=v/(2*p.L);
+    return {p:p, v:v, lam:lam, f:f, f1:f1};
+  }
+  function update(){
+    var q=calc(), p=q.p;
+    $('l1nv').textContent=p.n; $('l1Tv').textContent=p.T;
+    $('l1muv').textContent=(p.mu*1e3).toFixed(1); $('l1Lv').textContent=p.L.toFixed(2);
+    $('l1rv').innerHTML=q.v.toFixed(1)+' <small>m s⁻¹</small>';
+    $('l1rlam').innerHTML=q.lam.toFixed(3)+' <small>m</small>';
+    $('l1rf').innerHTML=q.f.toFixed(1)+' <small>Hz</small>';
+    $('l1rf1').innerHTML=q.f1.toFixed(1)+' <small>Hz</small>';
+    $('b1f').textContent='f = '+q.f.toFixed(1)+' Hz';
+    $('b1n').textContent='n = '+p.n+' · λ = '+q.lam.toFixed(2)+' m';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc(), p=q.p, x0=90, x1=730, yc=215, A=86;
+    // supports
+    c.fillStyle='rgba(148,163,184,.35)'; c.fillRect(x0-16,yc-70,12,140); c.fillRect(x1+4,yc-70,12,140);
+    c.strokeStyle='rgba(226,232,240,.55)'; c.lineWidth=2; c.beginPath(); c.moveTo(x0,yc); c.lineTo(x1,yc); c.stroke();
+    var phase=st.t*2*Math.PI*(0.55+0.12*p.n);
+    var ct=Math.cos(phase), N=360;
+    // envelope
+    for(var sgn=-1;sgn<=1;sgn+=2){
+      c.strokeStyle='rgba(56,189,248,.35)'; c.lineWidth=1.4; c.setLineDash([5,5]); c.beginPath();
+      for(var i=0;i<=N;i++){
+        var u=i/N, xx=x0+u*(x1-x0), yy=yc + sgn*A*Math.sin(p.n*Math.PI*u);
+        if(i===0) c.moveTo(xx,yy); else c.lineTo(xx,yy);
+      }
+      c.stroke(); c.setLineDash([]);
+    }
+    // string
+    c.strokeStyle='#fbbf24'; c.lineWidth=3; c.beginPath();
+    for(var i=0;i<=N;i++){
+      var u=i/N, xx=x0+u*(x1-x0), yy=yc + A*Math.sin(p.n*Math.PI*u)*ct;
+      if(i===0) c.moveTo(xx,yy); else c.lineTo(xx,yy);
+    }
+    c.stroke();
+    // nodes
+    for(var k=0;k<=p.n;k++){
+      var ux=k/p.n, nx=x0+ux*(x1-x0);
+      c.fillStyle='#0b1220'; c.strokeStyle='#f8fafc'; c.lineWidth=2;
+      c.beginPath(); c.arc(nx,yc,5,0,6.3); c.fill(); c.stroke();
+      if(k>0 && k<p.n) IBP.label(c,'N', nx, yc+22, {color:'#e2e8f0',size:11,align:'center'});
+    }
+    // antinode markers (middle of loops)
+    for(var k=0;k<p.n;k++){
+      var ua=(k+0.5)/p.n, ax=x0+ua*(x1-x0);
+      c.strokeStyle='rgba(251,191,36,.5)'; c.lineWidth=1.2;
+      c.beginPath(); c.moveTo(ax,yc-A-6); c.lineTo(ax,yc+A+6); c.stroke();
+      IBP.label(c,'A', ax, yc-A-18, {color:'#fde68a',size:11,align:'center'});
+    }
+    // length bracket
+    c.strokeStyle='rgba(148,163,184,.7)'; c.lineWidth=1.5;
+    c.beginPath(); c.moveTo(x0,yc+118); c.lineTo(x1,yc+118); c.stroke();
+    c.beginPath(); c.moveTo(x0,yc+112); c.lineTo(x0,yc+124); c.moveTo(x1,yc+112); c.lineTo(x1,yc+124); c.stroke();
+    IBP.label(c, 'L = '+p.L.toFixed(2)+' m', (x0+x1)/2, yc+132, {color:'#cbd5e1',size:12,align:'center'});
+    // formula line bottom
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('L = '+p.n+' · λ/2   '+'v = √(T/μ) = '+q.v.toFixed(0)+' m s⁻¹   f = n v / 2L = '+q.f.toFixed(1)+' Hz', 62, H-20);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  window.__drawC4a=redraw;
+  function tick(ts){
+    if(!st.last) st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts; st.t+=dt;
+    if(!document.hidden) redraw();
+    st.raf=requestAnimationFrame(tick);
+  }
+  [nEl,TEl,muEl,LEl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});});
+  IBP.onLang(function(){update(); redraw();});
+  update(); st.raf=requestAnimationFrame(tick);
+})();
+
+/* ===== LAB 2 · Open and closed pipes ===== */
+(function(){
+  var cv=document.getElementById('cv2'), $=function(id){return document.getElementById(id)};
+  var typeEl=$('l2type'), nEl=$('l2n'), LEl=$('l2L'), vEl=$('l2v');
+  var W=820, H=430;
+  var st={t:0, last:0};
+  function P(){return {type:typeEl.value, n:+nEl.value, L:+LEl.value, v:+vEl.value};}
+  function calc(){
+    var p=P(), m;
+    if(p.type==='oo'){ m=p.n; var f=m*p.v/(2*p.L), lam=2*p.L/m; }
+    else { m=2*p.n-1; var f=m*p.v/(4*p.L), lam=4*p.L/m; }
+    return {p:p, m:m, f:f, lam:lam, f1:(p.type==='oo'?p.v/(2*p.L):p.v/(4*p.L))};
+  }
+  function update(){
+    var q=calc(), p=q.p;
+    $('l2nv').textContent=p.n; $('l2Lv').textContent=p.L.toFixed(2); $('l2vv').textContent=p.v;
+    $('l2rh').textContent=q.m;
+    $('l2rlam').innerHTML=q.lam.toFixed(3)+' <small>m</small>';
+    $('l2rf').innerHTML=q.f.toFixed(1)+' <small>Hz</small>';
+    $('l2rr').textContent=(q.f/q.f1).toFixed(0)+' ×';
+    $('b2f').textContent='f = '+q.f.toFixed(1)+' Hz';
+    $('b2l').textContent='λ = '+q.lam.toFixed(3)+' m';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc(), p=q.p, x0=190, x1=680, yc=205, R=78;
+    var closed = p.type==='co';
+    var m=q.m;
+    // pipe walls
+    c.strokeStyle='rgba(226,232,240,.8)'; c.lineWidth=3;
+    c.beginPath(); c.moveTo(x0,yc-R); c.lineTo(x1,yc-R); c.moveTo(x0,yc+R); c.lineTo(x1,yc+R); c.stroke();
+    if(closed){ c.beginPath(); c.moveTo(x0,yc-R); c.lineTo(x0,yc+R); c.stroke(); }
+    // open ends ticks
+    c.strokeStyle='rgba(148,163,184,.6)'; c.lineWidth=1.5;
+    if(!closed){ c.beginPath(); c.moveTo(x0,yc-R); c.lineTo(x0,yc+R); c.stroke(); }
+    c.beginPath(); c.moveTo(x1,yc-R); c.lineTo(x1,yc+R); c.stroke();
+    // shape function in normalized u
+    function shape(u){
+      if(p.type==='oo') return Math.cos(m*Math.PI*u);
+      return Math.sin(m*Math.PI*u/2);
+    }
+    var phase=st.t*2*Math.PI*0.7, ct=Math.cos(phase);
+    // envelope
+    for(var sgn=-1;sgn<=1;sgn+=2){
+      c.strokeStyle='rgba(56,189,248,.30)'; c.lineWidth=1.4; c.setLineDash([5,5]); c.beginPath();
+      for(var i=0;i<=360;i++){
+        var u=i/360, xx=x0+u*(x1-x0), yy=yc + sgn*R*0.92*shape(u);
+        if(i===0) c.moveTo(xx,yy); else c.lineTo(xx,yy);
+      }
+      c.stroke(); c.setLineDash([]);
+    }
+    // standing wave
+    c.strokeStyle='#a78bfa'; c.lineWidth=3; c.beginPath();
+    for(var i=0;i<=360;i++){
+      var u=i/360, xx=x0+u*(x1-x0), yy=yc + R*0.92*shape(u)*ct;
+      if(i===0) c.moveTo(xx,yy); else c.lineTo(xx,yy);
+    }
+    c.stroke();
+    // node/antinode labels
+    var pts=[];
+    if(p.type==='oo'){
+      pts.push({u:0,t:'A'});
+      for(var j=1;j<m;j++){ pts.push({u:j/m,t:'A'}); }
+      for(var j=1;j<=m;j++){ pts.push({u:(2*j-1)/(2*m),t:'N'}); }
+      pts.push({u:1,t:'A'});
+    } else {
+      // closed-open: N at u=0, A at u=1; interior N at u=2j/m, A at u=(2j-1)/m
+      pts.push({u:0,t:'N'});
+      for(var k=1;k<m;k++){
+        var isA = (k%2===1); // k=1: u? positions sorted below
+      }
+      for(var j=1;j<=m;j++){
+        var ua=(2*j-1)/m; if(ua<1) pts.push({u:ua,t:'A'});
+        var un=2*j/m; if(un<1) pts.push({u:un,t:'N'});
+      }
+      pts.push({u:1,t:'A'});
+    }
+    pts.sort(function(a,b){return a.u-b.u;});
+    pts.forEach(function(pt){
+      var xx=x0+pt.u*(x1-x0);
+      c.fillStyle='#0b1220'; c.strokeStyle='#f8fafc'; c.lineWidth=2;
+      c.beginPath(); c.arc(xx,yc,5,0,6.3); c.fill(); c.stroke();
+      IBP.label(c, pt.t, xx, yc + R + 20, {color:pt.t==='N'?'#e2e8f0':'#fde68a', size:11.5, align:'center'});
+    });
+    // length bracket
+    c.strokeStyle='rgba(148,163,184,.7)'; c.lineWidth=1.5;
+    c.beginPath(); c.moveTo(x0,yc+R+48); c.lineTo(x1,yc+R+48); c.stroke();
+    c.beginPath(); c.moveTo(x0,yc+R+42); c.lineTo(x0,yc+R+54); c.moveTo(x1,yc+R+42); c.lineTo(x1,yc+R+54); c.stroke();
+    IBP.label(c, 'L = '+p.L.toFixed(2)+' m', (x0+x1)/2, yc+R+62, {color:'#cbd5e1',size:12,align:'center'});
+    // type label
+    IBP.label(c, p.type==='oo'?IBP.t('Open at both ends: A — A','两端开口：A — A'):IBP.t('Closed left (N) — open right (A)','左闭 (N) — 右开 (A)'), 60, 48, {color:'#cbd5e1',size:12.5});
+    // formula bottom
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    var rel = p.type==='oo' ? 'f = n v / 2L' : 'f = n v / 4L  (n odd only)';
+    c.fillText(rel+'   n = '+m+'   f = '+q.f.toFixed(1)+' Hz   λ = '+q.lam.toFixed(3)+' m', 62, H-18);
+    // closed end hatch
+    if(closed){
+      c.strokeStyle='rgba(226,232,240,.55)'; c.lineWidth=1.2;
+      for(var y=yc-R+8;y<yc+R;y+=10){ c.beginPath(); c.moveTo(x0-10,y); c.lineTo(x0,y-6); c.stroke(); }
+    }
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(ts){
+    if(!st.last) st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts; st.t+=dt;
+    if(!document.hidden) redraw();
+    requestAnimationFrame(tick);
+  }
+  [typeEl].forEach(function(el){el.addEventListener('change',function(){update(); redraw();});});
+  [nEl,LEl,vEl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});});
+  IBP.onLang(function(){update(); redraw();});
+  update(); requestAnimationFrame(tick);
+})();
+
+/* ===== LAB 3 · Resonance curve ===== */
+(function(){
+  var cv=document.getElementById('cv3'), $=function(id){return document.getElementById(id)};
+  var rEl=$('l3r'), zEl=$('l3z');
+  var W=820, H=430;
+  function P(){return {r:+rEl.value, z:+zEl.value};}
+  function amp(r,z){ return 1/Math.sqrt((1-r*r)*(1-r*r)+Math.pow(2*z*r,2)); }
+  function calc(){
+    var p=P();
+    var peakR;
+    if(p.z<Math.SQRT1_2) peakR=Math.sqrt(1-2*p.z*p.z); else peakR=0.0001;
+    var peakA=amp(Math.max(peakR,0.0001),p.z);
+    var A=amp(p.r,p.z);
+    var ph=Math.atan2(2*p.z*p.r, 1-p.r*p.r)*180/Math.PI;
+    return {p:p, A:A, peakR:peakR, peakA:peakA, ph:ph};
+  }
+  function update(){
+    var q=calc(), p=q.p;
+    $('l3rv').textContent=p.r.toFixed(2);
+    $('l3zv').textContent=p.z.toFixed(2);
+    $('l3ra').textContent=q.A.toFixed(2);
+    $('l3rp').textContent=(q.peakR<0.01?'—':q.peakR.toFixed(2));
+    $('l3rpk').textContent=q.peakA.toFixed(2);
+    $('l3rph').textContent=q.ph.toFixed(0)+'°';
+    $('b3r').textContent='f_d/f_0 = '+p.r.toFixed(2);
+    $('b3a').textContent='A = '+q.A.toFixed(2);
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc(), p=q.p;
+    var x0=70, x1=W-34, y0=H-54, y1=40;
+    var rmin=0.1, rmax=2.3;
+    // compute y max dynamic: max amplitude for current damping but at least 6
+    var ymax=Math.max(4, Math.min(28, q.peakA*1.18));
+    if(q.peakA>28) ymax=q.peakA*1.1;
+    function X(r){ return x0+(r-rmin)/(rmax-rmin)*(x1-x0); }
+    function Y(a){ return y0-(a/ymax)*(y0-y1); }
+    // grid
+    c.strokeStyle='rgba(148,163,184,.18)'; c.lineWidth=1;
+    for(var r=0.25;r<=2.25;r+=0.25){ c.beginPath(); c.moveTo(X(r),y0); c.lineTo(X(r),y1); c.stroke(); }
+    // axes
+    c.strokeStyle='rgba(226,232,240,.6)'; c.lineWidth=1.6;
+    c.beginPath(); c.moveTo(x0,y0); c.lineTo(x1,y0); c.moveTo(x0,y0); c.lineTo(x0,y1); c.stroke();
+    // ticks x
+    c.fillStyle='#94a3b8'; c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+    [0.5,1.0,1.5,2.0].forEach(function(r){ c.fillText(r.toFixed(1), X(r), y0+8); });
+    c.textAlign='right'; c.fillText('f_d / f_0', x1, y0+8);
+    c.textAlign='left'; c.textBaseline='bottom'; c.fillText('A / A_0', x0+6, y1-4);
+    // reference r=1
+    c.strokeStyle='rgba(148,163,184,.35)'; c.setLineDash([4,5]); c.beginPath(); c.moveTo(X(1),y0); c.lineTo(X(1),y1); c.stroke(); c.setLineDash([]);
+    // curve
+    c.strokeStyle='#38bdf8'; c.lineWidth=2.6; c.beginPath();
+    var first=true;
+    for(var r=rmin;r<=rmax+1e-9;r+=0.01){
+      var a=amp(r,p.z);
+      if(a>ymax*1.02){ first=true; continue; }
+      var xx=X(r), yy=Y(a);
+      if(first){ c.moveTo(xx,yy); first=false; } else c.lineTo(xx,yy);
+    }
+    c.stroke();
+    // peak marker
+    if(q.peakR>rmin && q.peakR<rmax){
+      var pkX=X(q.peakR), pkY=Y(q.peakA);
+      c.strokeStyle='rgba(52,211,153,.75)'; c.lineWidth=1.4; c.setLineDash([4,4]);
+      c.beginPath(); c.moveTo(pkX,y0); c.lineTo(pkX,pkY); c.stroke(); c.setLineDash([]);
+      c.fillStyle='#34d399'; c.beginPath(); c.arc(pkX,pkY,5,0,6.3); c.fill();
+      IBP.label(c, IBP.t('peak ','峰值 ')+'A='+q.peakA.toFixed(2)+' @ '+q.peakR.toFixed(2), pkX-10, pkY-12, {color:'#6ee7b7',size:11.5,align:'right'});
+    }
+    // current operating point
+    if(q.A<=ymax*1.02){
+      var cx=X(p.r), cy=Y(q.A);
+      c.strokeStyle='rgba(251,191,36,.85)'; c.lineWidth=1.6; c.beginPath(); c.moveTo(cx,y0); c.lineTo(cx,cy); c.stroke();
+      c.fillStyle='#fbbf24'; c.beginPath(); c.arc(cx,cy,6,0,6.3); c.fill();
+      IBP.label(c, 'A = '+q.A.toFixed(2), cx+9, cy+14, {color:'#fde68a',size:12,align:'left'});
+    } else {
+      c.fillStyle='#fda4af'; c.textAlign='center'; c.fillText(IBP.t('off scale — amplitude > axis max','超出坐标范围——振幅大于纵轴上限'), W/2, 60);
+    }
+    // small oscillator icon bottom-left? keep legend
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('ζ = '+p.z.toFixed(2)+'   '+(p.z<0.2?IBP.t('light damping — sharp peak','轻阻尼——峰尖锐'):(p.z<0.4?IBP.t('moderate damping','中等阻尼'):IBP.t('heavy damping — low, broad peak','重阻尼——低而宽'))), 62, H-18);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  [rEl,zEl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});});
+  IBP.onLang(function(){update(); redraw();});
+  update(); redraw();
+})();
+
+/* ============================================================
+   LAB 4 · Resonance tube — speed of sound (required practical)
+   ============================================================ */
+(function(){
+  var cv=document.getElementById('cv4'), $=function(id){return document.getElementById(id)};
+  var fEl=$('l4f'), LEl=$('l4L'), W=820, H=455;
+  var V=343; // m/s
+  var runs=[];
+  function sim(f,Lcm){ var lam=V/f; return {f:f, Lcm:Lcm, lam:lam, L1:lam/4*100, L2:3*lam/4*100, dl:lam/2*100}; }
+  function fit(){
+    if(runs.length<2) return null;
+    var sxx=0,sxy=0;
+    runs.forEach(function(o){ var t=1/o.f; sxx+=t*t; sxy+=t*(o.dl/100); });
+    return sxx?sxy/sxx:null; // slope = v/2
+  }
+  function update(){
+    var q=sim(+fEl.value,+LEl.value), sl=fit();
+    $('l4fv').textContent=(+fEl.value); $('l4Lv').textContent=(+LEl.value).toFixed(1);
+    $('l4L1').innerHTML=q.L1.toFixed(1)+' <small>cm</small>';
+    $('l4L2').innerHTML=q.L2.toFixed(1)+' <small>cm</small>';
+    $('l4dl').innerHTML=q.dl.toFixed(1)+' <small>cm</small>';
+    $('l4v').innerHTML=(2*q.f*q.dl/100).toFixed(0)+' <small>m s⁻¹</small>';
+    $('b4fset').textContent='f = '+q.f+' Hz · λ = '+(q.lam*100).toFixed(1)+' cm';
+    if(sl){ $('b4vfit').textContent='v = '+(2*sl).toFixed(0)+' m s⁻¹'; }
+    else { $('b4vfit').textContent='record points'; }
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=sim(+fEl.value,+LEl.value), sl=fit();
+    // ---- resonance tube (left)
+    var tx=118, tw=58, ty=112, th=280; // 76 cm tall tube
+    var sc=th/76;
+    // tube
+    c.fillStyle='rgba(15,23,42,.6)'; c.fillRect(tx,ty,tw,th);
+    c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=2; c.strokeRect(tx,ty,tw,th);
+    // air column from top to water level
+    var Lpx=q.Lcm*sc, wy=ty+th-Lpx;
+    var air=c.createLinearGradient(0,ty,0,wy);
+    air.addColorStop(0,'rgba(56,189,248,.16)'); air.addColorStop(1,'rgba(56,189,248,.30)');
+    c.fillStyle=air; c.fillRect(tx+2,ty+2,tw-4,Math.max(0,wy-ty-2));
+    // water below
+    var wg=c.createLinearGradient(0,wy,0,ty+th);
+    wg.addColorStop(0,'rgba(14,165,233,.55)'); wg.addColorStop(1,'rgba(2,132,199,.8)');
+    c.fillStyle=wg; c.fillRect(tx+2,wy,tw-4,ty+th-wy-2);
+    // water surface line glow
+    c.strokeStyle='rgba(186,230,253,.85)'; c.lineWidth=1.6; c.beginPath(); c.moveTo(tx+2,wy); c.lineTo(tx+tw-2,wy); c.stroke();
+    // resonance detection near L1 or L2
+    var hit1=Math.abs(q.Lcm-q.L1)<1.6, hit2=Math.abs(q.Lcm-q.L2)<1.6, hit=hit1||hit2;
+    // standing wave envelope inside air column
+    var nNodes = hit1?1:(hit2?2:0);
+    if(hit){
+      c.strokeStyle='rgba(251,191,36,.35)'; c.beginPath();
+      for(var yy=ty+2; yy<=wy-1; yy++){
+        var frac=(yy-ty)/Math.max(1,Lpx);
+        var env=Math.abs(Math.sin(Math.PI*nNodes*(Lpx/ (wy-ty))* (1-frac) + (hit2?Math.PI/2:0)));
+        var xx=tx+tw/2+ (hit2? Math.sin(Math.PI*2*((yy-ty)/ (wy-ty))) : Math.sin(Math.PI*0.5 + Math.PI*((yy-ty)/(wy-ty))*0.5) )*0;
+      }
+      // simpler: draw sinusoidal loops
+      for(var k=0;k<nNodes;k++){
+        var y0=ty+(k/nNodes)*Lpx, y1=ty+((k+1)/nNodes)*Lpx;
+        c.strokeStyle='rgba(251,191,36,.75)'; c.lineWidth=1.6;
+        c.beginPath();
+        for(var j=0;j<=18;j++){
+          var vv=j/18, yy2=y0+(y1-y0)*vv, xx2=tx+tw/2 + Math.sin(Math.PI*vv)* (tw*0.34) * (k%2?1:-1);
+          if(j===0) c.moveTo(tx+tw/2,yy2); else c.lineTo(xx2,yy2);
+        }
+        c.stroke();
+        c.beginPath();
+        for(var j2=0;j2<=18;j2++){
+          var v2=j2/18, yy3=y0+(y1-y0)*v2, xx3=tx+tw/2 - Math.sin(Math.PI*v2)* (tw*0.34) * (k%2?1:-1);
+          if(j2===0) c.moveTo(tx+tw/2,yy3); else c.lineTo(xx3,yy3);
+        }
+        c.stroke();
+      }
+      // glow rings at mouth
+      c.strokeStyle='rgba(251,191,36,.55)'; c.lineWidth=2;
+      for(var r=1;r<=3;r++){ c.beginPath(); c.arc(tx+tw/2,ty,r*8+6,Math.PI*1.15,Math.PI*1.85); c.stroke(); }
+    }
+    // tuning fork above tube
+    var fxc=tx+tw/2, fy0=ty-42;
+    c.strokeStyle=hit?'#fbbf24':'#94a3b8'; c.lineWidth=3.4; c.lineCap='round';
+    c.beginPath(); c.moveTo(fxc,fy0); c.lineTo(fxc,fy0+14); c.stroke();
+    c.beginPath(); c.moveTo(fxc,fy0); c.quadraticCurveTo(fxc-13,fy0-4,fxc-13,fy0+18); c.stroke();
+    c.beginPath(); c.moveTo(fxc,fy0); c.quadraticCurveTo(fxc+13,fy0-4,fxc+13,fy0+18); c.stroke();
+    c.fillStyle=hit?'#fde68a':'#cbd5e1'; c.font='700 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='middle';
+    c.fillText('f = '+q.f+' Hz', fxc+22, fy0+4);
+    // length arrow + label
+    c.strokeStyle='rgba(251,191,36,.75)'; c.lineWidth=1.4;
+    c.beginPath(); c.moveTo(tx-18,ty); c.lineTo(tx-18,wy); c.stroke();
+    c.beginPath(); c.moveTo(tx-22,ty); c.lineTo(tx-14,ty); c.moveTo(tx-22,wy); c.lineTo(tx-14,wy); c.stroke();
+    c.fillStyle='#fde68a'; c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+    c.fillText('L = '+q.Lcm.toFixed(1)+' cm', tx-24, (ty+wy)/2);
+    // status
+    if(hit){
+      var txt = hit1 ? IBP.t('RESONANCE · L = λ/4','共鸣 · L = λ/4') : IBP.t('RESONANCE · L = 3λ/4','共鸣 · L = 3λ/4');
+      c.fillStyle='#6ee7b7'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='middle';
+      c.fillText(txt, tx+tw+22, ty+18);
+    } else {
+      c.fillStyle='#64748b'; c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='middle';
+      c.fillText(IBP.t('slide L — no resonance here','拖动 L——此处不共鸣'), tx+tw+22, ty+18);
+    }
+    // markers on tube side: L1,L2 ticks
+    [q.L1,q.L2].forEach(function(Lc){
+      var yy=ty+th-Lc*sc;
+      if(yy>ty+2 && yy<ty+th-2){
+        c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1;
+        c.beginPath(); c.moveTo(tx+tw,yy); c.lineTo(tx+tw+8,yy); c.stroke();
+      }
+    });
+    c.fillStyle='#94a3b8'; c.font='600 10px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+    c.fillText(IBP.t('water','水'), tx+tw-18, ty+th-16);
+    // ---- graph ΔL vs 1/f (right)
+    var gx=404, gy=76, gw=368, gh=280;
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    var xMin=0.00160, xMax=0.00245, yMax=0.45;
+    function X(v){return gx+gw*(v-xMin)/(xMax-xMin);} function Y(v){return gy+gh-(gh-8)*v/yMax;}
+    for(var j=1;j<=4;j++){
+      c.strokeStyle='rgba(148,163,184,.12)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(gx,Y(j*yMax/4)); c.lineTo(gx+gw,Y(j*yMax/4)); c.stroke();
+      c.beginPath(); c.moveTo(X(xMin+j*(xMax-xMin)/4),gy); c.lineTo(X(xMin+j*(xMax-xMin)/4),gy+gh); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+      c.fillText((j*yMax/4*100).toFixed(0), gx-5, Y(j*yMax/4));
+      c.textAlign='center'; c.textBaseline='top';
+      c.fillText(((xMin+j*(xMax-xMin)/4)*1000).toFixed(2), X(xMin+j*(xMax-xMin)/4), gy+gh+4);
+    }
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('ΔL / m', gx+6, gy-6);
+    c.textAlign='right'; c.textBaseline='top'; c.fillText('1/f / 10⁻³ s', gx+gw, gy+gh+20);
+    if(sl){
+      var x0=1/V, vfit=2*sl;
+      c.strokeStyle='rgba(251,191,36,.95)'; c.lineWidth=2.2;
+      c.beginPath(); c.moveTo(X(xMin),Y(sl*xMin)); c.lineTo(X(xMax),Y(sl*xMax)); c.stroke();
+      c.fillStyle='#fde68a'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+      c.fillText('slope = v/2 → v = '+vfit.toFixed(0)+' m s⁻¹', gx+12, gy+10);
+    }
+    runs.forEach(function(o){
+      c.fillStyle='#38bdf8'; c.beginPath(); c.arc(X(1/o.f),Y(o.dl/100),4.4,0,6.3); c.fill();
+      c.strokeStyle='rgba(15,23,42,.6)'; c.lineWidth=1; c.stroke();
+    });
+    // live point (current f, model ΔL)
+    var lx=X(1/q.f), ly=Y(q.dl/100);
+    c.strokeStyle='rgba(255,255,255,.8)'; c.lineWidth=1.3;
+    c.beginPath(); c.moveTo(lx-7,ly); c.lineTo(lx+7,ly); c.moveTo(lx,ly-7); c.lineTo(lx,ly+7); c.stroke();
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  $('l4rec').addEventListener('click',function(){
+    var q=sim(+fEl.value,+LEl.value);
+    if(!runs.some(function(o){return Math.abs(o.f-q.f)<1e-6;})) runs.push(q);
+    update(); redraw();
+  });
+  $('l4clear').addEventListener('click',function(){ runs=[]; update(); redraw(); });
+  [fEl,LEl].forEach(function(el){ el.addEventListener('input',function(){ update(); redraw(); }); });
+  IBP.onLang(function(){ update(); redraw(); });
+  [420,480,560,600].forEach(function(f){ runs.push(sim(f, 17)); });
+  update(); redraw();
+})();
+</script>
+</body>
+</html>

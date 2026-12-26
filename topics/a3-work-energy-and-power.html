@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="A">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>§A.3 Work, energy and power · 功、能量与功率 | IB DP Physics · Visual Lab</title>
+<script>(function(){try{var l=localStorage.getItem('ibphys_lang_v1');if(l==='zh'||l==='en')document.documentElement.setAttribute('data-lang',l);}catch(e){}})();</script>
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/ibphys.css">
+</head>
+<body data-theme="A">
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../index.html">
+      <span class="logo">φ</span>
+      <span><span class="bname">IB DP Physics · Visual Lab</span><br><span class="bsub">Theme A · Space, time and motion</span></span>
+    </a>
+    <div class="crumb"><span class="sep">/</span><span>Theme A</span><span class="sep">/</span><b>§A.3</b><span class="en">Work, energy and power</span><span class="zh">功、能量与功率</span></div>
+    <div class="spacer"></div>
+    <a class="backlink" href="../index.html">← <span class="en">Contents</span><span class="zh">目录</span></a>
+    <div class="langswitch" role="group" aria-label="Language">
+      <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang-btn="zh" aria-pressed="false">中文</button>
+    </div>
+  </div>
+</header>
+
+<div class="page">
+  <aside class="sidebar">
+    <div class="sidebox">
+      <div class="sidelabel"><span class="en">On this page</span><span class="zh">本页目录</span></div>
+      <a href="#concept"><span class="en">1 · Work &amp; the work–energy theorem</span><span class="zh">1 · 功与动能定理</span></a>
+      <a href="#forms"><span class="en">2 · Forms of energy</span><span class="zh">2 · 能量的形式</span></a>
+      <a href="#conservation"><span class="en">3 · Conservation &amp; efficiency</span><span class="zh">3 · 守恒与效率</span></a>
+      <a href="#power"><span class="en">4 · Power</span><span class="zh">4 · 功率</span></a>
+      <a href="#lab1"><span class="en">Lab 1 · Ramp energy ledger</span><span class="zh">实验 1 · 斜面能量账本</span></a>
+      <a href="#lab2"><span class="en">Lab 2 · Spring F–x area</span><span class="zh">实验 2 · 弹簧 F–x 面积</span></a>
+      <a href="#lab3"><span class="en">Lab 3 · Power &amp; efficiency lift</span><span class="zh">实验 3 · 功率与效率升降机</span></a>
+      <a href="#lab4"><span class="en">Lab 4 · Spring launcher energy</span><span class="zh">实验 4 · 弹簧发射器能量</span></a>
+      <a href="#derive"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></a>
+      <a href="#bookex"><span class="en">Book worked examples</span><span class="zh">教材例题精解</span></a>
+      <a href="#exam"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></a>
+      <a href="#practice"><span class="en">Practice questions</span><span class="zh">仿真练习</span></a>
+      <a href="#pastpapers"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></a>
+      <div class="sidefoot">
+        <span class="en">Book §A.3 · pp. 85–115<br>4 interactive labs · 7 exam-style questions</span>
+        <span class="zh">教材 §A.3 · 第 85–115 页<br>4 个互动实验 · 7 道仿真考题</span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="maincol">
+    <section class="thero">
+      <div class="kicker"><span class="chip acc">A.3</span><span class="chip">SL + HL</span><span class="en">Energy is never lost</span><span class="zh">能量从不消失</span></div>
+      <h1><span class="en">Work, energy and power</span><span class="zh">功、能量与功率</span></h1>
+      <p class="tlead"><span class="en">Forces describe a moment; energy describes the whole journey. Track energy from one store to another — gravitational, kinetic, elastic, thermal — and many hard problems become one-line balances.</span><span class="zh">力描述某一瞬间；能量描述整个过程。追踪能量在不同储存形式之间的转移——重力势能、动能、弹性势能、内能——很多难题就变成一行守恒式。</span></p>
+      <div class="tmeta">
+        <span><i></i><span class="en">Book pp. 85–115</span><span class="zh">教材 p.85–115</span></span>
+        <span><i></i><span class="en">4 labs</span><span class="zh">4 个实验</span></span>
+        <span><i></i><span class="en">6 practice questions</span><span class="zh">6 道练习</span></span>
+        <span><i></i><span class="en">2025 syllabus</span><span class="zh">2025 新大纲</span></span>
+      </div>
+    </section>
+
+    <section class="card" id="concept">
+      <div class="k"><span class="en">01 · Work</span><span class="zh">01 · 功</span></div>
+      <h2><span class="en">Work is force times displacement along the force</span><span class="zh">功 = 力 × 沿力方向的位移</span></h2>
+      <p class="en">Work is done when a force moves an object through a displacement: $W=Fs\cos\theta$, where $\theta$ is the angle between the force and the displacement. Unit: joule (J) $=1\ \mathrm{N\,m}$. Only the component along the motion transfers energy; a force perpendicular to velocity (normal force, centripetal force) does zero work.</p>
+      <p class="zh">当力使物体产生位移时就说力做了功：$W=Fs\cos\theta$，$\theta$ 为力与位移的夹角，单位焦耳（J）$=1\ \mathrm{N\,m}$。只有沿运动方向的分量传递能量；与速度垂直的力（支持力、向心力）不做功。</p>
+      <div class="eq"><span>$$W=Fs\cos\theta,\qquad W_{\text{net}}=\Delta E_k=\tfrac12 mv^2-\tfrac12 mu^2$$</span><span class="tag">work–energy theorem</span></div>
+      <p class="en">The <strong>work–energy theorem</strong> says the net work done on a body equals its change in kinetic energy. On a force–displacement graph, work is the <strong>area under the graph</strong> — essential for springs and variable forces.</p>
+      <p class="zh"><strong>动能定理</strong>：合外力做的功等于物体动能的变化。在力—位移图上，功等于<strong>图线下的面积</strong>——对弹簧和变力尤其重要。</p>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Positive work</span><span class="zh">正功</span></h4>
+          <p class="en">Force has a component along the displacement: speeds the object up (accelerating car, falling weight).</p>
+          <p class="zh">力沿位移有分量：使物体加速（加速的车、下落的物体）。</p></div>
+        <div class="mini"><h4><span class="en">Negative work</span><span class="zh">负功</span></h4>
+          <p class="en">Force has a component opposite to the displacement: removes mechanical energy — friction, braking, air drag.</p>
+          <p class="zh">力与位移反向：带走机械能——摩擦、刹车、空气阻力。</p></div>
+      </div>
+    </section>
+
+    <section class="card" id="forms">
+      <div class="k"><span class="en">02 · Forms of energy</span><span class="zh">02 · 能量的形式</span></div>
+      <h2><span class="en">Kinetic, gravitational potential, elastic</span><span class="zh">动能、重力势能、弹性势能</span></h2>
+      <div class="grid3">
+        <div class="mini"><h4><span class="en">Kinetic energy</span><span class="zh">动能</span></h4>
+          <p class="en">$E_k=\tfrac12 mv^2$ — scalar, always $\ge 0$, depends on speed squared.</p>
+          <p class="zh">$E_k=\tfrac12 mv^2$，标量，恒 $\ge0$，与速率的平方成正比。</p></div>
+        <div class="mini"><h4><span class="en">Gravitational PE</span><span class="zh">重力势能</span></h4>
+          <p class="en">Near Earth: $\Delta E_p=mg\Delta h$. Only changes in $E_p$ matter; choose the zero level freely.</p>
+          <p class="zh">近地：$\Delta E_p=mg\Delta h$。只有势能变化量有意义，零势能面可任选。</p></div>
+        <div class="mini"><h4><span class="en">Elastic PE</span><span class="zh">弹性势能</span></h4>
+          <p class="en">Hooke's law $F=kx$; stored energy $E_{\text{el}}=\tfrac12 kx^2$ (area under $F$–$x$ line).</p>
+          <p class="zh">胡克定律 $F=kx$；储存能量 $E_{\text{el}}=\tfrac12 kx^2$（$F$–$x$ 线下的面积）。</p></div>
+      </div>
+      <div class="eq"><span>$$E_k=\tfrac12 mv^2,\qquad \Delta E_p=mg\Delta h,\qquad F=kx,\qquad E_{\text{el}}=\tfrac12 kx^2$$</span><span class="tag">energy stores</span></div>
+      <div class="callout"><b><span class="en">Spring formula:</span><span class="zh">弹簧公式：</span></b>
+        <span class="en"> $F=kx$ uses the <em>extension</em> $x$ from natural length, not the total length. $E_{\text{el}}=\tfrac12 kx^2$ is the area of a triangle of base $x$ and height $kx$.</span>
+        <span class="zh">$F=kx$ 中的 $x$ 是相对原长的<em>伸长量</em>，不是总长度。$E_{\text{el}}=\tfrac12 kx^2$ 是底为 $x$、高为 $kx$ 的三角形面积。</span>
+      </div>
+    </section>
+
+    <section class="card" id="conservation">
+      <div class="k"><span class="en">03 · Conservation &amp; efficiency</span><span class="zh">03 · 守恒与效率</span></div>
+      <h2><span class="en">Energy is conserved — but not always available</span><span class="zh">能量守恒——但不总能被利用</span></h2>
+      <p class="en">In a system with no friction or air resistance, mechanical energy is conserved: $E_{k,i}+E_{p,i}=E_{k,f}+E_{p,f}$. With friction, mechanical energy decreases and an equal amount appears as internal (thermal) energy: $E_{k,i}+E_{p,i}=E_{k,f}+E_{p,f}+E_{\text{th}}$.</p>
+      <p class="zh">无摩擦、无空气阻力时，机械能守恒：$E_{k,i}+E_{p,i}=E_{k,f}+E_{p,f}$。有摩擦时，机械能减少，减少的量转化为内能：$E_{k,i}+E_{p,i}=E_{k,f}+E_{p,f}+E_{\text{th}}$。</p>
+      <div class="eq"><span>$$\eta=\frac{E_{\text{useful}}}{E_{\text{total}}}\times100\%=\frac{P_{\text{out}}}{P_{\text{in}}}\times100\%$$</span><span class="tag">efficiency</span></div>
+      <ul>
+        <li class="en"><strong>No loss without trace:</strong> reduce friction or drag and the "lost" energy shows up as heat, sound or deformation — never vanishes.</li>
+        <li class="zh"><strong>损失必有去处：</strong>减少摩擦或阻力，「失去」的能量会以内能、声或形变出现——不会凭空消失。</li>
+        <li class="en"><strong>Efficiency is always &lt; 100%</strong> for real machines because some energy is transferred to the surroundings.</li>
+        <li class="zh"><strong>真实机器的效率总 &lt; 100%</strong>，因为总有一部分能量散失到环境。</li>
+        <li class="en"><strong>Sankey diagrams:</strong> arrow width ∝ energy; useful output branches split off, waste goes down/sideways.</li>
+        <li class="zh"><strong>桑基图：</strong>箭头宽度正比于能量；有用输出分叉，废能向下或侧向流出。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="power">
+      <div class="k"><span class="en">04 · Power</span><span class="zh">04 · 功率</span></div>
+      <h2><span class="en">Power is the rate of transferring energy</span><span class="zh">功率是能量转移的速率</span></h2>
+      <p class="en">Power $P=\dfrac{W}{t}=\dfrac{\Delta E}{t}$, unit watt (W) $=1\ \mathrm{J\,s^{-1}}$. For a force moving an object at speed $v$, $P=Fv$ (when $F$ is along $v$).</p>
+      <p class="zh">功率 $P=\dfrac{W}{t}=\dfrac{\Delta E}{t}$，单位瓦特（W）$=1\ \mathrm{J\,s^{-1}}$。当力与速度同向时 $P=Fv$。</p>
+      <div class="eq"><span>$$P=\frac{W}{t}=\frac{\Delta E}{t},\qquad P=Fv,\qquad E_{\text{in}}=\frac{E_{\text{useful}}}{\eta}$$</span><span class="tag">power</span></div>
+      <div class="warnbox"><b><span class="en">Trap:</span><span class="zh">陷阱：</span></b>
+        <span class="en"> An "efficiency of 75%" means input power is <em>larger</em> than output: $P_{\text{in}}=P_{\text{out}}/0.75$, never multiply by 0.75. If a motor raises mass $m$ at constant speed $v$, useful output $P=mgv$.</span>
+        <span class="zh">「效率 75%」意味着输入功率<em>大于</em>输出：$P_{\text{in}}=P_{\text{out}}/0.75$，绝不是乘 0.75。若电机以恒定速率 $v$ 提升质量 $m$，有用输出功率 $P=mgv$。</span>
+      </div>
+    </section>
+
+    <!-- LAB 1 -->
+    <section class="lab" id="lab1">
+      <div class="labhead">
+        <div class="labnum">01</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Ramp energy ledger</span><span class="zh">互动实验 · 斜面能量账本</span></div>
+          <h3><span class="en">Watch gravitational PE turn into KE — and some into friction</span><span class="zh">看重力势能变动能——以及一部分被摩擦拿走</span></h3>
+          <p><span class="en">A 30° ramp; set mass, height and friction coefficient. The bars always add up to the starting $mgh$.</span><span class="zh">30° 斜面；调节质量、高度与摩擦系数。三根能量条之和始终等于初始 $mgh$。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv1"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b1state">ready</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$m$ / kg</label><input id="l1m" type="range" min="1" max="20" step="1" value="4"><span class="v" id="l1mv">4</span></div>
+        <div class="ctl"><label>$h$ / m</label><input id="l1h" type="range" min="0.5" max="10" step="0.5" value="4"><span class="v" id="l1hv">4.0</span></div>
+        <div class="ctl"><label>$\mu$</label><input id="l1mu" type="range" min="0" max="0.6" step="0.02" value="0.15"><span class="v" id="l1muv">0.15</span></div>
+        <button type="button" class="lbtn amber" id="l1play">▶ Slide</button>
+        <button type="button" class="lbtn ghost" id="l1reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">Start GPE</span><span class="zh">初始重力势能</span></div><div class="rv" id="l1gpe">157 <small>J</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Speed at bottom</span><span class="zh">底端速度</span></div><div class="rv" id="l1v">7.7 <small>m s⁻¹</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Work by friction</span><span class="zh">摩擦做功</span></div><div class="rv" id="l1wf">18 <small>J</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">KE at bottom</span><span class="zh">底端动能</span></div><div class="rv" id="l1ke">139 <small>J</small></div></div>
+      </div>
+    </section>
+
+    <!-- LAB 2 -->
+    <section class="lab" id="lab2">
+      <div class="labhead">
+        <div class="labnum">02</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Spring F–x area</span><span class="zh">互动实验 · 弹簧 F–x 面积</span></div>
+          <h3><span class="en">Stretch a spring — the triangular area is the energy stored</span><span class="zh">拉伸弹簧——三角形面积就是储存的能量</span></h3>
+          <p><span class="en">Hooke's law $F=kx$ makes the graph a straight line through the origin. Drag $k$ and $x$; watch the shaded triangle grow.</span><span class="zh">胡克定律 $F=kx$ 让图线成为过原点的直线。拖动 $k$ 与 $x$，看阴影三角形变大。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv2"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b2f">F = 40 N</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$k$ / N m⁻¹</label><input id="l2k" type="range" min="10" max="200" step="5" value="100"><span class="v" id="l2kv">100</span></div>
+        <div class="ctl"><label>$x$ / m</label><input id="l2x" type="range" min="0.05" max="0.6" step="0.01" value="0.4"><span class="v" id="l2xv">0.40</span></div>
+        <button type="button" class="lbtn amber" id="l2rel">✂ Release</button>
+        <button type="button" class="lbtn ghost" id="l2reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$F=kx$</div><div class="rv" id="l2fv">40.0 <small>N</small></div></div>
+        <div class="ro accent"><div class="rl">$W=\tfrac12 kx^2$</div><div class="rv" id="l2w">8.00 <small>J</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Spring constant</span><span class="zh">劲度系数</span></div><div class="rv" id="l2k2">100 <small>N m⁻¹</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Extension</span><span class="zh">伸长量</span></div><div class="rv" id="l2xx">0.40 <small>m</small></div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Why ½?</b> The force grows from 0 to $kx$ as you pull; the average force is $\tfrac12kx$, so work $=\tfrac12kx\cdot x=\tfrac12kx^2$.</span><span class="zh"><b>为什么有 ½？</b>拉伸过程中力从 0 线性增到 $kx$，平均力为 $\tfrac12kx$，所以功 $=\tfrac12kx\cdot x=\tfrac12kx^2$。</span></div>
+    </section>
+
+    <!-- LAB 3 -->
+    <section class="lab" id="lab3">
+      <div class="labhead">
+        <div class="labnum">03</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Power &amp; efficiency lift</span><span class="zh">互动实验 · 功率与效率升降机</span></div>
+          <h3><span class="en">A motor lifts a crate — how much input power does it really need?</span><span class="zh">电机提升箱子——实际需要多少输入功率？</span></h3>
+          <p><span class="en">Useful output is $P_{\text{out}}=mgv$. The motor must supply $P_{\text{in}}=P_{\text{out}}/\eta$; the rest becomes waste heat.</span><span class="zh">有用输出 $P_{\text{out}}=mgv$；电机需提供 $P_{\text{in}}=P_{\text{out}}/\eta$，其余变成废热。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv3"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b3p">P = 0 W</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$m$ / kg</label><input id="l3m" type="range" min="10" max="200" step="5" value="120"><span class="v" id="l3mv">120</span></div>
+        <div class="ctl"><label>$v$ / m s⁻¹</label><input id="l3v" type="range" min="0.1" max="3" step="0.1" value="0.5"><span class="v" id="l3vv">0.5</span></div>
+        <div class="ctl"><label>$\eta$ / %</label><input id="l3e" type="range" min="30" max="100" step="1" value="75"><span class="v" id="l3ev">75</span></div>
+        <button type="button" class="lbtn amber" id="l3play">▶ Lift</button>
+        <button type="button" class="lbtn ghost" id="l3reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">Output power</span><span class="zh">输出功率</span></div><div class="rv" id="l3po">589 <small>W</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">Input power</span><span class="zh">输入功率</span></div><div class="rv" id="l3pi">785 <small>W</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Waste heat</span><span class="zh">废热功率</span></div><div class="rv" id="l3pw">196 <small>W</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Time for 20 m</span><span class="zh">提升 20 m 用时</span></div><div class="rv" id="l3t">40.0 <small>s</small></div></div>
+      </div>
+    </section>
+
+    <section class="lab" id="lab4">
+      <div class="labhead">
+        <div class="labnum">04</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Required practical: spring launcher energy</span><span class="zh">互动实验 · 必做实验：弹簧发射器测能量</span></div>
+          <h3><span class="en">Compress the spring, record the launch speed, plot $E_k$ against $x^2$</span><span class="zh">压缩弹簧、记录弹出速度，画 $E_k$–$x^2$ 图</span></h3>
+          <p><span class="en">If $\tfrac12kx^2=\tfrac12mv^2$, then $E_k$ against $x^2$ is a straight line through the origin whose gradient is $\tfrac12k$. Measure $v$ for several compressions and find $k$.</span><span class="zh">若 $\tfrac12kx^2=\tfrac12mv^2$，则 $E_k$ 对 $x^2$ 是过原点的直线，斜率为 $\tfrac12k$。测几个压缩量下的 $v$，即可求出 $k$。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv4"></canvas>
+          <div class="overlay"><span class="badge" id="b4ks">k set = 620 N m⁻¹</span><span class="badge green" id="b4km">k from slope</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label><span class="en">Compression</span><span class="zh">压缩量</span> / cm</label><input id="l4x" type="range" min="0.5" max="4.5" step="0.1" value="3.0"><span class="v" id="l4xv">3.0</span></div>
+        <button type="button" class="lbtn amber" id="l4fire">▶ <span class="en">Fire &amp; record</span><span class="zh">发射并记录</span></button>
+        <button type="button" class="lbtn ghost" id="l4clear">Clear</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">Stored energy $\tfrac12kx^2$</span><span class="zh">储能 $\tfrac12kx^2$</span></div><div class="rv" id="l4E">0.28 <small>J</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Launch speed $v$</span><span class="zh">弹出速度 $v$</span></div><div class="rv" id="l4v">8.5 <small>m s⁻¹</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Max force $kx$</span><span class="zh">最大力 $kx$</span></div><div class="rv" id="l4F">18.6 <small>N</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">$k=2\times$slope</span><span class="zh">$k=2\times$斜率</span></div><div class="rv" id="l4kf">— <small>N m⁻¹</small></div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> ball mass $7.8$ g, spring $k=620$ N m⁻¹ (the book's launcher, Worked example A3.9). Record at least four compressions. Real launchers lose a little energy to friction and spring vibration, so measured speeds sit slightly below $\sqrt{k/m}\,x$ — the gradient still recovers $k$ if losses stay proportional.</span><span class="zh"><b>实验逻辑：</b>小球质量 $7.8$ g、弹簧 $k=620$ N m⁻¹（即书中例题 A3.9 的发射器）。至少记录四组压缩量。真实装置会因摩擦与弹簧余振损失一点能量，所以实测速度略低于 $\sqrt{k/m}\,x$——若损失成比例，斜率仍能还原 $k$。</span></div>
+    </section>
+
+    <section class="card" id="derive">
+      <div class="k"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></div>
+      <h2><span class="en">Deriving work–energy and $\tfrac12kx^2$ from graphs</span><span class="zh">从图像推导功能关系与 $\tfrac12kx^2$</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Derivation, line by line</span><span class="zh">逐步推导</span></h4><ol><li><span class="en">Constant force along displacement: $W=Fs\cos\theta$. Substitute $F=ma$ and $v^2=u^2+2as$: $W_{\text{net}}=\tfrac12mv^2-\tfrac12mu^2=\Delta E_k$.</span><span class="zh">恒力沿位移：$W=Fs\cos\theta$。代入 $F=ma$ 与 $v^2=u^2+2as$：$W_{\text{net}}=\tfrac12mv^2-\tfrac12mu^2=\Delta E_k$。</span></li><li><span class="en">For a variable force, $W$ is the area under an $F$–$x$ graph.</span><span class="zh">变力时 $W$ 为 $F$–$x$ 图下面积。</span></li><li><span class="en">Weight is constant, so lifting $h$ does $mgh$ against gravity → $\Delta E_p=mgh$ (near Earth).</span><span class="zh">重力恒定，升高 $h$ 克服重力做功 $mgh$ → $\Delta E_p=mgh$（近地面）。</span></li><li><span class="en">Spring $F=kx$ is linear from 0 to $x$: area of triangle $=\tfrac12(kx)(x)=\tfrac12kx^2$.</span><span class="zh">弹簧 $F=kx$ 从 0 线性增到 $x$：三角形面积 $=\tfrac12(kx)(x)=\tfrac12kx^2$。</span></li></ol></div>
+        <div class="mini"><h4><span class="en">Using the formulas &amp; avoiding slips</span><span class="zh">公式用法与易错点</span></h4><ul><li><span class="en">Work is zero when force ⊥ displacement (e.g. centripetal force, normal force on a level road).</span><span class="zh">力 ⊥ 位移时做功为零（如向心力、水平路面支持力）。</span></li><li><span class="en">Use energy conservation when there is no friction: $E_{k1}+E_{p1}=E_{k2}+E_{p2}$; with friction add $W_f=-f d$.</span><span class="zh">无摩擦用机械能守恒；有摩擦加 $W_f=-fd$。</span></li><li><span class="en">Power: average $P=W/t$, instantaneous $P=Fv$ (derive from $W=Fs$ in time $t$). Max speed at constant power when driving force = drag.</span><span class="zh">功率：平均 $P=W/t$，瞬时 $P=Fv$（由 $W=Fs$ 除以 $t$ 得）。恒功率最大速度出现在驱动力 = 阻力时。</span></li><li><span class="en">Efficiency $=\dfrac{\text{useful output}}{\text{total input}}\times100\%$; every real machine has losses (usually thermal).</span><span class="zh">效率 $=\dfrac{\text{有用输出}}{\text{总输入}}\times100\%$；真实机械都有损耗（通常为热）。</span></li></ul></div>
+      </div>
+      <div class="eq"><span>$$W=Fs\cos\theta,\quad W_{\rm net}=\Delta E_k,\quad E_p=mgh,\quad E_{\rm spring}=\tfrac12kx^2,\quad P=Fv,\quad \eta=\frac{P_{\rm out}}{P_{\rm in}}$$</span><span class="tag">derivation chain</span></div>
+      <p><span class="en">Two quick checks — cover the answer, solve, then compare.</span><span class="zh">两道即时自检——先遮住答案自己算，再对照。</span></p>
+      <div class="qlist"><div class="q"><div class="qhead"><span class="qno">C1</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A block of mass 2.0 kg accelerated from rest across 3.0 m by a horizontal force of 8.0 N against friction 2.0 N. Find its final speed.</span><span class="zh">2.0 kg 物块在 8.0 N 水平力作用下从静止移动 3.0 m，摩擦阻力 2.0 N，求末速度。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$W_{\rm net}=(8.0-2.0)(3.0)=18$ J; $v=\sqrt{2W/m}=\sqrt{18}=4.2$ m s⁻¹ (since $v^2=2W/m=18$).</span><span class="zh">$W_{\rm net}=18$ J；$v=\sqrt{18}=4.2$ m s⁻¹。</span></p></div></details></div><div class="q"><div class="qhead"><span class="qno">C2</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A pump raises 60 kg of water per second to a height of 12 m. Find the minimum power output and the extra power if it is 70% efficient.</span><span class="zh">水泵每秒把 60 kg 水提高 12 m。求最小输出功率及效率 70% 时的输入功率。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$P_{\rm out}=mgh/t=60(9.81)(12)=7063$ W ≈ 7.1 kW; $P_{\rm in}=7.06/0.70=10.1$ kW.</span><span class="zh">$P_{\rm out}=7.06$ kW；$P_{\rm in}=10.1$ kW。</span></p></div></details></div></div>
+    </section>
+
+        <section class="card bookex" id="bookex">
+      <div class="k"><span class="en">Allum · Worked examples</span><span class="zh">教材例题</span></div>
+      <h2><span class="en">The book's own worked examples</span><span class="zh">书中例题原解</span></h2>
+      <p><span class="en">Selected worked examples from <em>Physics for the IB Diploma</em> (Allum, 3rd ed.), kept in the book's order, data and method — work done by a force at an angle, stored spring energy, and conservation with friction.</span><span class="zh">《Physics for the IB Diploma》（Allum，第 3 版）本节精选例题，保留原书顺序、数据与解法——斜向力做功、弹簧储能、含摩擦的能量守恒。</span></p>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example A3.1</span><span class="bexpage">p. 86</span></div>
+        <div class="bexq">
+          <p><span class="en">Calculate how much work is done when a $1.5$ kg mass is raised $80$ cm vertically upwards.</span><span class="zh">把 $1.5$ kg 的质量竖直抬高 $80$ cm，求所做的功。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="en">The force needed to raise an object (at constant velocity) is equal to its weight ($mg$). The symbol $h$ is widely used for vertical distances. (To avoid confusion, $W$ will normally be used to represent work, and not weight.)</span><span class="zh">匀速提升时所需力等于重力（$mg$）。竖直距离常用 $h$ 表示。（为避免混淆，$W$ 通常表示功，而不是重力。）</span></p>
+          <p>$W=Fs=mg\times h=1.5\times9.8\times0.80=12$ J</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">At constant velocity the lifting force equals the weight; $W=Fs$ with $s$ in metres along the force ($80$ cm $=0.80$ m).</span><span class="zh">匀速时拉力等于重力；$W=Fs$ 中 $s$ 是沿力方向、以米为单位的位移（$80$ cm $=0.80$ m）。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example A3.2</span><span class="bexpage">p. 86</span></div>
+        <div class="bexq">
+          <p><span class="en">The $150$ kg box in Figure A3.2 was pulled $2.27$ m across horizontal ground by a force of $248$ N, as shown.</span><span class="zh">图 A3.2 中 $150$ kg 的箱子被 $248$ N 的力沿水平地面拉动 $2.27$ m。</span></p>
+          <p><span class="en"><b>a</b> Determine how much work was done by the force. <b>b</b> Suggest why it may make it easier to move the box if it is pulled in the direction shown by the dashed line. <b>c</b> When the box was pulled at an angle of $20.0^\circ$ to the horizontal, the force used to slide the box was $248$ N. Calculate the work done by this force in moving the box horizontally the same distance.</span><span class="zh"><b>a</b> 求该力做的功。<b>b</b> 说明为何按虚线方向拉可能更省力。<b>c</b> 当拉力与水平成 $20.0^\circ$ 时，仍用 $248$ N 使箱子滑动。求把箱子水平移动相同距离时该力做的功。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $W=Fs=248\times2.27=563$ J</p>
+          <p><span class="part">b</span> <span class="en">When the box is pulled in this direction, the force has a vertical component that helps reduce the normal contact force between the box and the ground. This will reduce the friction opposing horizontal movement.</span><span class="zh">沿此方向拉时，力的竖直分量减小了地面对箱子的支持力，从而减小阻碍水平运动的摩擦。</span></p>
+          <p><span class="part">c</span> <span class="en">The force is not acting in the same direction as the movement. To calculate the work done we need to use the horizontal component of the $248$ N force.</span><span class="zh">力的方向与位移方向不同，须用 $248$ N 力的水平分量计算功。</span></p>
+          <p>$W=F\cos20^\circ\times s=248\times0.940\times2.27=529$ J</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Only the component of force <em>along the displacement</em> does work: $W=Fs\cos\theta$. The vertical component changes the normal force (hence friction), not the work done on a horizontal displacement.</span><span class="zh">只有<em>沿位移方向</em>的力分量做功：$W=Fs\cos\theta$。竖直分量改变支持力（从而改变摩擦），但在水平位移上不做功。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example A3.9</span><span class="bexpage">p. 106</span></div>
+        <div class="bexq">
+          <p><span class="en">A ball of mass $7.8$ g was fired horizontally by a spring, as shown in Figure A3.30. The spring has a spring constant of $620$ N m⁻¹ and was pulled back $3.7$ cm from its uncompressed length.</span><span class="zh">质量 $7.8$ g 的小球被弹簧水平弹出（图 A3.30）。弹簧劲度系数 $620$ N m⁻¹，从原长压缩 $3.7$ cm。</span></p>
+          <p><span class="en"><b>a</b> Calculate how much elastic potential energy was stored in the spring. Assume that it obeys Hooke's law. <b>b</b> What average force was used to compress the spring? <b>c</b> Determine the maximum possible speed of the ball after the spring was released. <b>d</b> Explain why the actual speed will be less than your answer to part <b>c</b>.</span><span class="zh"><b>a</b> 假设弹簧遵守胡克定律，求储存的弹性势能。<b>b</b> 压缩弹簧所用的平均力多大？<b>c</b> 求弹簧释放后小球的最大可能速度。<b>d</b> 解释实际速度为何小于 <b>c</b> 的结果。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $E_{\rm el}=\tfrac12k\Delta x^2=0.5\times620\times0.037^2=0.42$ J</p>
+          <p><span class="part">b</span> $E_{\rm el}=W=Fs$ → $0.42=F\times0.037$ → $F=11$ N <span class="en">(This was half of the maximum force.)</span><span class="zh">（此为最大力的一半。）</span></p>
+          <p><span class="part">c</span> $0.42=\tfrac12mv^2=0.5\times0.0078\times v^2$ → $v=10$ m s⁻¹</p>
+          <p><span class="part">d</span> <span class="en">All of the elastic potential energy in the spring was not transferred to the kinetic energy of the ball. For example, there was some friction with the sides of the tube, the spring did not stop moving after propelling the ball, there was some sound produced.</span><span class="zh">弹簧的弹性势能没有全部转化为小球的动能：例如管壁有摩擦、弹簧弹开小球后自身仍在振动、还产生了声音。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">The average force on a linear spring is <em>half</em> the maximum force, because $W=\text{area under }F\text{–}x=\tfrac12(k\Delta x)\Delta x$. Setting $\tfrac12kx^2=\tfrac12mv^2$ gives only the <em>maximum possible</em> speed.</span><span class="zh">线性弹簧的平均力是最大力的<em>一半</em>，因为 $W$ 是 $F$–$x$ 图下面积 $\tfrac12(k\Delta x)\Delta x$。$\tfrac12kx^2=\tfrac12mv^2$ 只给出<em>最大可能</em>速度。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example A3.10</span><span class="bexpage">p. 106</span></div>
+        <div class="bexq">
+          <p><span class="en">A box of mass $4.7$ kg slid down a slope of vertical height $80$ cm.</span><span class="zh">质量 $4.7$ kg 的箱子沿竖直高度 $80$ cm 的斜面下滑。</span></p>
+          <p><span class="en"><b>a</b> Calculate the gravitational potential energy of the box at the top of the slope (compared to the bottom of the slope). <b>b</b> Assuming the conservation of mechanical energy, what would the speed of the box be at the bottom of the slope? <b>c</b> But the actual speed of the box was measured to be $2.2$ m s⁻¹. Explain why the speed was less than the answer to part <b>b</b>. <b>d</b> Determine how much energy was dissipated into the surroundings. <b>e</b> In what form(s) was this dissipated energy?</span><span class="zh"><b>a</b> 求箱子在斜面顶端的重力势能（以底端为零）。<b>b</b> 假设机械能守恒，求到达底端的速度。<b>c</b> 但实测底端速度为 $2.2$ m s⁻¹，解释为何小于 <b>b</b> 的结果。<b>d</b> 求耗散到环境中的能量。<b>e</b> 这部分能量以什么形式耗散？</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $\Delta E_p=mg\Delta h=4.7\times9.8\times0.80=37$ J</p>
+          <p><span class="part">b</span> $37=\tfrac12mv^2=0.5\times4.7\times v^2$ → $v=4.0$ m s⁻¹</p>
+          <p><span class="en">Note that this answer (which assumes no energy dissipation) would be the same for any mass on any slope, or a vertical fall.</span><span class="zh">注意：这个答案（假设无能量耗散）与质量、斜面倾角无关，竖直下落也相同。</span></p>
+          <p><span class="part">c</span> <span class="en">Friction with the slope (and a little air resistance) acted in the opposite direction to motion.</span><span class="zh">斜面的摩擦（以及少量空气阻力）与运动方向相反。</span></p>
+          <p><span class="part">d</span> $37-\tfrac12mv^2=37-(0.5\times4.7\times2.2^2)=26$ J</p>
+          <p><span class="part">e</span> <span class="en">Internal energy in the surfaces of the slope and box (which then spreads out as thermal energy).</span><span class="zh">斜面与箱子表面的内能（随后以热能形式散开）。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Without friction, speed at the bottom depends only on $\Delta h$: $v=\sqrt{2g\Delta h}$. With friction, energy is <em>not</em> lost but transferred to internal energy: $mgh=\tfrac12mv^2+E_{\rm dissipated}$.</span><span class="zh">无摩擦时底端速度只取决于 $\Delta h$：$v=\sqrt{2g\Delta h}$。有摩擦时能量并未消失，而是转为内能：$mgh=\tfrac12mv^2+E_{\rm dissipated}$。</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="exam">
+      <div class="k"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></div>
+      <h2><span class="en">Choosing between force and energy methods</span><span class="zh">力法与能量法怎么选</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Use energy when…</span><span class="zh">用能量法当……</span></h4>
+          <p class="en">…you know or want speeds at different heights, tracks, springs, or friction distances — and time is not asked.</p>
+          <p class="zh">已知或要求不同高度的速度、轨道、弹簧、摩擦距离——且不需要时间。</p></div>
+        <div class="mini"><h4><span class="en">Use forces when…</span><span class="zh">用力法当……</span></h4>
+          <p class="en">…the question asks for acceleration, tension, normal force, or the motion is circular.</p>
+          <p class="zh">题目问加速度、张力、支持力，或运动是圆周运动。</p></div>
+      </div>
+      <div class="warnbox"><b><span class="en">Top slips:</span><span class="zh">高频失分：</span></b>
+        <span class="en"> ① Using $W=Fs$ when $F$ and $s$ are not in the same direction (must use $Fs\cos\theta$). ② Forgetting that work against friction produces heat, not KE. ③ Writing $E_k$ with speed in km h⁻¹. ④ Using $P=Fv$ when force is not parallel to velocity. ⑤ ½ in spring energy forgotten, or using total length instead of extension.</span>
+        <span class="zh">① $F$ 与 $s$ 不同向仍用 $W=Fs$（应 $Fs\cos\theta$）。② 忘记克服摩擦做的功变成热而非动能。③ $E_k$ 用 km h⁻¹ 代入。④ 力与速度不平行仍用 $P=Fv$。⑤ 弹簧能量漏掉 ½，或用总长度代替伸长量。</span>
+      </div>
+    </section>
+
+    <section class="card" id="practice">
+      <div class="k"><span class="en">Practice</span><span class="zh">仿真练习</span></div>
+      <h2><span class="en">Six exam-style questions with full solutions</span><span class="zh">六道仿真题（含完整解答与评分点）</span></h2>
+      <div class="qlist">
+        <div class="q">
+          <div class="qhead"><span class="qno">Q1</span><span class="qtag">MCQ · 1 mark</span><span class="qtag ao">AO1</span></div>
+          <div class="qtext">
+            <p class="en">A crate is pulled 5.0 m across a floor by a 40 N force directed 60° above the horizontal. How much work is done by the force?</p>
+            <p class="zh">用与水平成 60° 的 40 N 力拉动木箱 5.0 m，该力做功多少？</p>
+            <ul class="choices"><li><b>A</b> 0 J</li><li><b>B</b> 100 J</li><li><b>C</b> 173 J</li><li><b>D</b> 200 J</li></ul>
+          </div>
+          <details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary>
+            <div class="solbody"><p><span class="ansline">Ans B</span></p>
+              <p class="en">$W=Fs\cos\theta=40(5.0)\cos60^\circ=100$ J.</p>
+              <p class="zh">$W=Fs\cos\theta=40\times5.0\times0.5=100$ J。</p></div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q2</span><span class="qtag">Structured · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A 0.20 kg ball is dropped from a height of 3.2 m and bounces. It leaves the ground at 6.4 m s⁻¹. (a) Calculate the kinetic energy just after the bounce. (b) Determine the fraction of mechanical energy lost during the bounce.</p>
+            <p class="zh">0.20 kg 小球从 3.2 m 高处落下并反弹，离开地面速率为 6.4 m s⁻¹。(a) 求反弹后的动能；(b) 求反弹过程中损失的机械能占初始机械能的比例。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $E_{k,f}=\tfrac12(0.20)(6.4)^2=4.10$ J.</p>
+              <p class="en">(b) Initial $E_p=mgh=0.20(9.81)(3.2)=6.28$ J; fraction lost $=(6.28-4.10)/6.28=0.348\approx35\%$.</p>
+              <p class="zh">(a) $E_{k,f}=\tfrac12\times0.20\times6.4^2=4.10$ J。</p>
+              <p class="zh">(b) 初始 $E_p=0.20\times9.81\times3.2=6.28$ J；损失比例 $=(6.28-4.10)/6.28=34.8\%$。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q3</span><span class="qtag">Incline + friction · 5 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A 3.0 kg block slides from rest 4.0 m down a ramp inclined at 25°. The coefficient of kinetic friction is 0.15. Calculate the speed of the block at the bottom.</p>
+            <p class="zh">3.0 kg 木块从静止沿 25° 斜面下滑 4.0 m，滑动摩擦系数 0.15。求到达底端的速度。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">Height dropped $h=L\sin25^\circ=1.69$ m. GPE lost $=mgL\sin25^\circ=3.0(9.81)(1.69)=49.8$ J.</p>
+              <p class="en">Friction work $=\mu mg\cos25^\circ\,L=0.15(3.0)(9.81)(0.906)(4.0)=16.0$ J.</p>
+              <p class="en">$\tfrac12 mv^2=49.8-16.0=33.8$ J → $v=\sqrt{2(33.8)/3.0}=4.75$ m s⁻¹.</p>
+              <p class="zh">下降高度 $h=L\sin25^\circ=1.69$ m，重力势能减少 $49.8$ J；摩擦做功 $\mu mg\cos25^\circ\,L=16.0$ J。</p>
+              <p class="zh">$\tfrac12 mv^2=33.8$ J → $v=4.75$ m s⁻¹。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q4</span><span class="qtag">Spring · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A spring of spring constant 240 N m⁻¹ is compressed by 0.15 m. (a) Calculate the elastic potential energy stored. (b) The spring is released to launch a 0.050 kg marble horizontally from a table. Determine the marble's launch speed, assuming all the stored energy becomes kinetic energy.</p>
+            <p class="zh">劲度系数 240 N m⁻¹ 的弹簧被压缩 0.15 m。(a) 求储存的弹性势能；(b) 弹簧释放将 0.050 kg 小球水平弹射，若弹性势能全部转为动能，求发射速度。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $E_{\text{el}}=\tfrac12kx^2=\tfrac12(240)(0.15)^2=2.7$ J.</p>
+              <p class="en">(b) $\tfrac12 mv^2=2.7$ → $v=\sqrt{2(2.7)/0.050}=10.4$ m s⁻¹.</p>
+              <p class="zh">(a) $E_{\text{el}}=\tfrac12\times240\times0.15^2=2.7$ J；(b) $v=\sqrt{2\times2.7/0.050}=10.4$ m s⁻¹。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q5</span><span class="qtag">Power · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">An electric motor raises a 120 kg mass at a constant speed of 0.50 m s⁻¹. The efficiency of the motor is 75%. Calculate (a) the useful output power, (b) the electrical input power.</p>
+            <p class="zh">电动葫芦以 0.50 m s⁻¹ 匀速提升 120 kg 重物，效率 75%。求 (a) 有用输出功率；(b) 输入电功率。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) Constant speed: upward force $=mg=120(9.81)=1177$ N; $P_{\text{out}}=Fv=1177(0.50)=589$ W.</p>
+              <p class="en">(b) $\eta=P_{\text{out}}/P_{\text{in}}$ → $P_{\text{in}}=589/0.75=785$ W.</p>
+              <p class="zh">(a) 匀速：拉力 $=mg=1177$ N；$P_{\text{out}}=Fv=589$ W。</p>
+              <p class="zh">(b) $P_{\text{in}}=P_{\text{out}}/\eta=589/0.75=785$ W。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q6</span><span class="qtag">Explain · 4 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext">
+            <p class="en">A roller-coaster car is released from rest at the top of a hill. As it descends, its speed increases by less than predicted by $\tfrac12 mv^2=mgh$. Explain why, and describe what happens to the "missing" energy.</p>
+            <p class="zh">过山车从高处静止释放下滑，速度的增加量小于 $\tfrac12 mv^2=mgh$ 的预测。解释原因，并说明「缺失」的能量去了哪里。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">Friction between wheels and track and air resistance do negative work on the car, so not all the gravitational potential energy is converted to kinetic energy. The mechanical energy is transferred to thermal energy of the track, wheels and surrounding air, and to sound. Total energy is still conserved (first law of thermodynamics / conservation of energy) — it is simply no longer in a useful mechanical form.</p>
+              <p class="zh">车轮与轨道间的摩擦以及空气阻力对过山车做负功，所以重力势能没有全部转化为动能。失去的机械能转化为轨道、车轮和空气的内能以及声能。总能量仍然守恒（能量守恒定律）——只是不再以有用的机械能形式存在。</p>
+            </div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="pastpapers">
+      <div class="k"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></div>
+      <h2><span class="en">Real IB questions on work, energy &amp; power</span><span class="zh">功、能量与功率真题</span></h2>
+      <p class="en">New-syllabus questions from the 2025–2026 papers. Click a row to preview the original question-paper PDF right here (full-screen viewer, with a new-tab link inside).</p>
+      <p class="zh">取自 2025–2026 新大纲试卷，点击任意一行即在页面内全屏预览原卷 PDF（查看器右上角也可新标签打开）。</p>
+      <div class="pplist">
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q5</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">5. A car moves up a hill with initial kinetic energy K. W is the work done on the car by the net force in reaching the top of the hill. The change in…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q6</span><span class="mk">1 mark</span><span class="ans">Ans B</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">6. An amount of energy E can be extracted from a mass m of fuel with volume V. What is the energy density of the fuel? A. E m B. E V C. Em V D. EV m…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A HL TZ1 · Q5</span><span class="mk">1 mark</span><span class="ans">Ans D</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">5. A block of mass m is released from rest and slides down a ramp of length d that makes an angle θ with the horizontal. A constant frictional force…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A HL TZ1 · Q6</span><span class="mk">1 mark</span><span class="ans">Ans D</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">6. An electric motor of efficiency 75 % raises a mass of 120 kg at a constant speed of 0.50 m s⁻¹. What is the power input to the motor? A. 20 W B.…</span></a>
+<a class="pp" href="../papers/2025-05_P1A_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2025-05</span><span class="code">P1A HL TZ3 · Q5</span><span class="mk">1 mark</span><span class="ans">Ans D</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">5. A ball of mass m collides with a stationary ball of mass 3m. After colliding, the two balls move together. What is the percentage loss in kinetic…</span></a>
+<a class="pp" href="../papers/2026-05_P2_SL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P2 SL TZ2 · Q1</span><span class="mk">5 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">1. A box is at the top of a 1.6 m long ramp inclined 25° to the horizontal. The mass of the box is 1.3 kg. 1.3 kg 1.6 m 25° (a) Show that the…</span></a>
+      </div>
+    </section>
+
+    <nav class="pagenav" id="pagenav"><!-- PAGENAV:START -->
+<a class="pv" href="a2-forces-and-momentum.html"><small>← Previous · 上一节</small><span class="en">§A.2 Forces and momentum</span><span class="zh">§A.2 力与动量</span></a>
+<a class="pv home" href="../index.html">Contents · 目录</a>
+<a class="pv next" href="a4-rigid-body-mechanics.html"><small>Next · 下一节 →</small><span class="en">§A.4 Rigid body mechanics</span><span class="zh">§A.4 刚体力学</span></a>
+<!-- PAGENAV:END --></nav>
+  </main>
+</div>
+
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../assets/ibphys.js"></script>
+<script>
+IBPInitTopic();
+
+/* ===== LAB 1 · Ramp energy ledger ===== */
+(function(){
+  var cv=document.getElementById('cv1'), $=function(id){return document.getElementById(id)};
+  var mEl=$('l1m'), hEl=$('l1h'), muEl=$('l1mu');
+  var W=820, H=420, g=9.81, TH=30*Math.PI/180;
+  var st={s:0, playing:false, raf:0, last:0};
+  function P(){return {m:+mEl.value, h:+hEl.value, mu:+muEl.value};}
+  function calc(){
+    var p=P(), L=p.h/Math.sin(TH), N=p.m*g*Math.cos(TH);
+    var a=g*(Math.sin(TH)-p.mu*Math.cos(TH));
+    var moves=a>1e-4;
+    return {p:p, L:L, N:N, a:moves?a:0, moves:moves, fw:p.mu*N*L, E:p.m*g*p.h};
+  }
+  function update(){
+    var c=calc(), p=c.p;
+    $('l1mv').textContent=p.m; $('l1hv').textContent=p.h.toFixed(1); $('l1muv').textContent=p.mu.toFixed(2);
+    $('l1gpe').innerHTML=c.E.toFixed(0)+' <small>J</small>';
+    $('l1wf').innerHTML=c.fw.toFixed(0)+' <small>J</small>';
+    $('l1ke').innerHTML=(c.E-c.fw).toFixed(0)+' <small>J</small>';
+    $('l1v').innerHTML=(c.moves?Math.sqrt(2*g*p.h*(1-p.mu/Math.tan(TH))):0).toFixed(1)+' <small>m s⁻¹</small>';
+    $('b1state').textContent = c.moves ? (st.playing?IBP.t('sliding…','下滑中…'):IBP.t('ready — friction μ = ','准备就绪 — 摩擦系数 μ = ')+p.mu.toFixed(2)) : IBP.t('μ ≥ tan30° — friction holds it still','μ ≥ tan30° — 摩擦力锁住不动');
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc(), p=q.p;
+    var groundY=H-56, topX=96, botX=520, topY=groundY-(botX-topX)*Math.tan(TH);
+    // ramp
+    c.fillStyle='rgba(99,102,241,.13)'; c.beginPath(); c.moveTo(topX,topY); c.lineTo(botX,groundY); c.lineTo(topX,groundY); c.closePath(); c.fill();
+    c.strokeStyle='rgba(165,180,252,.85)'; c.lineWidth=2; c.beginPath(); c.moveTo(topX,topY); c.lineTo(botX,groundY); c.stroke();
+    c.strokeStyle='rgba(226,232,240,.4)'; c.lineWidth=1.5; c.beginPath(); c.moveTo(60,groundY); c.lineTo(540,groundY); c.stroke();
+    // angle arc
+    c.strokeStyle='rgba(251,191,36,.8)'; c.beginPath(); c.arc(botX,groundY,50,Math.PI-TH,Math.PI); c.stroke();
+    c.fillStyle='#fde68a'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle'; c.fillText('30°', botX-56, groundY-16);
+    // height marker
+    c.strokeStyle='rgba(226,232,240,.25)'; c.setLineDash([4,4]); c.beginPath(); c.moveTo(topX,topY); c.lineTo(topX,groundY); c.stroke(); c.setLineDash([]);
+    c.fillStyle='#94a3b8'; c.textAlign='left'; c.textBaseline='middle'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+    c.fillText('h = '+p.h.toFixed(1)+' m', topX-8, (topY+groundY)/2);
+    // block position
+    var sx=botX-topX, sy=groundY-topY, Lp=Math.hypot(sx,sy);
+    var frac=st.s/q.L; // 0..1
+    var bx=topX+frac*sx, by=topY+frac*sy;
+    c.save(); c.translate(bx,by); c.rotate(TH);
+    c.fillStyle='#fbbf24'; c.beginPath(); c.roundRect(-22,-36,44,34,7); c.fill();
+    c.fillStyle='#1f1300'; c.font='700 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle'; c.fillText(p.m+' kg',0,-18);
+    c.restore();
+    // energy ledger panel
+    var px=570, py=54;
+    c.fillStyle='rgba(255,255,255,.03)'; c.strokeStyle='rgba(148,163,184,.2)'; c.lineWidth=1; c.beginPath(); c.roundRect(px-14,py-22,236,300,14); c.fill(); c.stroke();
+    c.fillStyle='#e2e8f0'; c.font='700 12.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+    c.fillText(IBP.t('Energy ledger','能量账本'), px, py-8);
+    var v=st.playing||st.s>0?calc():q;
+    var s=Math.max(0,Math.min(q.L,st.s));
+    var gpe=p.m*g*(p.h-s*Math.sin(TH));
+    var ke=Math.max(0, q.E-gpe-(p.mu*p.m*g*Math.cos(TH)*s));
+    var th=p.mu*p.m*g*Math.cos(TH)*s;
+    if(!q.moves){gpe=q.E; ke=0; th=0;}
+    var maxE=Math.max(q.E,1);
+    function bar(i,label,val,color){
+      var y=py+28+i*78;
+      c.fillStyle=color; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+      c.fillText(label, px, y);
+      c.fillStyle='#f8fafc'; c.textAlign='right'; c.fillText(val.toFixed(0)+' J', px+206, y);
+      c.fillStyle='rgba(148,163,184,.16)'; c.beginPath(); c.roundRect(px,y+5,206,16,5); c.fill();
+      c.fillStyle=color; c.beginPath(); c.roundRect(px,y+5,Math.max(2,206*Math.min(1,val/maxE)),16,5); c.fill();
+    }
+    bar(0,IBP.t('Gravitational PE','重力势能'),gpe,'#fbbf24');
+    bar(1,IBP.t('Kinetic energy','动能'),ke,'#38bdf8');
+    bar(2,IBP.t('Thermal (friction)','内能（摩擦）'),th,'#fb7185');
+    c.fillStyle='#94a3b8'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+    c.fillText('Σ = '+' '+q.E.toFixed(0)+' J  ✓ '+IBP.t('conserved','守恒'), px, py+268);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function stop(){st.playing=false; cancelAnimationFrame(st.raf); $('l1play').textContent='▶ '+IBP.t('Slide','下滑');}
+  function loop(ts){
+    if(!st.playing)return;
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    var q=calc(); if(!q.moves){stop(); return;}
+    var s=st.s;
+    var v=Math.sqrt(Math.max(0,2*q.a*s))*2.6; // visual pacing
+    st.s=Math.min(q.L, s+Math.max(18,v*2.2)*dt);
+    update(); redraw();
+    if(st.s>=q.L){stop(); return;}
+    st.raf=requestAnimationFrame(loop);
+  }
+  $('l1play').addEventListener('click',function(){
+    if(st.playing){stop(); return;}
+    var q=calc(); if(!q.moves){update(); redraw(); return;}
+    if(st.s>=q.L) st.s=0;
+    st.playing=true; st.last=0; $('l1play').textContent='❚❚ '+IBP.t('Pause','暂停');
+    update(); st.raf=requestAnimationFrame(loop);
+  });
+  $('l1reset').addEventListener('click',function(){stop(); st.s=0; update(); redraw();});
+  [mEl,hEl,muEl].forEach(function(el){el.addEventListener('input',function(){stop(); st.s=0; update(); redraw();});});
+  IBP.onLang(function(){update(); redraw();});
+  update();
+})();
+
+/* ===== LAB 2 · Spring F–x ===== */
+(function(){
+  var cv=document.getElementById('cv2'), $=function(id){return document.getElementById(id)};
+  var kEl=$('l2k'), xEl=$('l2x');
+  var W=820, H=410;
+  var st={released:false, rel:0, raf:0, last:0};
+  function P(){return {k:+kEl.value, x:+xEl.value};}
+  function update(){
+    var p=P(), F=p.k*p.x, Wk=0.5*p.k*p.x*p.x;
+    $('l2kv').textContent=p.k; $('l2xv').textContent=p.x.toFixed(2);
+    $('l2fv').innerHTML=F.toFixed(1)+' <small>N</small>';
+    $('l2w').innerHTML=Wk.toFixed(2)+' <small>J</small>';
+    $('l2k2').innerHTML=p.k+' <small>N m⁻¹</small>';
+    $('l2xx').innerHTML=p.x.toFixed(2)+' <small>m</small>';
+    $('b2f').textContent='F = '+F.toFixed(1)+' N';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var p=P(), F=p.k*p.x;
+    // ---- graph (left)
+    var gx0=74, gy0=342, gx1=452, gy1=52;
+    var Fmax=Math.max(p.k*0.6, 60), Xmax=0.6;
+    var mx=function(x){return gx0+x/Xmax*(gx1-gx0);};
+    var my=function(f){return gy0-f/Fmax*(gy0-gy1);};
+    for(var i=0;i<=3;i++){
+      var xx=Xmax*i/3, px=mx(xx);
+      c.strokeStyle='rgba(148,163,184,.12)'; c.beginPath(); c.moveTo(px,gy1); c.lineTo(px,gy0); c.stroke();
+      c.fillStyle='#8ea0bd'; c.font='11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top'; c.fillText(xx.toFixed(1), px, gy0+6);
+      var ff=Fmax*i/3, py=my(ff);
+      c.beginPath(); c.moveTo(gx0,py); c.lineTo(gx1,py); c.stroke();
+      c.textAlign='right'; c.textBaseline='middle'; c.fillText(Math.round(ff)+'', gx0-8, py);
+    }
+    c.strokeStyle='rgba(226,232,240,.5)'; c.lineWidth=1.5; c.beginPath(); c.moveTo(gx0,gy1); c.lineTo(gx0,gy0); c.lineTo(gx1,gy0); c.stroke();
+    c.fillStyle='#8ea0bd'; c.textAlign='right'; c.textBaseline='bottom'; c.fillText('x / m', gx1, gy0+26);
+    c.save(); c.translate(22,(gy1+gy0)/2); c.rotate(-Math.PI/2); c.textAlign='center'; c.textBaseline='middle'; c.fillText('F / N',0,0); c.restore();
+    // shaded triangle
+    c.fillStyle='rgba(251,191,36,.20)'; c.beginPath(); c.moveTo(gx0,gy0); c.lineTo(mx(p.x),gy0); c.lineTo(mx(p.x),my(F)); c.closePath(); c.fill();
+    // F=kx line
+    c.strokeStyle='#fbbf24'; c.lineWidth=2.8; c.beginPath(); c.moveTo(gx0,gy0); c.lineTo(mx(Xmax), my(p.k*Xmax)); c.stroke();
+    // point
+    c.fillStyle='#0b1326'; c.beginPath(); c.arc(mx(p.x),my(F),7,0,6.3); c.fill();
+    c.fillStyle='#fde68a'; c.beginPath(); c.arc(mx(p.x),my(F),4.5,0,6.3); c.fill();
+    c.setLineDash([4,4]); c.strokeStyle='rgba(251,191,36,.5)'; c.beginPath(); c.moveTo(mx(p.x),my(F)); c.lineTo(mx(p.x),gy0); c.moveTo(mx(p.x),my(F)); c.lineTo(gx0,my(F)); c.stroke(); c.setLineDash([]);
+    c.fillStyle='#fde68a'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('W = ½·x·F = '+(0.5*p.k*p.x*p.x).toFixed(2)+' J', mx(p.x*0.45)-10, my(F*0.45)-8);
+    // ---- spring (right)
+    var wallX=520, cx=560, cy=220, restLen=150;
+    var sx0=580, sx1=588+restLen+ (p.x/0.6)*150 - (st.released? st.rel*170:0);
+    if(st.released) sx1=588+restLen+ (p.x/0.6)*150 - Math.min(150, st.rel)*170;
+    // wall
+    c.fillStyle='rgba(148,163,184,.5)'; c.fillRect(wallX, cy-76, 10, 152);
+    for(var yy=cy-70;yy<cy+76;yy+=18){ c.strokeStyle='rgba(148,163,184,.3)'; c.lineWidth=1; c.beginPath(); c.moveTo(wallX,yy); c.lineTo(wallX-10,yy+10); c.stroke(); }
+    // spring coils
+    var coils=13, left=536, right=Math.max(left+40, sx1);
+    c.strokeStyle='#38bdf8'; c.lineWidth=3; c.lineJoin='round'; c.beginPath(); c.moveTo(left,cy);
+    for(var k=0;k<=coils*2;k++){ var t=k/(coils*2); var xx=left+(right-left)*t; c.lineTo(xx, cy+(k%2===0?-26:26)*(k===0||k===coils*2?0:1)); }
+    c.stroke();
+    // mass block
+    var bw=58, bh=54, bx=right;
+    c.fillStyle='rgba(2,6,23,.35)'; c.beginPath(); c.ellipse(bx+bw/2+2,cy+34,bw*0.5,7,0,0,6.3); c.fill();
+    c.fillStyle='#34d399'; c.beginPath(); c.roundRect(bx,cy-bh/2,bw,bh,9); c.fill();
+    c.fillStyle='#052e22'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle'; c.fillText('m', bx+bw/2, cy);
+    // extension arrow
+    var extPix=(p.x/0.6)*150;
+    c.strokeStyle='rgba(226,232,240,.4)'; c.setLineDash([3,4]); c.beginPath(); c.moveTo(588+restLen, cy+52); c.lineTo(588+restLen+extPix, cy+52); c.stroke(); c.setLineDash([]);
+    c.fillStyle='#cbd5e1'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+    c.fillText('x = '+p.x.toFixed(2)+' m', 588+restLen+extPix/2, cy+58);
+    // ruler
+    c.strokeStyle='rgba(148,163,184,.25)'; c.beginPath(); c.moveTo(588, cy-92); c.lineTo(588+restLen+150, cy-92); c.stroke();
+    c.fillStyle='#94a3b8'; c.textAlign='left'; c.textBaseline='bottom'; c.fillText(IBP.t('natural length','原长'), 590, cy-96);
+    c.fillStyle='#94a3b8'; c.textAlign='left'; c.textBaseline='top'; c.fillText(IBP.t('spring + F–x graph (work = area)','弹簧 + F–x 图（功 = 面积）'), 536, cy+112);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  $('l2rel').addEventListener('click',function(){
+    if(st.released) return;
+    st.released=true; st.rel=0; st.last=0;
+    function step(ts){
+      if(!st.last)st.last=ts;
+      var dt=(ts-st.last)/1000; st.last=ts;
+      st.rel+=dt*1.8;
+      if(st.rel>=1){st.rel=0; st.released=false; redraw(); return;}
+      redraw(); st.raf=requestAnimationFrame(step);
+    }
+    st.raf=requestAnimationFrame(step);
+  });
+  $('l2reset').addEventListener('click',function(){st.released=false; st.rel=0; cancelAnimationFrame(st.raf); redraw();});
+  [kEl,xEl].forEach(function(el){el.addEventListener('input',function(){st.released=false; st.rel=0; update(); redraw();});});
+  IBP.onLang(function(){update(); redraw();});
+  update();
+})();
+
+/* ===== LAB 3 · Power & efficiency lift ===== */
+(function(){
+  var cv=document.getElementById('cv3'), $=function(id){return document.getElementById(id)};
+  var mEl=$('l3m'), vEl=$('l3v'), eEl=$('l3e');
+  var W=820, H=410, g=9.81;
+  var st={y:0, playing:false, raf:0, last:0};
+  function P(){return {m:+mEl.value, v:+vEl.value, eta:+eEl.value/100};}
+  function update(){
+    var p=P(), Po=p.m*g*p.v, Pi=Po/p.eta;
+    $('l3mv').textContent=p.m; $('l3vv').textContent=p.v.toFixed(1); $('l3ev').textContent=Math.round(p.eta*100);
+    $('l3po').innerHTML=Po.toFixed(0)+' <small>W</small>';
+    $('l3pi').innerHTML=Pi.toFixed(0)+' <small>W</small>';
+    $('l3pw').innerHTML=(Pi-Po).toFixed(0)+' <small>W</small>';
+    $('l3t').innerHTML=(20/p.v).toFixed(1)+' <small>s</small>';
+    $('b3p').textContent='P_out = '+Po.toFixed(0)+' W  ·  P_in = '+Pi.toFixed(0)+' W';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var p=P(), Po=p.m*g*p.v, Pi=Po/p.eta;
+    // shaft / lift
+    var x=220, topY=48, groundY=336, maxH=290;
+    c.strokeStyle='rgba(148,163,184,.35)'; c.lineWidth=2; c.beginPath(); c.moveTo(x-46,topY-8); c.lineTo(x+46,topY-8); c.stroke();
+    c.fillStyle='rgba(148,163,184,.25)'; c.fillRect(x-40,topY-8,80,16);
+    // cable
+    var y=groundY-40-st.y*maxH;
+    c.strokeStyle='rgba(226,232,240,.55)'; c.lineWidth=2; c.beginPath(); c.moveTo(x,topY+8); c.lineTo(x,y-40); c.stroke();
+    // crate
+    c.fillStyle='rgba(251,191,36,.92)'; c.beginPath(); c.roundRect(x-38,y-44,76,44,7); c.fill();
+    c.fillStyle='#1f1300'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle'; c.fillText(p.m+' kg', x, y-22);
+    c.fillStyle='#6ee7b7'; IBP.arrow(c,x+46,y-22,x+46,y-22-40*p.v,'#6ee7b7',2.4,8);
+    c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.fillText('v = '+p.v.toFixed(1)+' m s⁻¹', x+56, y-42-40*p.v);
+    // height scale
+    c.strokeStyle='rgba(148,163,184,.18)'; c.setLineDash([4,4]); c.beginPath(); c.moveTo(x-120,groundY); c.lineTo(x-120,topY+10); c.stroke(); c.setLineDash([]);
+    for(var k=0;k<=4;k++){ var yy=groundY-(groundY-topY-10)*k/4; c.fillStyle='#8ea0bd'; c.font='11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle'; c.fillText((20*k/4)+' m', x-128, yy); c.strokeStyle='rgba(148,163,184,.25)'; c.beginPath(); c.moveTo(x-126,yy); c.lineTo(x-118,yy); c.stroke(); }
+    // power flow bars (right)
+    var bx=420, by=84;
+    c.fillStyle='rgba(255,255,255,.03)'; c.strokeStyle='rgba(148,163,184,.2)'; c.beginPath(); c.roundRect(bx-18,by-30,370,250,14); c.fill(); c.stroke();
+    c.fillStyle='#e2e8f0'; c.font='700 12.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+    c.fillText(IBP.t('Power flow','功率流'), bx, by-18);
+    var maxP=Pi*1.05;
+    function flow(i,label,val,color){
+      var yy=by+30+i*72;
+      c.fillStyle=color; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+      c.fillText(label, bx, yy);
+      c.fillStyle='#f8fafc'; c.textAlign='right'; c.fillText(val.toFixed(0)+' W', bx+326, yy);
+      c.fillStyle='rgba(148,163,184,.16)'; c.beginPath(); c.roundRect(bx,yy+6,326,18,6); c.fill();
+      c.fillStyle=color; c.beginPath(); c.roundRect(bx,yy+6,Math.max(2,326*Math.min(1,val/maxP)),18,6); c.fill();
+    }
+    flow(0,IBP.t('Electrical input P_in','输入电功率 P_in'),Pi,'#38bdf8');
+    flow(1,IBP.t('Useful lift P_out = mgv','有用提升 P_out = mgv'),Po,'#34d399');
+    flow(2,IBP.t('Wasted (heat)','浪费（热）'),Pi-Po,'#fb7185');
+    c.fillStyle='#94a3b8'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+    c.fillText('η = '+Math.round(p.eta*100)+'%   →   P_in = P_out / η', bx, by+244);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function stop(){st.playing=false; cancelAnimationFrame(st.raf); $('l3play').textContent='▶ '+IBP.t('Lift','提升');}
+  function loop(ts){
+    if(!st.playing)return;
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    var p=P();
+    st.y=Math.min(1, st.y + dt*p.v*0.045);
+    redraw();
+    if(st.y>=1){stop(); return;}
+    st.raf=requestAnimationFrame(loop);
+  }
+  $('l3play').addEventListener('click',function(){
+    if(st.playing){stop(); return;}
+    if(st.y>=1) st.y=0;
+    st.playing=true; st.last=0; $('l3play').textContent='❚❚ '+IBP.t('Pause','暂停');
+    st.raf=requestAnimationFrame(loop);
+  });
+  $('l3reset').addEventListener('click',function(){stop(); st.y=0; redraw();});
+  [mEl,vEl,eEl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});});
+  IBP.onLang(function(){update(); redraw();});
+  update();
+})();
+
+/* ============================================================
+   LAB 4 · Spring launcher energy experiment
+   ============================================================ */
+(function(){
+  var cv=document.getElementById('cv4'), $=function(id){return document.getElementById(id)};
+  var xEl=$('l4x'), W=820, H=445;
+  var K=620, M=0.0078, EFF=0.97; // N/m, kg, energy transfer efficiency (a little friction)
+  var runs=[], st={fly:0, playing:false, raf:0, last:0};
+  function sim(xcm){
+    var x=xcm/100, E=0.5*K*x*x, v=Math.sqrt(2*E*EFF/M), F=K*x;
+    return {x:x, xcm:xcm, E:E, v:v, F:F};
+  }
+  function fit(){
+    if(runs.length<2) return null;
+    var sxx=0,sxy=0;
+    runs.forEach(function(o){ sxx+=Math.pow(o.x,4); sxy+=o.E*o.x*o.x; });
+    if(sxx<=0) return null;
+    return sxy/sxx; // slope of E vs x^2
+  }
+  function update(){
+    var q=sim(+xEl.value), f=fit();
+    $('l4xv').textContent=(+xEl.value).toFixed(1);
+    $('l4E').innerHTML=q.E.toFixed(2)+' <small>J</small>';
+    $('l4v').innerHTML=q.v.toFixed(1)+' <small>m s⁻¹</small>';
+    $('l4F').innerHTML=q.F.toFixed(1)+' <small>N</small>';
+    if(f){ $('l4kf').innerHTML=(2*f).toFixed(0)+' <small>N m⁻¹</small>'; $('b4km').textContent='k = '+(2*f).toFixed(0)+' N m⁻¹'; }
+    else { $('l4kf').innerHTML='— <small>N m⁻¹</small>'; $('b4km').textContent='fire & record'; }
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=sim(+xEl.value);
+    // ---- launcher (left)
+    var bx=58, by=86, bw=300, bh=62;
+    var tub=c.createLinearGradient(0,by,0,by+bh);
+    tub.addColorStop(0,'#334155'); tub.addColorStop(.5,'#1e293b'); tub.addColorStop(1,'#0f172a');
+    c.fillStyle=tub; c.beginPath(); c.roundRect(bx,by,bw,bh,14); c.fill();
+    c.strokeStyle='rgba(148,163,184,.4)'; c.lineWidth=1.4; c.stroke();
+    // bore
+    c.fillStyle='rgba(2,6,23,.65)'; c.beginPath(); c.roundRect(bx+18,by+16,bw-36,bh-32,6); c.fill();
+    // spring inside from left anchor to plunger
+    var L=210, s0=bx+26, s1=s0+L;
+    var compPx=Math.min(110, q.xcm*24);
+    var plungerX=s0+L-compPx;
+    c.strokeStyle='#7dd3fc'; c.lineWidth=2.1; c.lineJoin='round'; c.beginPath();
+    var n=12, ys=by+bh/2;
+    c.moveTo(s0,ys);
+    for(var i=1;i<=n;i++){
+      var xx=s0+(plungerX-s0)*i/n; var dy=(i%2?1:-1)*11*(i===n?0.4:1);
+      c.lineTo(xx,ys+dy);
+    }
+    c.lineTo(plungerX,ys); c.stroke();
+    // anchor plate
+    c.fillStyle='rgba(148,163,184,.75)'; c.fillRect(s0-8,by+18,6,bh-36);
+    // plunger
+    c.fillStyle='#cbd5e1'; c.beginPath(); c.roundRect(plungerX-4,by+20,8,bh-40,3); c.fill();
+    // ball (at plunger, or flying)
+    var ballX = plungerX+8 + st.fly, ballY=ys;
+    if(st.fly>0 && st.fly<210){ ballX=plungerX+8+st.fly; }
+    // compression dimension arrow
+    if(compPx>6){
+      c.strokeStyle='rgba(251,191,36,.85)'; c.lineWidth=1.5;
+      var dy0=by+bh+18;
+      c.beginPath(); c.moveTo(s1,dy0); c.lineTo(plungerX,dy0); c.stroke();
+      c.beginPath(); c.moveTo(s1,dy0-4); c.lineTo(s1,dy0+4); c.moveTo(plungerX,dy0-4); c.lineTo(plungerX,dy0+4); c.stroke();
+      c.fillStyle='#fde68a'; c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+      c.fillText('x = '+q.xcm.toFixed(1)+' cm', (s1+plungerX)/2, dy0+6);
+    }
+    var bgr=c.createRadialGradient(ballX-3,ballY-3,1,ballX,ballY,10);
+    bgr.addColorStop(0,'#fff7ed'); bgr.addColorStop(.45,'#fbbf24'); bgr.addColorStop(1,'#b45309');
+    c.fillStyle=bgr; c.beginPath(); c.arc(ballX,ballY,9,0,6.3); c.fill();
+    if(st.fly>0){
+      c.strokeStyle='rgba(251,191,36,.45)'; c.lineWidth=2;
+      c.beginPath(); c.moveTo(ballX-14,ballY); c.lineTo(ballX-70,ballY); c.stroke();
+    }
+    // light gates
+    [bx+bw-10, bx+bw+70].forEach(function(gx){
+      c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=2;
+      c.beginPath(); c.moveTo(gx,by-10); c.lineTo(gx,by+bh+10); c.stroke();
+      c.fillStyle='rgba(148,163,184,.75)'; c.fillRect(gx-3,by-16,6,10); c.fillRect(gx-3,by+bh+6,6,10);
+    });
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='bottom';
+    c.fillText(IBP.t('light gate','光门'), bx+bw+30, by-20);
+    c.fillStyle='#7dd3fc'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+    c.fillText(IBP.t('launcher: k = ','发射器：k = ')+K+' N m⁻¹, m = 7.8 g', bx, 42);
+    // energy bars
+    var barY=225;
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='middle';
+    c.fillText(IBP.t('energy ledger','能量账本'), bx, barY-20);
+    var rows=[['E stored = ½kx²', q.E, '#38bdf8'], ['E kinetic = ½mv²', 0.5*M*q.v*q.v, '#fbbf24']];
+    rows.forEach(function(r,i){
+      var y=barY+i*28;
+      c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='middle';
+      c.fillText(r[0], bx+104, y);
+      c.fillStyle='rgba(148,163,184,.14)'; c.beginPath(); c.roundRect(bx+220,y-8,90,16,5); c.fill();
+      c.fillStyle=r[2]; c.beginPath(); c.roundRect(bx+220,y-8,Math.max(2,90*r[1]/0.7),16,5); c.fill();
+      c.fillStyle='#e2e8f0'; c.textAlign='left'; c.fillText(r[1].toFixed(2)+' J', bx+318, y);
+    });
+    // ---- graph (right)
+    var gx=445, gy=78, gw=320, gh=270;
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    var x2Max=Math.pow(0.045,2)*1.05, EMax=0.75;
+    function X(v){return gx+gw*v/x2Max;} function Y(v){return gy+gh-(gh-8)*v/EMax;}
+    for(var j=1;j<=4;j++){ var yy=Y(j*EMax/4); c.strokeStyle='rgba(148,163,184,.12)'; c.beginPath(); c.moveTo(gx,yy); c.lineTo(gx+gw,yy); c.stroke(); }
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('E_k / J', gx+6, gy-6);
+    c.textAlign='right'; c.fillText('x²  / 10⁻³ m²', gx+gw, gy+gh+16);
+    var f=fit();
+    if(f){
+      var slope=f; // E = slope * x^2
+      // line to E=0.7
+      var x2end=Math.min(x2Max, 0.70/slope);
+      c.strokeStyle='rgba(251,191,36,.95)'; c.lineWidth=2.2;
+      c.beginPath(); c.moveTo(X(0),Y(0)); c.lineTo(X(x2end),Y(slope*x2end)); c.stroke();
+      c.fillStyle='#fde68a'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+      c.fillText('slope = ½k = '+slope.toFixed(0)+' N m⁻¹', gx+12, gy+10);
+    }
+    runs.forEach(function(o){
+      c.fillStyle='#38bdf8'; c.beginPath(); c.arc(X(o.x*o.x),Y(o.E),4.4,0,6.3); c.fill();
+      c.strokeStyle='rgba(15,23,42,.6)'; c.lineWidth=1; c.stroke();
+    });
+    // current live point
+    var cx=X(q.x*q.x), cy=Y(q.E);
+    c.strokeStyle='rgba(255,255,255,.8)'; c.lineWidth=1.3;
+    c.beginPath(); c.moveTo(cx-7,cy); c.lineTo(cx+7,cy); c.moveTo(cx,cy-7); c.lineTo(cx,cy+7); c.stroke();
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function stop(){ st.playing=false; cancelAnimationFrame(st.raf); st.fly=0; $('l4fire').innerHTML='▶ <span class="en">Fire &amp; record</span><span class="zh">发射并记录</span>'; }
+  function loop(ts){
+    if(!st.playing) return;
+    if(!st.last) st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    st.fly+=dt*300;
+    redraw();
+    if(st.fly>230){ stop(); update(); redraw(); return; }
+    st.raf=requestAnimationFrame(loop);
+  }
+  $('l4fire').addEventListener('click',function(){
+    if(st.playing) return;
+    var q=sim(+xEl.value);
+    if(!runs.some(function(o){return Math.abs(o.x-q.x)<1e-6;})) runs.push(q);
+    st.fly=1; st.playing=true; st.last=0;
+    $('l4fire').innerHTML='❚❚ <span class="en">Firing…</span><span class="zh">发射中…</span>';
+    update(); redraw(); st.raf=requestAnimationFrame(loop);
+  });
+  $('l4clear').addEventListener('click',function(){ stop(); runs=[]; update(); redraw(); });
+  xEl.addEventListener('input',function(){ if(!st.playing){ update(); redraw(); } });
+  IBP.onLang(function(){ update(); redraw(); });
+  // seed with four readings (in the spirit of the book's 3.7 cm shot)
+  [1.0,2.0,3.0,3.7].forEach(function(x){ runs.push(sim(x)); });
+  update(); redraw();
+})();
+</script>
+</body>
+</html>

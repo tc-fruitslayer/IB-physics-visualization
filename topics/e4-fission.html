@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="E">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>§E.4 Fission · 核裂变 | IB DP Physics · Visual Lab</title>
+<script>(function(){try{var l=localStorage.getItem('ibphys_lang_v1');if(l==='zh'||l==='en')document.documentElement.setAttribute('data-lang',l);}catch(e){}})();</script>
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/ibphys.css">
+</head>
+<body data-theme="E">
+<header class="topbar"><div class="inner">
+  <a class="brand" href="../index.html"><span class="logo">φ</span><span><span class="bname">IB DP Physics · Visual Lab</span><br><span class="bsub">Theme E · Nuclear and quantum</span></span></a>
+  <div class="crumb"><span class="sep">/</span><span>Theme E</span><span class="sep">/</span><b>§E.4</b><span class="en">Fission</span><span class="zh">核裂变</span></div>
+  <div class="spacer"></div><a class="backlink" href="../index.html">← <span class="en">Contents</span><span class="zh">目录</span></a>
+  <div class="langswitch" role="group" aria-label="Language"><button type="button" data-lang-btn="en" aria-pressed="true">EN</button><button type="button" data-lang-btn="zh" aria-pressed="false">中文</button></div>
+</div></header>
+<div class="page">
+  <aside class="sidebar"><div class="sidebox">
+    <div class="sidelabel"><span class="en">On this page</span><span class="zh">本页目录</span></div>
+    <a href="#fission"><span class="en">1 · Fission &amp; energy</span><span class="zh">1 · 裂变与能量</span></a>
+    <a href="#chain"><span class="en">2 · Chain reactions</span><span class="zh">2 · 链式反应</span></a>
+    <a href="#reactor"><span class="en">3 · Inside a reactor</span><span class="zh">3 · 反应堆内部</span></a>
+    <a href="#waste"><span class="en">4 · Products &amp; waste</span><span class="zh">4 · 裂变产物与废料</span></a>
+    <a href="#lab1"><span class="en">Lab 1 · Chain reaction</span><span class="zh">实验 1 · 链式反应</span></a>
+    <a href="#lab2"><span class="en">Lab 2 · Reactor control room</span><span class="zh">实验 2 · 反应堆控制室</span></a>
+    <a href="#lab3"><span class="en">Lab 3 · Binding-energy curve & Q</span><span class="zh">实验 3 · 比结合能曲线与 Q 值</span></a>
+    <a href="#lab4"><span class="en">Lab 4 · Moderator collisions</span><span class="zh">实验 4 · 中子慢化碰撞</span></a>
+    <a href="#derive"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></a>
+      <a href="#bookex"><span class="en">Book worked examples</span><span class="zh">教材例题精解</span></a>
+      <a href="#exam"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></a>
+    <a href="#practice"><span class="en">Practice questions</span><span class="zh">仿真练习</span></a>
+    <a href="#pastpapers"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></a>
+    <div class="sidefoot"><span class="en">Book §E.4 · pp. 575–584<br>4 interactive labs · 7 exam-style questions</span><span class="zh">教材 §E.4 · 第 575–584 页<br>4 个互动实验 · 7 道仿真考题</span></div>
+  </div></aside>
+
+  <main class="maincol">
+    <section class="thero">
+      <div class="kicker"><span class="chip acc">E.4</span><span class="chip">SL + HL</span><span class="en">Split a heavy nucleus, release 200 MeV</span><span class="zh">裂开一个重核，释放 200 MeV</span></div>
+      <h1><span class="en">Fission</span><span class="zh">核裂变</span></h1>
+      <p class="tlead"><span class="en">When a heavy nucleus such as uranium-235 absorbs a neutron, it can split into two lighter fragments, release two or three neutrons and about 200 MeV of energy. Those neutrons can trigger further fissions — a chain reaction — which a nuclear reactor controls at exactly one new fission per fission.</span><span class="zh">铀-235 这样的重核吸收中子后可裂成两个较轻碎片，放出两三个中子和约 200 MeV 能量。这些中子再引发裂变——链式反应——核反应堆把它精确控制在「每次裂变恰产生一次新裂变」。</span></p>
+      <div class="tmeta"><span><i></i><span class="en">Book pp. 575–584</span><span class="zh">教材 p.575–584</span></span><span><i></i><span class="en">4 labs</span><span class="zh">4 个实验</span></span><span><i></i><span class="en">6 practice questions</span><span class="zh">6 道练习</span></span><span><i></i><span class="en">2025 syllabus</span><span class="zh">2025 新大纲</span></span></div>
+    </section>
+
+    <section class="card" id="fission">
+      <div class="k"><span class="en">01 · Fission &amp; energy release</span><span class="zh">01 · 裂变与能量释放</span></div>
+      <h2><span class="en">Heavy nucleus → two mid-size fragments + neutrons + energy</span><span class="zh">重核 → 两个中等碎片 + 中子 + 能量</span></h2>
+      <p class="en">Nuclear fission is the splitting of a heavy nucleus into two lighter nuclei (fragments) of roughly comparable mass, with the release of energy. It can be <strong>spontaneous</strong> (rare, very heavy nuclei) or <strong>induced</strong> by capturing a slow neutron, e.g.:</p>
+      <p class="zh">核裂变是重核分裂为两个质量相近的较轻核（碎片）并释放能量。可以是<strong>自发</strong>的（极重核，罕见）或<strong>中子诱导</strong>的，例如：</p>
+      <div class="eq"><span>$${}^{235}_{92}\text{U}+{}^{1}_{0}\text{n}\;\to\;{}^{141}_{\;56}\text{Ba}+{}^{92}_{36}\text{Kr}+3\,{}^{1}_{0}\text{n}+\underbrace{\sim 200\ \text{MeV}}_{\Delta m\,c^2}$$</span><span class="tag">induced fission</span></div>
+      <ul>
+        <li class="en">Why energy is released: use the binding-energy-per-nucleon curve. $E_B/A$ peaks near iron-56 (~8.8 MeV). Uranium ($A=235$) sits lower at ~7.6 MeV; fragments near $A\approx90–140$ sit higher at ~8.5–8.7 MeV. Splitting moves ~236 nucleons up the curve, releasing $\approx236\times(8.5-7.6)\approx200$ MeV.</li>
+        <li class="zh">为何放能：看比结合能曲线。$E_B/A$ 在铁-56 附近最高（约 8.8 MeV）。铀（$A=235$）较低，约 7.6 MeV；碎片在 $A\approx90–140$ 处较高，约 8.5–8.7 MeV。分裂使约 236 个核子沿曲线上升，释放 $\approx236\times(8.5-7.6)\approx200$ MeV。</li>
+        <li class="en">The <strong>mass defect</strong> $\Delta m$ = (mass of reactants) − (mass of products); $E=\Delta mc^2$. Use 1 u = 931.5 MeV/c². Most energy appears as kinetic energy of the fragments (which heat the surroundings), plus neutron kinetic energy and gamma rays.</li>
+        <li class="zh"><strong>质量亏损</strong> $\Delta m$ = 反应物质量 − 生成物质量；$E=\Delta mc^2$，1 u = 931.5 MeV/c²。大部分能量变为碎片动能（加热周围），另有中子动能与 γ 射线。</li>
+        <li class="en">Energy density: 1 kg of uranium-235 releases ~$8\times10^{13}$ J — millions of times more than 1 kg of coal or oil (~$3\times10^7$ J). This is why nuclear fuel is so compact.</li>
+        <li class="zh">能量密度：1 kg 铀-235 释放约 $8\times10^{13}$ J——是 1 kg 煤或油（约 $3\times10^7$ J）的数百万倍。所以核燃料极其紧凑。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="chain">
+      <div class="k"><span class="en">02 · Chain reactions</span><span class="zh">02 · 链式反应</span></div>
+      <h2><span class="en">The multiplication factor $k$ decides everything</span><span class="zh">倍增系数 $k$ 决定一切</span></h2>
+      <p class="en">Each fission releases 2–3 neutrons. If on average those neutrons cause further fissions, the process sustains itself. The <strong>multiplication factor</strong> $k$ is the average number of fissions in the next generation per fission in the current generation:</p>
+      <p class="zh">每次裂变放出 2–3 个中子。若这些中子平均还能引发新的裂变，过程就能自持。<strong>倍增系数</strong> $k$ 是每代每次裂变在下一代平均引发的裂变数：</p>
+      <div class="eq"><span>$$N_{\text{gen}}=N_0k^{\,n},\qquad k&lt;1\ \text{subcritical},\quad k=1\ \text{critical},\quad k&gt;1\ \text{supercritical}$$</span><span class="tag">chain reaction</span></div>
+      <ul>
+        <li class="en"><strong>Subcritical</strong> ($k&lt;1$): reaction dies out (a natural uranium ore lump). <strong>Critical</strong> ($k=1$): steady power output, desired in a reactor. <strong>Supercritical</strong> ($k&gt;1$): fissions (and power) grow rapidly — explosive if uncontrolled.</li>
+        <li class="zh"><strong>次临界</strong>（$k&lt;1$）：反应熄灭（天然铀矿石）。<strong>临界</strong>（$k=1$）：功率稳定，反应堆目标。<strong>超临界</strong>（$k&gt;1$）：裂变与功率快速增长——失控则爆炸。</li>
+        <li class="en"><strong>Critical mass:</strong> the minimum mass of fissile material needed for a self-sustaining chain reaction. It depends on shape (compact sphere reduces surface leakage), purity/isotope, and presence of a neutron reflector/moderator. Neutrons leaking out of the surface reduce $k$.</li>
+        <li class="zh"><strong>临界质量：</strong>维持自持链式反应所需的最小裂变物质质量。取决于形状（紧致球形减少表面泄漏）、纯度/同位素及是否有中子反射层/慢化剂。从表面泄漏的中子使 $k$ 降低。</li>
+        <li class="en">Fission neutrons are fast (~2 MeV) — too fast to be efficiently absorbed by U-235. A <strong>moderator</strong> slows them down through collisions to thermal energies (~0.025 eV), where fission cross-section is much larger. <strong>Control rods</strong> (boron/cadmium) absorb neutrons to reduce $k$.</li>
+        <li class="zh">裂变中子是快中子（约 2 MeV）——太快而不易被 U-235 吸收。<strong>慢化剂</strong>通过碰撞把它们减速到热中子能区（约 0.025 eV），此时裂变截面大得多。<strong>控制棒</strong>（硼/镉）吸收中子以降低 $k$。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="reactor">
+      <div class="k"><span class="en">03 · Inside a nuclear power plant</span><span class="zh">03 · 核电站内部</span></div>
+      <h2><span class="en">Five jobs: fuel, moderate, control, cool, shield</span><span class="zh">五件事：燃料、慢化、控制、冷却、屏蔽</span></h2>
+      <table class="tbl">
+        <thead><tr><th><span class="en">Component</span><span class="zh">部件</span></th><th><span class="en">Material</span><span class="zh">材料</span></th><th><span class="en">Job</span><span class="zh">作用</span></th></tr></thead>
+        <tbody>
+          <tr><td><span class="en">Fuel rods</span><span class="zh">燃料棒</span></td><td><span class="en">enriched U-235 oxide in cladding</span><span class="zh">富集 U-235 氧化物，包壳</span></td><td><span class="en">undergo fission, release energy</span><span class="zh">发生裂变，释放能量</span></td></tr>
+          <tr><td><span class="en">Moderator</span><span class="zh">慢化剂</span></td><td><span class="en">graphite or water (light/heavy)</span><span class="zh">石墨或水（轻/重水）</span></td><td><span class="en">slow fast neutrons to increase fission probability</span><span class="zh">把快中子减速，提高裂变概率</span></td></tr>
+          <tr><td><span class="en">Control rods</span><span class="zh">控制棒</span></td><td><span class="en">boron or cadmium</span><span class="zh">硼或镉</span></td><td><span class="en">absorb neutrons; moved in/out to hold $k\approx1$</span><span class="zh">吸收中子；上下移动保持 $k\approx1$</span></td></tr>
+          <tr><td><span class="en">Coolant &amp; heat exchanger</span><span class="zh">冷却剂与热交换器</span></td><td><span class="en">water (or liquid sodium/CO₂), steam loop</span><span class="zh">水（或液态钠/CO₂）、蒸汽回路</span></td><td><span class="en">carry thermal energy from core to boiler, make steam for turbine</span><span class="zh">把堆芯热能带到锅炉，产生蒸汽推动汽轮机</span></td></tr>
+          <tr><td><span class="en">Shielding</span><span class="zh">屏蔽层</span></td><td><span class="en">thick concrete/steel/lead</span><span class="zh">厚混凝土/钢/铅</span></td><td><span class="en">absorb γ and neutrons, protect workers and environment</span><span class="zh">吸收 γ 与中子，保护人员与环境</span></td></tr>
+        </tbody>
+      </table>
+      <ul>
+        <li class="en">Energy chain: <strong>nuclear → thermal (fragments heat coolant) → mechanical (steam turns turbine) → electrical (generator)</strong>. Typical efficiency ~33%; the rest is waste heat rejected to cooling towers/river.</li>
+        <li class="zh">能量链：<strong>核能 → 内能（碎片加热冷却剂）→ 机械能（蒸汽推动汽轮机）→ 电能（发电机）</strong>。典型效率约 33%，其余为废热排到冷却塔/河流。</li>
+        <li class="en">The <strong>heat exchanger</strong> keeps the radioactive primary coolant separate from the steam/water loop that spins the turbine, so the turbine hall is not contaminated.</li>
+        <li class="zh"><strong>热交换器</strong>把带放射性的初级冷却剂与推动汽轮机的蒸汽/水回路隔开，汽轮机大厅不受污染。</li>
+        <li class="en">Safety: negative feedback in modern reactors (if temperature rises, reactivity falls), emergency shutdown rods dropped by gravity, containment building to hold gases/fragments in an accident.</li>
+        <li class="zh">安全：现代堆具负温度反馈（升温则反应性下降）、重力下落紧急停堆棒、安全壳在事故时封住气体与碎片。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="waste">
+      <div class="k"><span class="en">04 · Fission products &amp; waste</span><span class="zh">04 · 裂变产物与废料</span></div>
+      <h2><span class="en">Radioactive fragments: the price of fission</span><span class="zh">放射性碎片：裂变的代价</span></h2>
+      <p class="en">The two fragments are neutron-rich isotopes far from stability (e.g. $^{141}$Ba, $^{92}$Kr, $^{137}$Cs, $^{90}$Sr). They decay by β⁻ and γ emission, often in long chains, with half-lives from seconds to millions of years.</p>
+      <p class="zh">两个碎片是远离稳定线的富中子同位素（如 $^{141}$Ba、$^{92}$Kr、$^{137}$Cs、$^{90}$Sr），通常经 β⁻ 与 γ 发射衰变，半衰期从几秒到数百万年。</p>
+      <ul>
+        <li class="en"><strong>High-level waste</strong> is intensely radioactive and thermally hot for decades, then hazardous for thousands of years. It must be cooled in pools for years, then vitrified (melted into glass) in steel canisters and stored deep underground in stable geology.</li>
+        <li class="zh"><strong>高放废料</strong>数十年内极强放射且发热，之后仍危险数千年。须先在水池冷却多年，再玻璃化封入钢罐，深埋于稳定地质层。</li>
+        <li class="en">Decommissioning a plant also produces radioactive waste; spent fuel may be reprocessed to recover U/Pu, reducing waste volume but raising proliferation concerns.</li>
+        <li class="zh">拆解核电站同样产生放射性废料；乏燃料可后处理回收 U/Pu，减少废料体积但引发核扩散担忧。</li>
+        <li class="en">Advantages of nuclear: large energy density, no CO₂/greenhouse gas during operation, steady baseload power. Disadvantages: long-lived waste, accident risk (Chernobyl/Fukushima), high construction cost, finite uranium supply, proliferation risk.</li>
+        <li class="zh">核能优点：能量密度高、运行不排 CO₂、稳定基荷电力。缺点：长寿命废料、事故风险（切尔诺贝利/福岛）、建造贵、铀资源有限、核扩散风险。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="comic">
+      <div class="k"><span class="en">05 · Concept comic</span><span class="zh">05 · 概念漫画</span></div>
+      <h2><span class="en">Controlling the neutron economy</span><span class="zh">掌控中子收支</span></h2>
+      <div class="comic"><div class="cgrid">
+        <div class="panel"><span class="num">1</span><svg viewBox="0 0 200 156" role="img" aria-label="Neutron splits U-235">
+          <rect width="200" height="156" fill="#fff7ed"/>
+          <circle cx="48" cy="78" r="7" fill="#38bdf8" stroke="#1e3a8a" stroke-width="2"/><path d="M56 78 h24" stroke="#38bdf8" stroke-width="2"/>
+          <circle cx="96" cy="78" r="26" fill="#f97316" stroke="#7c2d12" stroke-width="2.4"/>
+          <circle cx="128" cy="58" r="15" fill="#facc15" stroke="#78350f" stroke-width="2.2"/><circle cx="128" cy="100" r="13" fill="#fb7185" stroke="#7f1d1d" stroke-width="2.2"/>
+          <path d="M142 40 l14 -10 M144 116 l16 12" stroke="#38bdf8" stroke-width="2.4"/><path d="M168 78 l16 -20 M168 78 l16 20" stroke="#fbbf24" stroke-width="2.4"/>
+          <text x="16" y="24" class="lab" fill="#9a3412">n + ²³⁵U → fragments + 3n</text>
+          <text x="16" y="148" class="lab" fill="#334155">1 · One slow neutron starts it.</text>
+        </svg></div>
+        <div class="panel"><span class="num">2</span><svg viewBox="0 0 200 156" role="img" aria-label="Chain reaction branching">
+          <rect width="200" height="156" fill="#eff6ff"/>
+          <g fill="#f59e0b" stroke="#78350f" stroke-width="1.2"><circle cx="40" cy="78" r="7"/><circle cx="92" cy="46" r="7"/><circle cx="92" cy="110" r="7"/><circle cx="146" cy="28" r="6"/><circle cx="146" cy="62" r="6"/><circle cx="146" cy="96" r="6"/></g>
+          <g stroke="#2563eb" stroke-width="1.8"><path d="M47 74 L85 49"/><path d="M47 82 L85 107"/><path d="M99 42 L139 31"/><path d="M99 48 L139 60"/><path d="M99 106 L139 64"/><path d="M99 114 L139 97"/></g>
+          <text x="16" y="24" class="lab" fill="#1e3a8a">k &gt; 1 → grows</text>
+          <text x="16" y="148" class="lab" fill="#334155">2 · Chain reaction: generation by generation.</text>
+        </svg></div>
+        <div class="panel"><span class="num">3</span><svg viewBox="0 0 200 156" role="img" aria-label="Control rods absorb neutrons">
+          <rect width="200" height="156" fill="#f0fdf4"/>
+          <rect x="34" y="24" width="132" height="108" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="2.2"/>
+          <g fill="#f97316" stroke="#7c2d12" stroke-width="1.4"><rect x="46" y="44" width="13" height="76" rx="3"/><rect x="74" y="44" width="13" height="76" rx="3"/><rect x="102" y="44" width="13" height="76" rx="3"/><rect x="130" y="44" width="13" height="76" rx="3"/></g>
+          <g fill="#334155"><rect x="58" y="8" width="8" height="58" rx="3"/><rect x="114" y="8" width="8" height="46" rx="3"/></g>
+          <path d="M150 40 l14 6 -14 6" fill="none" stroke="#16a34a" stroke-width="2"/>
+          <text x="16" y="148" class="lab" fill="#334155">3 · Control rods soak up surplus neutrons.</text>
+          <text x="62" y="152" font-size="8" fill="#334155"></text>
+        </svg></div>
+        <div class="panel"><span class="num">4</span><svg viewBox="0 0 200 156" role="img" aria-label="Reactor heat exchanger and turbine">
+          <rect width="200" height="156" fill="#faf5ff"/>
+          <rect x="22" y="56" width="54" height="70" rx="8" fill="#fecaca" stroke="#991b1b" stroke-width="2.2"/>
+          <circle cx="49" cy="90" r="13" fill="#f97316" opacity=".8"/><circle cx="49" cy="90" r="6" fill="#fde68a"/>
+          <rect x="102" y="66" width="38" height="50" rx="6" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="2"/>
+          <path d="M76 82 H102 M76 98 H102" stroke="#ef4444" stroke-width="3"/>
+          <path d="M140 86 l24 -18 v36 z" fill="#a78bfa" stroke="#4c1d95" stroke-width="2"/><circle cx="174" cy="86" r="12" fill="#fbbf24" stroke="#78350f" stroke-width="2"/>
+          <text x="16" y="32" class="lab" fill="#5b21b6">core → steam → turbine</text>
+          <text x="16" y="148" class="lab" fill="#334155">4 · Coolant carries heat to make steam.</text>
+        </svg></div>
+      </div>
+      <div class="cbar"><span class="ctitle"><span class="en">A controlled chain reaction</span><span class="zh">受控链式反应</span></span><span class="ccap"><span class="en">One slow neutron splits U-235, releasing fragments, 3 neutrons and ~200 MeV. If exactly one of those neutrons causes the next fission (k=1), the reactor runs steadily; control rods absorb the surplus and a moderator keeps neutrons slow enough to be captured.</span><span class="zh">一个慢中子裂开 U-235，放出碎片、3 个中子和约 200 MeV。若其中恰好一个引发下一次裂变（k=1），反应堆稳定运行；控制棒吸收多余中子，慢化剂让中子足够慢以便被俘获。</span></span></div>
+      </div>
+    </section>
+
+    <section class="lab" id="lab1">
+      <div class="labhead"><div class="labnum">01</div><div class="labt">
+        <div class="labk"><span class="en">Interactive Lab · Chain reaction</span><span class="zh">互动实验 · 链式反应</span></div>
+        <h3><span class="en">Set the multiplication factor $k$ — watch fissions grow, hold steady or die out</span><span class="zh">设定倍增系数 $k$——看裂变增长、稳定或熄灭</span></h3>
+        <p><span class="en">Starting from 1 fission in generation 0, each generation produces $k$ times as many fissions. The bars show fissions per generation (log-free, capped for display), and the readout accumulates total fissions and energy at 200 MeV each.</span><span class="zh">从第 0 代的 1 次裂变开始，每代产生上一代的 $k$ 倍。柱状图显示各代裂变数（超出截断），读数累计总裂变数与能量（每次 200 MeV）。</span></p>
+      </div></div>
+      <div class="stagewrap"><div class="stage"><canvas id="cv1"></canvas>
+        <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b1k">k = 1.00</span><span class="badge green" id="b1st">critical</span>
+      </div></div>
+      <div class="controls">
+        <div class="ctl"><label>$k$</label><input id="l1k" type="range" min="0.6" max="1.3" step="0.01" value="1.0"><span class="v" id="l1kv">1.00</span></div>
+        <button type="button" class="lbtn amber" id="l1play">❚❚ Pause</button>
+        <button type="button" class="lbtn ghost" id="l1reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">generation</span><span class="zh">代数</span></div><div class="rv" id="l1rg">0</div></div>
+        <div class="ro"><div class="rl"><span class="en">fissions this gen</span><span class="zh">本代裂变数</span></div><div class="rv" id="l1rn">1</div></div>
+        <div class="ro"><div class="rl"><span class="en">total fissions</span><span class="zh">累计裂变</span></div><div class="rv" id="l1rt">1</div></div>
+        <div class="ro accent"><div class="rl"><span class="en">total energy</span><span class="zh">总能量</span></div><div class="rv" id="l1rE">3.2×10⁻¹¹ <small>J</small></div></div>
+      </div>
+      <div class="labnote"><span class="en">Compare $k=0.80$ (dies within a few generations), $k=1.00$ (constant 1 fission per generation — reactor), $k=1.20$ (exponential growth). This is why $k=1$ must be maintained precisely.</span><span class="zh">比较 $k=0.80$（几代内熄灭）、$k=1.00$（每代恒定 1 次——反应堆）、$k=1.20$（指数增长）。所以必须精确保持 $k=1$。</span></div>
+    </section>
+
+    <section class="lab" id="lab2">
+      <div class="labhead"><div class="labnum">02</div><div class="labt">
+        <div class="labk"><span class="en">Interactive Lab · Reactor control room</span><span class="zh">互动实验 · 反应堆控制室</span></div>
+        <h3><span class="en">Insert control rods and tune the moderator — hold the core at steady power</span><span class="zh">插入控制棒并调慢化剂——把堆芯稳定在恒定功率</span></h3>
+        <p><span class="en">Deeper control rods absorb more neutrons and lower $k$; a better moderator slows more neutrons and raises $k$. Thermal power follows the neutron population. Keep $k\approx1.00$ and power near 100% while the water carries heat to the steam generator and turbine.</span><span class="zh">控制棒越深吸收中子越多、$k$ 越低；慢化剂越好、慢化中子越多、$k$ 越高。热功率随中子数变化。保持 $k\approx1.00$、功率约 100%，水把热量送到蒸汽发生器和汽轮机。</span></p>
+      </div></div>
+      <div class="stagewrap"><div class="stage"><canvas id="cv2"></canvas>
+        <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b2k">k_eff = 1.00</span><span class="badge green" id="b2P">P = 100%</span>
+      </div></div>
+      <div class="controls">
+        <div class="ctl"><label><span class="en">control rod insertion</span><span class="zh">控制棒插入</span></label><input id="l2ins" type="range" min="0" max="100" step="1" value="35"><span class="v" id="l2insv">35%</span></div>
+        <div class="ctl"><label><span class="en">moderator</span><span class="zh">慢化剂</span></label><select id="l2mod"><option value="1.08">Heavy water (best)</option><option value="1.00" selected>Graphite / light water</option><option value="0.80">Poor moderator</option></select></div>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$k_{\text{eff}}$</div><div class="rv" id="l2rk">1.00</div></div>
+        <div class="ro"><div class="rl"><span class="en">thermal power</span><span class="zh">热功率</span></div><div class="rv" id="l2rP">3000 <small>MW</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">electrical (33%)</span><span class="zh">电功率（33%）</span></div><div class="rv" id="l2rE">990 <small>MW</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">status</span><span class="zh">状态</span></div><div class="rv" id="l2rst" style="font-size:15px">steady</div></div>
+      </div>
+      <div class="labnote"><span class="en">Model: $k_{\text{eff}}=1.46(1-0.90\times\text{insertion})\times\text{moderator factor}$. At 35% insertion with graphite/light water, $k_{\text{eff}}\approx1.00$. Slide the rods deeper to lower $k$; choose a better moderator to raise it.</span><span class="zh">模型：$k_{\text{eff}}=1.46(1-0.90\times\text{插入比})\times\text{慢化因子}$。35% 插入、石墨/轻水时 $k_{\text{eff}}\approx1.00$。控制棒插得更深降低 $k$；换更好的慢化剂提高 $k$。</span></div>
+    </section>
+
+    <section class="lab" id="lab3">
+      <div class="labhead"><div class="labnum">03</div><div class="labt">
+        <div class="labk"><span class="en">Interactive Lab · Binding-energy curve &amp; fission Q-value</span><span class="zh">互动实验 · 比结合能曲线与裂变 Q 值</span></div>
+        <h3><span class="en">Split U-235 on the binding-energy-per-nucleon curve — read the Q-value straight from the rise</span><span class="zh">在比结合能曲线上「掰开」U-235——从曲线上升的差额直接读出 Q 值</span></h3>
+        <p><span class="en">The curve shows binding energy per nucleon against mass number $A$ (data anchored on the book's values: U-235 $7.59$, Kr-89 $8.72$, Ba-144 $8.27$ MeV). Choose the lighter fragment $A_1$; the heavier is $A_2=233-A_1$ (three neutrons carry away no binding energy). Energy released $Q=A_1e_1+A_2e_2-235\times7.59$. The fragments sit higher on the curve than uranium — that vertical gap, multiplied by 235 nucleons, is the ~200 MeV per fission.</span><span class="zh">曲线给出每核子结合能随质量数 $A$ 的变化（数据以书中数值为锚：U-235 $7.59$、Kr-89 $8.72$、Ba-144 $8.27$ MeV）。选较轻碎片 $A_1$，重碎片 $A_2=233-A_1$（三个中子不贡献结合能）。放能 $Q=A_1e_1+A_2e_2-235\times7.59$。碎片在曲线上比铀更高——这段高度差乘 235 个核子，就是每次裂变约 200 MeV。</span></p>
+      </div></div>
+      <div class="stagewrap"><div class="stage"><canvas id="cv3"></canvas>
+        <div class="overlay"><span class="badge amber" id="b3Q">Q = 183 MeV</span><span class="badge green" id="b3E">8.0×10¹³ J kg⁻¹</span></div>
+      </div></div>
+      <div class="controls">
+        <div class="ctl"><label>$A_1$ <span class="en">(lighter fragment)</span><span class="zh">（轻碎片）</span></label><input id="l3a1" type="range" min="75" max="116" step="1" value="89"><span class="v" id="l3a1v">89</span></div>
+        <button type="button" class="lbtn" id="l3book">Ba-144 + Kr-89</button>
+        <button type="button" class="lbtn ghost" id="l3sym">Symmetric A₁ ≈ 116</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">Fragments</span><span class="zh">碎片</span></div><div class="rv" id="l3rf">Kr-89 + Ba-144</div></div>
+        <div class="ro"><div class="rl"><span class="en">$\langle E_B/A\rangle$ fragments</span><span class="zh">碎片 $\langle E_B/A\rangle$</span></div><div class="rv" id="l3re">8.50 <small>MeV</small></div></div>
+        <div class="ro"><div class="rl">$Q=A_1e_1+A_2e_2-235\times7.59$</div><div class="rv" id="l3rQ">183 <small>MeV</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">Energy per kg U-235</span><span class="zh">每 kg 铀-235 放能</span></div><div class="rv" id="l3rkg">7.5×10¹³ <small>J</small></div></div>
+      </div>
+      <div class="labnote"><span class="en">Try: move $A_1$ towards symmetrical splitting (near $A_1=116$) — $Q$ rises slightly because the curve peaks around $A\approx56$–62 and falls slowly by $A=120$. The book's E4.1 split (Kr-89 + Ba-144) gives $183$ MeV; real fission averages $\sim200$ MeV because neighbouring fragment pairs sit a little higher and neutrons carry kinetic energy away. U-235 sits low at $7.59$ MeV because surface-charge repulsion (Coulomb) weakens binding in heavy nuclei.</span><span class="zh">试试：把 $A_1$ 拉向对称裂变（约 116）——$Q$ 略升，因为曲线在 $A\approx56$–62 最高、到 $A=120$ 缓慢下降。书中 E4.1 的分割（Kr-89 + Ba-144）给出 $183$ MeV；真实裂变平均约 $200$ MeV，因为邻近碎片对略高、且中子带走动能。U-235 只有 $7.59$ MeV，是因为重核中表面电荷排斥（库仑）削弱了结合。</span></div>
+    </section>
+
+    <section class="lab" id="lab4">
+      <div class="labhead">
+        <div class="labnum">04</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Required practical: moderating a fast neutron</span><span class="zh">互动实验 · 必做实验：把快中子慢化下来</span></div>
+          <h3><span class="en">Collide a 2.0 MeV neutron with moderator nuclei — record $\ln(E/E_0)$ against collision number $n$, fit the gradient, identify $A$</span><span class="zh">让 2.0 MeV 中子在慢化剂原子核间碰撞——记录 $\ln(E/E_0)$ 随碰撞次数 $n$ 的变化，拟合斜率，反推 $A$</span></h3>
+          <p><span class="en">In a head-on elastic collision with a stationary nucleus of mass $A$, a neutron of mass $1$ can retain at most the fraction $c=\left(\frac{A-1}{A+1}\right)^2$ of its energy; taking this as the fractional loss per collision gives $E_n=E_0c^{\,n}$ and $\ln(E_n/E_0)=n\ln c$ — a straight line through the origin. Record points for the first collisions, fit the gradient, then invert it: $A=\dfrac{1+\sqrt{c}}{1-\sqrt{c}}$. Light nuclei (H, C) make good moderators; heavy ones (U) barely slow the neutron.</span><span class="zh">质量 $1$ 的中子与静止的质量 $A$ 的核正碰时，最多保留 $c=\left(\frac{A-1}{A+1}\right)^2$ 的能量；以此作为每次碰撞的损失比例，得 $E_n=E_0c^{\,n}$，$\ln(E_n/E_0)=n\ln c$——过原点的直线。记录前几次碰撞的数据点，拟合斜率后反解 $A=\dfrac{1+\sqrt{c}}{1-\sqrt{c}}$。轻核（H、C）是良慢化剂；重核（U）几乎不减速。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv4"></canvas>
+          <div class="overlay"><span class="badge amber" id="b4e">E = 2.0 MeV</span><span class="badge green" id="b4n">n_thermal = 55</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$A$ <span class="en">(moderator nucleus)</span><span class="zh">（慢化剂核）</span></label><input id="l4A" type="range" min="2" max="238" step="1" value="12"><span class="v" id="l4Av">12</span></div>
+        <button type="button" class="lbtn amber" id="l4run">▶ <span class="en">Fire neutron</span><span class="zh">发射中子</span></button>
+        <button type="button" class="lbtn ghost" id="l4clear">Reset</button>
+        <button type="button" class="lbtn ghost" id="l4d">D · A=2</button>
+        <button type="button" class="lbtn ghost" id="l4c">C · A=12</button>
+        <button type="button" class="lbtn ghost" id="l4u">U · A=238</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">Neutron energy now</span><span class="zh">中子当前能量</span></div><div class="rv" id="l4ren">2.0 <small>MeV</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Collisions to 0.025 eV</span><span class="zh">减速到 0.025 eV 所需碰撞</span></div><div class="rv" id="l4rn">55</div></div>
+        <div class="ro"><div class="rl"><span class="en">$\ln c$, &nbsp;$c=\left(\frac{A-1}{A+1}\right)^2$</span><span class="zh">$\ln c$, &nbsp;$c=\left(\frac{A-1}{A+1}\right)^2$</span></div><div class="rv" id="l4rlnc">−0.334 <small>per hit</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">$A$ from fitted gradient</span><span class="zh">由拟合斜率反推 $A$</span></div><div class="rv" id="l4rAf">— </div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> elastic collisions with a light stationary nucleus remove the most energy per hit; the fractional loss is fixed by $A$ alone, so $\ln(E/E_0)$ falls linearly with $n$. Fit the first recorded points through the origin to get $\ln c$, then check $A=(1+\sqrt c)/(1-\sqrt c)$ returns the nucleus you chose. <b>Do it yourself:</b> fire the neutron for $A=2,12,238$ (clear between runs) and compare how many collisions are needed to reach thermal energy $0.025$ eV — that is why reactors use water or graphite as moderator, never uranium.</span><span class="zh"><b>实验逻辑：</b>与静止轻核的弹性碰撞每次拿走最多能量；每次损失比例只由 $A$ 决定，故 $\ln(E/E_0)$ 随 $n$ 线性下降。对前几个记录点过原点拟合得 $\ln c$，再检验 $A=(1+\sqrt c)/(1-\sqrt c)$ 是否回到所选核。 <b>自己动手：</b>分别对 $A=2、12、238$ 发射中子（每次先 Reset），比较减速到热中子能量 $0.025$ eV 各需多少次碰撞——这就是反应堆用轻水或石墨做慢化剂、而绝不用铀的原因。</span></div>
+    </section>
+
+    <section class="card" id="derive">
+      <div class="k"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></div>
+      <h2><span class="en">Balancing fission, $E=Δmc²$, binding-energy gain and the $k$ chain</span><span class="zh">裂变配平、$E=Δmc²$、结合能增益与 $k$ 链式反应</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Derivation, line by line</span><span class="zh">逐步推导</span></h4><ol><li><span class="en">Balance $A$ (top) and $Z$ (bottom): $^{235}_{92}$U $+$ n → $^{141}_{56}$Ba $+$ $^{92}_{36}$Kr $+3$ n; extra neutrons account for the rest of $A$.</span><span class="zh">配平 $A$（上）与 $Z$（下）：$^{235}_{92}$U + n → $^{141}_{56}$Ba + $^{92}_{36}$Kr + 3n；多余中子补足 $A$。</span></li><li><span class="en">Mass defect $Δm=$ (reactants) − (products); energy released $E=Δmc²$, with $1\ \text{u}=931.5$ MeV/c², so $\sim200$ MeV per fission.</span><span class="zh">质量亏损 $Δm=$ 反应物 − 生成物；放能 $E=Δmc²$，$1\ \text{u}=931.5$ MeV/c²，每次约 200 MeV。</span></li><li><span class="en">Why release? On the $E_B/A$ curve U-235 (~7.6 MeV) is below mid-mass fragments (~8.5 MeV); moving ~236 nucleons up by ~0.9 MeV each gives ~200 MeV.</span><span class="zh">为何放能？$E_B/A$ 曲线上 U-235（约 7.6 MeV）低于中等碎片（约 8.5 MeV）；约 236 个核子各升约 0.9 MeV，共约 200 MeV。</span></li><li><span class="en">Chain reaction: each generation has $N_n=N_0k^n$ fissions, where $k$ = average next-generation fissions per fission; $k<1$ dies, $k=1$ steady, $k>1$ grows; reactor holds $k≈1$ via control rods.</span><span class="zh">链式反应：第 $n$ 代 $N_n=N_0k^n$，$k$ = 每次裂变平均在下一代引发的裂变数；$k<1$ 熄灭、$k=1$ 稳定、$k>1$ 增长；堆用控制棒保持 $k≈1$。</span></li></ol></div>
+        <div class="mini"><h4><span class="en">Using the formulas &amp; avoiding slips</span><span class="zh">公式用法与易错点</span></h4><ul><li><span class="en">Moderator slows neutrons (graphite/water); control rods absorb neutrons (boron/cadmium); coolant carries heat; shielding stops γ/neutrons. Never swap these roles.</span><span class="zh">慢化剂减速中子（石墨/水）；控制棒吸收中子（硼/镉）；冷却剂传热；屏蔽挡 γ/中子。不要写反。</span></li><li><span class="en">Convert 1 MeV $=1.60\times10^{-13}$ J; for power $P=E_fN/Δt$, and mass from $N$ × $235u$.</span><span class="zh">换算 1 MeV $=1.60\times10^{-13}$ J；功率 $P=E_fN/Δt$，质量 = $N$×$235u$。</span></li><li><span class="en">Critical mass depends on shape (surface leakage), enrichment and moderator/reflector; a bare smaller lump loses too many neutrons.</span><span class="zh">临界质量取决于形状（表面泄漏）、富集度与慢化/反射层；裸小块的泄漏多、不能自持。</span></li><li><span class="en">Fission products are neutron-rich radioactive isotopes (β⁻/γ, long-lived waste); fusion joins light nuclei — do not confuse with fission.</span><span class="zh">裂变产物是富中子放射性同位素（β⁻/γ、长寿命废料）；聚变结合轻核——不要与裂变混淆。</span></li></ul></div>
+      </div>
+      <div class="eq"><span>$$E=\Delta m\,c^2,\quad 1\ \text{u}=931.5\ \text{MeV}/c^2,\quad 1\ \text{MeV}=1.60\times10^{-13}\ \text{J},\quad N_n=N_0k^n,\quad P=\frac{E_{\rm fission}N}{\Delta t}$$</span><span class="tag">derivation chain</span></div>
+      <p><span class="en">Two quick checks — cover the answer, solve, then compare.</span><span class="zh">两道即时自检——先遮住答案自己算，再对照。</span></p>
+      <div class="qlist"><div class="q"><div class="qhead"><span class="qno">C1</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A reactor produces 2.0 GW of thermal power; each fission gives 200 MeV. Find the fission rate and mass of U-235 used per day.</span><span class="zh">反应堆热功率 2.0 GW，每次裂变 200 MeV。求裂变率及每天消耗 U-235 质量。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$E_f=3.20\times10^{-11}$ J; rate $=2.0\times10^9/3.20\times10^{-11}=6.25\times10^{19}$ s⁻¹; per day $=5.40\times10^{24}$ fissions → mass $=5.40\times10^{24}\times235\times1.66\times10^{-27}=2.11$ kg.</span><span class="zh">$E_f=3.20\times10^{-11}$ J；裂变率 $6.25\times10^{19}$ s⁻¹；每天 $2.11$ kg。</span></p></div></details></div><div class="q"><div class="qhead"><span class="qno">C2</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">Starting from $10^6$ fissions in generation 0 with $k=1.02$, find fissions in generation 10 and the energy released (200 MeV each).</span><span class="zh">第 0 代 $10^6$ 次裂变、$k=1.02$。求第 10 代裂变数及释放能量（每次 200 MeV）。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$N_{10}=10^6(1.02)^{10}=1.22\times10^6$; $E=1.22\times10^6(200)=2.44\times10^8$ MeV $=3.9\times10^{-5}$ J.</span><span class="zh">$N_{10}=1.22\times10^6$；$E=3.9\times10^{-5}$ J。</span></p></div></details></div></div>
+    </section>
+
+    <section class="card bookex" id="bookex">
+      <div class="k"><span class="en">Allum · Worked examples</span><span class="zh">教材例题</span></div>
+      <h2><span class="en">The book's own worked examples</span><span class="zh">书中例题原解</span></h2>
+      <p><span class="en">Both worked examples from <em>Physics for the IB Diploma</em> (Allum, 3rd ed.), kept in the book's order, data and method — the binding-energy increase in a uranium-235 fission, and the energy and energy density available from $1.00$ kg of pure uranium-235 compared with natural gas.</span><span class="zh">《Physics for the IB Diploma》（Allum，第 3 版）本节全部 2 道例题，保留原书顺序、数据与解法——铀-235 裂变的结合能增量，以及 $1.00$ kg 纯铀-235 可释放的能量、能量密度及与天然气的比较。</span></p>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example E4.1</span><span class="bexpage">p. 576</span></div>
+        <div class="bexq">
+          <p><span class="en">Returning to the fission of uranium-235. The average binding energies (MeV) per nucleon involved are uranium 235: 7.59; krypton 89: 8.72; barium 144: 8.27. Determine the change in total binding energy in this fission process.</span><span class="zh">回到铀-235 的裂变。涉及的平均每核子结合能（MeV）为：铀-235：7.59；氪-89：8.72；钡-144：8.27。求此裂变过程中总结合能的变化量。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p>$(89\times8.72)+(144\times8.27)-(235\times7.59)\approx183$ MeV (increase)</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Total binding energy $=A\times(\text{binding energy per nucleon})$. For each product nucleus multiply by its own nucleon number, then subtract the parent's total: $(776.1+1190.9)-1783.7\approx+183$ MeV. The binding energy <em>increases</em>, so the same $183$ MeV is released as kinetic energy and radiation (the three free neutrons add no binding energy).</span><span class="zh">总结合能 $=A\times$（每核子结合能）。产物各自乘自己的核子数，再减去母核：$(776.1+1190.9)-1783.7\approx+183$ MeV。结合能<em>增加</em>，故同样 $183$ MeV 以动能与辐射形式放出（三个自由中子不贡献结合能）。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example E4.2</span><span class="bexpage">p. 583</span></div>
+        <div class="bexq">
+          <p><span class="en">We have seen that a typical fission of one uranium-235 nucleus releases about $200$ MeV of energy. <b>a</b> Determine the total amount of energy (J) that could theoretically be released from $1.00$ kg of pure uranium-235. <b>b</b> The density of uranium-235 is very high: $19.1$ g cm⁻³. Show that your answer to part <b>a</b> corresponds to an energy density of about $10^{14}$ J m⁻³. <b>c</b> The energy available from natural gas is $54.0$ MJ kg⁻¹. Compare this to your answer to part <b>a</b>.</span><span class="zh">一次铀-235 核裂变约释放 $200$ MeV 能量。<b>a</b> 求 $1.00$ kg 纯铀-235 理论上可释放的总能量（J）。<b>b</b> 铀-235 密度很高：$19.1$ g cm⁻³。证明 <b>a</b> 的答案对应约 $10^{14}$ J m⁻³ 的能量密度。<b>c</b> 天然气能量为 $54.0$ MJ kg⁻¹，与 <b>a</b> 的结果比较。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> <span class="en">$235$ g of uranium-235 contains $6.02\times10^{23}$ atoms (one mole)</span><span class="zh">$235$ g 铀-235 含 $6.02\times10^{23}$ 个原子（一摩尔）</span></p>
+          <p>$1000$ g of uranium-235 contains $\left(\dfrac{1000}{235}\right)\times(6.02\times10^{23})=2.5617\times10^{24}$ atoms</p>
+          <p>$2.5617\times10^{24}$ atoms $\times$ $200$ MeV per atom $=5.1234\times10^{26}$ MeV</p>
+          <p>$(5.1234\times10^{26})\times(1.60\times10^{-19})=8.20\times10^{7}$ J</p>
+          <p><span class="en">(8.1974… × 10⁷ seen on calculator display)</span><span class="zh">（计算器显示 8.1974…×10⁷）</span></p>
+          <p><span class="part">b</span> $(8.1974\times10^{7})\times(19.1\times10^{3})=1.57\times10^{12}$ J m⁻³</p>
+          <p><span class="part">c</span> $\dfrac{8.1974\times10^{7}}{54.0\times10^{6}}=1.52\times10^{6}$</p>
+          <p><span class="en">The energy per kilogramme available from uranium-235 is more than a million times greater than from natural gas.</span><span class="zh">每千克铀-235 可提供的能量是天然气的百万倍以上。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Count atoms from moles ($n=m/M$, $N=nN_A$), multiply by $200$ MeV each, then convert MeV → J. <em>Book note:</em> the printed solution converts MeV with $1.60\times10^{-19}$ (the eV → J factor), giving $8.20\times10^7$ J and $1.57\times10^{12}$ J m⁻³. With $1\ \text{MeV}=1.60\times10^{-13}$ J the figures are $8.20\times10^{13}$ J and $1.57\times10^{18}$ J m⁻³ (the ratio $1.52\times10^6$ in <b>c</b> is unchanged). We keep the book's printed answer above and flag the slip.</span><span class="zh">由摩尔数求原子数（$n=m/M$，$N=nN_A$），每核 $200$ MeV，再 MeV → J。<em>原书注：</em>印出的解答用 $1.60\times10^{-19}$（eV→J 因子）换算 MeV，得 $8.20\times10^7$ J 与 $1.57\times10^{12}$ J m⁻³。若用 $1\ \text{MeV}=1.60\times10^{-13}$ J，则应为 $8.20\times10^{13}$ J 与 $1.57\times10^{18}$ J m⁻³（<b>c</b> 的比值 $1.52\times10^6$ 不变）。上面保留原书印出的答案并注明笔误。</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="exam">
+      <div class="k"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></div>
+      <h2><span class="en">Fission mark-scheme habits</span><span class="zh">裂变题得分习惯</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Do</span><span class="zh">应该</span></h4><ol>
+          <li class="en">Balance fission equations for $A$ and $Z$; the number of neutrons is whatever makes $A$ balance.</li>
+          <li class="en">Compute $\Delta m$ in u and multiply by 931.5 to get MeV, or use $E=\Delta mc^2$ in SI.</li>
+          <li class="en">Explain energy release with the binding-energy-per-nucleon curve: fragments have higher $E_B/A$ than U-235.</li>
+          <li class="en">Define moderator (slows neutrons) and control rods (absorb neutrons) — do not swap them.</li>
+          <li class="en">For power, convert MeV → J: $1\ \text{MeV}=1.60\times10^{-13}$ J.</li>
+        </ol>
+        <ol class="zh"><li>配平裂变方程的 $A$、$Z$；中子数由 $A$ 守恒决定。</li><li>$\Delta m$（u）×931.5 得 MeV，或用 SI 的 $E=\Delta mc^2$。</li><li>用比结合能曲线解释放能：碎片 $E_B/A$ 高于 U-235。</li><li>分清慢化剂（减速中子）与控制棒（吸收中子）——不能写反。</li><li>功率计算 MeV→J：$1\ \text{MeV}=1.60\times10^{-13}$ J。</li></ol></div>
+        <div class="mini"><h4><span class="en">Traps</span><span class="zh">陷阱</span></h4><ol>
+          <li class="en">Saying control rods speed up neutrons (that's the moderator).</li>
+          <li class="en">Forgetting neutrons in the mass balance.</li>
+          <li class="en">Using $E=mc^2$ with mass in grams without converting to kg.</li>
+          <li class="en">Thinking $k&gt;1$ is needed for steady operation.</li>
+          <li class="en">Ignoring fission-product radioactivity when asked about waste.</li>
+          <li class="en">Confusing fission (splitting heavy nuclei) with fusion (joining light nuclei).</li>
+        </ol>
+        <ol class="zh"><li>说控制棒加速中子（那是慢化剂）。</li><li>质量守恒漏掉中子。</li><li>$E=mc^2$ 质量用克未换 kg。</li><li>以为稳态运行要 $k&gt;1$。</li><li>谈废料时忽略裂变产物的放射性。</li><li>混淆裂变（重核分裂）与聚变（轻核结合）。</li></ol></div>
+      </div>
+      <div class="eq"><span>$$E=\Delta mc^2,\quad 1\ \text{u}=931.5\ \text{MeV}/c^2,\quad 1\ \text{MeV}=1.60\times10^{-13}\ \text{J},\quad N_n=N_0k^n,\quad P=\frac{E_{\text{fission}}N}{\Delta t}$$</span><span class="tag">formula bank</span></div>
+    </section>
+
+    <section class="card" id="practice">
+      <div class="k"><span class="en">Practice</span><span class="zh">仿真练习</span></div>
+      <h2><span class="en">Six exam-style questions with full solutions</span><span class="zh">六道仿真题（含完整解答与评分点）</span></h2>
+      <div class="qlist">
+        <div class="q"><div class="qhead"><span class="qno">Q1</span><span class="qtag">MCQ · 1 mark</span><span class="qtag ao">AO1</span></div>
+          <div class="qtext"><p class="en">Which component of a nuclear power reactor is designed to slow down the neutrons produced in fission?</p><p class="zh">核反应堆中哪个部件用于使裂变产生的中子减速？</p>
+          <ul class="choices"><li><b>A</b> Control rods</li><li><b>B</b> Moderator</li><li><b>C</b> Heat exchanger</li><li><b>D</b> Concrete shield</li></ul></div>
+          <details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans B</span></p><p class="en">The moderator (graphite/water) slows neutrons by collisions; control rods absorb them.</p><p class="zh">慢化剂（石墨/水）通过碰撞减速中子；控制棒吸收中子。</p></div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q2</span><span class="qtag">Fission equation · 5 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">A possible fission of uranium-235 is ${}^{235}_{92}\text{U}+{}^{1}_{0}\text{n}\to{}^{141}_{56}\text{Ba}+{}^{92}_{36}\text{Kr}+x\,{}^{1}_{0}\text{n}$. (a) Determine $x$. (b) Given masses (u): U-235 235.0439, neutron 1.0087, Ba-141 140.9144, Kr-92 91.9262, calculate the energy released in MeV. (c) State the form in which most of this energy appears.</p><p class="zh">铀-235 的一种裂变为 ${}^{235}_{92}\text{U}+{}^{1}_{0}\text{n}\to{}^{141}_{56}\text{Ba}+{}^{92}_{36}\text{Kr}+x\,{}^{1}_{0}\text{n}$。(a) 求 $x$；(b) 已知质量（u）：U-235 235.0439，中子 1.0087，Ba-141 140.9144，Kr-92 91.9262，求释放能量（MeV）；(c) 大部分能量以什么形式出现？</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $235+1=141+92+x$ → $x=3$ [1].</p>
+            <p class="en">(b) Initial mass $=235.0439+1.0087=236.0526$ u; final $=140.9144+91.9262+3(1.0087)=235.8667$ u; $\Delta m=0.1859$ u; $E=0.1859\times931.5=173$ MeV [2–3].</p>
+            <p class="en">(c) Kinetic energy of the two fragments (and neutrons) — the fragments recoil and heat the fuel/moderator [1].</p>
+            <p class="zh">(a) $x=3$；(b) $\Delta m=0.1859$ u，$E=173$ MeV；(c) 主要是两个碎片的动能（及中子动能），碎片反冲加热燃料/慢化剂。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q3</span><span class="qtag">Reactor power · 5 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">A nuclear power station produces 1000 MW of electrical power at 33% efficiency. Each fission releases 200 MeV. (a) Calculate the thermal power of the reactor. (b) Calculate the number of fissions per second. (c) Estimate the mass of U-235 used per day (1 u = $1.66\times10^{-27}$ kg).</p><p class="zh">核电站发电功率 1000 MW，效率 33%，每次裂变释放 200 MeV。(a) 求反应堆热功率；(b) 求每秒裂变数；(c) 估算每天消耗 U-235 质量（1 u = $1.66\times10^{-27}$ kg）。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $P_{\text{th}}=1000/0.33=3030$ MW ≈ 3.0×10⁹ W [1–2].</p>
+            <p class="en">(b) $E_f=200\times10^6\times1.60\times10^{-19}=3.20\times10^{-11}$ J; $N/s=P_{\text{th}}/E_f=3.03\times10^9/3.20\times10^{-11}=9.47\times10^{19}$ s⁻¹ [2].</p>
+            <p class="en">(c) $N_{\text{day}}=9.47\times10^{19}(86400)=8.18\times10^{24}$; mass $=8.18\times10^{24}\times235\times1.66\times10^{-27}=3.19$ kg ≈ 3.2 kg per day [2].</p>
+            <p class="zh">(a) $P_{\text{th}}\approx3.0\times10^9$ W；(b) $E_f=3.20\times10^{-11}$ J，$N/s=9.47\times10^{19}$ s⁻¹；(c) $N_{\text{day}}=8.18\times10^{24}$，质量 = 3.19 kg。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q4</span><span class="qtag">Binding energy · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">The binding energy per nucleon of U-235 is 7.60 MeV and that of its fission fragments averages 8.55 MeV. (a) Explain, in terms of the binding-energy curve, why fission releases energy. (b) Show that the energy released is of the order of 200 MeV. (c) State why fusion of light nuclei also releases energy.</p><p class="zh">U-235 的比结合能 7.60 MeV，裂变碎片平均 8.55 MeV。(a) 用比结合能曲线解释裂变为何放能；(b) 估算释放能量约为 200 MeV；(c) 说明轻核聚变为何也放能。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $E_B/A$ for U-235 (~7.6 MeV) is lower than for mid-mass fragments (~8.55 MeV), so moving nucleons to fragments increases total binding energy; the increase is released as energy [1–2].</p>
+            <p class="en">(b) About 236 nucleons, each gains $8.55-7.60=0.95$ MeV: $236\times0.95\approx224$ MeV — order 200 MeV [1].</p>
+            <p class="en">(c) Light nuclei are on the low-$A$ side of the $E_B/A$ peak (small binding per nucleon); joining them to heavier products near iron also increases $E_B/A$, releasing energy [1].</p>
+            <p class="zh">(a) U-235 的 $E_B/A$（约 7.6 MeV）低于中等质量碎片（约 8.55 MeV），核子移到碎片后总结合能增加，增量以能量释放；(b) 236×0.95≈224 MeV，约 200 MeV 量级；(c) 轻核在 $E_B/A$ 峰左侧（比结合能小），结合成更接近铁的核后 $E_B/A$ 增大，也放能。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q5</span><span class="qtag">Chain reaction · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">A reactor has a multiplication factor $k$ for neutrons. (a) State the meaning of $k$. (b) Describe what happens to the fission rate if $k=0.95$, $k=1.00$ and $k=1.05$. (c) Explain how control rods are used to return a supercritical reactor to $k=1$.</p><p class="zh">反应堆的中子倍增系数为 $k$。(a) 说明 $k$ 的含义；(b) 描述 $k=0.95$、$1.00$、$1.05$ 时裂变速率如何变化；(c) 说明如何用控制棒把超临界堆调回 $k=1$。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $k$ is the average number of fissions in the next generation caused per fission in the current generation (ratio of neutron populations) [1–2].</p>
+            <p class="en">(b) $k=0.95$: fission rate decreases, reaction dies out; $k=1.00$: rate constant; $k=1.05$: rate increases exponentially (supercritical) [1].</p>
+            <p class="en">(c) Insert control rods (boron/cadmium) further into the core to absorb more neutrons; this reduces $k$; fine-tune insertion until $k=1.00$ and power is steady [1].</p>
+            <p class="zh">(a) $k$ 为上一代每次裂变在下一代平均引发的裂变数（中子数之比）；(b) $k=0.95$ 速率下降、熄灭；$k=1.00$ 速率恒定；$k=1.05$ 指数增长（超临界）；(c) 把控制棒（硼/镉）更深插入堆芯吸收更多中子降低 $k$，微调至 $k=1.00$ 功率稳定。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q6</span><span class="qtag">Explain · 5 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext"><p class="en">Explain the roles of the moderator, control rods, coolant and thick concrete shielding in a nuclear power station, and why fission products create a long-term waste problem.</p><p class="zh">解释核电站中慢化剂、控制棒、冷却剂与厚混凝土屏蔽各自的作用，以及为什么裂变产物造成长期废料问题。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">Moderator (graphite/water) slows fast fission neutrons by collisions to thermal energies, so they are much more likely to be captured by U-235 and cause fission [1]. Control rods (boron/cadmium) absorb neutrons; moving them in reduces $k$ and prevents runaway [1].</p>
+            <p class="en">Coolant (water/liquid sodium/CO₂) carries thermal energy from the core to a heat exchanger, generating steam to drive the turbine/generator; it also keeps fuel from overheating [1]. Thick concrete (and steel/lead) shielding absorbs gamma rays and neutrons to protect workers and the public [1].</p>
+            <p class="en">The fission fragments are neutron-rich, radioactive isotopes with half-lives from seconds to millions of years; they keep emitting β and γ and generating heat, so waste must be cooled, immobilised (glass) and isolated deep underground for millennia [1].</p>
+            <p class="zh">慢化剂（石墨/水）通过碰撞把裂变快中子减速到热中子能区，使其更易被 U-235 俘获并引发裂变；控制棒（硼/镉）吸收中子，插入更深降低 $k$ 防止失控；冷却剂（水/液态钠/CO₂）把堆芯热能带到热交换器产生蒸汽推动汽轮机/发电机，同时防止燃料过热；厚混凝土（及钢/铅）屏蔽吸收 γ 与中子，保护人员与公众；裂变碎片是富中子放射性同位素，半衰期从几秒到数百万年，持续放出 β、γ 并发热，因此废料须冷却、玻璃固化并深地质隔离数千年。</p>
+          </div></details></div>
+      </div>
+    </section>
+
+    <section class="card" id="pastpapers">
+      <div class="k"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></div>
+      <h2><span class="en">Real IB questions on nuclear fission</span><span class="zh">核裂变真题</span></h2>
+      <p class="en">New-syllabus questions from the 2025–2026 papers. Click a row to preview the original question-paper PDF right here (full-screen viewer, with a new-tab link inside).</p>
+      <p class="zh">取自 2025–2026 新大纲试卷，点击任意一行即在页面内全屏预览原卷 PDF（查看器右上角也可新标签打开）。</p>
+      <div class="pplist"><a class="pp" href="../papers/2026-05_P1A_HL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ2 · Q37</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">37. Which statement about nuclear power plants is correct? A. The fission process generates radioactive waste that is difficult to dispose of. B.…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q39</span><span class="mk">1 mark</span><span class="ans">Ans B</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">39. Which part of a nuclear fission reactor is designed to reduce the kinetic energy of neutrons produced in the reaction? A. Control rods B.…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_SL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A SL TZ2 · Q23</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">23. Which statement about nuclear power plants is correct? A. The fission process generates radioactive waste that is difficult to dispose of. B.…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_SL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A SL TZ1 · Q24</span><span class="mk">1 mark</span><span class="ans">Ans B</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">24. Which part of a nuclear fission reactor is designed to reduce the kinetic energy of neutrons produced in the reaction? A. Control rods B.…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A HL TZ3 · Q37</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">37. A graph of the variation with nucleon number A of the binding energy per nucleon is shown. binding energy per nucleon / MeV 4 0 20 40 60 80 100…</span></a></div>
+      <p class="pastnote"><span class="en">Tip: moderator = slows neutrons; control rods = absorbs neutrons; coolant = transfers heat. Memorise these three one-line definitions.</span><span class="zh">提示：慢化剂=减速中子；控制棒=吸收中子；冷却剂=传热。背熟这三句。</span></p>
+    </section>
+
+    <nav class="pagenav" id="pagenav"><!-- PAGENAV:START -->
+<a class="pv" href="e3-radioactive-decay.html"><small>← Previous · 上一节</small><span class="en">§E.3 Radioactive decay</span><span class="zh">§E.3 放射性衰变</span></a>
+<a class="pv home" href="../index.html">Contents · 目录</a>
+<a class="pv next" href="e5-fusion-and-stars.html"><small>Next · 下一节 →</small><span class="en">§E.5 Fusion and stars</span><span class="zh">§E.5 核聚变与恒星</span></a>
+<!-- PAGENAV:END --></nav>
+  </main>
+</div>
+
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../assets/ibphys.js"></script>
+<script>
+IBPInitTopic();
+
+/* ===== LAB 1 · Chain reaction ===== */
+(function(){
+  var cv=document.getElementById('cv1'), $=function(id){return document.getElementById(id)};
+  var kEl=$('l1k'), playBtn=$('l1play'), resetBtn=$('l1reset');
+  var W=820, H=420, MAXG=12;
+  var st={g:5, playing:true, last:0, acc:0};
+  function P(){return {k:+kEl.value};}
+  function genCounts(){
+    var k=P().k, arr=[1], n=1;
+    for(var i=1;i<=MAXG;i++){ n=n*k; arr.push(n); }
+    return arr;
+  }
+  function update(){
+    var p=P(), arr=genCounts(), g=Math.min(MAXG,st.g), cur=arr[g];
+    var tot=0; for(var i=0;i<=g;i++) tot+=arr[i];
+    var E=tot*200*1.602e-13;
+    $('l1kv').textContent=p.k.toFixed(2);
+    $('l1rg').textContent=g;
+    $('l1rn').textContent=cur<10?cur.toFixed(2):Math.round(cur);
+    $('l1rt').textContent=tot<10?tot.toFixed(2):Math.round(tot);
+    $('l1rE').innerHTML=(E<1e-3?E.toExponential(1).replace('e-','×10⁻'):E.toFixed(2))+' <small>J</small>';
+    $('b1k').textContent='k = '+p.k.toFixed(2);
+    var stt = p.k<0.995?IBP.t('subcritical — dies out','次临界——会熄灭'):(p.k>1.005?IBP.t('supercritical — grows','超临界——增长'):IBP.t('critical — steady','临界——稳定'));
+    $('b1st').textContent=stt;
+    $('b1st').className='badge '+(p.k<0.995?'rose':(p.k>1.005?'amber':'green'));
+    playBtn.textContent=st.playing?'❚❚ '+IBP.t('Pause','暂停'):'▶ '+IBP.t('Play','播放');
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var p=P(), arr=genCounts(), g=Math.min(MAXG,Math.floor(st.g));
+    // bars: log scale for readability (cap)
+    var x0=70, y0=340, bw=44, gap=10;
+    var maxVal=Math.max(1, arr[Math.min(MAXG,12)]);
+    var maxLog=Math.log10(Math.max(1.0001, maxVal));
+    c.strokeStyle='rgba(148,163,184,.4)'; c.lineWidth=1.4; c.beginPath(); c.moveTo(x0-14,y0); c.lineTo(x0+MAXG*(bw+gap)+6,y0); c.stroke();
+    for(var i=0;i<=MAXG;i++){
+      var v=arr[i], lg=Math.log10(Math.max(1,v));
+      var hgt=Math.max(2, Math.pow(lg/Math.max(0.3,maxLog), 0.9)*270);
+      var xx=x0+i*(bw+gap);
+      var on=i<=g;
+      var grad=c.createLinearGradient(0,y0-hgt,0,y0);
+      grad.addColorStop(0,on?'#fbbf24':'rgba(148,163,184,.18)'); grad.addColorStop(1,on?'#f97316':'rgba(148,163,184,.08)');
+      c.fillStyle=grad; c.beginPath(); c.roundRect(xx,y0-hgt,bw,hgt,6); c.fill();
+      c.strokeStyle=on?'rgba(254,215,170,.6)':'rgba(148,163,184,.25)'; c.lineWidth=1.2; c.stroke();
+      // label
+      c.fillStyle=on?'#fde68a':'#64748b'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+      c.fillText(v>=100?Math.round(v):(v>=10?v.toFixed(0):v.toFixed(2)), xx+bw/2, y0+9);
+      c.fillStyle=on?'#cbd5e1':'#64748b'; c.font='600 10px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+      c.fillText(i, xx+bw/2, y0+26);
+    }
+    IBP.label(c, IBP.t('generation n (log scale)','代 n（对数刻度）'), x0, y0+48, {color:'#94a3b8',size:11.5});
+    // legend / status box
+    var k=P().k;
+    c.fillStyle='rgba(2,6,23,.5)'; c.beginPath(); c.roundRect(540,60,232,110,12); c.fill();
+    c.strokeStyle='rgba(148,163,184,.3)'; c.lineWidth=1; c.stroke();
+    IBP.label(c, 'N_n = N_0 k^n', 560, 86, {color:'#e2e8f0',size:15});
+    IBP.label(c, k<0.995?IBP.t('k < 1: subcritical','k < 1：次临界'):(k>1.005?IBP.t('k > 1: supercritical','k > 1：超临界'):IBP.t('k = 1: critical','k = 1：临界')), 560, 118, {color:k<0.995?'#fda4af':(k>1.005?'#fde68a':'#6ee7b7'),size:12.5});
+    IBP.label(c, IBP.t('each fission ≈ 200 MeV','每次裂变约 200 MeV'), 560, 146, {color:'#94a3b8',size:11.5});
+    // hint
+    IBP.label(c, IBP.t('Bars: fissions in generation n (first 12 generations)','柱：第 n 代的裂变数（前 12 代）'), 60, 44, {color:'#cbd5e1',size:12});
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function loop(ts){
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    if(st.playing){
+      st.acc+=dt;
+      if(st.acc>0.55){
+        st.acc=0;
+        if(st.g<MAXG){ st.g++; update(); redraw(); }
+        else { st.playing=false; update(); }
+      }
+    }
+    requestAnimationFrame(loop);
+  }
+  kEl.addEventListener('input',function(){ update(); redraw(); });
+  playBtn.addEventListener('click',function(){ if(st.g>=MAXG && !st.playing) st.g=0; st.playing=!st.playing; st.last=0; update(); });
+  resetBtn.addEventListener('click',function(){ st.g=0; st.acc=0; st.playing=true; st.last=0; update(); redraw(); });
+  IBP.onLang(function(){update(); redraw();});
+  update(); requestAnimationFrame(loop);
+})();
+
+/* ===== LAB 2 · Reactor control room ===== */
+(function(){
+  var cv=document.getElementById('cv2'), $=function(id){return document.getElementById(id)};
+  var insEl=$('l2ins'), modEl=$('l2mod');
+  var W=820, H=420;
+  var st={t:0,last:0};
+  function P(){return {ins:+insEl.value/100, mod:+modEl.value};}
+  function calc(){
+    var p=P();
+    // calibrated so ins=0.35, mod=1.00 gives k=1.00: base*(1-0.9*0.35)*1=1 → base=1.4599
+    var k=1.45985*(1-0.90*p.ins)*p.mod;
+    return {p:p, k:k, Pth:3000*Math.max(0,Math.min(1.5,k)), Pel:990*Math.max(0,Math.min(1.5,k))};
+  }
+  function update(){
+    var q=calc(), p=q.p;
+    $('l2insv').textContent=Math.round(p.ins*100)+'%';
+    $('l2rk').textContent=q.k.toFixed(2);
+    $('l2rP').innerHTML=Math.round(q.Pth)+' <small>MW</small>';
+    $('l2rE').innerHTML=Math.round(q.Pel)+' <small>MW</small>';
+    $('l2rk').style.color=q.k<0.985?'#fda4af':(q.k>1.015?'#fde68a':'#6ee7b7');
+    $('b2k').textContent='k_eff = '+q.k.toFixed(2);
+    $('b2P').textContent='P = '+Math.round(Math.max(0,q.Pth/3000*100))+'%';
+    $('b2P').className='badge '+(q.k>1.015?'rose':(q.k<0.985?'amber':'green'));
+    var stt = q.k<0.985?IBP.t('power falling','功率下降'):(q.k>1.015?IBP.t('power rising!','功率上升！'):IBP.t('steady','稳定'));
+    $('l2rst').textContent=stt;
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc(), p=q.p;
+    // reactor vessel left
+    var vx=70, vy=86, vw=250, vh=270;
+    c.fillStyle='rgba(15,23,42,.6)'; c.beginPath(); c.roundRect(vx,vy,vw,vh,18); c.fill();
+    c.strokeStyle='rgba(148,163,184,.6)'; c.lineWidth=3; c.stroke();
+        // fuel rods
+    var glow=Math.max(0,Math.min(1,q.k/1.3));
+    for(var i=0;i<8;i++){
+      var fx=vx+26+i*27;
+      var fg=c.createLinearGradient(0,vy+50,0,vy+vh-22);
+      fg.addColorStop(0,glow>0.8?'#f97316':'#fb923c'); fg.addColorStop(1,glow>0.8?'#fde68a':'#f59e0b');
+      c.fillStyle=fg; c.globalAlpha=0.45+0.55*glow;
+      c.beginPath(); c.roundRect(fx,vy+58,13,vh-86,5); c.fill(); c.globalAlpha=1;
+      c.strokeStyle='rgba(120,53,15,.6)'; c.lineWidth=1; c.stroke();
+    }
+    // control rods descending
+    var insPx=p.ins*(vh-80);
+    for(var i=0;i<4;i++){
+      var cx=vx+50+i*54;
+      c.fillStyle='#334155'; c.beginPath(); c.roundRect(cx,vy-26,17,30+insPx,4); c.fill();
+      c.strokeStyle='#94a3b8'; c.lineWidth=1.4; c.stroke();
+      c.fillStyle='#64748b'; c.fillRect(cx-6,vy-34,29,9);
+    }
+    IBP.label(c, IBP.t('control rods','控制棒'), vx+vw/2, vy-40, {color:'#cbd5e1',size:11.5,align:'center'});
+    // moderator label
+    IBP.label(c, IBP.t('moderator + coolant (water/graphite)','慢化剂 + 冷却剂（水/石墨）'), vx+vw/2, vy+vh+22, {color:'#7dd3fc',size:11.5,align:'center'});
+    // primary loop pipes to heat exchanger
+    var hx=430, hy=150, hw=92, hh=130;
+    c.strokeStyle='#ef4444'; c.lineWidth=6; c.lineCap='round';
+    c.beginPath(); c.moveTo(vx+vw,vy+70); c.lineTo(hx,hy+30); c.stroke();
+    c.strokeStyle='#38bdf8'; c.lineWidth=6;
+    c.beginPath(); c.moveTo(vx+vw,vy+vh-70); c.lineTo(hx,hy+hh-30); c.stroke(); c.lineCap='butt';
+    // animated flow dots
+    for(var j=0;j<4;j++){
+      var ph=((performance.now()/1400)+j/4)%1;
+      var px=(vx+vw)+(hx-(vx+vw))*ph, py=vy+70+(hy+30-(vy+70))*ph;
+      c.fillStyle='#fecaca'; c.beginPath(); c.arc(px,py,4,0,6.3); c.fill();
+    }
+    // heat exchanger
+    var hg=c.createLinearGradient(hx,hy,hx+hw,hy+hh); hg.addColorStop(0,'#bfdbfe'); hg.addColorStop(1,'#60a5fa');
+    c.fillStyle=hg; c.beginPath(); c.roundRect(hx,hy,hw,hh,12); c.fill();
+    c.strokeStyle='#1e3a8a'; c.lineWidth=2.2; c.stroke();
+    IBP.label(c, IBP.t('heat','热')+' '+IBP.t('exchanger','交换器'), hx+hw/2, hy-14, {color:'#bfdbfe',size:11.5,align:'center'});
+    // steam pipe to turbine
+    c.strokeStyle='#e2e8f0'; c.lineWidth=5; c.beginPath(); c.moveTo(hx+hw,hy+36); c.lineTo(600,hy+36); c.stroke();
+    // turbine
+    var tx=620, ty=hy+36;
+    c.fillStyle='#a78bfa'; c.beginPath(); c.moveTo(tx,ty-30); c.lineTo(tx+60,ty); c.lineTo(tx,ty+30); c.closePath(); c.fill();
+    c.strokeStyle='#4c1d95'; c.lineWidth=2; c.stroke();
+    c.fillStyle='#fbbf24'; c.beginPath(); c.arc(tx+66,ty,22,0,6.3); c.fill(); c.strokeStyle='#78350f'; c.lineWidth=2; c.stroke();
+    IBP.label(c, IBP.t('turbine','汽轮机'), tx+14, ty+48, {color:'#c4b5fd',size:11.5,align:'center'});
+    IBP.label(c, IBP.t('generator','发电机'), tx+86, ty+48, {color:'#fde68a',size:11.5,align:'center'});
+    // rotation arcs
+    var ang=performance.now()/300;
+    c.strokeStyle='rgba(253,230,138,.7)'; c.lineWidth=2;
+    c.beginPath(); c.arc(tx+66,ty,30,ang,ang+1.4); c.stroke();
+    c.beginPath(); c.arc(tx+66,ty,30,ang+Math.PI,ang+Math.PI+1.4); c.stroke();
+    // condenser / cooling tower
+    c.fillStyle='rgba(148,163,184,.4)'; c.beginPath(); c.roundRect(480,308,300,46,8); c.fill();
+    IBP.label(c, IBP.t('condenser → cooling water','冷凝器 → 冷却水'), 630, 331, {color:'#e2e8f0',size:11.5,align:'center'});
+    // warning if supercritical
+    if(q.k>1.015){
+      c.fillStyle='rgba(225,29,72,.9)'; c.beginPath(); c.roundRect(516,64,240,40,10); c.fill();
+      IBP.label(c, IBP.t('SUPERCRITICAL — insert rods!','超临界——插入控制棒！'), 636, 84, {color:'#fff',size:13,align:'center'});
+    } else if(q.k<0.985){
+      c.fillStyle='rgba(217,119,6,.9)'; c.beginPath(); c.roundRect(516,64,240,40,10); c.fill();
+      IBP.label(c, IBP.t('subcritical — power falling','次临界——功率下降'), 636, 84, {color:'#fff',size:13,align:'center'});
+    }
+    // footer
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('k_eff = 1.46 × (1 − 0.90 × insertion) × moderator   |   thermal power = 3000 MW × k_eff (clipped)', 56, H-20);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(ts){
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts; st.t+=dt;
+    if(!document.hidden) redraw();
+    requestAnimationFrame(tick);
+  }
+  insEl.addEventListener('input',function(){update(); redraw();});
+  modEl.addEventListener('change',function(){update(); redraw();});
+  IBP.onLang(function(){update(); redraw();});
+  update(); requestAnimationFrame(tick);
+})();
+
+/* LAB 3 · Binding-energy-per-nucleon curve & fission Q-value */
+(function(){
+  var cv=document.getElementById('cv3'), $=function(id){return document.getElementById(id)};
+  var a1El=$('l3a1'), W=820, H=455;
+  var DATA=[[2,1.11],[3,2.83],[4,7.07],[6,5.33],[7,5.61],[12,7.68],[14,7.48],[16,7.98],[19,7.78],[20,8.03],
+    [24,8.26],[28,8.45],[32,8.49],[40,8.60],[48,8.65],[56,8.79],[62,8.79],[70,8.70],[80,8.71],[89,8.72],
+    [100,8.57],[110,8.50],[120,8.46],[132,8.40],[144,8.27],[150,8.22],[160,8.15],[180,7.95],[200,7.80],[208,7.87],[235,7.59],[238,7.57]];
+  var NAI=['','H','D','T'];
+  function e(A){
+    if(A<=2) return 1.11;
+    for(var i=1;i<DATA.length;i++){
+      if(A<=DATA[i][0]){
+        var x0=DATA[i-1][0], y0=DATA[i-1][1], x1=DATA[i][0], y1=DATA[i][1];
+        return y0+(y1-y0)*(A-x0)/(x1-x0);
+      }
+    }
+    return DATA[DATA.length-1][1];
+  }
+  function estA(A){
+    // approximate atomic symbol for labels
+    var T=[[1,'H'],[4,'He'],[6,'Li'],[7,'Li'],[12,'C'],[14,'N'],[16,'O'],[20,'Ne'],[24,'Mg'],[28,'Si'],[32,'S'],[40,'Ar'],[56,'Fe'],[62,'Ni'],[70,'Zn'],[80,'Kr'],[89,'Kr'],[100,'Mo'],[110,'Ru'],[120,'Sn'],[132,'Xe'],[144,'Ba'],[150,'Nd'],[160,'Gd'],[180,'Hf'],[200,'Hg'],[208,'Pb'],[235,'U'],[238,'U']];
+    var best=T[0];
+    T.forEach(function(t){ if(Math.abs(t[0]-A)<Math.abs(best[0]-A)) best=t; });
+    return best[1];
+  }
+  function sim(a1){
+    var a2=233-a1;
+    var e1=e(a1), e2=e(a2), eU=7.59;
+    var Q=a1*e1+a2*e2-235*eU;
+    var eavg=(a1*e1+a2*e2)/233;
+    var kg=Q*1.6e-13*(1000/235)*6.022e23;
+    return {a1:a1,a2:a2,e1:e1,e2:e2,Q:Q,eavg:eavg,kg:kg};
+  }
+  function update(){
+    var q=sim(+a1El.value);
+    $('l3a1v').textContent=(+a1El.value);
+    $('l3rf').textContent=estA(q.a1)+'-'+q.a1+' + '+estA(q.a2)+'-'+q.a2;
+    $('l3re').innerHTML=q.eavg.toFixed(2)+' <small>MeV</small>';
+    $('l3rQ').innerHTML=q.Q.toFixed(0)+' <small>MeV</small>';
+    var p=Math.floor(Math.log10(q.kg)), m=q.kg/Math.pow(10,p);
+    $('l3rkg').innerHTML=m.toFixed(1)+'×10'+String(p).replace(/\d/g,function(d){return '⁰¹²³⁴⁵⁶⁷⁸⁹'[+d];})+' <small>J</small>';
+    $('b3Q').textContent='Q = '+q.Q.toFixed(0)+' MeV';
+    $('b3E').textContent=m.toFixed(1)+'×10'+String(p).replace(/\d/g,function(d){return '⁰¹²³⁴⁵⁶⁷⁸⁹'[+d];})+' J kg⁻¹';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=sim(+a1El.value);
+    // graph area (full width)
+    var gx=76, gy=54, gw=690, gh=338;
+    var amax=245, ymax=10;
+    function X(a){return gx+gw*a/amax;} function Y(v){return gy+gh-gh*v/ymax;}
+    // axes + grid
+    for(var j=0;j<=5;j++){
+      var vv=j*2;
+      c.strokeStyle=vv===0?'rgba(148,163,184,.55)':'rgba(148,163,184,.13)'; c.lineWidth=vv===0?1.3:1;
+      c.beginPath(); c.moveTo(gx,Y(vv)); c.lineTo(gx+gw,Y(vv)); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+      c.fillText(vv.toFixed(0), gx-6, Y(vv));
+    }
+    for(var a=25;a<amax;a+=25){
+      c.strokeStyle='rgba(148,163,184,.10)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(X(a),gy); c.lineTo(X(a),gy+gh); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+      c.fillText(a+'', X(a), gy+gh+5);
+    }
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('E_B / A  /  MeV', gx-52, gy-8);
+    c.textAlign='right'; c.textBaseline='top'; c.fillText('mass number A', gx+gw, gy+gh+22);
+
+    // curve
+    c.strokeStyle='#38bdf8'; c.lineWidth=2.3; c.beginPath();
+    var first=true;
+    for(var a=2;a<=238;a++){
+      var v=e(a);
+      if(first){ c.moveTo(X(a),Y(v)); first=false; } else c.lineTo(X(a),Y(v));
+    }
+    c.stroke();
+    // shaded glow under curve near fragments
+    c.lineTo(X(238),Y(0)); c.lineTo(X(2),Y(0)); c.closePath();
+    c.fillStyle='rgba(56,189,248,.08)'; c.fill();
+
+    // vertical guides for U-235, A1, A2
+    function guide(a, col, label, above){
+      var v=e(a);
+      c.strokeStyle=col; c.lineWidth=1.2; c.setLineDash([4,4]);
+      c.beginPath(); c.moveTo(X(a),Y(v)); c.lineTo(X(a),Y(0)); c.stroke(); c.setLineDash([]);
+      c.fillStyle=col; c.beginPath(); c.arc(X(a),Y(v),4.5,0,6.3); c.fill();
+      c.fillStyle='#0b1326'; c.beginPath(); c.arc(X(a),Y(v),1.8,0,6.3); c.fill();
+      IBP.label(c, label, X(a), above?Y(v)-14:Y(v)+14, {align:'center', color:col, size:10.5, weight:700});
+    }
+    guide(235, '#fbbf24', 'U-235 7.59', true);
+    guide(q.a1, '#34d399', estA(q.a1)+'-'+q.a1+'  '+q.e1.toFixed(2), true);
+    guide(q.a2, '#f472b6', estA(q.a2)+'-'+q.a2+'  '+q.e2.toFixed(2), false);
+    // horizontal level for weighted average fragments vs U
+    var yP=Y(q.eavg), yU=Y(7.59);
+    c.strokeStyle='rgba(52,211,153,.5)'; c.lineWidth=1.1; c.setLineDash([2,4]);
+    c.beginPath(); c.moveTo(X(0)+2,yP); c.lineTo(gx+gw,yP); c.stroke();
+    c.strokeStyle='rgba(251,191,36,.5)';
+    c.beginPath(); c.moveTo(X(0)+2,yU); c.lineTo(gx+gw,yU); c.stroke();
+    c.setLineDash([]);
+    // Q bracket arrow at right
+    var bx=gx+gw-56;
+    IBP.arrow(c, bx, yU, bx, yP, '#fde68a', 2, 7);
+    IBP.label(c, 'Q = '+q.Q.toFixed(0)+' MeV', bx-8, (yP+yU)/2, {align:'right', color:'#fde68a', size:12, weight:700});
+    IBP.label(c, IBP.t('binding energy rises by +'+ (q.eavg-7.59).toFixed(2) +' MeV per nucleon', '每核子结合能升高 +'+(q.eavg-7.59).toFixed(2)+' MeV'), bx-8, (yP+yU)/2+16, {align:'right', color:'#a7f3d0', size:10});
+    // legend
+    IBP.label(c, IBP.t('splitting U-235: fragments sit higher on the curve → energy released','U-235 分裂：碎片落在曲线更高处 → 放能'), gx+8, gy+gh-18, {color:'#94a3b8', size:10.5});
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  a1El.addEventListener('input',function(){ update(); redraw(); });
+  $('l3book').addEventListener('click',function(){ a1El.value=89; update(); redraw(); });
+  $('l3sym').addEventListener('click',function(){ a1El.value=116; update(); redraw(); });
+  IBP.onLang(function(){ update(); redraw(); });
+  update(); redraw();
+})();
+
+/* LAB 4 · Required practical: moderating a fast neutron — ln(E/E0) vs collision number */
+(function(){
+  var cv=document.getElementById('cv4'), $=function(id){return document.getElementById(id)};
+  var AEl=$('l4A'), W=820, H=455;
+  var E0=2.0e6, ETH=0.025; // both in eV
+  var st={A:12, n:0, E:E0, pts:[], run:false, t:0, hops:0};
+  function cOf(A){ return Math.pow((A-1)/(A+1),2); }
+  function setup(A, keepRun){
+    st.A=A; st.n=0; st.E=E0; st.run=false; st.t=0; st.hops=0;
+    var c=cOf(A), lnc=Math.log(c);
+    st.c=c; st.lnc=lnc;
+    st.nThermal=Math.ceil(Math.log(ETH/E0)/lnc);
+    st.pts=[];
+    for(var k=1;k<=6;k++){ st.pts.push({n:k, y:k*lnc}); }
+  }
+  function fit(){
+    var sxx=0, sxy=0;
+    st.pts.forEach(function(o){ sxx+=o.n*o.n; sxy+=o.n*o.y; });
+    return sxx?sxy/sxx:null;
+  }
+  function fmtE(E){
+    if(E>=1e3) return (E/1e6).toFixed(2)+' <small>MeV</small>';
+    if(E>=1) return E.toFixed(1)+' <small>eV</small>';
+    if(E>=1e-3) return (E*1e3).toFixed(1)+' <small>meV</small>';
+    return (E*1e6).toFixed(1)+' <small>μeV</small>';
+  }
+  function update(){
+    $('l4Av').textContent=st.A;
+    $('l4ren').innerHTML=fmtE(st.E);
+    $('l4rn').textContent=st.nThermal;
+    $('l4rlnc').innerHTML=st.lnc.toFixed(3).replace('-','−')+' <small>per hit</small>';
+    var m=fit();
+    if(m){
+      var c=Math.exp(m);
+      var sq=Math.sqrt(Math.max(c,0));
+      var Ainf=(1+sq)/(1-sq);
+      $('l4rAf').innerHTML=Ainf.toFixed(1)+' <small>(set '+st.A+')</small>';
+      $('b4n').textContent='n_thermal = '+st.nThermal;
+    } else $('l4rAf').innerHTML='— ';
+    $('b4e').textContent='E = '+fmtE(st.E).replace(/<[^>]+>/g,'');
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    // ---------- left: lattice + neutron ----------
+    var cols=5, rows=4, x0=52, y0=86, dx=66, dy=76;
+    var atoms=[];
+    for(var r=0;r<rows;r++) for(var k=0;k<cols;k++) atoms.push({x:x0+k*dx, y:y0+r*dy});
+    var hitIdx=0;
+    // hop path (deterministic pseudo-random)
+    if(st.run){
+      var hop=st.hops;
+      // index of atom being hit next
+      hitIdx=(hop*7+3)%atoms.length;
+    }
+    // atoms
+    atoms.forEach(function(a,i){
+      var rad=Math.min(22, 13+st.A*0.035);
+      var isHit=st.run && i===hitIdx;
+      var grad=c.createRadialGradient(a.x-rad*0.3,a.y-rad*0.3,2,a.x,a.y,rad);
+      if(isHit){ grad.addColorStop(0,'#fef08a'); grad.addColorStop(1,'#f59e0b'); }
+      else { grad.addColorStop(0,'#64748b'); grad.addColorStop(1,'#334155'); }
+      c.fillStyle=grad; c.beginPath(); c.arc(a.x,a.y,rad,0,6.3); c.fill();
+      c.strokeStyle=isHit?'rgba(253,224,71,.9)':'rgba(148,163,184,.4)'; c.lineWidth=isHit?2:1.2; c.stroke();
+      IBP.label(c, 'A='+st.A, a.x, a.y, {align:'center', color:'#e2e8f0', size:9.5, weight:700});
+    });
+    // neutron position: interpolate from one atom to next (idle: sits at source left of lattice)
+    var ni=st.hops%atoms.length, nj=hitIdx;
+    var p=st.run?Math.min(1,st.t/0.28):0;
+    var nx=st.run?atoms[ni].x+(atoms[nj].x-atoms[ni].x)*p:x0-36, ny=st.run?atoms[ni].y+(atoms[nj].y-atoms[ni].y)*p:y0;
+    // trail
+    if(st.run){
+      c.strokeStyle='rgba(148,163,184,.35)'; c.lineWidth=1.2; c.setLineDash([3,4]);
+      c.beginPath(); c.moveTo(atoms[ni].x,atoms[ni].y); c.lineTo(nx,ny); c.stroke(); c.setLineDash([]);
+    }
+    var lr=Math.log(st.E/ETH)/Math.log(E0/ETH); // 1 fast → 0 thermal
+    var hue=Math.round(10+190*Math.min(1,Math.max(0,1-lr))); // fast red-orange → slow blue
+    c.fillStyle='hsl('+hue+',90%,62%)';
+    c.beginPath(); c.arc(nx,ny,6.5,0,6.3); c.fill();
+    c.strokeStyle='rgba(255,255,255,.85)'; c.lineWidth=1.2; c.stroke();
+    // labels
+    IBP.label(c, IBP.t('moderator nuclei (mass A)','慢化剂原子核（质量 A）'), x0, 56, {color:'#94a3b8', size:11});
+    IBP.label(c, IBP.t('neutron m = 1, E₀ = 2.0 MeV','中子 m = 1，E₀ = 2.0 MeV'), x0, 404, {color:'#cbd5e1', size:11});
+    // energy log bar
+    var bx=40, by=420, bw=330, bh=10;
+    c.fillStyle='rgba(148,163,184,.18)'; c.beginPath(); c.roundRect(bx,by,bw,bh,5); c.fill();
+    var gb=c.createLinearGradient(bx,0,bx+bw,0);
+    gb.addColorStop(0,'#3b82f6'); gb.addColorStop(.5,'#f59e0b'); gb.addColorStop(1,'#ef4444');
+    c.fillStyle=gb; c.beginPath(); c.roundRect(bx,by,bw*Math.min(1,Math.max(0,lr)),bh,5); c.fill();
+    IBP.label(c, '0.025 eV', bx, by+bh+10, {align:'left', color:'#60a5fa', size:9.5});
+    IBP.label(c, '2.0 MeV', bx+bw, by+bh+10, {align:'right', color:'#f87171', size:9.5});
+
+    // ---------- right: ln(E/E0) vs n ----------
+    var gx=474, gy=64, gw=314, gh=288;
+    var nmax=8;
+    var ymin=Math.min(-1.5, Math.ceil(st.lnc*10*1.15*10)/10); // e.g. A=12 → -3.35*... keep simple
+    ymin=Math.min(-1.2, st.lnc*10);
+    if(st.A<=3) ymin=Math.min(-1.2, st.lnc*10); // A=2: ln c=-2.197 → -22
+    function X(n){return gx+gw*n/nmax;} function Y(y){return gy+gh*(1 - y/ymin)*-1;} // y negative down? we want 0 at top, negative downward
+    // recompute Y: top = gy (y=0), bottom = gy+gh (y=ymin)
+    function Yv(y){ return gy + gh*y/ymin; }
+    c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    for(var j=1;j<=4;j++){
+      var yv=ymin*j/4;
+      c.strokeStyle='rgba(148,163,184,.13)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(gx,Yv(yv)); c.lineTo(gx+gw,Yv(yv)); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+      c.fillText(yv.toFixed(Math.abs(ymin)>=10?0:2).replace('-','−'), gx-6, Yv(yv));
+      c.beginPath(); c.moveTo(X(j*2),gy); c.lineTo(X(j*2),gy+gh); c.stroke();
+      c.textAlign='center'; c.textBaseline='top';
+      c.fillText((j*2)+'', X(j*2), gy+gh+4);
+    }
+    IBP.label(c, 'ln(E/E₀)', gx+4, gy-10, {color:'#94a3b8', size:10.5});
+    IBP.label(c, 'collision number n', gx+gw, gy+gh+20, {color:'#94a3b8', size:10.5, align:'right'});
+    // fitted line + points
+    var m=fit();
+    if(m){
+      c.strokeStyle='rgba(251,191,36,.95)'; c.lineWidth=2.2;
+      c.beginPath(); c.moveTo(X(0),Yv(0)); c.lineTo(X(nmax),Yv(m*nmax)); c.stroke();
+      c.fillStyle='#fde68a'; c.font='700 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+      c.fillText('gradient = '+m.toFixed(3).replace('-','−')+'  (ln c)', gx+10, gy+8);
+    }
+    st.pts.forEach(function(o){
+      c.fillStyle='#38bdf8'; c.beginPath(); c.arc(X(o.n),Yv(o.y),4.2,0,6.3); c.fill();
+      c.strokeStyle='rgba(15,23,42,.65)'; c.lineWidth=1; c.stroke();
+    });
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  var last=0;
+  function tick(ts){
+    if(!last) last=ts;
+    var dt=Math.min((ts-last)/1000,0.05); last=ts;
+    if(st.run){
+      st.t+=dt;
+      if(st.t>=0.28){
+        // collision happens
+        st.t=0; st.hops++;
+        st.n++; st.E*=st.c;
+        if(st.n<=8 && !st.pts.some(function(o){return o.n===st.n;})) st.pts.push({n:st.n, y:Math.log(st.E/E0)});
+        if(st.n>=8 || st.E<=ETH || st.n>=12){
+          st.run=false;
+          $('l4run').innerHTML='▶ <span class="en">Fire neutron</span><span class="zh">发射中子</span>';
+        }
+        update();
+      }
+    }
+    redraw();
+    requestAnimationFrame(tick);
+  }
+  $('l4run').addEventListener('click',function(){
+    if(st.n>=8 || st.E<=ETH) setup(st.A);
+    st.run=true; st.t=0; $('l4run').innerHTML='● <span class="en">Colliding…</span><span class="zh">碰撞中…</span>';
+    update();
+  });
+  $('l4clear').addEventListener('click',function(){ setup(st.A); $('l4run').innerHTML='▶ <span class="en">Fire neutron</span><span class="zh">发射中子</span>'; update(); redraw(); });
+  AEl.addEventListener('input',function(){ setup(+AEl.value); update(); redraw(); });
+  $('l4d').addEventListener('click',function(){ AEl.value=2; setup(2); update(); redraw(); });
+  $('l4c').addEventListener('click',function(){ AEl.value=12; setup(12); update(); redraw(); });
+  $('l4u').addEventListener('click',function(){ AEl.value=238; setup(238); update(); redraw(); });
+  IBP.onLang(function(){ update(); redraw(); });
+  setup(12); update(); redraw();
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

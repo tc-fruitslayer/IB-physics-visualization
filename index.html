@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IB DP Physics · Visual Lab — 24 interactive topics from the Hodder 2023 coursebook</title>
+<script>(function(){try{var l=localStorage.getItem('ibphys_lang_v1');if(l==='zh'||l==='en')document.documentElement.setAttribute('data-lang',l);}catch(e){}})();</script>
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="stylesheet" href="assets/ibphys.css">
+</head>
+<body data-theme="A">
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="index.html">
+      <span class="logo">φ</span>
+      <span><span class="bname">IB DP Physics · Visual Lab</span><br><span class="bsub">Hodder 2023 · 2025 syllabus</span></span>
+    </a>
+    <div class="crumb"><span class="sep">/</span><span>Contents</span></div>
+    <div class="spacer"></div>
+    <div class="langswitch" role="group" aria-label="Language">
+      <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang-btn="zh" aria-pressed="false">中文</button>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <section class="hero">
+    <span class="eyebrow"><span class="dot"></span>IB DP Physics · Visual Lab · 2025 syllabus</span>
+    <h1><span class="en">Physics, you can <em>play</em> with.</span><span class="zh">可以「<em>玩</em>」的物理。</span></h1>
+    <p class="sub"><span class="en">Every subtopic of <strong>Physics for the IB Diploma</strong> (Hodder Education, 3rd edition, 2023) turned into a hands-on lab: clean notes, draggable simulations, exam traps and real past-paper picks — all in one offline page.</span><span class="zh">把 <strong>Physics for the IB Diploma</strong>（Hodder 第三版，2023）的每个子主题做成一间随手可进的实验室：精炼笔记、可拖动的模拟、考场陷阱与真题精选——全部离线，一页讲透。</span></p>
+    <div class="bookline">
+      <span>📘 John Allum · <em>Physics for the IB Diploma</em> · 3rd ed. 2023</span>
+      <span>📄 Book pp. 1–601 · 24 subtopics</span>
+      <span>🔌 Fully offline · <span class="en">local KaTeX + Canvas</span><span class="zh">本地 KaTeX + Canvas</span></span>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>24</b><span class="en">subtopics</span><span class="zh">子主题</span></div>
+      <div class="stat"><b>98</b><span class="en">interactive labs</span><span class="zh">互动实验</span></div>
+      <div class="stat"><b>24</b><span class="en">topics ready</span><span class="zh">已完成</span></div>
+      <div class="progress-wrap">
+        <div class="pbar"><i style="width:100%"></i></div>
+        <div class="plabel"><span>100% <span class="en">built</span><span class="zh">已建成</span></span><span>24 / 24</span></div>
+      </div>
+    </div>
+    <div class="hero-actions">
+      <a class="btn primary" href="topics/a1-kinematics.html"><span class="en">Start reading → A.1 Kinematics</span><span class="zh">开始阅读 → A.1 运动学</span></a>
+      <a class="btn ghost" href="#theme-A">A · <span class="en">Space, time and motion</span><span class="zh">空间、时间与运动</span></a>
+      <a class="btn ghost" href="#howto"><span class="en">How to use this site</span><span class="zh">怎么用这套页面</span></a>
+    </div>
+  </section>
+
+  <div class="toolbar" id="toolbar">
+    <div class="filters">
+      <button type="button" class="fbtn on" data-filter="all"><span class="en">All</span><span class="zh">全部</span> <span class="cnt">24</span></button>
+      <button type="button" class="fbtn" data-filter="A"><span class="tdot" style="background:#4f46e5"></span>A · <span class="en">Motion</span><span class="zh">运动</span> <span class="cnt">5</span></button>
+      <button type="button" class="fbtn" data-filter="B"><span class="tdot" style="background:#0d9488"></span>B · <span class="en">Matter</span><span class="zh">物质</span> <span class="cnt">5</span></button>
+      <button type="button" class="fbtn" data-filter="C"><span class="tdot" style="background:#0284c7"></span>C · <span class="en">Waves</span><span class="zh">波</span> <span class="cnt">5</span></button>
+      <button type="button" class="fbtn" data-filter="D"><span class="tdot" style="background:#d97706"></span>D · <span class="en">Fields</span><span class="zh">场</span> <span class="cnt">4</span></button>
+      <button type="button" class="fbtn" data-filter="E"><span class="tdot" style="background:#e11d48"></span>E · <span class="en">Nuclear & quantum</span><span class="zh">核与量子</span> <span class="cnt">5</span></button>
+    </div>
+    <div class="searchrow">
+      <div class="searchbox">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#101828" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Search topics — projectile, refraction, entropy, half-life, photoelectric…" autocomplete="off">
+      </div>
+      <span class="hint" id="qhint"></span>
+    </div>
+  </div>
+
+  <main id="chapters">
+
+<section class="themeblock" id="theme-A" style="--thc:#4f46e5">
+  <div class="themehead">
+    <div class="themebadge">A</div>
+    <div class="tt">
+      <div class="k">Theme A · 5 subtopics</div>
+      <h2><span class="en">Space, time and motion</span><span class="zh">空间、时间与运动</span><small><span class="en">空间、时间与运动</span><span class="zh">Space, time and motion</span></small></h2>
+    </div>
+    <div class="tprog"><b>5</b> / 5 <span class="en">ready</span><span class="zh">已完成</span></div>
+  </div>
+  <div class="tgrid">
+<a class="tcard" href="topics/a1-kinematics.html" data-theme="A" data-search="a.1 kinematics 运动学 where does a moving body go, and how fast? 物体如何运动、有多快？ space, time and motion 空间、时间与运动" style="--thc:#4f46e5">
+  <div class="row1"><span class="tid">§A.1</span><span class="lvl">SL + HL</span></div>
+  <h3><span class="en">Kinematics</span><span class="zh">运动学</span></h3>
+  <p><span class="en">Where does a moving body go, and how fast?</span><span class="zh">物体如何运动、有多快？</span></p>
+  <div class="meta"><span class="pill acc">4 labs</span><span class="pill">p.1–30</span><span class="pill">exam questions</span></div>
+  <div class="go"><span><span class="en">Open topic</span><span class="zh">进入主题</span></span><span class="arrow">→</span></div>
+</a>
+<a class="tcard" href="topics/a2-forces-and-momentum.html" data-theme="A" data-search="a.2 forces and momentum 力与动量 why motion changes — forces, friction and collisions. 运动为何改变——力、摩擦与碰撞。 space, time and motion 空间、时间与运动" style="--thc:#4f46e5">
+  <div class="row1"><span class="tid">§A.2</span><span class="lvl">SL + HL</span></div>
+  <h3><span class="en">Forces and momentum</span><span class="zh">力与动量</span></h3>
+  <p><span class="en">Why motion changes — forces, friction and collisions.</span><span class="zh">运动为何改变——力、摩擦与碰撞。</span></p>
+  <div class="meta"><span class="pill acc">4 labs</span><span class="pill">p.31–84</span><span class="pill">exam questions</span></div>
+  <div class="go"><span><span class="en">Open topic</span><span class="zh">进入主题</span></span><span class="arrow">→</span></div>
+</a>
+<a class="tcard" href="topics/a3-work-energy-and-power.html" data-theme="A" data-search="a.3 work, energy and power 功、能量与功率 energy is conserved — track it through every transformation. 能量守恒——追踪每一次转化。 space, time and motion 空间、时间与运动" style="--thc:#4f46e5">
+  <div class="row1"><span class="tid">§A.3</span><span class="lvl">SL + HL</span></div>
+  <h3><span class="en">Work, energy and power</span><span class="zh">功、能量与功率</span></h3>
+  <p><span class="en">Energy is conserved — track it through every transformation.</span><span class="zh">能量守恒——追踪每一次转化。</span></p>
+  <div class="meta"><span class="pill acc">4 labs</span><span class="pill">p.85–115</span><span class="pill">exam questions</span></div>
+  <div class="go"><span><span class="en">Open topic</span><span class="zh">进入主题</span></span><span class="arrow">→</span></div>
+</a>
+<a class="tcard" href="topics/a4-rigid-body-mechanics.html" data-theme="A" data-search="a.4 rigid body mechanics 刚体力学 rotation, torque, moment of inertia and angular momentum. 转动、力矩、转动惯量与角动量。 space, time and motion 空间、时间与运动" style="--thc:#4f46e5">
+  <div class="row1"><span class="tid">§A.4</span><span class="lvl hl">HL only</span></div>
+  <h3><span class="en">Rigid body mechanics</span><span class="zh">刚体力学</span></h3>
+  <p><span class="en">Rotation, torque, moment of inertia and angular momentum.</span><span class="zh">转动、力矩、转动惯量与角动量。</span></p>
+  <div class="meta"><span class="pill acc">4 labs</span><span class="pill">p.116–139</span><span class="pill">exam questions</span></div>
+  <div class="go"><span><span class="en">Open topic</span><span class="zh">进入主题</span></span><span class="arrow">→</span></div>
+</a>
+<a class="tcard" href="topics/a5-relativity.html" data-theme="A" data-search="a.5 relativity 相对论 space and time are relative — light is the referee. 时空是相对的——以光速为裁判。 space, time and motion 空间、时间与运动" style="--thc:#4f46e5">
+  <div class="row1"><span class="tid">§A.5</span><span class="lvl hl">HL only</span></div>
+  <h3><span class="en">Relativity</span><span class="zh">相对论</span></h3>
+  <p><span class="en">Space and time are relative — light is the referee.</span><span class="zh">时空是相对的——以光速为裁判。</span></p>
+  <div class="meta"><span class="pill acc">4 labs</span><span class="pill">p.140–175</span><span class="pill">exam questions</span></div>
+  <div class="go"><span><span class="en">Open topic</span><span class="zh">进入主题</span></span><span class="arrow">→</span></div>
+</a>
+  </div>
+</section>
+
+<section class="themeblock" id="theme-B" style="--thc:#0d9488">
+  <div class="themehead">
+    <div class="themebadge">B</div>
+    <div class="tt">
+      <div class="k">Theme B · 5 subtopics</div>
+      <h2><span class="en">The particulate nature of matter</span><span class="zh">物质的粒子性</span><small><span class="en">物质的粒子性</span><span class="zh">The particulate nature of matter</span></small></h2>
+    </div>
+    <div class="tprog"><b>5</b> / 5 <span class="en">ready</span><span class="zh">已完成</span></div>
+  </div>
+  <div class="tgrid">
+<a class="tcard" href="topics/b1-thermal-energy-transfers.html" data-theme="B" data-search="b.1 thermal energy transfers 热能传递 temperature, internal energy, heat capacity and the ways energy flows. 温度、内能、比热容与能量传递方式。 the particulate nature of matter 物质的粒子性" style="--thc:#0d9488">
+  <div class="row1"><span class="tid">§B.1</span><span class="lvl">SL + HL</span></div>
+  <h3><span class="en">Thermal energy transfers</span><span class="zh">热能传递</span></h3>
+  <p><span class="en">Temperature, internal energy, heat capacity and the ways energy flows.</span><span class="zh">温度、内能、比热容与能量传递方式。</span></p>
+  <div class="meta"><span class="pill acc">4 labs</span><span class="pill">p.176–214</span><span class="pill">exam questions</span></div>
+  <div class="go"><span><span class="en">Open topic</span><span class="zh">进入主题</span></span><span class="arrow">→</span></div>
+</a>
+<a class="tcard" href="topics/b2-greenhouse-effect.html" data-theme="B" data-search="b.2 greenhouse effect 温室效应 a planet&#x27;s energy balance and the physics of a warming world. 行星的能量平衡与变暖的物理。 the particulate nature of matter 物质的粒子性" style="--thc:#0d9488">
+  <div class="row1"><span class="tid">§B.2</span><span class="lvl">SL + HL</span></div>
+  <h3><span class="en">Greenhouse effect</span><span class="zh">温室效应</span></h3>
+  <p><span class="en">A planet&#x27;s energy balance and the physics of a warming world.</span><span class="zh">行星的能量平衡与变暖的物理。</span></p>
+  <div class="meta"><span class="pill acc">4 labs</span><span class="pill">p.215–233</span><span class="pill">exam questions</span></div>
+  <div class="go"><span><span class="en">Open topic</span><span class="zh">进入主题</span></span><span class="arrow">→</span></div>
+</a>
+<a class="tcard" href="topics/b3-gas-laws.html" data-theme="B" data-search="b.3 gas laws 气体定律 pressure, volume and temperature of an ideal gas. 理想气体的压强、体积与温度。 the particulate nature of matter 物质的粒子性" style="--thc:#0d9488">
+  <div class="row1"><span class="tid">§B.3</span><span class="lvl">SL + HL</span></div>
+  <h3><span class="en">Gas laws</span><span class="zh">气体定律</span></h3>
+  <p><span class="en">Pressure, volume and temperature of an ideal gas.</span><span class="zh">理想气体的压强、体积与温度。</span></p>
+  <div class="meta"><span class="pill acc">4 labs</span><span class="pill">p.234–256</span><span class="pill">exam questions</span></div>
+  <div class="go"><span><span class="en">Open topic</span><span class="zh">进入主题</span></span><span class="arrow">→</span></div>
+</a>
+<a class="tcard" href="topics/b4-thermodynamics.html" data-theme="B" data-search="b.4 thermodynamics 热力学 the first law, pv diagrams, cycles and entropy. 第一定律、pv 图、循环与熵。 the particulate nature of matter 物质的粒子性" style="--thc:#0d9488">
+  <div class="row1"><span class="tid">§B.4</span><span class="lvl hl">HL only</span></div>
+  <h3><span class="en">Thermodynamics</span><span class="zh">热力学</span></h3>
+  <p><span class="en">The first law, PV diagrams, cycles and entropy.</span><span class="zh">第一定律、PV 图、循环与熵。</span></p>
+  <div class="meta"><span class="pill acc">4 labs</span><span class="pill">p.257–280</span><span class="pill">exam questions</span></div>
+  <div class="go"><span><span class="en">Open topic</span><span class="zh">进入主题</span></span><span class="arrow">→</span></div>
+</a>
+<a class="tcard" href="topics/b5-current-and-circuits.html" data-theme="B" data-search="b.5 current and circuits 电流与电路 electric current, resistance and dc circuits. 电流、电阻与直流电路。 the particulate nature of matter 物质的粒子性" style="--thc:#0d9488">
+  <div class="row1"><span class="tid">§B.5</span><span class="lvl">SL + HL</span></div>
+  <h3><span class="en">Current and circuits</span><span class="zh">电流与电路</span></h3>
+  <p><span class="en">Electric current, resistance and DC circuits.</span><span class="zh">电流、电阻与直流电路。</span></p>
+  <div class="meta"><span class="pill acc">4 labs</span><span class="pill">p.281–312</span><span class="pill">exam questions</span></div>
+  <div class="go"><span><span class="en">Open topic</span><span class="zh">进入主题</span></span><span class="arrow">→</span></div>
+</a>
+  </div>
+</section>
+
+<section class="themeblock" id="theme-C" style="--thc:#0284c7">
+  <div class="themehead">
+    <div class="themebadge">C</div>
+    <div class="tt">
+      <div class="k">Theme C · 5 subtopics</div>
+      <h2><span class="en">Wave behaviour</span><span class="zh">波的行为</span><small><span class="en">波的行为</span><span class="zh">Wave behaviour</span></small></h2>
+    </div>
+    <div class="tprog"><b>5</b> / 5 <span class="en">ready</span><span class="zh">已完成</span></div>
+  </div>
+  <div class="tgrid">
+<a class="tcard" href="topics/c1-simple-harmonic-motion.html" data-theme="C" data-search="c.1 simple harmonic motion 简谐运动 oscillations, restoring forces, period and energy. 振动、回复力、周期与能量。 wave behaviour 波的行为" style="--thc:#0284c7">
+  <div class="row1"><span class="tid">§C.1</span><span class="lvl">SL + HL</span></div>
+  <h3><span class="en">Simple harmonic motion</span><span class="zh">简谐运动</span></h3>
+  <p><span class="en">Oscillations, restoring forces, period and energy.</span><span class="zh">振动、回复力、周期与能量。</span></p>
+  <div class="meta"><span class="pill acc">4 labs</span><span class="pill">p.313–334</span><span class="pill">exam questions</span></div>
+  <div class="go"><span><span class="en">Open topic</span><span class="zh">进入主题</span></span><span class="arrow">→</span></div>
+</a>
+<a class="tcard" href="topics/c2-wave-model.html" data-theme="C" data-search="c.2 wave model 波模型 waves carry energy without carrying matter. 波传递能量而不传递物质。 wave behaviour 波的行为" style="--thc:#0284c7">
+  <div class="row1"><span class="tid">§C.2</span><span class="lvl">SL + HL</span></div>
+  <h3><span class="en">Wave model</span><span class="zh">波模型</span></h3>
+  <p><span class="en">Waves carry energy without carrying matter.</span><span class="zh">波传递能量而不传递物质。</span></p>
+  <div class="meta"><span class="pill acc">4 labs</span><span class="pill">p.335–349</span><span class="pill">exam questions</span></div>
+  <div class="go"><span><span class="en">Open topic</span><span class="zh">进入主题</span></span><span class="arrow">→</span></div>
+</a>
+<a class="tcard" href="topics/c3-wave-phenomena.html" data-theme="C" data-search="c.3 wave phenomena 波的现象 reflection, refraction, diffraction, interference and polarisation. 反射、折射、衍射、干涉与偏振。 wave behaviour 波的行为" style="--thc:#0284c7">
+  <div class="row1"><span class="tid">§C.3</span><span class="lvl">SL + HL</span></div>
+  <h3><span class="en">Wave phenomena</span><span class="zh">波的现象</span></h3>
+  <p><span class="en">Reflection, refraction, diffraction, interference and polarisation.</span><span class="zh">反射、折射、衍射、干涉与偏振。</span></p>
+  <div class="meta"><span class="pill acc">4 labs</span><span class="pill">p.350–382</span><span class="pill">exam questions</span></div>
+  <div class="go"><span><span class="en">Open topic</span><span class="zh">进入主题</span></span><span class="arrow">→</span></div>
+</a>
+<a class="tcard" href="topics/c4-standing-waves-and-resonance.html" data-theme="C" data-search="c.4 standing waves and resonance 驻波与共振 waves that stand still — strings, pipes and resonance. 驻留的波——弦、管与共振。 wave behaviour 波的行为" style="--thc:#0284c7">
+  <div class="row1"><span class="tid">§C.4</span><span class="lvl">SL + HL</span></div>
+  <h3><span class="en">Standing waves and resonance</span><span class="zh">驻波与共振</span></h3>
+  <p><span class="en">Waves that stand still — strings, pipes and resonance.</span><span class="zh">驻留的波——弦、管与共振。</span></p>
+  <div class="meta"><span class="pill acc">4 labs</span><span class="pill">p.383–399</span><span class="pill">exam questions</span></div>
+  <div class="go"><span><span class="en">Open topic</span><span class="zh">进入主题</span></span><span class="arrow">→</span></div>
+</a>
+<a class="tcard" href="topics/c5-doppler-effect.html" data-theme="C" data-search="c.5 doppler effect 多普勒效应 frequency shifts from relative motion — sound and light. 相对运动引起的频率移动——声与光。 wave behaviour 波的行为" style="--thc:#0284c7">
+  <div class="row1"><span class="tid">§C.5</span><span class="lvl">SL + HL</span></div>
+  <h3><span class="en">Doppler effect</span><span class="zh">多普勒效应</span></h3>
+  <p><span class="en">Frequency shifts from relative motion — sound and light.</span><span class="zh">相对运动引起的频率移动——声与光。</span></p>
+  <div class="meta"><span class="pill acc">4 labs</span><span class="pill">p.400–410</span><span class="pill">exam questions</span></div>
+  <div class="go"><span><span class="en">Open topic</span><span class="zh">进入主题</span></span><span class="arrow">→</span></div>
+</a>
+  </div>
+</section>
+
+<section class="themeblock" id="theme-D" style="--thc:#d97706">
+  <div class="themehead">
+    <div class="themebadge">D</div>
+    <div class="tt">
+      <div class="k">Theme D · 4 subtopics</div>
+      <h2><span class="en">Fields</span><span class="zh">场</span><small><span class="en">场</span><span class="zh">Fields</span></small></h2>
+    </div>
+    <div class="tprog"><b>4</b> / 4 <span class="en">ready</span><span class="zh">已完成</span></div>
+  </div>
+  <div class="tgrid">
+<a class="tcard" href="topics/d1-gravitational-fields.html" data-theme="D" data-search="d.1 gravitational fields 引力场 mass bends space around it — fields, orbits and escape. 质量使周围的场弯曲——场、轨道与逃逸。 fields 场" style="--thc:#d97706">
+  <div class="row1"><span class="tid">§D.1</span><span class="lvl">SL + HL</span></div>
+  <h3><span class="en">Gravitational fields</span><span class="zh">引力场</span></h3>
+  <p><span class="en">Mass bends space around it — fields, orbits and escape.</span><span class="zh">质量使周围的场弯曲——场、轨道与逃逸。</span></p>
+  <div class="meta"><span class="pill acc">5 labs</span><span class="pill">p.411–441</span><span class="pill">exam questions</span></div>
+  <div class="go"><span><span class="en">Open topic</span><span class="zh">进入主题</span></span><span class="arrow">→</span></div>
+</a>
+<a class="tcard" href="topics/d2-electric-and-magnetic-fields.html" data-theme="D" data-search="d.2 electric and magnetic fields 电场与磁场 charges and currents create fields that push and turn. 电荷与电流产生施力与偏转的场。 fields 场" style="--thc:#d97706">
+  <div class="row1"><span class="tid">§D.2</span><span class="lvl">SL + HL</span></div>
+  <h3><span class="en">Electric and magnetic fields</span><span class="zh">电场与磁场</span></h3>
+  <p><span class="en">Charges and currents create fields that push and turn.</span><span class="zh">电荷与电流产生施力与偏转的场。</span></p>
+  <div class="meta"><span class="pill acc">5 labs</span><span class="pill">p.442–470</span><span class="pill">exam questions</span></div>
+  <div class="go"><span><span class="en">Open topic</span><span class="zh">进入主题</span></span><span class="arrow">→</span></div>
+</a>
+<a class="tcard" href="topics/d3-motion-in-electromagnetic-fields.html" data-theme="D" data-search="d.3 motion in electromagnetic fields 电磁场中的运动 steer electrons with e and b fields — microscopes, accelerators, mass spectrometers. 用电磁场驾驭带电粒子——显微镜、加速器与质谱仪。 fields 场" style="--thc:#d97706">
+  <div class="row1"><span class="tid">§D.3</span><span class="lvl">SL + HL</span></div>
+  <h3><span class="en">Motion in electromagnetic fields</span><span class="zh">电磁场中的运动</span></h3>
+  <p><span class="en">Steer electrons with E and B fields — microscopes, accelerators, mass spectrometers.</span><span class="zh">用电磁场驾驭带电粒子——显微镜、加速器与质谱仪。</span></p>
+  <div class="meta"><span class="pill acc">4 labs</span><span class="pill">p.471–486</span><span class="pill">exam questions</span></div>
+  <div class="go"><span><span class="en">Open topic</span><span class="zh">进入主题</span></span><span class="arrow">→</span></div>
+</a>
+<a class="tcard" href="topics/d4-induction.html" data-theme="D" data-search="d.4 induction 电磁感应 a changing flux pushes charge — faraday and lenz. 变化的磁通推动电荷——法拉第与楞次。 fields 场" style="--thc:#d97706">
+  <div class="row1"><span class="tid">§D.4</span><span class="lvl hl">HL only</span></div>
+  <h3><span class="en">Induction</span><span class="zh">电磁感应</span></h3>
+  <p><span class="en">A changing flux pushes charge — Faraday and Lenz.</span><span class="zh">变化的磁通推动电荷——法拉第与楞次。</span></p>
+  <div class="meta"><span class="pill acc">4 labs</span><span class="pill">p.487–506</span><span class="pill">exam questions</span></div>
+  <div class="go"><span><span class="en">Open topic</span><span class="zh">进入主题</span></span><span class="arrow">→</span></div>
+</a>
+  </div>
+</section>
+
+<section class="themeblock" id="theme-E" style="--thc:#e11d48">
+  <div class="themehead">
+    <div class="themebadge">E</div>
+    <div class="tt">
+      <div class="k">Theme E · 5 subtopics</div>
+      <h2><span class="en">Nuclear and quantum</span><span class="zh">核物理与量子</span><small><span class="en">核物理与量子</span><span class="zh">Nuclear and quantum</span></small></h2>
+    </div>
+    <div class="tprog"><b>5</b> / 5 <span class="en">ready</span><span class="zh">已完成</span></div>
+  </div>
+  <div class="tgrid">
+<a class="tcard" href="topics/e1-structure-of-the-atom.html" data-theme="E" data-search="e.1 structure of the atom 原子结构 from rutherford&#x27;s nucleus to bohr&#x27;s quantised orbits. 从卢瑟福原子核到玻尔量子化轨道。 nuclear and quantum 核物理与量子" style="--thc:#e11d48">
+  <div class="row1"><span class="tid">§E.1</span><span class="lvl">SL + HL</span></div>
+  <h3><span class="en">Structure of the atom</span><span class="zh">原子结构</span></h3>
+  <p><span class="en">From Rutherford&#x27;s nucleus to Bohr&#x27;s quantised orbits.</span><span class="zh">从卢瑟福原子核到玻尔量子化轨道。</span></p>
+  <div class="meta"><span class="pill acc">4 labs</span><span class="pill">p.507–527</span><span class="pill">exam questions</span></div>
+  <div class="go"><span><span class="en">Open topic</span><span class="zh">进入主题</span></span><span class="arrow">→</span></div>
+</a>
+<a class="tcard" href="topics/e2-quantum-physics.html" data-theme="E" data-search="e.2 quantum physics 量子物理 photons, wave–particle duality and the uncertainty principle. 光子、波粒二象性与不确定性原理。 nuclear and quantum 核物理与量子" style="--thc:#e11d48">
+  <div class="row1"><span class="tid">§E.2</span><span class="lvl hl">HL only</span></div>
+  <h3><span class="en">Quantum physics</span><span class="zh">量子物理</span></h3>
+  <p><span class="en">Photons, wave–particle duality and the uncertainty principle.</span><span class="zh">光子、波粒二象性与不确定性原理。</span></p>
+  <div class="meta"><span class="pill acc">4 labs</span><span class="pill">p.528–540</span><span class="pill">exam questions</span></div>
+  <div class="go"><span><span class="en">Open topic</span><span class="zh">进入主题</span></span><span class="arrow">→</span></div>
+</a>
+<a class="tcard" href="topics/e3-radioactive-decay.html" data-theme="E" data-search="e.3 radioactive decay 放射性衰变 random decay, half-life, decay chains and nuclear energy. 随机衰变、半衰期、衰变链与核能。 nuclear and quantum 核物理与量子" style="--thc:#e11d48">
+  <div class="row1"><span class="tid">§E.3</span><span class="lvl">SL + HL</span></div>
+  <h3><span class="en">Radioactive decay</span><span class="zh">放射性衰变</span></h3>
+  <p><span class="en">Random decay, half-life, decay chains and nuclear energy.</span><span class="zh">随机衰变、半衰期、衰变链与核能。</span></p>
+  <div class="meta"><span class="pill acc">4 labs</span><span class="pill">p.541–574</span><span class="pill">exam questions</span></div>
+  <div class="go"><span><span class="en">Open topic</span><span class="zh">进入主题</span></span><span class="arrow">→</span></div>
+</a>
+<a class="tcard" href="topics/e4-fission.html" data-theme="E" data-search="e.4 fission 核裂变 splitting nuclei — chain reactions and nuclear power. 原子核分裂——链式反应与核能。 nuclear and quantum 核物理与量子" style="--thc:#e11d48">
+  <div class="row1"><span class="tid">§E.4</span><span class="lvl">SL + HL</span></div>
+  <h3><span class="en">Fission</span><span class="zh">核裂变</span></h3>
+  <p><span class="en">Splitting nuclei — chain reactions and nuclear power.</span><span class="zh">原子核分裂——链式反应与核能。</span></p>
+  <div class="meta"><span class="pill acc">4 labs</span><span class="pill">p.575–584</span><span class="pill">exam questions</span></div>
+  <div class="go"><span><span class="en">Open topic</span><span class="zh">进入主题</span></span><span class="arrow">→</span></div>
+</a>
+<a class="tcard" href="topics/e5-fusion-and-stars.html" data-theme="E" data-search="e.5 fusion and stars 核聚变与恒星 stars are fusion engines — and the origin of the elements. 恒星是聚变引擎——也是元素的摇篮。 nuclear and quantum 核物理与量子" style="--thc:#e11d48">
+  <div class="row1"><span class="tid">§E.5</span><span class="lvl">SL + HL</span></div>
+  <h3><span class="en">Fusion and stars</span><span class="zh">核聚变与恒星</span></h3>
+  <p><span class="en">Stars are fusion engines — and the origin of the elements.</span><span class="zh">恒星是聚变引擎——也是元素的摇篮。</span></p>
+  <div class="meta"><span class="pill acc">4 labs</span><span class="pill">p.585–601</span><span class="pill">exam questions</span></div>
+  <div class="go"><span><span class="en">Open topic</span><span class="zh">进入主题</span></span><span class="arrow">→</span></div>
+</a>
+  </div>
+</section>
+  </main>
+
+  <section class="howto" id="howto">
+    <h3><span class="en">How each topic is built</span><span class="zh">每个主题页是怎么搭的</span></h3>
+    <p><span class="en">One page per subtopic of the book. Switch <strong>EN / 中文</strong> any time from the top-right toggle — your choice is remembered. Everything runs locally: no internet needed.</span><span class="zh">每个子主题一页。右上角随时切换 <strong>EN / 中文</strong>，选择会被记住。全部资源本地运行，不联网也能打开。</span></p>
+    <ol>
+      <li><b>① Notes · 精讲</b><span class="en">The whole subtopic distilled into definitions, formulas (KaTeX), graphs and worked logic.</span><span class="zh">把整节内容压成定义、公式（KaTeX）、图像与推导逻辑。</span></li>
+      <li><b>② Labs · 互动模拟</b><span class="en">Drag a slider, launch a particle, watch the graph move with the physics — every sim gives live numbers.</span><span class="zh">拖滑块、发射粒子、让曲线跟着物理实时变化，读数同步更新。</span></li>
+      <li><b>③ Exam toolkit · 考场工具</b><span class="en">Command terms, typical IB traps, and the exact sentence starters examiners reward.</span><span class="zh">指令词、IB 常见陷阱，以及考官想看到的答题句式。</span></li>
+      <li><b>④ Questions · 题目 + 真题</b><span class="en">Exam-style questions with full marking points, plus real 2025–2026 past-paper questions linked to the original PDF.</span><span class="zh">带完整评分点的仿真题，外加 2025–2026 新大纲真题（可点开原卷）。</span></li>
+    </ol>
+  </section>
+
+  <div class="foot">
+    <span>IB DP Physics · Visual Lab · <span class="en">built nightly, subtopic by subtopic</span><span class="zh">每晚自动推进，一个子主题一个子主题地建</span> · updated 2026-12-26</span>
+    <span class="alpha">Physics for the IB Diploma, John Allum, Hodder Education 2023 — companion notes, not a substitute for the book.</span>
+  </div>
+</div>
+
+<script src="vendor/katex/katex.min.js"></script>
+<script src="vendor/katex/contrib/auto-render.min.js"></script>
+<script src="assets/ibphys.js"></script>
+<script>IBPInitIndex();</script>
+</body>
+</html>

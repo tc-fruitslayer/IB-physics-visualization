@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="A">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>§A.4 Rigid body mechanics · 刚体力学 | IB DP Physics · Visual Lab</title>
+<script>(function(){try{var l=localStorage.getItem('ibphys_lang_v1');if(l==='zh'||l==='en')document.documentElement.setAttribute('data-lang',l);}catch(e){}})();</script>
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/ibphys.css">
+</head>
+<body data-theme="A">
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../index.html">
+      <span class="logo">φ</span>
+      <span><span class="bname">IB DP Physics · Visual Lab</span><br><span class="bsub">Theme A · Space, time and motion</span></span>
+    </a>
+    <div class="crumb"><span class="sep">/</span><span>Theme A</span><span class="sep">/</span><b>§A.4</b><span class="en">Rigid body mechanics</span><span class="zh">刚体力学</span></div>
+    <div class="spacer"></div>
+    <a class="backlink" href="../index.html">← <span class="en">Contents</span><span class="zh">目录</span></a>
+    <div class="langswitch" role="group" aria-label="Language">
+      <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang-btn="zh" aria-pressed="false">中文</button>
+    </div>
+  </div>
+</header>
+
+<div class="page">
+  <aside class="sidebar">
+    <div class="sidebox">
+      <div class="sidelabel"><span class="en">On this page</span><span class="zh">本页目录</span></div>
+      <a href="#rotkin"><span class="en">1 · Rotational kinematics</span><span class="zh">1 · 转动运动学</span></a>
+      <a href="#torque"><span class="en">2 · Torque &amp; equilibrium</span><span class="zh">2 · 力矩与平衡</span></a>
+      <a href="#inertia"><span class="en">3 · Moment of inertia</span><span class="zh">3 · 转动惯量</span></a>
+      <a href="#angmom"><span class="en">4 · Angular momentum</span><span class="zh">4 · 角动量</span></a>
+      <a href="#lab1"><span class="en">Lab 1 · Seesaw torque balance</span><span class="zh">实验 1 · 跷跷板 torque 平衡</span></a>
+      <a href="#lab2"><span class="en">Lab 2 · Rolling race</span><span class="zh">实验 2 · 滚下斜面的比赛</span></a>
+      <a href="#lab3"><span class="en">Lab 3 · Spinning skater</span><span class="zh">实验 3 · 旋转的滑冰者</span></a>
+      <a href="#lab4"><span class="en">Lab 4 · Flywheel inertia (HL)</span><span class="zh">实验 4 · 飞轮转动惯量（HL）</span></a>
+      <a href="#derive"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></a>
+      <a href="#bookex"><span class="en">Book worked examples</span><span class="zh">教材例题精解</span></a>
+      <a href="#exam"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></a>
+      <a href="#practice"><span class="en">Practice questions</span><span class="zh">仿真练习</span></a>
+      <a href="#pastpapers"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></a>
+      <div class="sidefoot">
+        <span class="en">Book §A.4 · pp. 116–139 · HL only<br>4 interactive labs · 7 exam-style questions</span>
+        <span class="zh">教材 §A.4 · 第 116–139 页 · 仅 HL<br>4 个互动实验 · 7 道仿真考题</span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="maincol">
+    <section class="thero">
+      <div class="kicker"><span class="chip acc">A.4</span><span class="chip">HL only</span><span class="en">The rotational twin of mechanics</span><span class="zh">力学的「转动孪生」</span></div>
+      <h1><span class="en">Rigid body mechanics</span><span class="zh">刚体力学</span></h1>
+      <p class="tlead"><span class="en">Every linear quantity has a rotational twin: force → torque, mass → moment of inertia, momentum → angular momentum. Learn the dictionary and A.1–A.3 come back in a new outfit.</span><span class="zh">每个平动量都有转动孪生：力 → 力矩，质量 → 转动惯量，动量 → 角动量。掌握这套「词典」，A.1–A.3 换了新衣重来一遍。</span></p>
+      <div class="tmeta">
+        <span><i></i><span class="en">Book pp. 116–139</span><span class="zh">教材 p.116–139</span></span>
+        <span><i></i><span class="en">4 labs</span><span class="zh">4 个实验</span></span>
+        <span><i></i><span class="en">6 practice questions</span><span class="zh">6 道练习</span></span>
+        <span><i></i><span class="en">HL only</span><span class="zh">仅 HL</span></span>
+      </div>
+    </section>
+
+    <section class="card" id="rotkin">
+      <div class="k"><span class="en">01 · Rotational kinematics</span><span class="zh">01 · 转动运动学</span></div>
+      <h2><span class="en">Same equations, new letters</span><span class="zh">同样的方程，换一套字母</span></h2>
+      <p class="en">Angular displacement $\theta$ is measured in radians; angular velocity $\omega=\Delta\theta/\Delta t$ in rad s⁻¹; angular acceleration $\alpha=\Delta\omega/\Delta t$ in rad s⁻². For constant $\alpha$, the SUVAT equations carry straight over:</p>
+      <p class="zh">角位移 $\theta$ 用弧度；角速度 $\omega=\Delta\theta/\Delta t$ 单位 rad s⁻¹；角加速度 $\alpha=\Delta\omega/\Delta t$ 单位 rad s⁻²。$\alpha$ 恒定时，方程与 SUVAT 完全同构：</p>
+      <div class="eq"><span>$$\omega=\omega_0+\alpha t,\qquad \theta=\omega_0 t+\tfrac12\alpha t^2,\qquad \omega^2=\omega_0^2+2\alpha\theta$$</span><span class="tag">constant α</span></div>
+      <table class="tbl">
+        <thead><tr><th><span class="en">Linear</span><span class="zh">平动</span></th><th><span class="en">Rotational</span><span class="zh">转动</span></th><th><span class="en">Connection</span><span class="zh">联系</span></th></tr></thead>
+        <tbody>
+          <tr><td>displacement $s$</td><td>angle $\theta$</td><td>$s=r\theta$</td></tr>
+          <tr><td>velocity $v$</td><td>angular velocity $\omega$</td><td>$v=r\omega$</td></tr>
+          <tr><td>acceleration $a$</td><td>angular acceleration $\alpha$</td><td>$a=r\alpha$</td></tr>
+          <tr><td>mass $m$</td><td>moment of inertia $I$</td><td>$I=\sum mr^2$</td></tr>
+          <tr><td>force $F$</td><td>torque $\tau$</td><td>$\tau=rF\sin\theta$</td></tr>
+          <tr><td>momentum $p$</td><td>angular momentum $L$</td><td>$L=I\omega$</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card" id="torque">
+      <div class="k"><span class="en">02 · Torque &amp; equilibrium</span><span class="zh">02 · 力矩与平衡</span></div>
+      <h2><span class="en">Torque depends on the lever arm, not on the distance</span><span class="zh">力矩取决于力臂，而不是距离</span></h2>
+      <p class="en">Torque is the turning effect of a force about a pivot: $\tau=Fr\sin\theta=F\times r_\perp$, where $r_\perp$ is the perpendicular distance from the pivot to the line of action. Unit: N m. A <strong>couple</strong> is a pair of equal, opposite, parallel forces separated by distance $d$; its torque is $\tau=Fd$ and is the same about any pivot.</p>
+      <p class="zh">力矩是力绕支点的转动效果：$\tau=Fr\sin\theta=F\times r_\perp$，$r_\perp$ 为支点到力的作用线的垂直距离（力臂），单位 N m。<strong>力偶</strong>是一对等大、反向、平行的力，相距 $d$，其力矩 $\tau=Fd$，对任意支点都相同。</p>
+      <div class="eq"><span>$$\tau=Fr\sin\theta=F r_\perp,\qquad \Sigma\tau_{\text{cw}}=\Sigma\tau_{\text{ccw}}\ (\text{equilibrium}),\qquad \tau=I\alpha$$</span><span class="tag">torque</span></div>
+      <div class="callout"><b><span class="en">Two conditions for static equilibrium:</span><span class="zh">静态平衡的两个条件：</span></b>
+        <span class="en"> $\Sigma F=0$ (no net force) and $\Sigma\tau=0$ about any pivot (no net turning). Choose the pivot at the point where an unknown force acts so that its torque is zero — the fastest way to kill unknowns.</span>
+        <span class="zh">$\Sigma F=0$（合力为零）且对任意支点 $\Sigma\tau=0$（合力矩为零）。把支点选在某未知力作用点，使它的力矩为零——最快消去未知量的方法。</span>
+      </div>
+    </section>
+
+    <section class="card" id="inertia">
+      <div class="k"><span class="en">03 · Moment of inertia &amp; rotational energy</span><span class="zh">03 · 转动惯量与转动动能</span></div>
+      <h2><span class="en">Mass tells you how hard to push; $I$ tells you how hard to spin</span><span class="zh">质量决定「多难推」，$I$ 决定「多难转」</span></h2>
+      <p class="en">Moment of inertia depends on how the mass is distributed about the axis: $I=\sum m_i r_i^2$. Mass far from the axis counts much more than the same mass near it. Rotational kinetic energy is $\tfrac12 I\omega^2$, and Newton's second law for rotation is $\tau=I\alpha$.</p>
+      <p class="zh">转动惯量取决于质量相对转轴的分布：$I=\sum m_i r_i^2$。远离转轴的质量比靠近它的同样质量「更值钱」。转动动能 $\tfrac12 I\omega^2$，转动形式的牛顿第二定律为 $\tau=I\alpha$。</p>
+      <div class="eq"><span>$$I=\sum m_i r_i^2,\qquad E_{k,\text{rot}}=\tfrac12 I\omega^2,\qquad \tau=I\alpha,\qquad L=I\omega$$</span><span class="tag">rotation</span></div>
+      <table class="tbl">
+        <thead><tr><th><span class="en">Body (about centre)</span><span class="zh">物体（绕中心轴）</span></th><th>$I$</th><th><span class="en">Rolling to a stop? $a=\frac{g\sin\theta}{1+I/(mr^2)}$</span><span class="zh">滚下斜面时的加速度</span></th></tr></thead>
+        <tbody>
+          <tr><td><span class="en">Hoop / ring</span><span class="zh">圆环 / 薄圆筒</span></td><td>$mr^2$</td><td>$\tfrac12 g\sin\theta$</td></tr>
+          <tr><td><span class="en">Solid cylinder / disk</span><span class="zh">实心圆柱 / 圆盘</span></td><td>$\tfrac12 mr^2$</td><td>$\tfrac23 g\sin\theta$</td></tr>
+          <tr><td><span class="en">Solid sphere</span><span class="zh">实心球</span></td><td>$\tfrac25 mr^2$</td><td>$\tfrac57 g\sin\theta$</td></tr>
+        </tbody>
+      </table>
+      <div class="okbox"><b><span class="en">Rolling without slipping:</span><span class="zh">无滑滚动：</span></b>
+        <span class="en"> $v=\omega r$ and $s=r\theta$. Total kinetic energy is $\tfrac12 mv^2+\tfrac12 I\omega^2$ — both parts are needed. A rolling body accelerates independently of its mass and radius; the shape alone decides the race. A sphere always beats a disk, which always beats a hoop.</span>
+        <span class="zh">$v=\omega r$，$s=r\theta$。总动能 $=\tfrac12 mv^2+\tfrac12 I\omega^2$——两部分都要算。滚下斜面的加速度与质量、半径无关，只由形状决定：实心球永远赢圆盘，圆盘永远赢圆环。</span>
+      </div>
+    </section>
+
+    <section class="card" id="angmom">
+      <div class="k"><span class="en">04 · Angular momentum</span><span class="zh">04 · 角动量</span></div>
+      <h2><span class="en">No external torque? Then $L$ is conserved</span><span class="zh">没有外力矩？那 $L$ 守恒</span></h2>
+      <p class="en">Angular momentum $L=I\omega$ (unit kg m² s⁻¹ or J s) is conserved when the net external torque on a system is zero. A spinning skater pulls arms inward → $I$ decreases → $\omega$ increases so that $I\omega$ stays constant. Rotational impulse is $\tau\Delta t=\Delta L$.</p>
+      <p class="zh">角动量 $L=I\omega$（单位 kg m² s⁻¹ 或 J s）在系统合外力矩为零时守恒。旋转的滑冰者收拢手臂 → $I$ 减小 → $\omega$ 必须增大以保持 $I\omega$ 不变。角冲量 $\tau\Delta t=\Delta L$。</p>
+      <div class="eq"><span>$$L=I\omega,\qquad L_i=L_f\ (\,\Sigma\tau_{\text{ext}}=0\,),\qquad \tau\Delta t=\Delta L,\qquad E_{k,\text{rot}}=\frac{L^2}{2I}$$</span><span class="tag">angular momentum</span></div>
+      <div class="warnbox"><b><span class="en">Energy is not conserved in a skater's pull-in:</span><span class="zh">滑冰者收臂时动能不守恒：</span></b>
+        <span class="en"> When $I$ decreases at fixed $L$, $\omega$ rises and $E_{k,\text{rot}}=L^2/(2I)$ <em>increases</em>. The extra energy comes from the work the skater's muscles do pulling the arms inward against the required centripetal pull.</span>
+        <span class="zh">$L$ 不变而 $I$ 减小时，$\omega$ 上升，$E_{k,\text{rot}}=L^2/(2I)$ <em>增大</em>。多出的能量来自滑冰者收臂时肌肉做的功（需要向内拉提供向心效果）。</span>
+      </div>
+    </section>
+
+    <!-- LAB 1 -->
+    <section class="lab" id="lab1">
+      <div class="labhead">
+        <div class="labnum">01</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Seesaw torque balance</span><span class="zh">互动实验 · 跷跷板力矩平衡</span></div>
+          <h3><span class="en">Balance the beam: $m_1gd_1=m_2gd_2$</span><span class="zh">让横梁平衡：$m_1gd_1=m_2gd_2$</span></h3>
+          <p><span class="en">Drag the masses and distances. The beam tilts according to the net torque — zero net torque means level.</span><span class="zh">拖动质量与距离，横梁按合力矩倾斜——合力矩为零时保持水平。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv1"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge" id="b1state">balanced</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$m_1$ / kg</label><input id="l1m1" type="range" min="1" max="20" step="0.5" value="6"><span class="v" id="l1m1v">6.0</span></div>
+        <div class="ctl"><label>$d_1$ / m</label><input id="l1d1" type="range" min="0.2" max="2.5" step="0.1" value="1.5"><span class="v" id="l1d1v">1.5</span></div>
+        <div class="ctl"><label>$m_2$ / kg</label><input id="l1m2" type="range" min="1" max="20" step="0.5" value="9"><span class="v" id="l1m2v">9.0</span></div>
+        <div class="ctl"><label>$d_2$ / m</label><input id="l1d2" type="range" min="0.2" max="2.5" step="0.1" value="1.0"><span class="v" id="l1d2v">1.0</span></div>
+        <button type="button" class="lbtn" id="l1auto">Auto-balance</button>
+        <button type="button" class="lbtn ghost" id="l1reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">Left torque (CCW)</span><span class="zh">左力矩（逆时针）</span></div><div class="rv" id="l1t1">88.3 <small>N m</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Right torque (CW)</span><span class="zh">右力矩（顺时针）</span></div><div class="rv" id="l1t2">88.3 <small>N m</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">Net torque</span><span class="zh">合力矩</span></div><div class="rv" id="l1net">0.00 <small>N m</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Balance condition</span><span class="zh">平衡条件</span></div><div class="rv" id="l1cond" style="font-size:12px"></div></div>
+      </div>
+    </section>
+
+    <!-- LAB 2 -->
+    <section class="lab" id="lab2">
+      <div class="labhead">
+        <div class="labnum">02</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Rolling race</span><span class="zh">互动实验 · 滚动比赛</span></div>
+          <h3><span class="en">Hoop vs disk vs sphere — who reaches the bottom first?</span><span class="zh">圆环 vs 圆盘 vs 实心球——谁先到底？</span></h3>
+          <p><span class="en">All start from rest. Their acceleration is $g\sin\theta/(1+I/mr^2)$ — only the shape factor $I/mr^2$ matters.</span><span class="zh">同时从静止出发。加速度 $a=g\sin\theta/(1+I/mr^2)$——只由形状因子 $I/mr^2$ 决定。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv2"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b2win">sphere wins</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$\theta$ / °</label><input id="l2th" type="range" min="10" max="40" step="1" value="25"><span class="v" id="l2thv">25°</span></div>
+        <div class="ctl"><label>$R$ / m</label><input id="l2r" type="range" min="0.1" max="0.5" step="0.05" value="0.2"><span class="v" id="l2rv">0.20</span></div>
+        <button type="button" class="lbtn amber" id="l2run">▶ Race</button>
+        <button type="button" class="lbtn ghost" id="l2reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">Sphere $a$</span><span class="zh">实心球 $a$</span></div><div class="rv" id="l2as">2.96 <small>m s⁻²</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Disk $a$</span><span class="zh">圆盘 $a$</span></div><div class="rv" id="l2ad">3.46 <small>m s⁻²</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Hoop $a$</span><span class="zh">圆环 $a$</span></div><div class="rv" id="l2ah">2.07 <small>m s⁻²</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">Order at bottom</span><span class="zh">到达顺序</span></div><div class="rv" id="l2ord" style="font-size:12px">sphere → disk → hoop</div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Independent of $m$ and $R$:</b> change the radius and the order stays exactly the same.</span><span class="zh"><b>与 $m$、$R$ 无关：</b>改变半径，先后顺序完全不变。</span></div>
+    </section>
+
+    <!-- LAB 3 -->
+    <section class="lab" id="lab3">
+      <div class="labhead">
+        <div class="labnum">03</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Spinning skater</span><span class="zh">互动实验 · 旋转的滑冰者</span></div>
+          <h3><span class="en">Pull the arms in: $L=I\omega$ stays constant, but $\omega$ and $E_k$ jump</span><span class="zh">收拢手臂：$L=I\omega$ 不变，但 $\omega$ 与动能猛增</span></h3>
+          <p><span class="en">$L$ is held fixed at $12\ \mathrm{kg\,m^2\,s^{-1}}$. Slide "arm spread" to change $I$ from 9 to 2 kg m² and watch the spin.</span><span class="zh">$L$ 固定为 $12\ \mathrm{kg\,m^2\,s^{-1}}$。拖动「手臂展开度」把 $I$ 从 9 变到 2 kg m²，看旋转如何变快。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv3"></canvas>
+          <div class="overlay"><span class="badge amber" id="b3w">ω = 2.00 rad s⁻¹</span><span class="badge" id="b3L">L = 12.0 kg m² s⁻¹</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label><span class="en">arm spread</span><span class="zh">手臂展开度</span></label><input id="l3s" type="range" min="0" max="1" step="0.01" value="0.57"><span class="v" id="l3sv">0.57</span></div>
+        <button type="button" class="lbtn amber" id="l3play">❚❚ Pause</button>
+        <button type="button" class="lbtn ghost" id="l3reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$I$</div><div class="rv" id="l3I">6.00 <small>kg m²</small></div></div>
+        <div class="ro"><div class="rl">$\omega=L/I$</div><div class="rv" id="l3w">2.00 <small>rad s⁻¹</small></div></div>
+        <div class="ro"><div class="rl">$E_k=\tfrac12 I\omega^2$</div><div class="rv" id="l3E">12.0 <small>J</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">L (conserved)</span><span class="zh">角动量（守恒）</span></div><div class="rv" id="l3L">12.0 <small>kg m² s⁻¹</small></div></div>
+      </div>
+    </section>
+
+    <section class="lab" id="lab4">
+      <div class="labhead">
+        <div class="labnum">04</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · HL experiment: flywheel moment of inertia</span><span class="zh">互动实验 · HL 实验：飞轮转动惯量</span></div>
+          <h3><span class="en">Drop a mass on an axle: measure $a$, get $\alpha$, $\tau$ — and $I$ from the $\tau$–$\alpha$ slope</span><span class="zh">砝码拉着轴下落：测 $a$ 得 $\alpha$、$\tau$，用 $\tau$–$\alpha$ 斜率求 $I$</span></h3>
+          <p><span class="en">A mass $m$ falls a height $h$, unwinding a string from an axle of radius $r$. Timing the fall gives $a=2h/t^2$, so $\alpha=a/r$ and $\tau=m(g-a)r$. Change $m$ and plot $\tau$ against $\alpha$: the slope is the flywheel's moment of inertia.</span><span class="zh">质量 $m$ 下落高度 $h$，细线绕在半径 $r$ 的轴上展开。测下落时间得 $a=2h/t^2$，于是 $\alpha=a/r$、$\tau=m(g-a)r$。改变 $m$ 并作 $\tau$–$\alpha$ 图：斜率就是飞轮的转动惯量。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv4"></canvas>
+          <div class="overlay"><span class="badge" id="b4Iset">I set = 0.0120 kg m²</span><span class="badge green" id="b4Ifit">I from slope</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$m$ / g</label><input id="l4m" type="range" min="50" max="500" step="25" value="200"><span class="v" id="l4mv">200</span></div>
+        <div class="ctl"><label>$r$ / cm</label><input id="l4r" type="range" min="2" max="6" step="0.5" value="4"><span class="v" id="l4rv">4.0</span></div>
+        <div class="ctl"><label>$h$ / m</label><input id="l4h" type="range" min="0.40" max="1.20" step="0.05" value="0.80"><span class="v" id="l4hv">0.80</span></div>
+        <button type="button" class="lbtn amber" id="l4drop">▶ <span class="en">Drop &amp; record</span><span class="zh">下落并记录</span></button>
+        <button type="button" class="lbtn ghost" id="l4clear">Clear</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">Acceleration $a=2h/t^2$</span><span class="zh">加速度 $a=2h/t^2$</span></div><div class="rv" id="l4a">0.39 <small>m s⁻²</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Fall time $t$</span><span class="zh">下落时间 $t$</span></div><div class="rv" id="l4t">2.03 <small>s</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Torque $\tau=m(g-a)r$</span><span class="zh">力矩 $\tau=m(g-a)r$</span></div><div class="rv" id="l4tau">7.4 <small>N m</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">$I$ from $\tau$–$\alpha$ slope</span><span class="zh">$\tau$–$\alpha$ 斜率求 $I$</span></div><div class="rv" id="l4Ifitv">— <small>kg m²</small></div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> for the falling mass $mg-T=ma$ and for the flywheel $Tr=I\alpha$, with $a=\alpha r$ → $a=\dfrac{mgr^2}{I+mr^2}$. The model assumes a frictionless axle; in a real experiment bearing friction adds a small intercept on the $\tau$ axis. <b>Do it yourself:</b> keep $r$ and $h$ fixed, vary $m$ only, and check that $\tau$ against $\alpha$ stays linear.</span><span class="zh"><b>实验逻辑：</b>对下落砝码 $mg-T=ma$，对飞轮 $Tr=I\alpha$，且 $a=\alpha r$ → $a=\dfrac{mgr^2}{I+mr^2}$。模型假设轴无摩擦；真实实验中轴承摩擦会在 $\tau$ 轴加一个小截距。<b>自己动手：</b>固定 $r$ 与 $h$，只改变 $m$，检验 $\tau$–$\alpha$ 是否线性。</span></div>
+    </section>
+
+    <section class="card" id="derive">
+      <div class="k"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></div>
+      <h2><span class="en">Rotation: replace $F=ma$ by $\tau=I\alpha$</span><span class="zh">转动：把 $F=ma$ 换成 $\tau=I\alpha$</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Derivation, line by line</span><span class="zh">逐步推导</span></h4><ol><li><span class="en">Torque about an axis: $\tau=rF\sin\theta=r_{\perp}F$; only the component of force perpendicular to the radius turns the object.</span><span class="zh">关于轴的力矩：$\tau=rF\sin\theta=r_{\perp}F$；只有垂直于半径的力分量产生转动效果。</span></li><li><span class="en">Multiply $F=ma$ for each particle by its radius: $rF_\perp=mr^2\alpha$; summing gives $\tau_{\rm net}=\left(\sum mr^2\right)\alpha=I\alpha$.</span><span class="zh">对每个质点把 $F=ma$ 乘以半径：$rF_\perp=mr^2\alpha$；求和得 $\tau_{\rm net}=\left(\sum mr^2\right)\alpha=I\alpha$。</span></li><li><span class="en">Rotational kinetic energy: $E_k=\sum\tfrac12m(\omega r)^2=\tfrac12\left(\sum mr^2\right)\omega^2=\tfrac12I\omega^2$.</span><span class="zh">转动动能：$E_k=\sum\tfrac12m(\omega r)^2=\tfrac12I\omega^2$。</span></li><li><span class="en">Angular momentum $L=I\omega=mvr$ for a point mass; $\tau=\Delta L/\Delta t$ and $L$ is conserved if net $\tau=0$.</span><span class="zh">角动量 $L=I\omega$（质点 $mvr$）；$\tau=\Delta L/\Delta t$，合外力矩为零时 $L$ 守恒。</span></li></ol></div>
+        <div class="mini"><h4><span class="en">Using the formulas &amp; avoiding slips</span><span class="zh">公式用法与易错点</span></h4><ul><li><span class="en">Use $I$ about the <em>given axis</em>: rod centre $\tfrac1{12}ML^2$, rod end $\tfrac13ML^2$, solid disc $\tfrac12MR^2$, ring $MR^2$, sphere $\tfrac25MR^2$.</span><span class="zh">$I$ 要关于<em>指定轴</em>：杆中心 $\tfrac1{12}ML^2$、杆端 $\tfrac13ML^2$、圆盘 $\tfrac12MR^2$、圆环 $MR^2$、球 $\tfrac25MR^2$。</span></li><li><span class="en">Rolling without slipping: $v=\omega r$, and $E_k=\tfrac12mv^2+\tfrac12I\omega^2$ — both translation and rotation.</span><span class="zh">纯滚动：$v=\omega r$，且 $E_k=\tfrac12mv^2+\tfrac12I\omega^2$——平动与转动都有。</span></li><li><span class="en">Kepler-style 'closer to axis → faster' from $I_1\omega_1=I_2\omega_2$ (skater pulling arms in).</span><span class="zh">由 $I_1\omega_1=I_2\omega_2$ 得「离轴更近转更快」（花样滑冰收臂）。</span></li><li><span class="en">Convert rpm → rad s⁻¹ by $\times2\pi/60$; $\theta$ must be in radians in $s=r\theta$, $v=\omega r$, $\omega^2=\omega_0^2+2\alpha\theta$.</span><span class="zh">rpm → rad s⁻¹ 乘 $2\pi/60$；$s=r\theta$、$v=\omega r$ 中角度用弧度。</span></li></ul></div>
+      </div>
+      <div class="eq"><span>$$\tau=rF\sin\theta,\quad \tau_{\rm net}=I\alpha,\quad E_{k,\rm rot}=\tfrac12I\omega^2,\quad L=I\omega,\quad \tau=\frac{\Delta L}{\Delta t},\quad v=\omega r\ (\text{rolling})$$</span><span class="tag">derivation chain</span></div>
+      <p><span class="en">Two quick checks — cover the answer, solve, then compare.</span><span class="zh">两道即时自检——先遮住答案自己算，再对照。</span></p>
+      <div class="qlist"><div class="q"><div class="qhead"><span class="qno">C1</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A 0.50 kg disc of radius 0.20 m spins at 6.0 rad s⁻¹ about its central axis. Find its $I$, rotational $E_k$ and angular momentum.</span><span class="zh">半径 0.20 m、质量 0.50 kg 的圆盘绕中心轴以 6.0 rad s⁻¹ 转动。求 $I$、转动动能与角动量。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$I=\tfrac12MR^2=\tfrac12(0.50)(0.20)^2=0.010$ kg m²; $E_k=\tfrac12I\omega^2=0.18$ J; $L=I\omega=0.060$ kg m² s⁻¹.</span><span class="zh">$I=0.010$ kg m²；$E_k=0.18$ J；$L=0.060$ kg m² s⁻¹。</span></p></div></details></div><div class="q"><div class="qhead"><span class="qno">C2</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A wheel of moment of inertia 0.40 kg m² is initially at rest. A torque of 2.0 N m acts for 3.0 s. Find its final angular speed and rotational kinetic energy.</span><span class="zh">转动惯量 0.40 kg m² 的轮由静止开始，受 2.0 N m 力矩作用 3.0 s。求末角速度与转动动能。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$\alpha=\tau/I=5.0$ rad s⁻²; $\omega=15$ rad s⁻¹; $E_k=\tfrac12(0.40)(15)^2=45$ J.</span><span class="zh">$\alpha=5.0$ rad s⁻²；$\omega=15$ rad s⁻¹；$E_k=45$ J。</span></p></div></details></div></div>
+    </section>
+
+        <section class="card bookex" id="bookex">
+      <div class="k"><span class="en">Allum · Worked examples</span><span class="zh">教材例题</span></div>
+      <h2><span class="en">The book's own worked examples</span><span class="zh">书中例题原解</span></h2>
+      <p><span class="en">Selected HL worked examples from <em>Physics for the IB Diploma</em> (Allum, 3rd ed.), kept in the book's order, data and method — torque on a door, angular kinematics, and conservation of angular momentum.</span><span class="zh">《Physics for the IB Diploma》（Allum，第 3 版）本节 HL 精选例题，保留原书顺序、数据与解法——门的力矩、角运动学、角动量守恒。</span></p>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example A4.2</span><span class="bexpage">p. 120</span></div>
+        <div class="bexq">
+          <p><span class="en">Figure A4.6 shows a view of a door from above. A person is trying to push the door open with a force of $74$ N in the direction and position shown. Calculate the minimum force, $F$ (magnitude and direction) needed at the handle to stop this happening.</span><span class="zh">图 A4.6 为门的俯视图。人以 $74$ N 的力按图示方向与作用点推门。求在把手处阻止门转动所需的最小力 $F$（大小与方向）。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="en">The maximum torque obtained with a given force at the door handle will be perpendicular to the door.</span><span class="zh">以给定大小的力在门把手处获得最大力矩时，力应垂直于门。</span></p>
+          <p><span class="en">For the door to be in rotational equilibrium, the two torques must be equal in magnitude.</span><span class="zh">门处于转动平衡时，两个力矩大小相等。</span></p>
+          <p>$Fr\sin\theta_{\rm clockwise}=Fr\sin\theta_{\rm anticlockwise}$</p>
+          <p>$F\times0.65\times\sin90^\circ=74\times0.20\times\sin65^\circ$</p>
+          <p>$0.65F=13.4$ → $F=21$ N clockwise, perpendicular to the door.</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Torque $=Fr\sin\theta$ uses the distance from the <em>axis</em> to the point of application and the angle between $r$ and $F$. For the minimum stopping force, make $\theta=90^\circ$ (maximum lever effect).</span><span class="zh">$\tau=Fr\sin\theta$ 中的 $r$ 从<em>转轴</em>量到力的作用点，$\theta$ 是 $r$ 与 $F$ 的夹角。要最小力，取 $\theta=90^\circ$（力臂最大）。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example A4.4</span><span class="bexpage">p. 123</span></div>
+        <div class="bexq">
+          <p><span class="en">A motor spinning at $24$ rotations per second accelerates uniformly to $33$ rotations per second in $6.7$ s. Calculate its angular acceleration.</span><span class="zh">电机转速由每秒 $24$ 转均匀增大到每秒 $33$ 转，历时 $6.7$ s。求角加速度。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p>Initial angular velocity $=24\times2\times\pi=151$ rad s⁻¹</p>
+          <p>Final angular velocity $=33\times2\times\pi=207$ rad s⁻¹</p>
+          <p>Acceleration $=(207-151)/6.7=8.4$ rad s⁻²</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Rotations per second → rad s⁻¹ by $\times2\pi$. Then $\alpha=\Delta\omega/\Delta t$ is just the linear-kinematics pattern in angular variables.</span><span class="zh">每秒转数乘 $2\pi$ 化为 rad s⁻¹，再用 $\alpha=\Delta\omega/\Delta t$——与线运动学完全同构。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example A4.5</span><span class="bexpage">p. 123</span></div>
+        <div class="bexq">
+          <p><span class="en">An object which is rotating with an angular velocity of $54$ rad s⁻¹ accelerates uniformly for $3.2$ s and reaches an angular velocity of $97$ rad s⁻¹. <b>a</b> Calculate its angular acceleration. <b>b</b> What was its angular displacement during the acceleration? <b>c</b> It then decelerated to rest during an angular displacement of $156$ rad. Determine the angular deceleration (negative acceleration).</span><span class="zh">物体以 $54$ rad s⁻¹ 转动，均匀加速 $3.2$ s 后角速度达 $97$ rad s⁻¹。<b>a</b> 求角加速度。<b>b</b> 加速期间的角位移？<b>c</b> 随后在 $156$ rad 的角位移内减速至静止，求角减速度（负角加速度）。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $\omega_f=\omega_i+\alpha t$ → $97=54+3.2\alpha$ → $\alpha=\dfrac{97-54}{3.2}=13$ rad s⁻²</p>
+          <p><span class="part">b</span> $\Delta\theta=\dfrac{(\omega_i+\omega_f)}{2}t=\dfrac{(97+54)\times3.2}{2}=2.4\times10^2$ rad</p>
+          <p><span class="part">c</span> $\omega_f^2=\omega_i^2+2\alpha\Delta\theta$ → $0^2=97^2+(2\times\alpha\times156)$ → $\alpha=\dfrac{-9409}{312}=-30$ rad s⁻²</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Every SUVAT equation has an angular twin: $v\to\omega$, $s\to\theta$, $a\to\alpha$. Part (c) has no time, so use $\omega_f^2=\omega_i^2+2\alpha\Delta\theta$.</span><span class="zh">每个 SUVAT 公式都有角量对应：$v\to\omega$，$s\to\theta$，$a\to\alpha$。(c) 不含时间，用 $\omega_f^2=\omega_i^2+2\alpha\Delta\theta$。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example A4.11</span><span class="bexpage">p. 133</span></div>
+        <div class="bexq">
+          <p><span class="en">A sphere of mass $2.1$ kg and radius $38$ cm is spinning around a diameter at a rate of $44$ rpm. Calculate its angular momentum.</span><span class="zh">质量 $2.1$ kg、半径 $38$ cm 的实心球绕直径以 $44$ rpm 自转。求角动量。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p>$L=I\omega=\dfrac25mr^2\times\dfrac{2\pi}{T}$</p>
+          <p>$=\dfrac25\times2.1\times0.38^2\times2\times\dfrac{\pi}{(60/44)}$</p>
+          <p>$=0.56$ kg m² s⁻¹</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">$44$ rpm $=44\times2\pi/60$ rad s⁻¹, i.e. $\omega=2\pi/T$ with $T=60/44$ s. A solid sphere about a diameter has $I=\tfrac25mr^2$ (formula given in the data booklet).</span><span class="zh">$44$ rpm $=44\times2\pi/60$ rad s⁻¹，即 $T=60/44$ s 时 $\omega=2\pi/T$。实心球绕直径 $I=\tfrac25mr^2$（公式手册给出）。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example A4.12</span><span class="bexpage">p. 133</span></div>
+        <div class="bexq">
+          <p><span class="en">A solid metal disc of mass $960$ g and radius $8.8$ cm is rotating horizontally at $4.7$ rad s⁻¹. <b>a</b> Calculate the moment of inertia of the disc. <b>b</b> Calculate the new angular velocity after a mass of $500$ g is dropped quickly and carefully on to the disc at a distance of $6.0$ cm from the centre.</span><span class="zh">质量 $960$ g、半径 $8.8$ cm 的实心金属圆盘以 $4.7$ rad s⁻¹ 水平转动。<b>a</b> 求圆盘的转动惯量。<b>b</b> 将 $500$ g 的质量轻放于距中心 $6.0$ cm 处，求新的角速度。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $I=\tfrac12mr^2=\tfrac12\times0.96\times(8.8\times10^{-2})^2=3.7\times10^{-3}$ kg m²</p>
+          <p><span class="part">b</span> moment of inertia of added mass $=mr^2=0.5\times(6.0\times10^{-2})^2=1.8\times10^{-3}$ kg m²</p>
+          <p>$L=I\omega=\text{constant}$</p>
+          <p>$(3.7\times10^{-3})\times4.7=[(3.7\times10^{-3})+(1.8\times10^{-3})]\times\omega$</p>
+          <p>$\omega=3.2$ rad s⁻¹</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">The dropped mass is a point mass at $r$: its own $I=mr^2$ (not $\tfrac12mr^2$). No external torque → $I_1\omega_1=I_2\omega_2$; adding mass increases $I$, so $\omega$ falls.</span><span class="zh">落下的质量是距轴 $r$ 的质点：其 $I=mr^2$（不是 $\tfrac12mr^2$）。无外力矩 → $I_1\omega_1=I_2\omega_2$；质量增加使 $I$ 增大、$\omega$ 减小。</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="exam">
+      <div class="k"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></div>
+      <h2><span class="en">HL rotational mechanics — mark-winning habits</span><span class="zh">HL 转动题得分习惯</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Do</span><span class="zh">应该</span></h4>
+          <ol>
+            <li class="en">Always convert rpm to rad s⁻¹ using $\omega=2\pi f$.</li>
+            <li class="en">Choose the pivot to eliminate an unknown force in $\Sigma\tau=0$.</li>
+            <li class="en">Use the perpendicular distance $r_\perp$ — or $F r\sin\theta$.</li>
+            <li class="en">For rolling: add translational and rotational KE separately.</li>
+            <li class="en">Quote angular answers in rad s⁻¹, rad s⁻², N m.</li>
+          </ol>
+          <ol class="zh">
+            <li>先把 rpm 用 $\omega=2\pi f$ 换成 rad s⁻¹。</li>
+            <li>在 $\Sigma\tau=0$ 中把支点选在未知力作用点。</li>
+            <li>用力臂 $r_\perp$ 或 $Fr\sin\theta$。</li>
+            <li>滚动时把平动动能与转动动能分别相加。</li>
+            <li>角速度、角加速度、力矩分别写 rad s⁻¹、rad s⁻²、N m。</li>
+          </ol></div>
+        <div class="mini"><h4><span class="en">Avoid</span><span class="zh">避免</span></h4>
+          <ol>
+            <li class="en">Using the full distance to the pivot instead of the lever arm.</li>
+            <li class="en">Thinking a sphere beats a hoop because it is heavier — mass cancels.</li>
+            <li class="en">Forgetting $\tfrac12$ in $\tfrac12 I\omega^2$.</li>
+            <li class="en">Using $I=mr^2$ for a disk (that is a hoop).</li>
+            <li class="en">Saying angular momentum increases when arms are pulled in.</li>
+          </ol>
+          <ol class="zh">
+            <li>用支点全距离代替力臂。</li>
+            <li>以为球赢圆环是因为更重——质量会消掉。</li>
+            <li>$\tfrac12 I\omega^2$ 漏掉 ½。</li>
+            <li>圆盘误用 $I=mr^2$（那是圆环）。</li>
+            <li>说收臂时角动量变大（其实是 $\omega$ 变大）。</li>
+          </ol></div>
+      </div>
+      <div class="eq"><span>$$\text{Translation } \longleftrightarrow \text{ Rotation: }\quad F\leftrightarrow\tau,\ m\leftrightarrow I,\ v\leftrightarrow\omega,\ p\leftrightarrow L,\ \tfrac12mv^2\leftrightarrow\tfrac12I\omega^2$$</span><span class="tag">dictionary</span></div>
+    </section>
+
+    <section class="card" id="practice">
+      <div class="k"><span class="en">Practice</span><span class="zh">仿真练习</span></div>
+      <h2><span class="en">Six HL exam-style questions with full solutions</span><span class="zh">六道 HL 仿真题（含完整解答与评分点）</span></h2>
+      <div class="qlist">
+        <div class="q">
+          <div class="qhead"><span class="qno">Q1</span><span class="qtag">MCQ · 1 mark</span><span class="qtag ao">AO1</span></div>
+          <div class="qtext">
+            <p class="en">A uniform beam is pivoted at its centre. A 4.0 N force acts 0.30 m to the left of the pivot, perpendicular to the beam. A second force of 6.0 N acts on the right. At what distance from the pivot must it act to balance the beam?</p>
+            <p class="zh">均匀横梁支点在中心。4.0 N 的力垂直作用在支点左侧 0.30 m 处，右侧 6.0 N 的力应作用在距支点多远处才能使横梁平衡？</p>
+            <ul class="choices"><li><b>A</b> 0.15 m</li><li><b>B</b> 0.20 m</li><li><b>C</b> 0.30 m</li><li><b>D</b> 0.45 m</li></ul>
+          </div>
+          <details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary>
+            <div class="solbody"><p><span class="ansline">Ans B</span></p>
+              <p class="en">$4.0(0.30)=6.0(d)$ → $d=0.20$ m.</p>
+              <p class="zh">$4.0\times0.30=6.0\,d$ → $d=0.20$ m。</p></div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q2</span><span class="qtag">Torque &amp; equilibrium · 5 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A uniform plank of length 4.0 m and mass 18 kg rests on two supports, one at each end. A 60 kg person stands 1.2 m from the left end. Determine the normal force exerted by each support.</p>
+            <p class="zh">长 4.0 m、质量 18 kg 的均匀木板两端各有一个支座。60 kg 的人站在距左端 1.2 m 处。求两个支座的支持力。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">Take moments about the left support: $N_R(4.0)=60(9.81)(1.2)+18(9.81)(2.0)$ → $N_R=\dfrac{706.3+353.2}{4.0}=265$ N.</p>
+              <p class="en">Vertical equilibrium: $N_L+N_R=(60+18)(9.81)=765$ N → $N_L=500$ N.</p>
+              <p class="zh">对左支座取矩：$N_R\times4.0=60\times9.81\times1.2+18\times9.81\times2.0$ → $N_R=265$ N。</p>
+              <p class="zh">竖直方向平衡：$N_L+N_R=78\times9.81=765$ N → $N_L=500$ N。</p>
+              <p class="small"><span class="en">Mark points: weight of plank at centre (1) · moments equation (1) · $N_R$ (1) · vertical balance (1) · $N_L$ (1).</span><span class="zh">得分点：木板重力作用于中心（1）· 力矩方程（1）· $N_R$（1）· 竖直平衡（1）· $N_L$（1）。</span></p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q3</span><span class="qtag">Moment of inertia · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">Two point masses, 2.0 kg and 3.0 kg, are fixed at opposite ends of a light rod of length 0.80 m. The rod rotates about an axis through its midpoint, perpendicular to its length. Calculate (a) the moment of inertia, (b) the rotational kinetic energy when it rotates at 6.0 rad s⁻¹.</p>
+            <p class="zh">两质点 2.0 kg 与 3.0 kg 固定在长 0.80 m 的轻杆两端。杆绕杆中点且垂直于杆的轴转动。求 (a) 转动惯量；(b) 以 6.0 rad s⁻¹ 转动时的转动动能。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) Each mass is 0.40 m from the axis: $I=(2.0+3.0)(0.40)^2=0.80$ kg m².</p>
+              <p class="en">(b) $E_k=\tfrac12 I\omega^2=\tfrac12(0.80)(6.0)^2=14.4$ J.</p>
+              <p class="zh">(a) 两端到轴均为 0.40 m：$I=(2.0+3.0)(0.40)^2=0.80$ kg m²。</p>
+              <p class="zh">(b) $E_k=\tfrac12\times0.80\times6.0^2=14.4$ J。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q4</span><span class="qtag">Rotational dynamics · 5 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A constant torque of 8.0 N m acts on a flywheel of moment of inertia 2.5 kg m², initially at rest. (a) Calculate the angular acceleration. (b) Determine the angular speed after 4.0 s. (c) Find the angle rotated in this time.</p>
+            <p class="zh">恒定力矩 8.0 N m 作用在初始静止、转动惯量 2.5 kg m² 的飞轮上。(a) 求角加速度；(b) 求 4.0 s 后的角速度；(c) 求这段时间转过的角度。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $\alpha=\tau/I=8.0/2.5=3.2$ rad s⁻².</p>
+              <p class="en">(b) $\omega=\alpha t=3.2(4.0)=12.8$ rad s⁻¹.</p>
+              <p class="en">(c) $\theta=\tfrac12\alpha t^2=\tfrac12(3.2)(16)=25.6$ rad (≈ 4.07 revolutions).</p>
+              <p class="zh">(a) $\alpha=\tau/I=3.2$ rad s⁻²；(b) $\omega=12.8$ rad s⁻¹；(c) $\theta=\tfrac12\alpha t^2=25.6$ rad（约 4.07 圈）。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q5</span><span class="qtag">Angular momentum · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A skater spinning at 1.8 rad s⁻¹ has moment of inertia 5.4 kg m². She pulls her arms in, reducing her moment of inertia to 2.1 kg m². Calculate (a) her new angular speed, (b) the ratio of her new kinetic energy to her original kinetic energy.</p>
+            <p class="zh">滑冰者以 1.8 rad s⁻¹ 旋转，转动惯量 5.4 kg m²。收臂后转动惯量减为 2.1 kg m²。求 (a) 新角速度；(b) 新动能与原来动能之比。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $L=I_1\omega_1=5.4(1.8)=9.72$ kg m² s⁻¹ conserved: $\omega_2=L/I_2=9.72/2.1=4.63$ rad s⁻¹.</p>
+              <p class="en">(b) $E_{k,2}/E_{k,1}=(L^2/2I_2)/(L^2/2I_1)=I_1/I_2=5.4/2.1=2.57$. Kinetic energy increases because she does work pulling her arms inward.</p>
+              <p class="zh">(a) $L=5.4\times1.8=9.72$ 守恒：$\omega_2=9.72/2.1=4.63$ rad s⁻¹。</p>
+              <p class="zh">(b) $E_{k,2}/E_{k,1}=I_1/I_2=5.4/2.1=2.57$。动能增大，因为收臂时肌肉做功。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q6</span><span class="qtag">Explain · 4 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext">
+            <p class="en">A solid sphere, a solid cylinder and a thin hoop of the same radius are released from rest from the top of the same incline and roll without slipping. Explain why the sphere reaches the bottom first, without calculating.</p>
+            <p class="zh">同半径的实心球、实心圆柱与薄圆环从同一斜面顶端同时静止释放并纯滚动。不计算，解释为什么实心球最先到达底端。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">All bodies lose the same gravitational potential energy per unit mass $gh$. That energy must be shared between translational KE $\tfrac12 mv^2$ and rotational KE $\tfrac12 I\omega^2$. A larger fraction $I/(mr^2)$ goes into rotation, leaving less available for translation, so the body has a smaller $v$ and smaller acceleration. The sphere has the smallest $I/(mr^2)$ ($\tfrac25$ vs $\tfrac12$ vs 1), so it puts the largest share into translational motion and arrives first — independent of mass and radius.</p>
+              <p class="zh">三个物体每单位质量减少的重力势能 $gh$ 相同，都必须分摊给平动动能 $\tfrac12mv^2$ 与转动动能 $\tfrac12I\omega^2$。$I/(mr^2)$ 越大，转动分走的能量越多，平动获得的就越少，$v$ 和加速度就越小。实心球的 $I/(mr^2)$ 最小（$\tfrac25$，圆盘 $\tfrac12$，圆环 1），平动占比最大，因此最先到底——与质量、半径无关。</p>
+            </div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="pastpapers">
+      <div class="k"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></div>
+      <h2><span class="en">Real IB questions on rigid-body mechanics (HL)</span><span class="zh">刚体力学真题（HL）</span></h2>
+      <p class="en">New-syllabus questions from the 2025–2026 papers. Click a row to preview the original question-paper PDF right here (full-screen viewer, with a new-tab link inside).</p>
+      <p class="zh">取自 2025–2026 新大纲试卷，点击任意一行即在页面内全屏预览原卷 PDF（查看器右上角也可新标签打开）。</p>
+      <div class="pplist">
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q7</span><span class="mk">1 mark</span><span class="ans">Ans B</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">7. Three forces, F1, F2 and F3, are exerted on a uniform rigid bar. The forces on the diagram are not drawn to scale. R is the distance from the…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ3 · Q8</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">8. A cylinder rolls without slipping down an incline. Which quantity increases linearly with time? A. Resultant torque B. Angular acceleration C.…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ3 · Q29</span><span class="mk">1 mark</span><span class="ans">Ans B</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">29. Two straight wires X and Y are fixed close to each other and at right angles. There is a current in each wire. diagram not to scale current X…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A HL TZ3 · Q7</span><span class="mk">1 mark</span><span class="ans">Ans B</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">7. An ice skater is spinning with their arms extended in a fixed position at a constant angular velocity. The ice skater then quickly pulls their…</span></a>
+<a class="pp" href="../papers/2025-05_P1A_HL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2025-05</span><span class="code">P1A HL TZ2 · Q6</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">6. A wheel, initially at rest, rolls without slipping down an incline for 4.0 s. The final angular velocity of the wheel is 5π rad s⁻¹. How many…</span></a>
+<a class="pp" href="../papers/2025-11_P2_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P2 HL TZ1 · Q3</span><span class="mk">5 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">3. A mass–spring system oscillates on a frictionless horizontal surface with simple harmonic motion. The mass m oscillates with angular frequency ω.…</span></a>
+      </div>
+    </section>
+
+    <nav class="pagenav" id="pagenav"><!-- PAGENAV:START -->
+<a class="pv" href="a3-work-energy-and-power.html"><small>← Previous · 上一节</small><span class="en">§A.3 Work, energy and power</span><span class="zh">§A.3 功、能量与功率</span></a>
+<a class="pv home" href="../index.html">Contents · 目录</a>
+<a class="pv next" href="a5-relativity.html"><small>Next · 下一节 →</small><span class="en">§A.5 Relativity</span><span class="zh">§A.5 相对论</span></a>
+<!-- PAGENAV:END --></nav>
+  </main>
+</div>
+
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../assets/ibphys.js"></script>
+<script>
+IBPInitTopic();
+
+/* ===== LAB 1 · Seesaw torque balance ===== */
+(function(){
+  var cv=document.getElementById('cv1'), $=function(id){return document.getElementById(id)};
+  var els={m1:$('l1m1'),d1:$('l1d1'),m2:$('l1m2'),d2:$('l1d2')};
+  var W=820, H=400, g=9.81;
+  var st={ang:0, target:0, t:0};
+  function P(){return {m1:+els.m1.value, d1:+els.d1.value, m2:+els.m2.value, d2:+els.d2.value};}
+  function calc(){
+    var p=P(), t1=p.m1*g*p.d1, t2=p.m2*g*p.d2;
+    return {p:p,t1:t1,t2:t2,net:t1-t2};
+  }
+  function update(){
+    var q=calc(), p=q.p;
+    $('l1m1v').textContent=p.m1.toFixed(1); $('l1d1v').textContent=p.d1.toFixed(1);
+    $('l1m2v').textContent=p.m2.toFixed(1); $('l1d2v').textContent=p.d2.toFixed(1);
+    $('l1t1').innerHTML=q.t1.toFixed(1)+' <small>N m</small>';
+    $('l1t2').innerHTML=q.t2.toFixed(1)+' <small>N m</small>';
+    $('l1net').innerHTML=(q.net>=0?'+':'')+q.net.toFixed(2)+' <small>N m</small>';
+    var bal=Math.abs(q.net)<0.7;
+    $('l1cond').innerHTML = bal ? '<span style="color:#6ee7b7">m₁d₁ = m₂d₂ ✓</span>' : '<span style="color:#fda4af">'+(q.net>0?IBP.t('left side sinks','左侧下沉'):IBP.t('right side sinks','右侧下沉'))+'</span>';
+    $('b1state').textContent = bal ? IBP.t('balanced','平衡') : IBP.t('unbalanced · net torque ','不平衡 · 合力矩 ')+q.net.toFixed(1)+' N m';
+    $('b1state').className='badge '+(bal?'green':'');
+    // physical tilt: tan proportional to net torque, clamped ±0.18 rad
+    st.target=Math.max(-0.16,Math.min(0.16,q.net/160));
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc(), p=q.p;
+    var C={x:410,y:270}, scale=108; // px per m
+    // pivot triangle
+    c.fillStyle='rgba(148,163,184,.35)'; c.beginPath(); c.moveTo(C.x,C.y+4); c.lineTo(C.x-30,C.y+62); c.lineTo(C.x+30,C.y+62); c.closePath(); c.fill();
+    c.fillStyle='#94a3b8'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top'; c.fillText(IBP.t('pivot','支点'), C.x, C.y+68);
+    var L=2.6*scale;
+    c.save(); c.translate(C.x,C.y); c.rotate(-st.ang);
+    // beam
+    var gr=c.createLinearGradient(-L,0,L,0); gr.addColorStop(0,'#cbd5e1'); gr.addColorStop(0.5,'#f1f5f9'); gr.addColorStop(1,'#94a3b8');
+    c.fillStyle=gr; c.beginPath(); c.roundRect(-L,-9,2*L,18,9); c.fill();
+    // tick marks each 0.5 m
+    for(var k=-5;k<=5;k++){ if(k===0) continue; var x=k*0.5*scale; c.strokeStyle='rgba(15,23,42,.35)'; c.lineWidth=1; c.beginPath(); c.moveTo(x,-9); c.lineTo(x,-3); c.stroke(); }
+    // weights
+    function mass(side, m, d, color){
+      var x=side*(-d*scale);
+      c.strokeStyle='rgba(226,232,240,.6)'; c.lineWidth=1.5; c.beginPath(); c.moveTo(x,9); c.lineTo(x,42); c.stroke();
+      c.fillStyle=color; c.beginPath(); c.roundRect(x-22,42,44,44,7); c.fill();
+      c.fillStyle='#0b1220'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle';
+      c.fillText(m+' kg', x, 64);
+      c.fillStyle='#fde68a'; c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textBaseline='bottom';
+      c.fillText(d.toFixed(1)+' m', x, 38);
+    }
+    mass(1, p.m1, p.d1, '#fbbf24');
+    mass(-1, p.m2, p.d2, '#38bdf8');
+    c.restore();
+    // torque indicators (curved arrows near ends)
+    c.fillStyle='#94a3b8'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+    c.fillText(IBP.t('Net torque ','合力矩 ')+(q.net>=0?'+':'')+q.net.toFixed(1)+' N m', 56, 34);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(){
+    st.ang += (st.target-st.ang)*0.12;
+    redraw();
+    requestAnimationFrame(tick);
+  }
+  tick();
+  Object.keys(els).forEach(function(k){els[k].addEventListener('input',function(){update();});});
+  $('l1auto').addEventListener('click',function(){
+    // set d2 so that m1*d1 = m2*d2
+    var p=P(); var nd=Math.max(0.2,Math.min(2.5, p.m1*p.d1/p.m2)); els.d2.value=Math.round(nd*10)/10; update();
+  });
+  $('l1reset').addEventListener('click',function(){els.m1.value=6; els.d1.value=1.5; els.m2.value=9; els.d2.value=1.0; update();});
+  IBP.onLang(function(){update(); redraw();});
+  update();
+})();
+
+/* ===== LAB 2 · Rolling race ===== */
+(function(){
+  var cv=document.getElementById('cv2'), $=function(id){return document.getElementById(id)};
+  var thEl=$('l2th'), rEl=$('l2r');
+  var W=820, H=430, g=9.81;
+  var st={t:0, playing:false, raf:0, last:0, done:false};
+  var shapes=[
+    {id:'sphere', k:2/5, color:'#fbbf24', label:'Sphere 2/5', zh:'实心球 2/5'},
+    {id:'disk',   k:1/2, color:'#38bdf8', label:'Disk 1/2', zh:'圆盘 1/2'},
+    {id:'hoop',   k:1,   color:'#fb7185', label:'Hoop 1', zh:'圆环 1'}
+  ];
+  function P(){return {th:+thEl.value, R:+rEl.value};}
+  function update(){
+    var p=P(), s=Math.sin(p.th*Math.PI/180);
+    $('l2thv').textContent=p.th+'°'; $('l2rv').textContent=p.R.toFixed(2);
+    $('l2as').innerHTML=(g*s/(1+2/5)).toFixed(2)+' <small>m s⁻²</small>';
+    $('l2ad').innerHTML=(g*s/(1+1/2)).toFixed(2)+' <small>m s⁻²</small>';
+    $('l2ah').innerHTML=(g*s/(1+1)).toFixed(2)+' <small>m s⁻²</small>';
+    $('l2ord').textContent = IBP.t('sphere → disk → hoop','实心球 → 圆盘 → 圆环');
+    $('b2win').textContent = st.done ? IBP.t('finish: sphere → disk → hoop','到达顺序：球 → 盘 → 环') : IBP.t('sphere wins (any R, m)','实心球赢（与 R、m 无关）');
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var p=P(), th=p.th*Math.PI/180;
+    var topX=90, topY=54, L=640, botY=topY+L*Math.sin(th), botX=topX+L*Math.cos(th);
+    // ramp
+    c.strokeStyle='rgba(226,232,240,.5)'; c.lineWidth=3; c.beginPath(); c.moveTo(topX,topY); c.lineTo(botX,botY); c.stroke();
+    c.fillStyle='rgba(99,102,241,.10)'; c.beginPath(); c.moveTo(topX,topY); c.lineTo(botX,botY); c.lineTo(topX,botY); c.closePath(); c.fill();
+    c.strokeStyle='rgba(226,232,240,.35)'; c.beginPath(); c.moveTo(topX,botY); c.lineTo(botX,botY); c.stroke();
+    // angle
+    c.strokeStyle='rgba(251,191,36,.8)'; c.lineWidth=1.5; c.beginPath(); c.arc(botX,botY,56,Math.PI-th,Math.PI); c.stroke();
+    c.fillStyle='#fde68a'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle'; c.fillText(p.th+'°', botX-64, botY-16);
+    var ux=Math.cos(th), uy=Math.sin(th), nx=-Math.sin(th), ny=Math.cos(th);
+    var Rpx=12+p.R*30;
+    // time to travel L: s = 0.5 a t^2 -> t=sqrt(2L/a)
+    shapes.forEach(function(sh, idx){
+      var a=g*Math.sin(th)/(1+sh.k);
+      var tEnd=Math.sqrt(2*L/(a*90)); // L px ~ metres*90? physical distance L_m = L/90 (assume 1 m = 90 px)
+      var tNow=Math.min(st.t, tEnd);
+      var sPx=0.5*a*90*tNow*tNow;
+      var off=(idx-1)*30; // lanes perpendicular to slope
+      // start slightly down the slope
+      var startS=42;
+      var sx=topX+(startS+sPx)*ux + off*nx, sy=topY+(startS+sPx)*uy + off*ny;
+      // finish line marker per lane
+      var fx=topX+(L)*ux + off*nx, fy=topY+(L)*uy + off*ny;
+      c.strokeStyle='rgba(148,163,184,.3)'; c.setLineDash([4,4]); c.beginPath(); c.moveTo(topX+off*nx-8*nx, topY+off*ny-8*ny); c.lineTo(fx,fy); c.setLineDash([]); c.stroke();
+      // object
+      c.save(); c.translate(sx,sy);
+      // shadow
+      c.fillStyle='rgba(0,0,0,.3)'; c.beginPath(); c.ellipse(0,4,Rpx,5,0,0,6.3); c.fill();
+      c.fillStyle=sh.color; c.beginPath(); c.arc(0,0,Rpx,0,6.3); c.fill();
+      // spin indicator
+      var ang=(sPx/ (Rpx*60)) ; // rolling rotation
+      c.strokeStyle='rgba(15,23,42,.65)'; c.lineWidth=2.4; c.beginPath(); c.moveTo(0,0); c.lineTo(Math.cos(ang)*Rpx*0.8, Math.sin(ang)*Rpx*0.8); c.stroke();
+      if(sh.id==='hoop'){ c.fillStyle='rgba(15,23,42,.85)'; c.beginPath(); c.arc(0,0,Rpx*0.55,0,6.3); c.fill(); }
+      c.restore();
+      // label near finish
+      c.fillStyle=sh.color; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='middle';
+      c.fillText(IBP.t(sh.label.replace('Sphere','sphere').replace('Disk','disk').replace('Hoop','hoop'), sh.zh), fx+18, fy+off*1 - 0);
+    });
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function stop(){st.playing=false; cancelAnimationFrame(st.raf); $('l2run').textContent='▶ '+IBP.t('Race','比赛');}
+  function loop(ts){
+    if(!st.playing)return;
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    var p=P(), th=p.th*Math.PI/180, aMax=g*Math.sin(th)/(1+2/5);
+    var tMax=Math.sqrt(2*(640/90)/(aMax));
+    st.t+=dt*1.0;
+    if(st.t>=tMax+0.4){st.t=tMax; st.playing=false; st.done=true; update(); redraw(); $('l2run').textContent='▶ '+IBP.t('Race','比赛'); return;}
+    redraw(); st.raf=requestAnimationFrame(loop);
+  }
+  $('l2run').addEventListener('click',function(){
+    if(st.playing){stop(); return;}
+    st.t=0; st.done=false; st.playing=true; st.last=0; update(); $('l2run').textContent='❚❚ '+IBP.t('Pause','暂停');
+    st.raf=requestAnimationFrame(loop);
+  });
+  $('l2reset').addEventListener('click',function(){stop(); st.t=0; st.done=false; update(); redraw();});
+  [thEl,rEl].forEach(function(el){el.addEventListener('input',function(){stop(); st.t=0; st.done=false; update(); redraw();});});
+  IBP.onLang(function(){update(); redraw();});
+  update();
+})();
+
+/* ===== LAB 3 · Spinning skater ===== */
+(function(){
+  var cv=document.getElementById('cv3'), $=function(id){return document.getElementById(id)};
+  var sEl=$('l3s');
+  var W=820, H=420, LCONST=12;
+  var st={ang:0, playing:true, raf:0, last:0, w:2};
+  function getI(){ var s=+sEl.value; return 9 - 7*s; } // 9 (arms out) -> 2 (arms in)
+  function update(){
+    var I=getI(), w=LCONST/I, E=0.5*I*w*w;
+    st.w=w;
+    $('l3sv').textContent=(+sEl.value).toFixed(2);
+    $('l3I').innerHTML=I.toFixed(2)+' <small>kg m²</small>';
+    $('l3w').innerHTML=w.toFixed(2)+' <small>rad s⁻¹</small>';
+    $('l3E').innerHTML=E.toFixed(1)+' <small>J</small>';
+    $('l3L').innerHTML=LCONST.toFixed(1)+' <small>kg m² s⁻¹</small>';
+    $('b3w').textContent='ω = '+w.toFixed(2)+' rad s⁻¹';
+    $('b3L').textContent='L = '+LCONST.toFixed(1)+' kg m² s⁻¹';
+    $('l3play').textContent = st.playing ? '❚❚ '+IBP.t('Pause','暂停') : '▶ '+IBP.t('Play','播放');
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var I=getI(), s=(9-I)/7, cx=410, cy=210;
+    // ice rink circles
+    c.strokeStyle='rgba(148,163,184,.18)'; c.lineWidth=1.4; c.beginPath(); c.arc(cx,cy,150,0,6.3); c.stroke();
+    c.strokeStyle='rgba(148,163,184,.12)'; c.beginPath(); c.arc(cx,cy,96,0,6.3); c.stroke();
+    // spinning trail arcs
+    for(var k=0;k<3;k++){
+      c.strokeStyle='rgba(56,189,248,'+(0.22-k*0.06)+')'; c.lineWidth=2;
+      c.beginPath(); c.arc(cx,cy,150-k*18, st.ang-k*0.9, st.ang-k*0.9+0.8); c.stroke();
+    }
+    // skater: top view
+    var arm=rFromS(s); // arm length px
+    c.save(); c.translate(cx,cy); c.rotate(st.ang);
+    // arms
+    c.strokeStyle='#38bdf8'; c.lineCap='round'; c.lineWidth=13;
+    c.beginPath(); c.moveTo(-arm,-8); c.quadraticCurveTo(0,-arm*0.34, arm,-8); c.stroke();
+    c.fillStyle='#bae6fd'; c.beginPath(); c.arc(-arm,-8,8,0,6.3); c.fill(); c.beginPath(); c.arc(arm,-8,8,0,6.3); c.fill();
+    // torso
+    c.fillStyle='#fbbf24'; c.beginPath(); c.ellipse(0,0,26,34,0,0,6.3); c.fill();
+    c.fillStyle='#1f1300'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle'; c.fillText('I = '+I.toFixed(1), 0, 0);
+    // head
+    c.fillStyle='#ffd9b3'; c.beginPath(); c.arc(0,-44,14,0,6.3); c.fill();
+    c.fillStyle='#78350f'; c.beginPath(); c.arc(0,-49,14,Math.PI,2*Math.PI); c.fill();
+    c.restore();
+    // arrows: omega (amber) & L (cyan)
+    IBP.arrow(c,cx+190,cy+96,cx+190+st.w*14,cy+96,'#fbbf24',2.4,8);
+    IBP.label(c,IBP.t('ω = ','ω = ')+st.w.toFixed(2)+' rad s⁻¹', cx+190, cy+120,{color:'#fde68a',size:12,align:'center'});
+    IBP.arrow(c,cx-190,cy+96,cx-190+LCONST*8,cy+96,'#38bdf8',2.4,8);
+    IBP.label(c,IBP.t('L = constant','L = 常数'), cx-190, cy+120,{color:'#7dd3fc',size:12,align:'center'});
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText(IBP.t('Top view · arms out: large I, slow spin · arms in: small I, fast spin','俯视图 · 展臂：I 大、转得慢；收臂：I 小、转得快'), 62, H-34);
+  }
+  function rFromS(s){ return 150 - s*95; }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(ts){
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    if(st.playing){ st.ang+=st.w*dt*0.6; redraw(); }
+    st.raf=requestAnimationFrame(tick);
+  }
+  $('l3play').addEventListener('click',function(){st.playing=!st.playing; st.last=0; update();});
+  sEl.addEventListener('input',function(){update(); redraw();});
+  $('l3reset').addEventListener('click',function(){sEl.value=0.57; st.ang=0; st.playing=true; update(); redraw();});
+  IBP.onLang(function(){update(); redraw();});
+  update();
+  st.raf=requestAnimationFrame(tick);
+})();
+
+/* ============================================================
+   LAB 4 · Flywheel moment of inertia (HL experiment)
+   ============================================================ */
+(function(){
+  var cv=document.getElementById('cv4'), $=function(id){return document.getElementById(id)};
+  var mEl=$('l4m'), rEl=$('l4r'), hEl=$('l4h'), W=820, H=450;
+  var G=9.81, ITRUE=0.012;
+  var runs=[], st={y:0, playing:false, raf:0, last:0, t:0};
+  function sim(mg,rcm,h){
+    var m=mg/1000, r=rcm/100;
+    var a=m*G*r*r/(ITRUE+m*r*r);
+    var t=Math.sqrt(2*h/a);
+    var alpha=a/r, tau=m*(G-a)*r;
+    return {m:m, r:r, h:h, a:a, t:t, alpha:alpha, tau:tau, mg:mg, rcm:rcm};
+  }
+  function fit(){
+    if(runs.length<2) return null;
+    var sx=0,sy=0,sxx=0,sxy=0,n=runs.length;
+    runs.forEach(function(o){sx+=o.alpha; sy+=o.tau; sxx+=o.alpha*o.alpha; sxy+=o.alpha*o.tau;});
+    var den=n*sxx-sx*sx;
+    return den?(n*sxy-sx*sy)/den:null;
+  }
+  function update(){
+    var q=sim(+mEl.value,+rEl.value,+hEl.value), I=fit();
+    $('l4mv').textContent=(+mEl.value);
+    $('l4rv').textContent=(+rEl.value).toFixed(1);
+    $('l4hv').textContent=(+hEl.value).toFixed(2);
+    $('l4a').innerHTML=q.a.toFixed(2)+' <small>m s⁻²</small>';
+    $('l4t').innerHTML=q.t.toFixed(2)+' <small>s</small>';
+    $('l4tau').innerHTML=q.tau.toFixed(2)+' <small>N m</small>';
+    if(I){ $('l4Ifitv').innerHTML=I.toFixed(4)+' <small>kg m²</small>'; $('b4Ifit').textContent='I = '+I.toFixed(4)+' kg m²'; }
+    else { $('l4Ifitv').innerHTML='— <small>kg m²</small>'; $('b4Ifit').textContent='drop & record'; }
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=sim(+mEl.value,+rEl.value,+hEl.value);
+    // ---- flywheel (left)
+    var cx=140, cy=150, R=64;
+    var ang = st.playing ? (0.5*q.alpha*st.t*st.t) : 0;
+    // drop progress
+    var dropFrac = st.playing ? Math.min(1, st.y/q.h) : 0;
+    // frame stand
+    c.strokeStyle='rgba(148,163,184,.35)'; c.lineWidth=3;
+    c.beginPath(); c.moveTo(cx,cy); c.lineTo(cx,cy+R+78); c.moveTo(cx-46,cy+R+78); c.lineTo(cx+46,cy+R+78); c.stroke();
+    // wheel body
+    var wg=c.createRadialGradient(cx-R*0.25,cy-R*0.3,4,cx,cy,R);
+    wg.addColorStop(0,'#475569'); wg.addColorStop(.6,'#1e293b'); wg.addColorStop(1,'#0f172a');
+    c.fillStyle=wg; c.beginPath(); c.arc(cx,cy,R,0,6.3); c.fill();
+    c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=2; c.stroke();
+    c.strokeStyle='rgba(148,163,184,.22)'; c.lineWidth=1;
+    [0.35,0.6,0.85].forEach(function(f){ c.beginPath(); c.arc(cx,cy,R*f,0,6.3); c.stroke(); });
+    // spokes rotating with angle
+    for(var k=0;k<6;k++){
+      var a=ang+k*Math.PI/3;
+      c.strokeStyle='rgba(125,211,252,.35)'; c.lineWidth=2;
+      c.beginPath(); c.moveTo(cx+8*Math.cos(a),cy+8*Math.sin(a)); c.lineTo(cx+(R-5)*Math.cos(a),cy+(R-5)*Math.sin(a)); c.stroke();
+      c.fillStyle='rgba(226,232,240,.7)'; c.beginPath(); c.arc(cx+(R-9)*Math.cos(a),cy+(R-9)*Math.sin(a),2.2,0,6.3); c.fill();
+    }
+    // marker on rim to show rotation
+    var ma=ang-Math.PI/2;
+    c.fillStyle='#fbbf24'; c.beginPath(); c.arc(cx+(R-14)*Math.cos(ma),cy+(R-14)*Math.sin(ma),4.2,0,6.3); c.fill();
+    // axle
+    c.fillStyle='#94a3b8'; c.beginPath(); c.arc(cx,cy,q.r*100*4.2+8,0,6.3); c.fill();
+    c.fillStyle='#0f172a'; c.beginPath(); c.arc(cx,cy,3.2,0,6.3); c.fill();
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='bottom';
+    c.fillText(IBP.t('flywheel + axle r','飞轮 + 轴 r'), cx, cy-R-16);
+    // string + hanging mass
+    var yTop=cy+q.r*100*4.2+8, yBot=cy+R+40+42;
+    var yy = yBot + dropFrac*(q.h*95);
+    var mx=cx+q.r*100*4.2+13;
+    c.strokeStyle='rgba(226,232,240,.7)'; c.lineWidth=1.6;
+    c.beginPath(); c.moveTo(cx+10,yTop-8); c.lineTo(mx,yTop+4); c.lineTo(mx,yy-4); c.stroke();
+    var bh=22, bw=36;
+    var gr=c.createLinearGradient(mx-bw/2,yy-bw/2,mx+bw/2,yy+bh);
+    gr.addColorStop(0,'#fbbf24'); gr.addColorStop(1,'#b45309');
+    c.fillStyle=gr; c.beginPath(); c.roundRect(mx-bw/2,yy-6,bw,bh,5); c.fill();
+    c.fillStyle='#1f1300'; c.font='700 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle';
+    c.fillText(q.mg+' g', mx, yy+5);
+    // height arrow
+    if(dropFrac>0.01){
+      c.strokeStyle='rgba(251,191,36,.7)'; c.lineWidth=1.4;
+      c.beginPath(); c.moveTo(cx-R-24,yBot); c.lineTo(cx-R-24,yBot+q.h*95); c.stroke();
+      c.beginPath(); c.moveTo(cx-R-28,yBot+q.h*95*0.5); c.lineTo(cx-R-20,yBot+q.h*95*0.5); c.stroke();
+      c.fillStyle='#fde68a'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+      c.fillText('h = '+q.h.toFixed(2)+' m', cx-R-30, yBot+q.h*95*0.5);
+    }
+    // ---- graph (right)
+    var gx=420, gy=78, gw=345, gh=270;
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    var aMax=24, tMax=0.35;
+    function X(v){return gx+gw*v/aMax;} function Y(v){return gy+gh-(gh-8)*v/tMax;}
+    for(var j=1;j<=4;j++){ var yy2=Y(j*tMax/4); c.strokeStyle='rgba(148,163,184,.12)'; c.beginPath(); c.moveTo(gx,yy2); c.lineTo(gx+gw,yy2); c.stroke(); }
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('τ / N m', gx+6, gy-6);
+    c.textAlign='right'; c.fillText('α / rad s⁻²', gx+gw, gy+gh+16);
+    var I=fit();
+    if(I){
+      c.strokeStyle='rgba(251,191,36,.95)'; c.lineWidth=2.2;
+      var aE=Math.min(aMax, 0.34/I);
+      c.beginPath(); c.moveTo(X(0),Y(0)); c.lineTo(X(aE),Y(I*aE)); c.stroke();
+      c.fillStyle='#fde68a'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+      c.fillText('slope = I = '+I.toFixed(4)+' kg m²', gx+12, gy+10);
+    }
+    runs.forEach(function(o){
+      var px=X(o.alpha), py=Y(o.tau);
+      c.fillStyle='#38bdf8'; c.beginPath(); c.arc(px,py,4.4,0,6.3); c.fill();
+      c.strokeStyle='rgba(15,23,42,.6)'; c.lineWidth=1; c.stroke();
+    });
+    // live point
+    var lx=X(q.alpha), ly=Y(q.tau);
+    c.strokeStyle='rgba(255,255,255,.8)'; c.lineWidth=1.3;
+    c.beginPath(); c.moveTo(lx-7,ly); c.lineTo(lx+7,ly); c.moveTo(lx,ly-7); c.lineTo(lx,ly+7); c.stroke();
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function stop(){ st.playing=false; cancelAnimationFrame(st.raf); st.t=0;
+    $('l4drop').innerHTML='▶ <span class="en">Drop &amp; record</span><span class="zh">下落并记录</span>'; }
+  function loop(ts){
+    if(!st.playing) return;
+    if(!st.last) st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts; st.t+=dt;
+    var q=sim(+mEl.value,+rEl.value,+hEl.value);
+    st.y=0.5*q.a*st.t*st.t;
+    if(st.y>=q.h){ st.y=q.h; stop(); update(); redraw(); return; }
+    redraw(); st.raf=requestAnimationFrame(loop);
+  }
+  $('l4drop').addEventListener('click',function(){
+    if(st.playing) return;
+    var q=sim(+mEl.value,+rEl.value,+hEl.value);
+    if(!runs.some(function(o){return Math.abs(o.alpha-q.alpha)<1e-6;})) runs.push(q);
+    st.t=0; st.y=0; st.playing=true; st.last=0;
+    $('l4drop').innerHTML='❚❚ <span class="en">Falling…</span><span class="zh">下落中…</span>';
+    update(); redraw(); st.raf=requestAnimationFrame(loop);
+  });
+  $('l4clear').addEventListener('click',function(){ stop(); runs=[]; st.y=0; update(); redraw(); });
+  [mEl,rEl,hEl].forEach(function(el){ el.addEventListener('input',function(){ stop(); st.y=0; update(); redraw(); }); });
+  IBP.onLang(function(){ update(); redraw(); });
+  [100,200,300,400].forEach(function(m){ runs.push(sim(m,4,0.80)); });
+  update(); redraw();
+})();
+</script>
+</body>
+</html>

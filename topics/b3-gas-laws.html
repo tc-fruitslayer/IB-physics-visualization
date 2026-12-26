@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="B">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>§B.3 Gas laws · 气体定律 | IB DP Physics · Visual Lab</title>
+<script>(function(){try{var l=localStorage.getItem('ibphys_lang_v1');if(l==='zh'||l==='en')document.documentElement.setAttribute('data-lang',l);}catch(e){}})();</script>
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/ibphys.css">
+</head>
+<body data-theme="B">
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../index.html">
+      <span class="logo">φ</span>
+      <span><span class="bname">IB DP Physics · Visual Lab</span><br><span class="bsub">Theme B · The particulate nature of matter</span></span>
+    </a>
+    <div class="crumb"><span class="sep">/</span><span>Theme B</span><span class="sep">/</span><b>§B.3</b><span class="en">Gas laws</span><span class="zh">气体定律</span></div>
+    <div class="spacer"></div>
+    <a class="backlink" href="../index.html">← <span class="en">Contents</span><span class="zh">目录</span></a>
+    <div class="langswitch" role="group" aria-label="Language">
+      <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang-btn="zh" aria-pressed="false">中文</button>
+    </div>
+  </div>
+</header>
+
+<div class="page">
+  <aside class="sidebar">
+    <div class="sidebox">
+      <div class="sidelabel"><span class="en">On this page</span><span class="zh">本页目录</span></div>
+      <a href="#model"><span class="en">1 · The ideal gas model</span><span class="zh">1 · 理想气体模型</span></a>
+      <a href="#equation"><span class="en">2 · Ideal gas equation</span><span class="zh">2 · 理想气体方程</span></a>
+      <a href="#kinetic"><span class="en">3 · Kinetic theory &amp; pressure</span><span class="zh">3 · 分子动理论与压强</span></a>
+      <a href="#maxwell"><span class="en">4 · Maxwell–Boltzmann distribution</span><span class="zh">4 · 麦克斯韦-玻尔兹曼分布</span></a>
+      <a href="#lab1"><span class="en">Lab 1 · Gas piston</span><span class="zh">实验 1 · 气体活塞</span></a>
+      <a href="#lab2"><span class="en">Lab 2 · Maxwell–Boltzmann</span><span class="zh">实验 2 · 麦克斯韦-玻尔兹曼分布</span></a>
+      <a href="#lab3"><span class="en">Lab 3 · Gas law explorer</span><span class="zh">实验 3 · 气体定律图像</span></a>
+      <a href="#lab4"><span class="en">Lab 4 · Gas pressure vs temperature</span><span class="zh">实验 4 · 气体压强–温度关系</span></a>
+      <a href="#derive"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></a>
+      <a href="#bookex"><span class="en">Book worked examples</span><span class="zh">教材例题精解</span></a>
+      <a href="#exam"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></a>
+      <a href="#practice"><span class="en">Practice questions</span><span class="zh">仿真练习</span></a>
+      <a href="#pastpapers"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></a>
+      <div class="sidefoot">
+        <span class="en">Book §B.3 · pp. 234–256<br>4 interactive labs · 7 exam-style questions</span>
+        <span class="zh">教材 §B.3 · 第 234–256 页<br>4 个互动实验 · 7 道仿真考题</span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="maincol">
+    <section class="thero">
+      <div class="kicker"><span class="chip acc">B.3</span><span class="chip">SL + HL</span><span class="en">A gas is a crowd of tiny balls</span><span class="zh">气体是一群疯狂的小球</span></div>
+      <h1><span class="en">Gas laws</span><span class="zh">气体定律</span></h1>
+      <p class="tlead"><span class="en">Pressure, volume and temperature are linked by one equation — and that equation is just Newton's laws applied to countless elastic collisions of molecules.</span><span class="zh">压强、体积与温度由一个方程联系起来——而这个方程不过是把牛顿定律用在无数分子的弹性碰撞上。</span></p>
+      <div class="tmeta">
+        <span><i></i><span class="en">Book pp. 234–256</span><span class="zh">教材 p.234–256</span></span>
+        <span><i></i><span class="en">4 labs</span><span class="zh">4 个实验</span></span>
+        <span><i></i><span class="en">6 practice questions</span><span class="zh">6 道练习</span></span>
+        <span><i></i><span class="en">2025 syllabus</span><span class="zh">2025 新大纲</span></span>
+      </div>
+    </section>
+
+    <section class="card" id="model">
+      <div class="k"><span class="en">01 · The ideal gas model</span><span class="zh">01 · 理想气体模型</span></div>
+      <h2><span class="en">Five assumptions that make the maths work</span><span class="zh">让数学成立的五条假设</span></h2>
+      <ol>
+        <li class="en">A gas consists of a very large number of identical particles in random, continuous motion.</li>
+        <li class="en">Particles occupy negligible volume compared with the container.</li>
+        <li class="en">No attractive or repulsive forces between particles except during collisions (so internal energy is purely kinetic).</li>
+        <li class="en">All collisions (particle–wall and particle–particle) are perfectly elastic.</li>
+        <li class="en">Newtonian mechanics applies; each collision with the wall is brief and the force on the wall is the rate of change of momentum.</li>
+      </ol>
+      <ol class="zh">
+        <li>气体由极大数量、全同的粒子组成，做连续无规则运动。</li>
+        <li>粒子自身体积远小于容器体积，可忽略。</li>
+        <li>除碰撞瞬间外粒子间无相互作用，故内能全为动能。</li>
+        <li>所有碰撞（粒子—壁、粒子—粒子）均为完全弹性碰撞。</li>
+        <li>服从牛顿力学；每次撞壁时间极短，器壁受力等于动量变化率。</li>
+      </ol>
+      <div class="warnbox"><b><span class="en">When does a real gas fail?</span><span class="zh">真实气体何时失效？</span></b>
+        <span class="en"> At very high pressure (particles close together → volume not negligible, forces matter) or very low temperature near condensation (attractive forces matter → liquefaction).</span>
+        <span class="zh">压强很高（粒子靠得太近，体积不可忽略、分子力显著）或温度很低接近凝结（引力显著、会液化）时，理想气体模型失效。</span>
+      </div>
+    </section>
+
+    <section class="card" id="equation">
+      <div class="k"><span class="en">02 · Ideal gas equation</span><span class="zh">02 · 理想气体方程</span></div>
+      <h2><span class="en">Three laws folded into one</span><span class="zh">三个定律合成一个方程</span></h2>
+      <p class="en">Boyle's law ($pV=$ const at fixed $T$), Charles' law ($V\propto T$ at fixed $p$) and Gay-Lussac's law ($p\propto T$ at fixed $V$) combine into the ideal gas equation. Temperature <strong>must</strong> be in kelvin.</p>
+      <p class="zh">玻意耳定律（$T$ 不变 $pV$ 常数）、查理定律（$p$ 不变 $V\propto T$）、盖-吕萨克定律（$V$ 不变 $p\propto T$）合成理想气体方程。温度<strong>必须</strong>用开尔文。</p>
+      <div class="eq"><span>$$pV=nRT=NkT,\qquad p_1V_1/T_1=p_2V_2/T_2,\qquad R=8.31\ \mathrm{J\,mol^{-1}K^{-1}},\ k=1.38\times10^{-23}\ \mathrm{J\,K^{-1}}$$</span><span class="tag">ideal gas</span></div>
+      <table class="tbl">
+        <thead><tr><th><span class="en">Law</span><span class="zh">定律</span></th><th><span class="en">Fixed</span><span class="zh">不变</span></th><th><span class="en">Relation</span><span class="zh">关系</span></th><th><span class="en">Graph</span><span class="zh">图像</span></th></tr></thead>
+        <tbody>
+          <tr><td><span class="en">Boyle</span><span class="zh">玻意耳</span></td><td>$T$, $n$</td><td>$pV=$ const</td><td><span class="en">$p$ vs $V$: hyperbola; $p$ vs $1/V$: straight line through origin</span><span class="zh">$p$–$V$ 双曲线；$p$–$1/V$ 过原点直线</span></td></tr>
+          <tr><td><span class="en">Charles</span><span class="zh">查理</span></td><td>$p$, $n$</td><td>$V/T=$ const</td><td><span class="en">$V$ vs $T$/K: straight line through origin</span><span class="zh">$V$–$T$/K 过原点直线</span></td></tr>
+          <tr><td><span class="en">Gay-Lussac</span><span class="zh">盖-吕萨克</span></td><td>$V$, $n$</td><td>$p/T=$ const</td><td><span class="en">$p$ vs $T$/K: straight line through origin</span><span class="zh">$p$–$T$/K 过原点直线</span></td></tr>
+        </tbody>
+      </table>
+      <div class="okbox"><b><span class="en">Avogadro's law:</span><span class="zh">阿伏伽德罗定律：</span></b>
+        <span class="en"> Equal volumes of ideal gases at the same $p$ and $T$ contain equal numbers of molecules; $n=N/N_A$, $N_A=6.02\times10^{23}\ \mathrm{mol^{-1}}$.</span>
+        <span class="zh">同温同压下，同体积的理想气体含有相同数目的分子；$n=N/N_A$，$N_A=6.02\times10^{23}\ \mathrm{mol^{-1}}$。</span>
+      </div>
+    </section>
+
+    <section class="card" id="kinetic">
+      <div class="k"><span class="en">03 · Kinetic theory</span><span class="zh">03 · 分子动理论</span></div>
+      <h2><span class="en">Where pressure comes from</span><span class="zh">压强从哪里来</span></h2>
+      <p class="en">Each molecule bouncing off a wall changes momentum by $\Delta p=2mv_x$. In a box of side $L$, the molecule hits that wall every $2L/v_x$ seconds, giving an average force $mv_x^2/L$. Summing over $N$ molecules and three dimensions gives:</p>
+      <p class="zh">分子每次撞壁动量变化 $\Delta p=2mv_x$；在边长 $L$ 的盒子里它每隔 $2L/v_x$ 秒撞同一面墙，平均力 $mv_x^2/L$。对 $N$ 个分子、三个方向求和得：</p>
+      <div class="eq"><span>$$pV=\frac13 Nm\overline{c^2},\qquad \overline{E_k}=\frac32 kT\ \text{(per molecule)},\qquad U=\frac32 NkT=\frac32 nRT\ \text{(monatomic)}$$</span><span class="tag">kinetic theory</span></div>
+      <p class="en">Absolute temperature is therefore a direct measure of the average random kinetic energy of particles: doubling $T$ (in K) doubles $\overline{E_k}$. For a monatomic ideal gas the internal energy is purely translational kinetic energy, $U=\tfrac32 NkT$.</p>
+      <p class="zh">因此绝对温度直接量度粒子平均无规则动能：$T$（K）翻倍，$\overline{E_k}$ 翻倍。单原子理想气体的内能全为平动动能，$U=\tfrac32 NkT$。</p>
+      <div class="eq"><span>$$c_{\text{rms}}=\sqrt{\overline{c^2}}=\sqrt{\frac{3kT}{m}}=\sqrt{\frac{3RT}{M}}$$</span><span class="tag">rms speed</span></div>
+    </section>
+
+    <section class="card" id="maxwell">
+      <div class="k"><span class="en">04 · Maxwell–Boltzmann distribution</span><span class="zh">04 · 麦克斯韦-玻尔兹曼分布</span></div>
+      <h2><span class="en">Not all molecules move at the same speed</span><span class="zh">分子速率各不相同</span></h2>
+      <p class="en">The distribution of molecular speeds is sketched as a curve starting at 0, rising to a peak at the <strong>most probable speed</strong> and tailing off to high speeds. Three speeds are useful: most probable $c_p=\sqrt{2kT/m}$, mean $\bar c=\sqrt{8kT/\pi m}$, and rms $c_{\text{rms}}=\sqrt{3kT/m}$ (so $c_p&lt;\bar c&lt;c_{\text{rms}}$).</p>
+      <p class="zh">分子速率分布曲线从 0 出发，在<strong>最概然速率</strong>处达峰，再向高速端拖尾。三个特征速率：最概然 $c_p=\sqrt{2kT/m}$、平均 $\bar c=\sqrt{8kT/\pi m}$、方均根 $c_{\text{rms}}=\sqrt{3kT/m}$（因此 $c_p&lt;\bar c&lt;c_{\text{rms}}$）。</p>
+      <ul>
+        <li class="en"><strong>Raise $T$:</strong> the curve's peak moves right and gets lower, but the total area stays constant (same number of molecules); the high-speed tail grows — evaporation, reaction rates and escape from atmospheres all speed up.</li>
+        <li class="zh"><strong>升高 $T$：</strong>峰值右移、变矮，总面积不变（分子数不变）；高速尾部增大——蒸发、反应速率、大气逃逸都会加快。</li>
+        <li class="en"><strong>Change the gas:</strong> heavier molecules (larger $m$) have slower typical speeds at the same $T$ — hence hydrogen escapes Earth's atmosphere more easily than oxygen.</li>
+        <li class="zh"><strong>换气体：</strong>同温下质量 $m$ 越大，典型速率越小——所以氢气比氧气更容易逃出地球大气。</li>
+      </ul>
+    </section>
+
+    <!-- LAB 1 -->
+    <section class="lab" id="lab1">
+      <div class="labhead">
+        <div class="labnum">01</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Gas piston</span><span class="zh">互动实验 · 气体活塞</span></div>
+          <h3><span class="en">Squeeze or heat the gas — watch pressure and particle speed respond</span><span class="zh">压缩或加热气体——看压强与粒子速率如何响应</span></h3>
+          <p><span class="en">$n=1$ mol fixed. Move the piston (volume) and heat (temperature); read $p=nRT/V$ and check $pV/T$ stays constant.</span><span class="zh">固定 $n=1$ mol。拖动活塞改变体积、调节温度；读 $p=nRT/V$，验证 $pV/T$ 恒定。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv1"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b1p">p = 0 kPa</span><span class="badge green" id="b1c">pV/T = const</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$V$ / L</label><input id="l1V" type="range" min="8" max="40" step="1" value="20"><span class="v" id="l1Vv">20</span></div>
+        <div class="ctl"><label>$T$ / K</label><input id="l1T" type="range" min="150" max="1000" step="10" value="300"><span class="v" id="l1Tv">300</span></div>
+        <button type="button" class="lbtn amber" id="l1play">❚❚ Pause</button>
+        <button type="button" class="lbtn" data-preset="10,300">Squeeze (½ V)</button>
+        <button type="button" class="lbtn" data-preset="20,600">Heat ×2</button>
+        <button type="button" class="lbtn ghost" id="l1reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro accent"><div class="rl">$p=nRT/V$</div><div class="rv" id="l1pr">125 <small>kPa</small></div></div>
+        <div class="ro"><div class="rl">$pV$</div><div class="rv" id="l1pv">2.49 <small>kJ</small></div></div>
+        <div class="ro"><div class="rl">$pV/T$</div><div class="rv" id="l1pvt">8.31 <small>J K⁻¹</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">avg molecular speed</span><span class="zh">平均分子速率</span></div><div class="rv" id="l1v">— <small>m s⁻¹</small></div></div>
+      </div>
+    </section>
+
+    <!-- LAB 2 -->
+    <section class="lab" id="lab2">
+      <div class="labhead">
+        <div class="labnum">02</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Maxwell–Boltzmann distribution</span><span class="zh">互动实验 · 麦克斯韦-玻尔兹曼分布</span></div>
+          <h3><span class="en">Heat it up or pick a heavier gas — watch the peak move</span><span class="zh">升温或换更重的气体——看峰值如何移动</span></h3>
+          <p><span class="en">The shaded area is the fraction of molecules faster than the escape speed (only illustrative). Total area under each curve is constant.</span><span class="zh">阴影面积表示速率超过逃逸速率的分子比例（仅示意）。每条曲线下总面积恒定。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv2"></canvas>
+          <div class="overlay"><span class="badge amber" id="b2T">T = 300 K</span><span class="badge" id="b2gas">N₂</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$T$ / K</label><input id="l2T" type="range" min="100" max="1500" step="10" value="300"><span class="v" id="l2Tv">300</span></div>
+        <div class="ctl"><label><span class="en">gas</span><span class="zh">气体</span></label><select id="l2g"><option value="2">H₂ (2 g/mol)</option><option value="4">He (4)</option><option value="28" selected>N₂ (28)</option><option value="32">O₂ (32)</option><option value="44">CO₂ (44)</option></select></div>
+        <button type="button" class="lbtn" data-preset="300">300 K</button>
+        <button type="button" class="lbtn" data-preset="600">600 K</button>
+        <button type="button" class="lbtn" data-preset="1000">1000 K</button>
+        <label class="chk"><input type="checkbox" id="l2ghost" checked> <span class="en">show 300 K reference</span><span class="zh">显示 300 K 参考曲线</span></label>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$c_{\text{rms}}=\sqrt{3kT/m}$</div><div class="rv" id="l2rms">— <small>m s⁻¹</small></div></div>
+        <div class="ro"><div class="rl">$c_{\text{mp}}=\sqrt{2kT/m}$</div><div class="rv" id="l2mp">— <small>m s⁻¹</small></div></div>
+        <div class="ro"><div class="rl">$\bar E_k=\tfrac32 kT$</div><div class="rv" id="l2ek">— <small>J</small></div></div>
+        <div class="ro accent"><div class="rl">$v_{\text{escape}}$ Earth</div><div class="rv">11 200 <small>m s⁻¹</small></div></div>
+      </div>
+    </section>
+
+    <!-- LAB 3 -->
+    <section class="lab" id="lab3">
+      <div class="labhead">
+        <div class="labnum">03</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Gas law explorer</span><span class="zh">互动实验 · 气体定律图像</span></div>
+          <h3><span class="en">One mol of gas — switch between the three laws</span><span class="zh">1 mol 气体——在三个定律之间切换</span></h3>
+          <p><span class="en">Pick which quantity is held constant and drag the variable; the graph and $pV/T$ update live.</span><span class="zh">选择保持不变的量并拖动变量；图像与 $pV/T$ 实时更新。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv3"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b3law">Boyle: pV = const</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label><span class="en">fixed quantity</span><span class="zh">不变量</span></label><select id="l3mode"><option value="boyle">T fixed → Boyle (p–V)</option><option value="charles">p fixed → Charles (V–T)</option><option value="gay">V fixed → Gay-Lussac (p–T)</option></select></div>
+        <div class="ctl"><label><span class="en">drag variable</span><span class="zh">拖动变量</span></label><input id="l3x" type="range" min="0" max="1" step="0.005" value="0.4"><span class="v" id="l3xv">0.40</span></div>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$p$</div><div class="rv" id="l3p">— <small>kPa</small></div></div>
+        <div class="ro"><div class="rl">$V$</div><div class="rv" id="l3V">— <small>L</small></div></div>
+        <div class="ro"><div class="rl">$T$</div><div class="rv" id="l3T">— <small>K</small></div></div>
+        <div class="ro accent"><div class="rl">$pV/T$</div><div class="rv" id="l3c">8.31 <small>J K⁻¹</small></div></div>
+      </div>
+    </section>
+
+    <section class="lab" id="lab4">
+      <div class="labhead">
+        <div class="labnum">04</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Required practical: pressure–temperature of a gas</span><span class="zh">互动实验 · 必做实验：气体压强–温度关系</span></div>
+          <h3><span class="en">Heat a sealed flask, record $(T,P)$, extrapolate to absolute zero</span><span class="zh">加热密闭烧瓶，记录 $(T,P)$，外推到绝对零度</span></h3>
+          <p><span class="en">At constant volume $P/T$ is constant. Plot $P$ against $T$ in °C, fit a straight line, and let its intercept with the $T$-axis fall at $-273$ °C — an estimate of absolute zero. This is the experiment behind Figure B3.16 in the book.</span><span class="zh">体积不变时 $P/T$ 为常数。作 $P$–$T$（°C）图并拟合直线，让它与 $T$ 轴交于 $-273$ °C——这就是绝对零度的估算。即书中图 B3.16 的实验。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv4"></canvas>
+          <div class="overlay"><span class="badge amber" id="b4T0">zero at ≈ −273 °C</span><span class="badge green" id="b4slope">slope</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$\theta$ / °C</label><input id="l4th" type="range" min="15" max="90" step="1" value="60"><span class="v" id="l4thv">60</span></div>
+        <button type="button" class="lbtn amber" id="l4rec">● <span class="en">Record $(T,P)$</span><span class="zh">记录 $(T,P)$</span></button>
+        <button type="button" class="lbtn ghost" id="l4clear">Clear</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">Temperature $T$</span><span class="zh">温度 $T$</span></div><div class="rv" id="l4T">333 <small>K</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Gauge pressure $P$</span><span class="zh">气体压强 $P$</span></div><div class="rv" id="l4P">1.14×10⁵ <small>Pa</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">$P/T$</span><span class="zh">$P/T$</span></div><div class="rv" id="l4PT">342 <small>Pa K⁻¹</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">$P$–$\theta$ line hits zero at</span><span class="zh">$P$–$\theta$ 线与零轴交点</span></div><div class="rv" id="l4zero">— <small>°C</small></div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> a sealed flask at $P_0=1.00\times10^5$ Pa at $0$ °C is warmed; $P=P_0T/273$ with $T=\theta+273$. Plot $P$ against $\theta$: a straight line with slope $P_0/273$ crossing zero at $\theta=-273$ °C. <b>Do it yourself:</b> record 5 points between 15 °C and 90 °C; the fit gives the crossing. (The book warns that such a big extrapolation is only a model — real gases condense before reaching zero pressure.)</span><span class="zh"><b>实验逻辑：</b>密闭烧瓶在 $0$ °C 时 $P_0=1.00\times10^5$ Pa，加热后 $P=P_0T/273$，$T=\theta+273$。作 $P$–$\theta$ 图：直线斜率 $P_0/273$，与零压轴交于 $\theta=-273$ °C。<b>自己动手：</b>在 15–90 °C 间记 5 组，拟合求交点。（书中提醒：这么大的外推只是模型——真实气体在零压前早已液化。）</span></div>
+    </section>
+
+    <section class="card" id="derive">
+      <div class="k"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></div>
+      <h2><span class="en">Ideal gas law from kinetic theory: $PV=\tfrac13Nm\langle v^2\rangle$</span><span class="zh">从分子动理论导出理想气体定律</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Derivation, line by line</span><span class="zh">逐步推导</span></h4><ol><li><span class="en">One molecule of mass $m$ strikes a wall perpendicular to $x$ and rebounds: $\Delta p=2mv_x$; time between hits on that wall $=2L/v_x$.</span><span class="zh">质量 $m$ 的分子垂直撞向 x 方向墙面并反弹：$\Delta p=2mv_x$；再次撞击该墙时间间隔 $2L/v_x$。</span></li><li><span class="en">Average force per molecule $=mv_x^2/L$; summing over $N$ molecules and using $\langle v_x^2\rangle=\tfrac13\langle v^2\rangle$ gives $F=\tfrac13Nm\langle v^2\rangle/L$.</span><span class="zh">每分子平均力 $=mv_x^2/L$；对 $N$ 个分子求和并用 $\langle v_x^2\rangle=\tfrac13\langle v^2\rangle$ 得 $F=\tfrac13Nm\langle v^2\rangle/L$。</span></li><li><span class="en">Pressure $P=F/A=F/L^2$ with $V=L^3$: $P=\tfrac13\dfrac{Nm\langle v^2\rangle}{V}$ → $PV=\tfrac13Nm\langle v^2\rangle$.</span><span class="zh">压强 $P=F/A$，$V=L^3$：$P=\tfrac13\dfrac{Nm\langle v^2\rangle}{V}$ → $PV=\tfrac13Nm\langle v^2\rangle$。</span></li><li><span class="en">Comparing with the empirical $PV=nRT=NkT$ gives average KE $\tfrac12m\langle v^2\rangle=\tfrac32kT$, and $v_{\rm rms}=\sqrt{3kT/m}=\sqrt{3RT/M}$.</span><span class="zh">与实验 $PV=nRT=NkT$ 比较得平均动能 $\tfrac32kT$，方均根速率 $v_{\rm rms}=\sqrt{3kT/m}=\sqrt{3RT/M}$。</span></li></ol></div>
+        <div class="mini"><h4><span class="en">Using the formulas &amp; avoiding slips</span><span class="zh">公式用法与易错点</span></h4><ul><li><span class="en">$T$ must be in kelvin, $P$ in Pa (N m⁻²), $V$ in m³; $n$ = moles, $N$ = molecules, $R=8.31$, $k=1.38\times10^{-23}$.</span><span class="zh">$T$ 用开尔文，$P$ 用 Pa，$V$ 用 m³；$n$ 摩尔、$N$ 分子，$R=8.31$，$k=1.38\times10^{-23}$。</span></li><li><span class="en">Temperature is proportional to <em>average</em> kinetic energy, not to total energy; two gases at the same $T$ have the same average KE per molecule.</span><span class="zh">温度正比于<em>平均</em>分子动能，不是总能量；同温下不同气体分子平均动能相同。</span></li><li><span class="en">Heavier molecules move slower at the same $T$ ($v_{\rm rms}\propto1/\sqrt M$); internal energy of ideal monatomic gas $=\tfrac32nRT$.</span><span class="zh">同温下更重分子更慢（$v_{\rm rms}\propto1/\sqrt M$）；单原子理想气体内能 $=\tfrac32nRT$。</span></li><li><span class="en">Real gases deviate near condensation/high pressure; the ideal model assumes point molecules and no intermolecular forces.</span><span class="zh">真实气体接近液化/高压时偏离；理想模型假设分子无体积、无分子间力。</span></li></ul></div>
+      </div>
+      <div class="eq"><span>$$PV=\tfrac13Nm\langle v^2\rangle=nRT=NkT,\quad \tfrac12m\langle v^2\rangle=\tfrac32kT,\quad v_{\rm rms}=\sqrt{\frac{3RT}{M}}$$</span><span class="tag">derivation chain</span></div>
+      <p><span class="en">Two quick checks — cover the answer, solve, then compare.</span><span class="zh">两道即时自检——先遮住答案自己算，再对照。</span></p>
+      <div class="qlist"><div class="q"><div class="qhead"><span class="qno">C1</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">Find the volume of 2.0 mol of ideal gas at 27 °C and 100 kPa.</span><span class="zh">求 2.0 mol 理想气体在 27 °C、100 kPa 下的体积。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$T=300$ K; $V=nRT/P=2.0(8.31)(300)/(1.00\times10^5)=0.050$ m³ = 50 L.</span><span class="zh">$T=300$ K；$V=0.050$ m³ = 50 L。</span></p></div></details></div><div class="q"><div class="qhead"><span class="qno">C2</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">Estimate the rms speed of oxygen molecules ($M=0.032$ kg mol⁻¹) at 300 K.</span><span class="zh">估算 300 K 时氧分子（$M=0.032$ kg mol⁻¹）的方均根速率。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$v_{\rm rms}=\sqrt{3RT/M}=\sqrt{3(8.31)(300)/0.032}=\sqrt{2.34\times10^5}=484$ m s⁻¹.</span><span class="zh">$v_{\rm rms}=484$ m s⁻¹。</span></p></div></details></div></div>
+    </section>
+
+        <section class="card bookex" id="bookex">
+      <div class="k"><span class="en">Allum · Worked examples</span><span class="zh">教材例题</span></div>
+      <h2><span class="en">The book's own worked examples</span><span class="zh">书中例题原解</span></h2>
+      <p><span class="en">Selected worked examples from <em>Physics for the IB Diploma</em> (Allum, 3rd ed.), kept in the book's order, data and method — pressure from a force, pressure with depth, moles and molecules, pressure–temperature and internal energy.</span><span class="zh">《Physics for the IB Diploma》（Allum，第 3 版）本节精选例题，保留原书顺序、数据与解法——压强、液体压强、摩尔与分子数、压强–温度、内能。</span></p>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example B3.1</span><span class="bexpage">p. 235</span></div>
+        <div class="bexq">
+          <p><span class="en">A girl of mass $51$ kg stands on one leg. If the effective area of her foot in contact with the ground is $62$ cm², calculate the pressure she is exerting on the ground.</span><span class="zh">质量 $51$ kg 的女孩单腿站立，脚与地面的有效接触面积 $62$ cm²。求她对地面的压强。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p>$P=\dfrac{F}{A}=\dfrac{(51\times9.8)}{62\times10^{-4}}=8.1\times10^4$ Pa</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Area must be in m²: 1 cm² $=10^{-4}$ m². Standing on one leg halves the area compared with two legs, doubling the pressure.</span><span class="zh">面积必须化为 m²：1 cm² $=10^{-4}$ m²。单腿站立面积为双腿的一半，压强加倍。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example B3.2</span><span class="bexpage">p. 235</span></div>
+        <div class="bexq">
+          <p><span class="en">Figure B3.4 shows some water coming out of a container with three holes. This is often shown to students as a demonstration about pressure in liquids. <b>a</b> What conclusion should students reach after watching this demonstration? <b>b</b> If the depth of the water is $26$ cm and the area of the bottom of the container is $84$ cm², calculate: <b>i</b> the volume of water in the container <b>ii</b> the mass of water (density $=1000$ kg m⁻³) <b>iii</b> the weight of the water. <b>c</b> Determine the pressure of the water at the bottom of the container. (Ignore the pressure due to the air above the water.)</span><span class="zh">图 B3.4 为带三个小孔的水容器，常用来演示液体压强。<b>a</b> 学生看演示后应得出什么结论？<b>b</b> 水深 $26$ cm、容器底面积 $84$ cm²，求：<b>i</b> 水的体积 <b>ii</b> 水的质量（密度 $1000$ kg m⁻³）<b>iii</b> 水的重力。<b>c</b> 求容器底部的水压强（忽略水面上方空气压强）。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> <span class="en">The pressure in the water increases with depth.</span><span class="zh">水的压强随深度增加。</span></p>
+          <p><span class="part">b i</span> volume $=$ depth $\times$ area $=0.26\times(84\times10^{-4})=2.2\times10^{-3}$ m³ $=2.184\times10^{-3}$ m³ <span class="en">(2.184 × 10⁻³ m³ seen on calculator display)</span><span class="zh">（计算器显示 2.184×10⁻³ m³）</span></p>
+          <p><span class="part">b ii</span> mass $=$ volume $\times$ density $=2.184\times10^{-3}\times1000=2.2$ kg <span class="en">(2.184 seen on calculator display)</span><span class="zh">（计算器显示 2.184）</span></p>
+          <p><span class="part">b iii</span> weight $=mg=2.184\times9.8=21$ N <span class="en">(21.403… seen on calculator display)</span><span class="zh">（计算器显示 21.403…）</span></p>
+          <p><span class="part">c</span> $P=\dfrac{F}{A}=\dfrac{21.403\ldots}{84\times10^{-4}}=2.5\times10^3$ Pa</p>
+          <p><span class="en">To determine the <em>total</em> pressure at the bottom of the container we would need to add the pressure due to the gas pressure of the air above the water surface ($1.0\times10^5$ Pa).</span><span class="zh">求容器底部<em>总</em>压强时，还要加上水面上方大气压（$1.0\times10^5$ Pa）。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Three holes at different depths spurt different distances → pressure $\propto$ depth. Then $P=F/A=mg/A$ gives the same as $\rho g h$: $1000\times9.8\times0.26=2.5\times10^3$ Pa. Keep full precision until the final rounding.</span><span class="zh">不同深度的小孔喷得远近不同 → 压强正比于深度。$P=F/A=mg/A$ 与 $\rho gh$ 一致：$1000\times9.8\times0.26=2.5\times10^3$ Pa。中间步骤保留精度，最后再舍入。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example B3.3</span><span class="bexpage">p. 238</span></div>
+        <div class="bexq">
+          <p><span class="en"><b>a</b> How many moles are there in $0.50$ kg of molecular oxygen gas? <b>b</b> How many molecules are there in $0.50$ kg of the same gas?</span><span class="zh"><b>a</b> $0.50$ kg 氧气中有多少摩尔？<b>b</b> $0.50$ kg 氧气中有多少个分子？</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $\dfrac{\text{total mass}}{\text{molar mass}}=\dfrac{0.50}{32\times10^{-3}}=16$ mol <span class="en">(15.625 seen on calculator display)</span><span class="zh">（计算器显示 15.625）</span></p>
+          <p><span class="part">b</span> $N=nN_A=15.625\times(6.02\times10^{23})=9.4\times10^{24}$ molecules</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Oxygen is O₂, so $M=32$ g mol⁻¹ $=32\times10^{-3}$ kg mol⁻¹. Moles $=m/M$; molecules $=nN_A$ with $N_A=6.02\times10^{23}$ mol⁻¹. Keep the calculator's extra digits for part <b>b</b>.</span><span class="zh">氧气是 O₂，$M=32$ g mol⁻¹ $=32\times10^{-3}$ kg mol⁻¹。摩尔数 $=m/M$，分子数 $=nN_A$，$N_A=6.02\times10^{23}$ mol⁻¹。<b>b</b> 用计算器未舍入值。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example B3.5</span><span class="bexpage">p. 243</span></div>
+        <div class="bexq">
+          <p><span class="en">Some air in a sealed container was heated from $60$ °C to $92$ °C. If its final pressure was $1.82\times10^5$ Pa, determine its pressure at $60$ °C.</span><span class="zh">密闭容器中的空气由 $60$ °C 加热到 $92$ °C，末压 $1.82\times10^5$ Pa。求 $60$ °C 时的压强。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p>$\dfrac{P_1}{T_1}=\dfrac{P_2}{T_2}$</p>
+          <p>$\dfrac{P_1}{(273+60)}=\dfrac{1.82\times10^5}{(273+92)}$</p>
+          <p>$P_1=1.7\times10^5$ Pa</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Constant volume (sealed container) → $P/T=$ constant, with $T$ in kelvin. The book's "Common mistake" box: whenever temperatures are involved in gas-law calculations, use kelvin, not °C.</span><span class="zh">体积不变（密闭容器）→ $P/T=$ 常数，$T$ 用开尔文。书中「常见错误」提示：气体定律计算中的温度一律用开尔文，不用摄氏度。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example B3.10</span><span class="bexpage">p. 253</span></div>
+        <div class="bexq">
+          <p><span class="en">Calculate the total internal energy of one mole of a monatomic ideal gas at $300$ K.</span><span class="zh">求 $1$ mol 单原子理想气体在 $300$ K 时的总内能。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p>$U=\tfrac32nRT=1.5\times1.0\times8.31\times300=3.7\times10^3$ J</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">$U=\tfrac32nRT$ is for a <em>monatomic</em> ideal gas (translational kinetic energy only). Compare with the average per particle $\bar E_k=\tfrac32k_BT$, $k_B=R/N_A=1.38\times10^{-23}$ J K⁻¹.</span><span class="zh">$U=\tfrac32nRT$ 只适用于<em>单原子</em>理想气体（只有平动动能）。单个分子平均动能 $\bar E_k=\tfrac32k_BT$，$k_B=R/N_A=1.38\times10^{-23}$ J K⁻¹。</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="exam">
+      <div class="k"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></div>
+      <h2><span class="en">Gas law mark-scheme habits</span><span class="zh">气体定律题得分习惯</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Do</span><span class="zh">应该</span></h4>
+          <ol>
+            <li class="en">Convert °C to K, litres to m³, kPa to Pa before substituting.</li>
+            <li class="en">Use ratios for before/after problems: $\dfrac{p_1V_1}{T_1}=\dfrac{p_2V_2}{T_2}$.</li>
+            <li class="en">State "temperature in kelvin" whenever comparing $p$, $V$ or $E_k$.</li>
+            <li class="en">For kinetic theory answers say "rate of change of momentum of molecules colliding with the walls".</li>
+          </ol>
+          <ol class="zh">
+            <li>代入前 °C → K、升 → m³、kPa → Pa。</li>
+            <li>前后对比题用比例式 $\dfrac{p_1V_1}{T_1}=\dfrac{p_2V_2}{T_2}$。</li>
+            <li>比较 $p$、$V$、$E_k$ 时写明「温度取开尔文」。</li>
+            <li>分子动理论解释必写「分子撞壁时的动量变化率」。</li>
+          </ol></div>
+        <div class="mini"><h4><span class="en">Traps</span><span class="zh">陷阱</span></h4>
+          <ol>
+            <li class="en">$pV\propto T$ with $p$ in kPa and $V$ in litres gives $pV$ in J if you use kPa·L = J (actually 1 kPa·L = 1 J — okay, but quote it).</li>
+            <li class="en">Using $R$ for kelvin per mole but $k$ per molecule — mixing them.</li>
+            <li class="en">Saying average speed doubles when $T$ doubles — $c\propto\sqrt T$, so ×√2.</li>
+            <li class="en">Thinking internal energy of an ideal gas depends on volume.</li>
+            <li class="en">Forgetting that Maxwell–Boltzmann area stays constant when $T$ changes.</li>
+          </ol>
+          <ol class="zh">
+            <li>$pV\propto T$ 时单位：kPa·L = J（没错，但要注明）。</li>
+            <li>把 $R$（每摩尔）与 $k$（每分子）混用。</li>
+            <li>说温度翻倍平均速率翻倍——$c\propto\sqrt T$，应为 ×√2。</li>
+            <li>以为理想气体内能与体积有关。</li>
+            <li>忘记改变 $T$ 时麦克斯韦分布曲线下总面积不变。</li>
+          </ol></div>
+      </div>
+      <div class="eq"><span>$$pV=nRT=NkT,\qquad pV=\tfrac13Nm\overline{c^2},\qquad \overline{E_k}=\tfrac32kT,\qquad c_{\text{rms}}=\sqrt{\frac{3RT}{M}}$$</span><span class="tag">formula bank</span></div>
+    </section>
+
+    <section class="card" id="practice">
+      <div class="k"><span class="en">Practice</span><span class="zh">仿真练习</span></div>
+      <h2><span class="en">Six exam-style questions with full solutions</span><span class="zh">六道仿真题（含完整解答与评分点）</span></h2>
+      <div class="qlist">
+        <div class="q">
+          <div class="qhead"><span class="qno">Q1</span><span class="qtag">MCQ · 1 mark</span><span class="qtag ao">AO1</span></div>
+          <div class="qtext">
+            <p class="en">A container of volume 20 L holds 1.0 mol of an ideal gas at 300 K. What is the pressure? ($R=8.31$ J mol⁻¹ K⁻¹)</p>
+            <p class="zh">20 L 容器内有 1.0 mol 理想气体，温度 300 K，压强是多少？（$R=8.31$ J mol⁻¹ K⁻¹）</p>
+            <ul class="choices"><li><b>A</b> 25 kPa</li><li><b>B</b> 62 kPa</li><li><b>C</b> 125 kPa</li><li><b>D</b> 250 kPa</li></ul>
+          </div>
+          <details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary>
+            <div class="solbody"><p><span class="ansline">Ans C</span></p>
+              <p class="en">$p=nRT/V=1.0(8.31)(300)/(20\times10^{-3})=1.25\times10^5$ Pa = 125 kPa.</p>
+              <p class="zh">$p=1.0\times8.31\times300/(20\times10^{-3})=1.25\times10^5$ Pa = 125 kPa。</p></div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q2</span><span class="qtag">Gas law · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A fixed mass of ideal gas occupies 2.0 × 10⁻³ m³ at 100 kPa and 300 K. It is compressed to 0.80 × 10⁻³ m³ and heated to 360 K. Calculate the new pressure.</p>
+            <p class="zh">一定质量理想气体在 100 kPa、300 K 时体积为 2.0×10⁻³ m³，被压缩到 0.80×10⁻³ m³ 并加热到 360 K。求新压强。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">$\dfrac{p_1V_1}{T_1}=\dfrac{p_2V_2}{T_2}$ → $p_2=\dfrac{p_1V_1T_2}{V_2T_1}=\dfrac{100\times2.0\times360}{0.80\times300}=300$ kPa.</p>
+              <p class="zh">$\dfrac{p_1V_1}{T_1}=\dfrac{p_2V_2}{T_2}$ → $p_2=\dfrac{100\times2.0\times360}{0.80\times300}=300$ kPa。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q3</span><span class="qtag">Kinetic theory · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">Calculate the rms speed of nitrogen molecules (molar mass 28 g mol⁻¹) at 300 K. ($R=8.31$ J mol⁻¹ K⁻¹)</p>
+            <p class="zh">求 300 K 时氮气分子（摩尔质量 28 g mol⁻¹）的方均根速率。（$R=8.31$ J mol⁻¹ K⁻¹）</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">$c_{\text{rms}}=\sqrt{\dfrac{3RT}{M}}=\sqrt{\dfrac{3(8.31)(300)}{0.028}}=\sqrt{2.67\times10^5}=517$ m s⁻¹.</p>
+              <p class="zh">$c_{\text{rms}}=\sqrt{\dfrac{3\times8.31\times300}{0.028}}=517$ m s⁻¹。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q4</span><span class="qtag">Internal energy · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A container holds 2.5 mol of a monatomic ideal gas at 400 K. (a) Calculate the total internal energy of the gas. (b) The gas is heated to 600 K at constant volume. Determine the change in internal energy.</p>
+            <p class="zh">容器内有 2.5 mol 单原子理想气体，温度 400 K。(a) 求气体内能总和；(b) 保持体积不变加热到 600 K，求内能变化量。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $U=\tfrac32 nRT=\tfrac32(2.5)(8.31)(400)=1.25\times10^4$ J (12.5 kJ).</p>
+              <p class="en">(b) $\Delta U=\tfrac32 nR\Delta T=\tfrac32(2.5)(8.31)(200)=6.23\times10^3$ J (6.23 kJ).</p>
+              <p class="zh">(a) $U=\tfrac32\times2.5\times8.31\times400=1.25\times10^4$ J；(b) $\Delta U=\tfrac32\times2.5\times8.31\times200=6.23\times10^3$ J。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q5</span><span class="qtag">Explain · 4 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext">
+            <p class="en">Use Newton's laws and the kinetic model to explain why the pressure of a fixed volume of ideal gas increases when its temperature rises.</p>
+            <p class="zh">用牛顿定律与分子模型解释：体积一定时，理想气体温度升高，压强为何增大。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">Higher temperature means greater average random kinetic energy and greater average molecular speed (since $\tfrac12m\overline{c^2}=\tfrac32kT$). Molecules therefore hit the walls more frequently and each collision changes momentum by a larger amount (larger $\Delta p=2mv_x$). The force on the wall equals the total rate of change of momentum of collisions; with more frequent, harder collisions the pressure rises. (Volume fixed → same area.)</p>
+              <p class="zh">温度升高意味着平均动能增大、平均分子速率增大（$\tfrac12m\overline{c^2}=\tfrac32kT$）。分子撞壁更频繁，每次碰撞动量变化更大（$\Delta p=2mv_x$ 更大）。器壁受力等于所有碰撞的动量变化率之和；更频繁、更「硬」的碰撞使压强升高（体积不变，面积不变）。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q6</span><span class="qtag">Maxwell–Boltzmann · 4 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext">
+            <p class="en">The graph shows the Maxwell–Boltzmann speed distribution for a gas at 300 K. Describe and explain how the graph changes when the temperature is increased to 600 K. Include what happens to the peak and the area.</p>
+            <p class="zh">图为 300 K 时气体的麦克斯韦-玻尔兹曼速率分布。描述并解释温度升到 600 K 时图像如何变化，包括峰值与面积。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">The peak shifts to higher speed (by factor $\sqrt2$, since $c_{\text{mp}}\propto\sqrt T$) and becomes lower. The curve broadens to the right: a larger fraction of molecules has high speeds. The total area under the curve stays the same because the total number of molecules is unchanged (area represents number of molecules).</p>
+              <p class="zh">峰值向右移动（乘以 $\sqrt2$，因为 $c_{\text{mp}}\propto\sqrt T$）且变矮；曲线变宽、高速尾部增大；曲线下总面积不变，因为分子总数不变（面积代表分子数）。</p>
+            </div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="pastpapers">
+      <div class="k"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></div>
+      <h2><span class="en">Real IB questions on gas laws &amp; kinetic theory</span><span class="zh">气体定律与分子动理论真题</span></h2>
+      <p class="en">New-syllabus questions from the 2025–2026 papers. Click a row to preview the original question-paper PDF right here (full-screen viewer, with a new-tab link inside).</p>
+      <p class="zh">取自 2025–2026 新大纲试卷，点击任意一行即在页面内全屏预览原卷 PDF（查看器右上角也可新标签打开）。</p>
+      <div class="pplist">
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q11</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">11. Thermal energy is transferred to a gas inside a container of fixed volume and initial temperature 20 °C. As a result, the pressure inside the…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q13</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">13. An ideal gas X at temperature T has internal energy U. A second ideal gas Y at temperature 2T has internal energy U 2 . Which gas has more…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ2 · Q15</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">15. One mole of an ideal gas is enclosed in an insulated cylinder. The temperature of the gas is 80 °C. A piston is then pushed with a force of 500 N…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_SL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A SL TZ1 · Q7</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">7. Thermal energy is transferred to a gas inside a container of fixed volume and initial temperature 20 °C. As a result, the pressure inside the…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_SL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A SL TZ1 · Q9</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">9. An ideal gas X at temperature T has internal energy U. A second ideal gas Y at temperature 2T has internal energy U 2 . Which gas has more…</span></a>
+<a class="pp" href="../papers/2026-05_P2_HL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P2 HL TZ2 · Q2</span><span class="mk">8 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">2. An ideal gas is held in a container. Thermal energy is transferred to it by a heater. The heater works at a voltage of 220 V and the current in…</span></a>
+<a class="pp" href="../papers/2025-11_P2_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P2 HL TZ3 · Q9</span><span class="mk">20 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">9. (a) The molar mass (the mass of a mole) of copper is 63.5 g mol⁻¹. Estimate (i) [2] (ii) the volume corresponding to each atom, given by volume of…</span></a>
+      </div>
+    </section>
+
+    <nav class="pagenav" id="pagenav"><!-- PAGENAV:START -->
+<a class="pv" href="b2-greenhouse-effect.html"><small>← Previous · 上一节</small><span class="en">§B.2 Greenhouse effect</span><span class="zh">§B.2 温室效应</span></a>
+<a class="pv home" href="../index.html">Contents · 目录</a>
+<a class="pv next" href="b4-thermodynamics.html"><small>Next · 下一节 →</small><span class="en">§B.4 Thermodynamics</span><span class="zh">§B.4 热力学</span></a>
+<!-- PAGENAV:END --></nav>
+  </main>
+</div>
+
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../assets/ibphys.js"></script>
+<script>
+IBPInitTopic();
+
+/* ===== LAB 1 · Gas piston ===== */
+(function(){
+  var cv=document.getElementById('cv1'), $=function(id){return document.getElementById(id)};
+  var vEl=$('l1V'), tEl=$('l1T');
+  var W=820, H=430, R=8.31, n=1;
+  var st={parts:[], playing:true, raf:0, last:0};
+  function P(){return {V:+vEl.value*1e-3, T:+tEl.value};}
+  function initParts(){
+    st.parts=[];
+    for(var i=0;i<54;i++){
+      st.parts.push({x:Math.random(), y:Math.random(), vx:(Math.random()-0.5), vy:(Math.random()-0.5), c:['#38bdf8','#34d399','#fbbf24','#fb7185','#a78bfa'][i%5]});
+    }
+  }
+  initParts();
+  function update(){
+    var p=P(), pr=n*R*p.T/p.V, pv=pr*p.V, pvt=pr*p.V/p.T;
+    $('l1Vv').textContent=(p.V*1e3).toFixed(0); $('l1Tv').textContent=p.T.toFixed(0);
+    $('l1pr').innerHTML=(pr/1000).toFixed(1)+' <small>kPa</small>';
+    $('l1pv').innerHTML=(pv/1000).toFixed(2)+' <small>kJ</small>';
+    $('l1pvt').innerHTML=pvt.toFixed(2)+' <small>J K⁻¹</small>';
+    var M=0.028; var c=Math.sqrt(8*R*p.T/(Math.PI*M));
+    $('l1v').innerHTML=c.toFixed(0)+' <small>m s⁻¹</small>';
+    $('b1p').textContent='p = '+(pr/1000).toFixed(1)+' kPa';
+    $('b1c').textContent='pV/T = '+pvt.toFixed(2)+' J K⁻¹  ✓';
+    $('l1play').textContent = st.playing ? '❚❚ '+IBP.t('Pause','暂停') : '▶ '+IBP.t('Play','播放');
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var p=P(), pr=n*R*p.T/p.V;
+    // cylinder: fixed left, piston moves
+    var x0=140, y0=96, h=230, wMax=520;
+    var Vfrac=(p.V*1e3-8)/(40-8); var w=170+Vfrac*(wMax-170);
+    var x1=x0+w;
+    // cylinder walls
+    c.fillStyle='rgba(15,23,42,.55)'; c.beginPath(); c.roundRect(x0-10,y0-12,w+40,h+24,14); c.fill();
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=2.5;
+    c.beginPath(); c.moveTo(x0,y0); c.lineTo(x1,y0); c.moveTo(x0,y0+h); c.lineTo(x1,y0+h); c.moveTo(x0,y0); c.lineTo(x0,y0+h); c.stroke();
+    // particles
+    var speed=Math.sqrt(p.T/300);
+    st.parts.forEach(function(pt){
+      pt.x+=pt.vx*0.012*speed; pt.y+=pt.vy*0.012*speed;
+      if(pt.x<0){pt.x=0;pt.vx*=-1;} if(pt.x>1){pt.x=1;pt.vx*=-1;}
+      if(pt.y<0){pt.y=0;pt.vy*=-1;} if(pt.y>1){pt.y=1;pt.vy*=-1;}
+      var px=x0+8+pt.x*(w-16), py=y0+8+pt.y*(h-16);
+      var glow=Math.min(1, speed*0.75);
+      c.fillStyle=pt.c; c.globalAlpha=0.55+0.35*glow; c.beginPath(); c.arc(px,py,4,0,6.3); c.fill();
+      c.globalAlpha=0.16; c.beginPath(); c.arc(px,py,9,0,6.3); c.fill(); c.globalAlpha=1;
+    });
+    // piston
+    c.fillStyle='#94a3b8'; c.beginPath(); c.roundRect(x1,y0-4,22,h+8,5); c.fill();
+    c.fillStyle='#64748b'; c.beginPath(); c.roundRect(x1+22,y0+h/2-10,50,20,5); c.fill();
+    IBP.label(c,IBP.t('piston','活塞'), x1+92, y0+h/2, {color:'#cbd5e1',size:12,align:'center'});
+    // volume label
+    IBP.label(c,'V = '+(p.V*1e3).toFixed(0)+' L', x0+18, y0-28, {color:'#7dd3fc',size:12.5,weight:700});
+    IBP.label(c,'T = '+p.T.toFixed(0)+' K', x0+w-14, y0-28, {color:'#fde68a',size:12.5,weight:700,align:'right'});
+    // pressure gauge on right
+    var gx=706, gy=210, gr=54;
+    c.strokeStyle='rgba(148,163,184,.4)'; c.lineWidth=8; c.beginPath(); c.arc(gx,gy,gr,Math.PI*0.75,Math.PI*2.25); c.stroke();
+    var pmax=500; // kPa visual range
+    var frac=Math.min(1,(pr/1000)/pmax);
+    var ang=Math.PI*0.75+frac*Math.PI*1.5;
+    c.strokeStyle='#fbbf24'; c.lineWidth=8; c.beginPath(); c.arc(gx,gy,gr,Math.PI*0.75,ang); c.stroke();
+    c.fillStyle='#fde68a'; c.beginPath(); c.arc(gx,gy,5,0,6.3); c.fill();
+    c.strokeStyle='#fde68a'; c.lineWidth=2.4; c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx+Math.cos(ang)*(gr-10), gy+Math.sin(ang)*(gr-10)); c.stroke();
+    IBP.label(c,(pr/1000).toFixed(0)+' kPa', gx, gy+gr+22, {color:'#fff',size:13,align:'center',weight:700});
+    IBP.label(c,'p = nRT / V', gx, gy-gr-18, {color:'#94a3b8',size:11.5,align:'center'});
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(ts){
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    if(st.playing){ redraw(); }
+    st.raf=requestAnimationFrame(tick);
+  }
+  $('l1play').addEventListener('click',function(){st.playing=!st.playing; st.last=0; update();});
+  [vEl,tEl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});});
+  document.querySelectorAll('[data-preset]').forEach(function(b){b.addEventListener('click',function(){var v=b.getAttribute('data-preset').split(','); vEl.value=v[0]; tEl.value=v[1]; update(); redraw();});});
+  $('l1reset').addEventListener('click',function(){vEl.value=20; tEl.value=300; update(); redraw();});
+  IBP.onLang(function(){update(); redraw();});
+  update();
+  st.raf=requestAnimationFrame(tick);
+})();
+
+/* ===== LAB 2 · Maxwell-Boltzmann ===== */
+(function(){
+  var cv=document.getElementById('cv2'), $=function(id){return document.getElementById(id)};
+  var tEl=$('l2T'), gEl=$('l2g'), ghEl=$('l2ghost');
+  var W=820, H=430, kB=1.380649e-23, NA=6.022e23;
+  function P(){return {T:+tEl.value, M:+gEl.value*1e-3};}
+  // normalized MB speed distribution f(c) ∝ c^2 exp(-M c^2 / 2RT)
+  function f(c,T,M){ var b=M/(2*8.31*T); return c*c*Math.exp(-b*c*c); }
+  function peakY(T,M){ var cp=Math.sqrt(2*8.31*T/M); return f(cp,T,M); }
+  function update(){
+    var p=P(), M=p.M, T=p.T, m=M/NA;
+    var rms=Math.sqrt(3*8.31*T/M), cp=Math.sqrt(2*8.31*T/M), mean=Math.sqrt(8*8.31*T/(Math.PI*M));
+    $('l2Tv').textContent=T;
+    $('l2rms').innerHTML=rms.toFixed(0)+' <small>m s⁻¹</small>';
+    $('l2mp').innerHTML=cp.toFixed(0)+' <small>m s⁻¹</small>';
+    $('l2ek').innerHTML=(1.5*kB*T).toExponential(2)+' <small>J</small>';
+    $('b2T').textContent='T = '+T+' K';
+    $('b2gas').textContent=(+gEl.value===2?'H₂':+gEl.value===4?'He':+gEl.value===28?'N₂':+gEl.value===32?'O₂':'CO₂');
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var p=P(), T=p.T, M=p.M;
+    var gx0=74, gx1=784, gy0=372, gy1=54;
+    var cmax=Math.max(2600, Math.sqrt(2*8.31*900/M)*2.2);
+    // fixed cmax for selected gas & T
+    var mx=function(v){return gx0+v/cmax*(gx1-gx0);};
+    var ref=null;
+    // reference curves: 300K same gas
+    var maxY=Math.max(peakY(T,M), ghEl.checked?peakY(300,M):0, peakY(600,M)*0.0);
+    function curve(Tv,color,width,fill){
+      c.strokeStyle=color; c.lineWidth=width; c.beginPath();
+      var vals=[];
+      for(var i=0;i<=320;i++){
+        var v=cmax*i/320, y=f(v,Tv,M);
+        if(fill){ vals.push([mx(v), gy0-(y/maxY)*(gy0-gy1-10)]); }
+        if(i===0)c.moveTo(mx(v), gy0-(y/maxY)*(gy0-gy1-10)); else c.lineTo(mx(v), gy0-(y/maxY)*(gy0-gy1-10));
+      }
+      if(fill){
+        c.lineTo(mx(cmax),gy0); c.lineTo(mx(0),gy0); c.closePath();
+        c.fillStyle=fill; c.fill();
+        c.strokeStyle=color; c.lineWidth=width; c.beginPath(); c.moveTo(vals[0][0],vals[0][1]);
+        for(var k=1;k<vals.length;k++)c.lineTo(vals[k][0],vals[k][1]); c.stroke();
+      } else c.stroke();
+    }
+    // grid
+    c.font='11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+    for(var k=0;k<=8;k++){
+      var vv=cmax*k/8, px=mx(vv);
+      c.strokeStyle='rgba(148,163,184,.10)'; c.beginPath(); c.moveTo(px,gy1); c.lineTo(px,gy0); c.stroke();
+      c.fillStyle='#8ea0bd'; c.textAlign='center'; c.textBaseline='top'; c.fillText(Math.round(vv)+'', px, gy0+7);
+    }
+    c.strokeStyle='rgba(226,232,240,.5)'; c.lineWidth=1.5; c.beginPath(); c.moveTo(gx0,gy1); c.lineTo(gx0,gy0); c.lineTo(gx1,gy0); c.stroke();
+    c.fillStyle='#8ea0bd'; c.textAlign='right'; c.textBaseline='bottom'; c.fillText('speed / m s⁻¹', gx1, gy0+26);
+    c.save(); c.translate(22,(gy0+gy1)/2); c.rotate(-Math.PI/2); c.textAlign='center'; c.textBaseline='middle'; c.fillText('dN / (N·dv)',0,0); c.restore();
+    if(ghEl.checked && Math.abs(T-300)>1){ curve(300,'rgba(148,163,184,.65)',1.8,null); c.fillStyle='#94a3b8'; c.textAlign='left'; c.textBaseline='top'; c.fillText('300 K', gx0+8, gy1+2); }
+    // current curve
+    curve(T,'#fbbf24',2.8,'rgba(251,191,36,.16)');
+    // mark speeds
+    function mark(v,label,color){
+      var px=mx(v); if(px>gx1+4) return;
+      var y=gy0-(f(v,T,M)/maxY)*(gy0-gy1-10);
+      c.fillStyle=color; c.beginPath(); c.arc(px,y,4.5,0,6.3); c.fill();
+      c.fillStyle=color; c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='bottom';
+      c.fillText(label, px, y-8);
+    }
+    var rms=Math.sqrt(3*8.31*T/M), cp=Math.sqrt(2*8.31*T/M);
+    // note: f uses v^2 distribution so mode is sqrt(2kT/m)=cp
+    if(mx(cp)<gx1) mark(cp,'c_mp','#fde68a');
+    if(mx(rms)<gx1) mark(rms,'c_rms','#7dd3fc');
+    // escape speed line at 11200
+    if(11200<cmax){
+      var xe=mx(11200); c.save(); c.setLineDash([5,4]); c.strokeStyle='rgba(251,113,133,.8)'; c.beginPath(); c.moveTo(xe,gy1); c.lineTo(xe,gy0); c.stroke(); c.restore();
+      c.fillStyle='#fb7185'; c.textAlign='center'; c.textBaseline='top'; c.fillText(IBP.t('v_escape','逃逸速率'), xe, gy1+4);
+    }
+    // footer
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText(IBP.t('Area is constant (same number of molecules). Hotter → lower, wider peak; heavier gas → narrower, left-shifted peak.','曲线下面积恒定（分子数不变）。温度高 → 峰变矮变宽；气体更重 → 峰变窄左移。'), 62, H-24);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  [tEl,gEl,ghEl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});el.addEventListener('change',function(){update(); redraw();});});
+  document.querySelectorAll('[data-preset]').forEach(function(b){b.addEventListener('click',function(){tEl.value=b.getAttribute('data-preset'); update(); redraw();});});
+  IBP.onLang(function(){update(); redraw();});
+  update();
+})();
+
+/* ===== LAB 3 · Gas law explorer ===== */
+(function(){
+  var cv=document.getElementById('cv3'), $=function(id){return document.getElementById(id)};
+  var modeEl=$('l3mode'), xEl=$('l3x');
+  var W=820, H=430, R=8.31, n=1;
+  function state(){
+    var m=modeEl.value, x=+xEl.value, p,V,T;
+    if(m==='boyle'){ // T=300K fixed; x maps V 8..40 L
+      T=300; V=(8+x*32)*1e-3; p=n*R*T/V;
+    } else if(m==='charles'){ // p=100kPa fixed; x maps T 150..800K
+      p=100000; T=150+x*650; V=n*R*T/p;
+    } else { // V=20L fixed; x maps T 150..800K
+      V=20e-3; T=150+x*650; p=n*R*T/V;
+    }
+    return {m:m, x:x, p:p, V:V, T:T};
+  }
+  function update(){
+    var q=state();
+    $('l3xv').textContent=q.x.toFixed(2);
+    $('l3p').innerHTML=(q.p/1000).toFixed(1)+' <small>kPa</small>';
+    $('l3V').innerHTML=(q.V*1e3).toFixed(1)+' <small>L</small>';
+    $('l3T').innerHTML=q.T.toFixed(0)+' <small>K</small>';
+    $('l3c').innerHTML=(q.p*q.V/q.T).toFixed(2)+' <small>J K⁻¹</small>';
+    $('b3law').textContent = q.m==='boyle' ? 'Boyle: pV = '+(n*R*q.T).toFixed(0)+' J = const' : (q.m==='charles' ? 'Charles: V/T = '+(n*R/q.p*1e3).toFixed(4)+' L K⁻¹ = const' : 'Gay-Lussac: p/T = '+(n*R/q.V/1000).toFixed(2)+' kPa K⁻¹ = const');
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=state();
+    var gx0=78, gx1=780, gy0=368, gy1=52;
+    var xmax, ymax, xlab, ylab, xOf, yOf, curve;
+    if(q.m==='boyle'){
+      xmax=40; ymax=320; xlab='V / L'; ylab='p / kPa';
+      xOf=function(x){return gx0+x/xmax*(gx1-gx0);};
+      curve=function(x){return n*R*300/(x*1e-3)/1000;};
+      yOf=function(y){return gy0-y/ymax*(gy0-gy1);};
+    } else if(q.m==='charles'){
+      xmax=850; ymax=40; xlab='T / K'; ylab='V / L';
+      xOf=function(x){return gx0+(x-0)/xmax*(gx1-gx0);};
+      curve=function(x){return n*R*x/100000*1e3;};
+      yOf=function(y){return gy0-y/ymax*(gy0-gy1);};
+    } else {
+      xmax=850; ymax=400; xlab='T / K'; ylab='p / kPa';
+      xOf=function(x){return gx0+x/xmax*(gx1-gx0);};
+      curve=function(x){return n*R*x/(20e-3)/1000;};
+      yOf=function(y){return gy0-y/ymax*(gy0-gy1);};
+    }
+    c.font='11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+    for(var k=0;k<=5;k++){
+      var xv=xmax*k/5, px=xOf(xv);
+      c.strokeStyle='rgba(148,163,184,.10)'; c.beginPath(); c.moveTo(px,gy1); c.lineTo(px,gy0); c.stroke();
+      c.fillStyle='#8ea0bd'; c.textAlign='center'; c.textBaseline='top'; c.fillText(Math.round(xv)+'', px, gy0+7);
+      var yv=ymax*k/5, py=yOf(yv);
+      c.strokeStyle='rgba(148,163,184,.10)'; c.beginPath(); c.moveTo(gx0,py); c.lineTo(gx1,py); c.stroke();
+      c.fillStyle='#8ea0bd'; c.textAlign='right'; c.textBaseline='middle'; c.fillText(Math.round(yv)+'', gx0-8, py);
+    }
+    c.strokeStyle='rgba(226,232,240,.5)'; c.lineWidth=1.5; c.beginPath(); c.moveTo(gx0,gy1); c.lineTo(gx0,gy0); c.lineTo(gx1,gy0); c.stroke();
+    c.fillStyle='#8ea0bd'; c.textAlign='right'; c.textBaseline='bottom'; c.fillText(xlab, gx1, gy0+26);
+    c.save(); c.translate(22,(gy0+gy1)/2); c.rotate(-Math.PI/2); c.textAlign='center'; c.textBaseline='middle'; c.fillText(ylab,0,0); c.restore();
+    // curve clip
+    c.save(); c.beginPath(); c.rect(gx0,gy1,gx1-gx0,gy0-gy1); c.clip();
+    c.strokeStyle='#fbbf24'; c.lineWidth=2.8; c.beginPath();
+    var started=false;
+    for(var i=0;i<=300;i++){
+      var xv, x0= q.m==='boyle'?8:0, xEnd=q.m==='boyle'?40:850;
+      xv = q.m==='boyle' ? 8+ (xEnd-8)*i/300 : xEnd*i/300;
+      if(q.m==='boyle' && xv<=0) continue;
+      var yv=curve(xv);
+      if(yv>ymax) continue;
+      var px=xOf(xv), py=yOf(yv);
+      if(!started){c.moveTo(px,py); started=true;} else c.lineTo(px,py);
+    }
+    c.stroke(); c.restore();
+    // current point
+    var cx=xOf(q.m==='boyle'?q.V*1e3:q.T), cy=yOf(q.m==='boyle'?q.p/1000:(q.m==='charles'?q.V*1e3:q.p/1000));
+    c.save(); c.setLineDash([4,4]); c.strokeStyle='rgba(251,191,36,.5)'; c.beginPath(); c.moveTo(cx,cy); c.lineTo(cx,gy0); c.moveTo(cx,cy); c.lineTo(gx0,cy); c.stroke(); c.restore();
+    c.fillStyle='rgba(251,191,36,.25)'; c.beginPath(); c.arc(cx,cy,12,0,6.3); c.fill();
+    c.fillStyle='#fde68a'; c.beginPath(); c.arc(cx,cy,6,0,6.3); c.fill();
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText(IBP.t('pV/T stays constant everywhere on the curve — the fixed quantity selects the shape.','曲线上每一点的 pV/T 都相同——不变量决定曲线形状。'), 62, H-24);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  [modeEl,xEl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});el.addEventListener('change',function(){update(); redraw();});});
+  IBP.onLang(function(){update(); redraw();});
+  update();
+})();
+
+/* ============================================================
+   LAB 4 · Pressure–temperature of a gas (constant volume)
+   ============================================================ */
+(function(){
+  var cv=document.getElementById('cv4'), $=function(id){return document.getElementById(id)};
+  var thEl=$('l4th'), W=820, H=455;
+  var P0=1.00e5, T0=273;
+  var runs=[];
+  function sim(th){ var T=th+T0, P=P0*T/T0; return {th:th, T:T, P:P}; }
+  function fit(){
+    if(runs.length<2) return null;
+    var n=runs.length, sx=0, sy=0, sxx=0, sxy=0;
+    runs.forEach(function(o){ sx+=o.th; sy+=o.P; sxx+=o.th*o.th; sxy+=o.th*o.P; });
+    var den=n*sxx-sx*sx; if(!den) return null;
+    var m=(n*sxy-sx*sy)/den, b=(sy-m*sx)/n;
+    return {m:m, b:b, zero:-b/m};
+  }
+  function update(){
+    var q=sim(+thEl.value), f=fit();
+    $('l4thv').textContent=(+thEl.value);
+    $('l4T').innerHTML=q.T.toFixed(0)+' <small>K</small>';
+    $('l4P').innerHTML=(q.P/1e5).toFixed(2)+'×10⁵ <small>Pa</small>';
+    $('l4PT').innerHTML=(q.P/q.T).toFixed(0)+' <small>Pa K⁻¹</small>';
+    if(f){
+      $('l4zero').innerHTML=f.zero.toFixed(0)+' <small>°C</small>';
+      $('b4T0').textContent=IBP.t('line hits zero at ','零压交点 ')+f.zero.toFixed(0)+' °C';
+      $('b4slope').textContent=IBP.t('slope ','斜率 ')+(f.m/100).toFixed(1)+' hPa °C⁻¹';
+    } else {
+      $('l4zero').innerHTML='— <small>°C</small>'; $('b4T0').textContent='record more points'; $('b4slope').textContent='slope —';
+    }
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=sim(+thEl.value), f=fit();
+    // ---- apparatus (left)
+    // beaker of water
+    var bx0=76, by0=120, bw=150, bh=175;
+    c.fillStyle='rgba(56,189,248,.14)'; c.beginPath(); c.roundRect(bx0,by0,bw,bh,8); c.fill();
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=2; c.beginPath(); c.roundRect(bx0,by0,bw,bh,8); c.stroke();
+    // water fill
+    var lvl=by0+bh-122;
+    var wg=c.createLinearGradient(0,lvl,0,by0+bh); wg.addColorStop(0,'rgba(56,189,248,.35)'); wg.addColorStop(1,'rgba(2,132,199,.6)');
+    c.fillStyle=wg; c.beginPath(); c.roundRect(bx0+4,lvl,bw-8,by0+bh-lvl-4,6); c.fill();
+    // heat tint with temp
+    var hot=Math.max(0,Math.min(1,((+thEl.value)-15)/75));
+    c.fillStyle='rgba(251,146,60,'+(0.35*hot).toFixed(2)+')'; c.beginPath(); c.roundRect(bx0+4,lvl,bw-8,by0+bh-lvl-4,6); c.fill();
+    // flask (sealed, in water)
+    var fx=bx0+bw/2+12, fy0=by0+34, fneck=46, fr=34;
+    c.fillStyle='rgba(15,23,42,.65)'; c.beginPath();
+    c.arc(fx,fy0+48,fr,0,6.3); c.fill();
+    c.fillRect(fx-9,fy0,18,fneck-22);
+    c.strokeStyle='rgba(203,213,225,.6)'; c.lineWidth=2.4; c.beginPath(); c.arc(fx,fy0+48,fr,0,6.3); c.stroke();
+    c.beginPath(); c.moveTo(fx-9,fy0+fneck-24); c.lineTo(fx-9,fy0+2); c.lineTo(fx+9,fy0+2); c.lineTo(fx+9,fy0+fneck-24); c.stroke();
+    c.fillStyle='rgba(251,191,36,.16)'; c.beginPath(); c.arc(fx,fy0+48,fr-3,0,6.3); c.fill();
+    c.fillStyle='#e0f2fe'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle';
+    c.fillText(IBP.t('sealed air','密闭空气'), fx, fy0+48);
+    // pressure gauge (dial) on neck
+    var gx0=fx+2, gy0=fy0-4;
+    c.fillStyle='#0f172a'; c.beginPath(); c.arc(gx0,gy0-16,17,0,6.3); c.fill();
+    c.strokeStyle='#94a3b8'; c.lineWidth=2; c.stroke();
+    var ang=-Math.PI*0.75+Math.PI*1.5*Math.min(1,(q.P-1e5)/(0.45e5)+0.25);
+    c.strokeStyle='#fbbf24'; c.lineWidth=2; c.beginPath(); c.moveTo(gx0,gy0-16); c.lineTo(gx0+11*Math.cos(ang),gy0-16+11*Math.sin(ang)); c.stroke();
+    c.fillStyle='#94a3b8'; c.beginPath(); c.arc(gx0,gy0-16,2.2,0,6.3); c.fill();
+    // burner flame
+    var fn=8+10*hot;
+    for(var i=0;i<3;i++){
+      c.fillStyle=i===1?'rgba(251,191,36,.85)':'rgba(249,115,22,.6)';
+      c.beginPath(); c.ellipse(bx0+bw/2-12+i*12, by0+bh+16, 5.5, fn*(0.75+0.12*i), 0, 0, 6.3); c.fill();
+    }
+    // thermometer
+    var tx=bx0-18, ty0=by0+10, ty1=by0+bh-24;
+    c.strokeStyle='rgba(226,232,240,.7)'; c.lineWidth=4; c.lineCap='round';
+    c.beginPath(); c.moveTo(tx,ty0); c.lineTo(tx,ty1+8); c.stroke();
+    c.fillStyle='#fb7185'; c.beginPath(); c.roundRect(tx-3.6,ty1+4-95*hot,7.2,95*hot+10,3.4); c.fill();
+    c.fillStyle='#fecdd3'; c.font='700 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+    c.fillText(q.th.toFixed(0)+' °C', tx-8, ty0+8);
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+    c.fillText(IBP.t('water bath + sealed flask','水浴 + 密闭烧瓶'), bx0+bw/2, by0+bh+34);
+    // ---- graph P vs theta (right)
+    var gx=340, gy=80, gw=420, gh=270;
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    var thMin=-280, thMax=100, Pmax=1.45e5;
+    function X(th){return gx+gw*(th-thMin)/(thMax-thMin);} function Y(P){return gy+gh-(gh-10)*P/Pmax;}
+    // grid & ticks
+    for(var k=0;k<=4;k++){
+      var yy=Y(k*Pmax/4); c.strokeStyle='rgba(148,163,184,.12)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(gx,yy); c.lineTo(gx+gw,yy); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+      c.fillText((k*Pmax/4/1e5).toFixed(2), gx-5, yy);
+    }
+    [-273,-200,-100,0,100].forEach(function(th){
+      var xx=X(th);
+      c.strokeStyle='rgba(148,163,184,.12)'; c.beginPath(); c.moveTo(xx,gy); c.lineTo(xx,gy+gh); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+      c.fillText(th===-273?'−273':String(th), xx, gy+gh+4);
+    });
+    // zero-pressure line
+    c.strokeStyle='rgba(148,163,184,.4)'; c.setLineDash([4,4]); c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,Y(0)); c.lineTo(gx+gw,Y(0)); c.stroke(); c.setLineDash([]);
+    // -273 dashed
+    c.strokeStyle='rgba(251,113,133,.55)'; c.setLineDash([5,4]);
+    c.beginPath(); c.moveTo(X(-273),gy); c.lineTo(X(-273),gy+gh); c.stroke(); c.setLineDash([]);
+    c.fillStyle='#fda4af'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+    c.fillText(IBP.t('absolute zero −273 °C','绝对零度 −273 °C'), X(-273)+6, gy+4);
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+    c.textAlign='left'; c.textBaseline='bottom'; c.fillText('P / 10⁵ Pa', gx+6, gy-5);
+    c.textAlign='right'; c.textBaseline='top'; c.fillText('θ / °C', gx+gw, gy+gh+22);
+    // fitted line extended to zero
+    if(f){
+      var thEnd=Math.min(100, -f.b/f.m);
+      c.strokeStyle='rgba(251,191,36,.95)'; c.lineWidth=2.2;
+      c.beginPath(); c.moveTo(X(f.zero),Y(0)); c.lineTo(X(thEnd),Y(f.m*thEnd+f.b)); c.stroke();
+      c.fillStyle='#fde68a'; c.beginPath(); c.arc(X(f.zero),Y(0),4.6,0,6.3); c.fill();
+      c.font='700 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+      c.fillText(IBP.t('extrapolated zero = ','外推零点 = ')+f.zero.toFixed(0)+' °C', X(-268), Y(0.18e5));
+    }
+    runs.forEach(function(o){
+      c.fillStyle='#38bdf8'; c.beginPath(); c.arc(X(o.th),Y(o.P),4.4,0,6.3); c.fill();
+      c.strokeStyle='rgba(15,23,42,.6)'; c.lineWidth=1; c.stroke();
+    });
+    // live marker
+    var lx=X(q.th), ly=Y(q.P);
+    c.strokeStyle='rgba(255,255,255,.8)'; c.lineWidth=1.3;
+    c.beginPath(); c.moveTo(lx-7,ly); c.lineTo(lx+7,ly); c.moveTo(lx,ly-7); c.lineTo(lx,ly+7); c.stroke();
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  $('l4rec').addEventListener('click',function(){
+    var q=sim(+thEl.value);
+    if(!runs.some(function(o){return o.th===q.th;})) runs.push(q);
+    update(); redraw();
+  });
+  $('l4clear').addEventListener('click',function(){ runs=[]; update(); redraw(); });
+  thEl.addEventListener('input',function(){ update(); redraw(); });
+  IBP.onLang(function(){ update(); redraw(); });
+  [20,40,60,80].forEach(function(th){ runs.push(sim(th)); });
+  update(); redraw();
+})();
+</script>
+</body>
+</html>

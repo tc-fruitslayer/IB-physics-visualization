@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="B">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>§B.4 Thermodynamics · 热力学 | IB DP Physics · Visual Lab</title>
+<script>(function(){try{var l=localStorage.getItem('ibphys_lang_v1');if(l==='zh'||l==='en')document.documentElement.setAttribute('data-lang',l);}catch(e){}})();</script>
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/ibphys.css">
+</head>
+<body data-theme="B">
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../index.html">
+      <span class="logo">φ</span>
+      <span><span class="bname">IB DP Physics · Visual Lab</span><br><span class="bsub">Theme B · The particulate nature of matter</span></span>
+    </a>
+    <div class="crumb"><span class="sep">/</span><span>Theme B</span><span class="sep">/</span><b>§B.4</b><span class="en">Thermodynamics</span><span class="zh">热力学</span></div>
+    <div class="spacer"></div>
+    <a class="backlink" href="../index.html">← <span class="en">Contents</span><span class="zh">目录</span></a>
+    <div class="langswitch" role="group" aria-label="Language">
+      <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang-btn="zh" aria-pressed="false">中文</button>
+    </div>
+  </div>
+</header>
+
+<div class="page">
+  <aside class="sidebar">
+    <div class="sidebox">
+      <div class="sidelabel"><span class="en">On this page</span><span class="zh">本页目录</span></div>
+      <a href="#firstlaw"><span class="en">1 · First law &amp; pV work</span><span class="zh">1 · 第一定律与 pV 功</span></a>
+      <a href="#processes"><span class="en">2 · Four processes</span><span class="zh">2 · 四种过程</span></a>
+      <a href="#cycles"><span class="en">3 · Cycles &amp; heat engines</span><span class="zh">3 · 循环与热机</span></a>
+      <a href="#entropy"><span class="en">4 · Second law &amp; entropy</span><span class="zh">4 · 第二定律与熵</span></a>
+      <a href="#lab1"><span class="en">Lab 1 · First law ledger</span><span class="zh">实验 1 · 第一定律账本</span></a>
+      <a href="#lab2"><span class="en">Lab 2 · pV cycle engine</span><span class="zh">实验 2 · pV 循环热机</span></a>
+      <a href="#lab3"><span class="en">Lab 3 · Carnot limit</span><span class="zh">实验 3 · 卡诺极限</span></a>
+      <a href="#lab4"><span class="en">Lab 4 · Adiabatic compression (γ)</span><span class="zh">实验 4 · 绝热压缩测 γ</span></a>
+      <a href="#derive"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></a>
+      <a href="#bookex"><span class="en">Book worked examples</span><span class="zh">教材例题精解</span></a>
+      <a href="#exam"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></a>
+      <a href="#practice"><span class="en">Practice questions</span><span class="zh">仿真练习</span></a>
+      <a href="#pastpapers"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></a>
+      <div class="sidefoot">
+        <span class="en">Book §B.4 · pp. 257–280 · HL only<br>4 interactive labs · 7 exam-style questions</span>
+        <span class="zh">教材 §B.4 · 第 257–280 页 · 仅 HL<br>4 个互动实验 · 7 道仿真考题</span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="maincol">
+    <section class="thero">
+      <div class="kicker"><span class="chip acc">B.4</span><span class="chip">HL only</span><span class="en">Energy accounting for gases</span><span class="zh">气体的能量账本</span></div>
+      <h1><span class="en">Thermodynamics</span><span class="zh">热力学</span></h1>
+      <p class="tlead"><span class="en">Heat, work and internal energy are three different currencies. The first law keeps the books balanced; the second law says which way the transfers can go.</span><span class="zh">热量、功与内能是三种不同的货币。第一定律让账目平衡；第二定律规定转移能往哪个方向走。</span></p>
+      <div class="tmeta">
+        <span><i></i><span class="en">Book pp. 257–280</span><span class="zh">教材 p.257–280</span></span>
+        <span><i></i><span class="en">4 labs</span><span class="zh">4 个实验</span></span>
+        <span><i></i><span class="en">6 practice questions</span><span class="zh">6 道练习</span></span>
+        <span><i></i><span class="en">HL only</span><span class="zh">仅 HL</span></span>
+      </div>
+    </section>
+
+    <section class="card" id="firstlaw">
+      <div class="k"><span class="en">01 · First law &amp; pV work</span><span class="zh">01 · 第一定律与 pV 功</span></div>
+      <h2><span class="en">ΔU = Q + W — with IB's sign convention</span><span class="zh">ΔU = Q + W——IB 的符号约定</span></h2>
+      <p class="en">The first law of thermodynamics is energy conservation for a gas: the change in internal energy $\Delta U$ equals energy added by heating $Q$ plus work done <em>on</em> the gas $W$. In IB: $Q&gt;0$ means heat flows into the gas; $W&gt;0$ means work is done on the gas (compression); $W&lt;0$ means the gas does work (expansion).</p>
+      <p class="zh">热力学第一定律就是气体的能量守恒：内能变化 $\Delta U$ 等于传入热量 $Q$ 加上<em>对</em>气体做的功 $W$。IB 约定：$Q&gt;0$ 吸热；$W&gt;0$ 外界对气体做功（压缩）；$W&lt;0$ 气体对外做功（膨胀）。</p>
+      <div class="eq"><span>$$\Delta U=Q+W,\qquad W_{\text{on}}=-p\,\Delta V\ (\text{constant }p),\qquad W_{\text{by}}=\int p\,dV=\text{area under }p\text{–}V\text{ graph}$$</span><span class="tag">first law (IB)</span></div>
+      <div class="callout"><b><span class="en">Work is area on a pV diagram:</span><span class="zh">功是 pV 图上的面积：</span></b>
+        <span class="en"> For an expansion the gas pushes outward and does positive work (area under the curve); for a compression work is done on the gas. If volume is constant, $W=0$.</span>
+        <span class="zh">膨胀时气体对外做正功（曲线下面积）；压缩时外界对气体做正功。体积不变则 $W=0$。</span>
+      </div>
+      <div class="warnbox"><b><span class="en">Sign trap:</span><span class="zh">符号陷阱：</span></b>
+        <span class="en"> Many textbooks write $\Delta U=Q-W$ where $W$ is work done <em>by</em> the gas. IB uses $\Delta U=Q+W$ with $W$ done <em>on</em> the gas. In your script, define $W$ in words before using it — examiners accept either if your definition is explicit and consistent.</span>
+        <span class="zh">不少书写 $\Delta U=Q-W$，其中 $W$ 是气体对外做的功。IB 用 $\Delta U=Q+W$，$W$ 是外界对气体做的功。答题时先用文字定义 $W$——阅卷接受任一种约定，只要定义明确且前后一致。</span>
+      </div>
+    </section>
+
+    <section class="card" id="processes">
+      <div class="k"><span class="en">02 · Four processes</span><span class="zh">02 · 四种过程</span></div>
+      <h2><span class="en">What is held constant decides everything</span><span class="zh">什么量保持不变，决定了一切</span></h2>
+      <table class="tbl">
+        <thead><tr><th><span class="en">Process</span><span class="zh">过程</span></th><th><span class="en">Held constant</span><span class="zh">不变</span></th><th><span class="en">pV path</span><span class="zh">pV 路径</span></th><th>$Q$, $W$, $\Delta U$</th></tr></thead>
+        <tbody>
+          <tr><td><span class="en">Isothermal</span><span class="zh">等温</span></td><td>$T$</td><td>$p\propto 1/V$</td><td>$Q=W_{\text{by}}>0$ <span class="en">(expansion)</span><span class="zh">（膨胀）</span></td></tr>
+          <tr><td><span class="en"> adiabatic</span><span class="zh">绝热</span></td><td>$Q=0$</td><td><span class="en">steeper than isotherm</span><span class="zh">比等温线更陡</span></td><td>$\Delta U=W_{\text{on}}$</td></tr>
+          <tr><td><span class="en">Isobaric</span><span class="zh">等压</span></td><td>$p$</td><td><span class="en">horizontal line</span><span class="zh">水平线</span></td><td>$W_{\text{on}}=-p\Delta V$</td></tr>
+          <tr><td><span class="en">Isochoric</span><span class="zh">等容</span></td><td>$V$</td><td><span class="en">vertical line</span><span class="zh">竖直线</span></td><td>$W=0$, $\Delta U=Q$</td></tr>
+        </tbody>
+      </table>
+      <p class="en">For an ideal monatomic gas, $U=\tfrac32 nRT$ depends only on temperature. Therefore an isothermal process has $\Delta U=0$, and an adiabatic expansion cools the gas (work is done at the expense of internal energy).</p>
+      <p class="zh">单原子理想气体 $U=\tfrac32 nRT$ 只依赖温度。所以等温过程 $\Delta U=0$；绝热膨胀使气体降温（做功来自内能）。</p>
+    </section>
+
+    <section class="card" id="cycles">
+      <div class="k"><span class="en">03 · Cycles &amp; heat engines</span><span class="zh">03 · 循环与热机</span></div>
+      <h2><span class="en">A loop on the pV diagram is a heat engine</span><span class="zh">pV 图上闭合的圈就是热机</span></h2>
+      <p class="en">In a cyclic process the gas returns to its initial state each cycle, so $\Delta U_{\text{cycle}}=0$ and the net heat absorbed equals the net work done: $Q_{\text{in}}-Q_{\text{out}}=W_{\text{out}}$. On a <strong>clockwise</strong> loop the enclosed area is the work done by the engine per cycle; an anticlockwise loop is a refrigerator or heat pump.</p>
+      <p class="zh">循环过程中气体每周期回到初态，$\Delta U_{\text{cycle}}=0$，净吸热等于净输出功：$Q_{\text{in}}-Q_{\text{out}}=W_{\text{out}}$。<strong>顺时针</strong>循环的闭合面积为每周期对外所做净功；逆时针则为制冷机或热泵。</p>
+      <div class="eq"><span>$$\eta=\frac{W_{\text{out}}}{Q_{\text{in}}}=\frac{Q_{\text{in}}-Q_{\text{out}}}{Q_{\text{in}}}=1-\frac{Q_{\text{out}}}{Q_{\text{in}}},\qquad \eta_{\text{Carnot}}=1-\frac{T_c}{T_h}$$</span><span class="tag">heat engine</span></div>
+      <p class="en"><strong>Carnot's theorem:</strong> no engine operating between hot and cold reservoirs at absolute temperatures $T_h$ and $T_c$ can be more efficient than a reversible Carnot engine operating between them. The Carnot cycle consists of two isothermal and two adiabatic processes; its efficiency depends only on the temperatures, never on the working substance.</p>
+      <p class="zh"><strong>卡诺定理：</strong>在绝对温度 $T_h$ 与 $T_c$ 两个热源之间工作的任何热机，效率都不能超过可逆卡诺热机。卡诺循环由两个等温过程和两个绝热过程组成，其效率只取决于温度，与工作物质无关。</p>
+    </section>
+
+    <section class="card" id="entropy">
+      <div class="k"><span class="en">04 · Second law &amp; entropy</span><span class="zh">04 · 第二定律与熵</span></div>
+      <h2><span class="en">Energy flows one way — toward disorder</span><span class="zh">能量只朝一个方向流动——走向无序</span></h2>
+      <p class="en">The second law has two equivalent statements you should be able to quote: heat flows spontaneously from a hotter to a colder body (never the reverse without work), and the total entropy of an isolated system never decreases. Entropy change for a reversible transfer of heat $Q$ at absolute temperature $T$ is $\Delta S=\dfrac{Q}{T}$, unit J K⁻¹.</p>
+      <p class="zh">第二定律有两种等价的表述，必须能背写：热量只会自发地从高温物体流向低温物体（逆方向需要外界做功），以及孤立系统的总熵永不减少。绝对温度 $T$ 下可逆传热 $Q$ 的熵变为 $\Delta S=\dfrac{Q}{T}$，单位 J K⁻¹。</p>
+      <div class="eq"><span>$$\Delta S=\frac{Q}{T},\qquad \Delta S_{\text{universe}}\ge0,\qquad \text{quality of energy decreases as entropy increases}$$</span><span class="tag">second law</span></div>
+      <ul>
+        <li class="en">A Carnot engine is the ideal reversible limit: every real engine is less efficient because of friction, turbulence and finite temperature differences.</li>
+        <li class="zh">卡诺热机是可逆的理想极限：真实热机因摩擦、湍流和有限温差，效率都更低。</li>
+        <li class="en">Energy is always conserved (first law), but its <em>availability</em> to do useful work decreases (second law) — the energy spreads into the environment as low-temperature thermal energy.</li>
+        <li class="zh">能量总量始终守恒（第一定律），但其<em>可用性</em>在下降（第二定律）——能量扩散到环境中变成低温热能。</li>
+      </ul>
+    </section>
+
+    <!-- LAB 1 -->
+    <section class="lab" id="lab1">
+      <div class="labhead">
+        <div class="labnum">01</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · First law ledger</span><span class="zh">互动实验 · 第一定律账本</span></div>
+          <h3><span class="en">Pick a process, drag the volume ratio — the bars always balance</span><span class="zh">选择过程、拖动体积比——能量条永远平衡</span></h3>
+          <p><span class="en">One mol of monatomic ideal gas starts at 300 K and 25 L. Positive $W$ means work done <em>on</em> the gas; positive $Q$ means heat absorbed.</span><span class="zh">1 mol 单原子理想气体初态 300 K、25 L。$W&gt;0$ 表示外界对气体做功；$Q&gt;0$ 表示吸热。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv1"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b1proc">isothermal</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label><span class="en">process</span><span class="zh">过程</span></label><select id="l1proc"><option value="iso">Isothermal (T const)</option><option value="isob">Isobaric (p const)</option><option value="isoc">Isochoric (V const)</option><option value="adi">Adiabatic (Q = 0)</option></select></div>
+        <div class="ctl"><label>$V_f/V_i$</label><input id="l1r" type="range" min="0.5" max="2" step="0.02" value="1.5"><span class="v" id="l1rv">1.50</span></div>
+        <button type="button" class="lbtn amber" id="l1play">▶ Process</button>
+        <button type="button" class="lbtn ghost" id="l1reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$Q$ <span class="en">(into gas)</span><span class="zh">（吸热）</span></div><div class="rv" id="l1q">+0 <small>J</small></div></div>
+        <div class="ro"><div class="rl">$W$ <span class="en">(on gas)</span><span class="zh">（外界做功）</span></div><div class="rv" id="l1w">−0 <small>J</small></div></div>
+        <div class="ro accent"><div class="rl">$\Delta U = Q + W$</div><div class="rv" id="l1u">0 <small>J</small></div></div>
+        <div class="ro"><div class="rl">$\Delta T=T_f-T_i$</div><div class="rv" id="l1dt">0 <small>K</small></div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Try adiabatic compression ($V_f/V_i&lt;1$):</b> $Q=0$ and $W&gt;0$, so $\Delta U&gt;0$ — the gas heats up. This is why a bike pump gets hot.</span><span class="zh"><b>试试绝热压缩（$V_f/V_i&lt;1$）：</b>$Q=0$、$W&gt;0$，故 $\Delta U&gt;0$——气体升温。这就是打气筒变热的原因。</span></div>
+    </section>
+
+    <!-- LAB 2 -->
+    <section class="lab" id="lab2">
+      <div class="labhead">
+        <div class="labnum">02</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · pV cycle engine</span><span class="zh">互动实验 · pV 循环热机</span></div>
+          <h3><span class="en">A rectangular cycle: area = net work, and efficiency follows</span><span class="zh">矩形循环：面积 = 净功，效率随之算出</span></h3>
+          <p><span class="en">1 mol monatomic ideal gas. Heat is absorbed on the high-pressure isobar and the low-volume isochore; $W_{\text{out}}$ is the shaded rectangle.</span><span class="zh">1 mol 单原子理想气体。在高压等压段与低压等容段吸热；$W_{\text{out}}$ 等于阴影矩形面积。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv2"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b2w">W_out = 0 kJ</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$p_{\text{low}}$ / kPa</label><input id="l2pl" type="range" min="50" max="200" step="5" value="100"><span class="v" id="l2plv">100</span></div>
+        <div class="ctl"><label>$p_{\text{high}}$ / kPa</label><input id="l2ph" type="range" min="150" max="400" step="5" value="300"><span class="v" id="l2phv">300</span></div>
+        <div class="ctl"><label>$V_{\text{low}}$ / L</label><input id="l2vl" type="range" min="5" max="25" step="1" value="10"><span class="v" id="l2vlv">10</span></div>
+        <div class="ctl"><label>$V_{\text{high}}$ / L</label><input id="l2vh" type="range" min="15" max="50" step="1" value="30"><span class="v" id="l2vhv">30</span></div>
+        <button type="button" class="lbtn amber" id="l2play">▶ Cycle</button>
+        <button type="button" class="lbtn ghost" id="l2reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$Q_{\text{in}}$</div><div class="rv" id="l2qin">— <small>kJ</small></div></div>
+        <div class="ro"><div class="rl">$W_{\text{out}}$</div><div class="rv" id="l2wout">— <small>kJ</small></div></div>
+        <div class="ro accent"><div class="rl">$\eta=W/Q_{\text{in}}$</div><div class="rv" id="l2eff">— <small>%</small></div></div>
+        <div class="ro"><div class="rl">$\eta_{\text{Carnot}}=1-T_c/T_h$</div><div class="rv" id="l2carnot">— <small>%</small></div></div>
+      </div>
+    </section>
+
+    <!-- LAB 3 -->
+    <section class="lab" id="lab3">
+      <div class="labhead">
+        <div class="labnum">03</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Carnot limit</span><span class="zh">互动实验 · 卡诺极限</span></div>
+          <h3><span class="en">No engine can beat $1-T_c/T_h$</span><span class="zh">没有热机能超过 $1-T_c/T_h$</span></h3>
+          <p><span class="en">Set the reservoir temperatures and a real engine's fraction of the Carnot limit; watch where the 100 J input goes.</span><span class="zh">设置两个热源温度与真实热机达到卡诺极限的比例，看 100 J 输入能量流向哪里。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv3"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b3eta">η_Carnot = 50.0%</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$T_h$ / K</label><input id="l3th" type="range" min="350" max="1200" step="10" value="600"><span class="v" id="l3thv">600</span></div>
+        <div class="ctl"><label>$T_c$ / K</label><input id="l3tc" type="range" min="200" max="500" step="10" value="300"><span class="v" id="l3tcv">300</span></div>
+        <div class="ctl"><label><span class="en">real / Carnot</span><span class="zh">实际 / 卡诺</span></label><input id="l3f" type="range" min="0.3" max="1" step="0.01" value="0.8"><span class="v" id="l3fv">80%</span></div>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$\eta_{\text{Carnot}}$</div><div class="rv" id="l3c">50.0 <small>%</small></div></div>
+        <div class="ro accent"><div class="rl">$\eta_{\text{real}}$</div><div class="rv" id="l3r">40.0 <small>%</small></div></div>
+        <div class="ro"><div class="rl">$W$ <span class="en">per 100 J in</span><span class="zh">每 100 J 输入</span></div><div class="rv" id="l3w">40 <small>J</small></div></div>
+        <div class="ro"><div class="rl">$Q_{\text{out}}$</div><div class="rv" id="l3q">60 <small>J</small></div></div>
+      </div>
+    </section>
+
+    <section class="lab" id="lab4">
+      <div class="labhead">
+        <div class="labnum">04</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · HL experiment: adiabatic compression of air</span><span class="zh">互动实验 · HL 实验：空气的绝热压缩</span></div>
+          <h3><span class="en">Compress a syringe quickly, record $(V,P)$, plot $\ln(P/P_0)$ against $\ln(V_0/V)$ — slope $=\gamma$</span><span class="zh">快速压缩注射器，记 $(V,P)$，作 $\ln(P/P_0)$–$\ln(V_0/V)$ 图，斜率 $=\gamma$</span></h3>
+          <p><span class="en">An adiabatic change obeys $PV^\gamma=$ constant, so $\ln(P/P_0)=\gamma\ln(V_0/V)$. The graph is a straight line through the origin; its gradient measures $\gamma$ (1.67 for monatomic, 1.40 for diatomic).</span><span class="zh">绝热过程 $PV^\gamma=$ 常数，故 $\ln(P/P_0)=\gamma\ln(V_0/V)$。图像是过原点的直线，斜率测出 $\gamma$（单原子 1.67、双原子 1.40）。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv4"></canvas>
+          <div class="overlay"><span class="badge amber" id="b4gset">γ set = 1.40</span><span class="badge green" id="b4gfit">γ from slope</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$V_0/V$</label><input id="l4r" type="range" min="1.2" max="8" step="0.1" value="4"><span class="v" id="l4rv">4.0</span></div>
+        <div class="ctl"><label><span class="en">gas</span><span class="zh">气体</span></label>
+          <select id="l4gas"><option value="1.40">diatomic · air</option><option value="1.67">monatomic · He/Ar</option></select></div>
+        <button type="button" class="lbtn amber" id="l4rec">● <span class="en">Record $(V,P)$</span><span class="zh">记录 $(V,P)$</span></button>
+        <button type="button" class="lbtn ghost" id="l4clear">Clear</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">Pressure $P=P_0r^\gamma$</span><span class="zh">压强 $P=P_0r^\gamma$</span></div><div class="rv" id="l4P">6.96 <small>×10⁵ Pa</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">$\ln(V_0/V)$</span><span class="zh">$\ln(V_0/V)$</span></div><div class="rv" id="l4x">1.386</div></div>
+        <div class="ro"><div class="rl"><span class="en">$\ln(P/P_0)$</span><span class="zh">$\ln(P/P_0)$</span></div><div class="rv" id="l4y">1.941</div></div>
+        <div class="ro accent"><div class="rl"><span class="en">$\gamma$ from slope</span><span class="zh">斜率求 $\gamma$</span></div><div class="rv" id="l4gg">— </div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> base pressure $P_0=1.0\times10^5$ Pa; compression is fast enough to be nearly adiabatic (no heat exchange). <b>Do it yourself:</b> pick "air", record at $r=2,3,4,6,8$; the fit gives $\gamma\approx1.40$. Switch to helium and repeat — slope rises to 1.67 because a monatomic gas stores energy only as translation.</span><span class="zh"><b>实验逻辑：</b>初压 $P_0=1.0\times10^5$ Pa；压缩足够快近似绝热（无热交换）。<b>自己动手：</b>选「空气」，在 $r=2,3,4,6,8$ 记录，拟合得 $\gamma\approx1.40$。换氦气重做——单原子气体只有平动储能，斜率升到 1.67。</span></div>
+    </section>
+
+    <section class="card" id="derive">
+      <div class="k"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></div>
+      <h2><span class="en">First law signs, work from a $P$–$V$ diagram, cycle efficiency</span><span class="zh">第一定律符号、$P$–$V$ 图做功与循环效率</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Derivation, line by line</span><span class="zh">逐步推导</span></h4><ol><li><span class="en">First law: $\Delta U=Q+W$, with $Q>0$ heat into gas and $W>0$ work done <em>on</em> the gas (IB convention).</span><span class="zh">第一定律：$\Delta U=Q+W$，$Q>0$ 气体吸热，$W>0$ 外界对气体做功（IB 约定）。</span></li><li><span class="en">At constant pressure, work done on the gas = −(area under $P$–$V$ curve): $W=-P\Delta V$ for an isobaric change.</span><span class="zh">恒压时外界对气体做功 = 负的 $P$–$V$ 曲线下面积：等压过程 $W=-P\Delta V$。</span></li><li><span class="en">For a complete cycle $\Delta U=0$, so $W_{\rm out}=Q_{\rm in}-Q_{\rm out}$; thermal efficiency $\eta=W_{\rm out}/Q_{\rm in}$.</span><span class="zh">循环一周 $\Delta U=0$，故 $W_{\rm out}=Q_{\rm in}-Q_{\rm out}$；热效率 $\eta=W_{\rm out}/Q_{\rm in}$。</span></li><li><span class="en">Reversible Carnot cycle: $\eta_C=1-\dfrac{T_C}{T_H}$ (Kelvin); entropy change $\Delta S=Q/T$ for reversible heat transfer.</span><span class="zh">可逆卡诺循环：$\eta_C=1-\dfrac{T_C}{T_H}$（K）；可逆热传递熵变 $\Delta S=Q/T$。</span></li></ol></div>
+        <div class="mini"><h4><span class="en">Using the formulas &amp; avoiding slips</span><span class="zh">公式用法与易错点</span></h4><ul><li><span class="en">Check signs: expansion $\Delta V>0$ → $W<0$ (gas does work); compression $W>0$. Isothermal $\Delta T=0$ → $\Delta U=0$; adiabatic $Q=0$ → $\Delta U=W$.</span><span class="zh">检查符号：膨胀 $\Delta V>0$ → $W<0$；压缩 $W>0$。等温 $\Delta U=0$；绝热 $Q=0$ → $\Delta U=W$。</span></li><li><span class="en">Cycle efficiency cannot exceed $\eta_C$ between the same $T_H,T_C$; always use kelvin.</span><span class="zh">同温差循环效率不能超过 $\eta_C$；温度必须开尔文。</span></li><li><span class="en">On a $P$–$V$ graph, clockwise cycle = heat engine (net work out); anticlockwise = refrigerator/heat pump (work in).</span><span class="zh">$P$–$V$ 图顺时针 = 热机（净功输出）；逆时针 = 冰箱/热泵（输入功）。</span></li><li><span class="en">Internal energy of an ideal gas depends only on $T$ (monatomic $U=\tfrac32nRT$); entropy always increases in real processes.</span><span class="zh">理想气体内能只取决于 $T$（单原子 $U=\tfrac32nRT$）；真实过程熵总增。</span></li></ul></div>
+      </div>
+      <div class="eq"><span>$$\Delta U=Q+W,\quad W=-P\Delta V\ (\text{isobaric}),\quad \eta=\frac{W_{\rm out}}{Q_{\rm in}}=1-\frac{Q_{\rm out}}{Q_{\rm in}},\quad \eta_C=1-\frac{T_C}{T_H},\quad \Delta S=\frac{Q}{T}$$</span><span class="tag">derivation chain</span></div>
+      <p><span class="en">Two quick checks — cover the answer, solve, then compare.</span><span class="zh">两道即时自检——先遮住答案自己算，再对照。</span></p>
+      <div class="qlist"><div class="q"><div class="qhead"><span class="qno">C1</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">An ideal gas absorbs 800 J of heat and does 300 J of work on the surroundings while expanding. Find $\Delta U$.</span><span class="zh">理想气体吸热 800 J，同时对外做功 300 J，求 $\Delta U$。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$W=-300$ J (work done <em>on</em> gas is negative since gas expands); $\Delta U=800-300=+500$ J → temperature rises.</span><span class="zh">气体对外做功，外界对气体做功 $W=-300$ J；$\Delta U=800-300=+500$ J，温度升高。</span></p></div></details></div><div class="q"><div class="qhead"><span class="qno">C2</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A Carnot engine operates between 600 K and 300 K and extracts 1200 J per cycle from the hot reservoir. Find its efficiency and the work output.</span><span class="zh">卡诺机在 600 K 与 300 K 间工作，每循环从高温热源吸热 1200 J。求效率与输出功。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$\eta=1-300/600=0.50$; $W_{\rm out}=\eta Q_H=600$ J; $Q_C=600$ J rejected.</span><span class="zh">$\eta=0.50$；$W_{\rm out}=600$ J；$Q_C=600$ J 排出。</span></p></div></details></div></div>
+    </section>
+
+        <section class="card bookex" id="bookex">
+      <div class="k"><span class="en">Allum · Worked examples</span><span class="zh">教材例题</span></div>
+      <h2><span class="en">The book's own worked examples</span><span class="zh">书中例题原解</span></h2>
+      <p><span class="en">Selected HL worked examples from <em>Physics for the IB Diploma</em> (Allum, 3rd ed.), kept in the book's order, data and method — the first law, an isobaric expansion, adiabatic compression, and Carnot efficiency.</span><span class="zh">《Physics for the IB Diploma》（Allum，第 3 版）本节 HL 精选例题，保留原书顺序、数据与解法——第一定律、等压膨胀、绝热压缩、卡诺效率。</span></p>
+      <div class="warnbox"><span class="en"><b>Note on signs:</b> the book writes the first law as $Q=\Delta U+W$ with $W$ = work done <em>by</em> the gas. This site's notes use the 2025 syllabus form $\Delta U=Q+W$ with $W$ = work done <em>on</em> the gas. The book's examples below are kept exactly as printed; in the site's convention swap the sign of $W$.</span><span class="zh"><b>符号说明：</b>原书写作 $Q=\Delta U+W$，$W$ 为气体<em>对外</em>做功；本站讲义按 2025 大纲 $\Delta U=Q+W$，$W$ 为外界<em>对气体</em>做功。以下例题按原书原样保留，若换成本站约定只需把 $W$ 变号。</span></div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example B4.2</span><span class="bexpage">p. 261</span></div>
+        <div class="bexq">
+          <p><span class="en">$80$ J of work was done by a gas when $120$ J of thermal energy was transferred to it. Determine the change in internal energy of the gas.</span><span class="zh">气体吸热 $120$ J 的同时对外做功 $80$ J。求气体内能的变化量。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p>$Q=\Delta U+W$</p>
+          <p>$(+120)=\Delta U+(+80)$</p>
+          <p>$\Delta U=(+40)$ J. <span class="en">The positive sign shows that the internal energy increased.</span><span class="zh">正号表示内能增加。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">The book's "Top tip": show every energy in brackets with a $+$ or $-$ sign before rearranging. Heat <em>in</em> is $+$, work done <em>by</em> the gas is $+$ (in the book's convention).</span><span class="zh">书中「Top tip」：先把每个能量写成带 $+$ 或 $-$ 的括号，再移项。吸热为 $+$，气体对外做功为 $+$（原书约定）。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example B4.3</span><span class="bexpage">p. 261</span></div>
+        <div class="bexq">
+          <p><span class="en">$150$ J of work was done when a gas was compressed. At the same time, its internal energy increased by $50$ J. Calculate how much thermal energy flowed into, or out of, the system during this process.</span><span class="zh">气体被压缩时外界做功 $150$ J，同时内能增加 $50$ J。求此过程中进入或离开系统的热量。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p>$Q=\Delta U+W$</p>
+          <p>$Q=(+50)+(-150)=(-100)$ J <span class="en">of thermal energy was transferred. The negative sign shows that the transfer was <em>out of</em> the gas.</span><span class="zh">的热量发生转移。负号表示热量<em>流出</em>气体。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Compression: work is done <em>on</em> the gas, so in the book's convention $W=-150$ J. A negative $Q$ means heat leaves the gas — it had to, since compression added more energy than the internal energy rise.</span><span class="zh">压缩：外界<em>对</em>气体做功，按原书约定 $W=-150$ J。$Q$ 为负表示放热——压缩输入的能量大于内能增量，多出的部分以热流出。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example B4.5</span><span class="bexpage">p. 266</span></div>
+        <div class="bexq">
+          <p><span class="en">A gas of volume $0.080$ m³ and pressure $1.4\times10^5$ Pa expands to a volume of $0.11$ m³ at constant pressure when $7.4\times10^3$ J of thermal energy are supplied. <b>a</b> Name the thermodynamic process. <b>b</b> Calculate the work done by the gas. <b>c</b> Determine the change in the internal energy of the gas.</span><span class="zh">体积 $0.080$ m³、压强 $1.4\times10^5$ Pa 的气体在恒压下吸热 $7.4\times10^3$ J，膨胀到 $0.11$ m³。<b>a</b> 指出热力学过程名称。<b>b</b> 求气体对外做的功。<b>c</b> 求气体内能变化。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> <span class="en">An isobaric process.</span><span class="zh">等压过程。</span></p>
+          <p><span class="part">b</span> $W=P\Delta V=(1.4\times10^5)\times(0.11-0.080)=+4.2\times10^3$ J</p>
+          <p><span class="part">c</span> $Q=\Delta U+W$</p>
+          <p>$(+7.4\times10^3)=\Delta U+(+4.2\times10^3)$</p>
+          <p>$\Delta U=+3.2\times10^3$ J <span class="en">(The internal energy of the gas increases.)</span><span class="zh">（气体内能增加。）</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">At constant pressure, $W_{\rm by}=P\Delta V$ is the area under the horizontal line on a $P$–$V$ diagram. Only the difference $0.11-0.080$ enters — convert nothing else, volumes are already in m³.</span><span class="zh">恒压时 $W_{\rm by}=P\Delta V$ 即 $P$–$V$ 图水平线下的面积。只代入差值 $0.11-0.080$；体积已是 m³，无需换算。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example B4.6</span><span class="bexpage">p. 266</span></div>
+        <div class="bexq">
+          <p><span class="en">The volume of an ideal monatomic gas is reduced in an adiabatic compression by a factor of $8.0$. Determine the factor by which the pressure in the gas changes.</span><span class="zh">理想单原子气体经绝热压缩体积减小为原来的 $1/8.0$。求压强变为原来的多少倍。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p>$PV^{5/3}=\text{constant}$</p>
+          <p>$P_1V_1^{5/3}=P_2V_2^{5/3}$</p>
+          <p>$\dfrac{P_2}{P_1}=\left(\dfrac{V_1}{V_2}\right)^{5/3}=8^{5/3}$</p>
+          <p>$\log\left(\dfrac{P_2}{P_1}\right)=\dfrac53\times\log8=1.505$</p>
+          <p>$\dfrac{P_1}{P_2}=32$</p>
+          <p><span class="en">The pressure has increased by a factor of 32. If this had been an isothermal change the pressure would have increased by the same factor (8.0) as the volume has decreased. In this example the pressure has increased by a bigger factor because the temperature increased in an adiabatic compression.</span><span class="zh">压强增大为原来的 32 倍。若为等温过程，压强只增大到与体积压缩相同的 8.0 倍；绝热压缩时温度升高，所以压强增大得更多。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">$\gamma=\tfrac53$ for a monatomic gas; $8^{5/3}=(8^{1/3})^5=2^5=32$. Adiabatic beats isothermal because $T$ rises as well as $P$.</span><span class="zh">单原子气体 $\gamma=\tfrac53$；$8^{5/3}=(8^{1/3})^5=2^5=32$。绝热比等温压强升得更多，因为 $T$ 也升高。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example B4.9</span><span class="bexpage">p. 270</span></div>
+        <div class="bexq">
+          <p><span class="en">Determine the theoretical thermodynamic efficiencies of Carnot cycles operating between temperatures of: <b>a</b> $100$ °C and $20$ °C <b>b</b> $500$ °C and $100$ °C <b>c</b> $150$ °C and $-150$ °C.</span><span class="zh">求下列温度间工作的卡诺循环理论效率：<b>a</b> $100$ °C 与 $20$ °C <b>b</b> $500$ °C 与 $100$ °C <b>c</b> $150$ °C 与 $-150$ °C。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $\eta_{\rm carnot}=1-\dfrac{T_c}{T_h}=1-\dfrac{293}{373}=0.21$ (21%)</p>
+          <p><span class="part">b</span> $\eta_{\rm carnot}=1-\dfrac{T_c}{T_h}=1-\dfrac{373}{773}=0.52$ (52%)</p>
+          <p><span class="part">c</span> $\eta_{\rm carnot}=1-\dfrac{T_c}{T_h}=1-\dfrac{123}{423}=0.71$ (71%)</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Convert both temperatures to kelvin first: $20$ °C $=293$ K, $100$ °C $=373$ K, $500$ °C $=773$ K, $-150$ °C $=123$ K. The book notes a $600$ K source and $300$ K sink cap efficiency at 50% — and a real engine is lower because of friction and heat losses.</span><span class="zh">先把两个温度都换成开尔文：$20$ °C $=293$ K、$100$ °C $=373$ K、$500$ °C $=773$ K、$-150$ °C $=123$ K。书中指出 $600$ K 热源与 $300$ K 冷源的上限为 50%——真实热机因摩擦与散热更低。</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="exam">
+      <div class="k"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></div>
+      <h2><span class="en">Thermodynamics mark-scheme habits</span><span class="zh">热力学题得分习惯</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Do</span><span class="zh">应该</span></h4>
+          <ol>
+            <li class="en">Define $W$ in words then use $\Delta U=Q+W$ consistently.</li>
+            <li class="en">Compute work as area under $p$–$V$ graph (watch units: kPa × L = J).</li>
+            <li class="en">For cycle efficiency identify which segments absorb heat.</li>
+            <li class="en">Use kelvin in Carnot: $\eta=1-T_c/T_h$.</li>
+            <li class="en">For "adiabatic" state $Q=0$, so $\Delta U=W_{\text{on}}$.</li>
+          </ol>
+          <ol class="zh">
+            <li>先用文字定义 $W$，再始终用 $\Delta U=Q+W$。</li>
+            <li>功用 p–V 图下面积（注意单位：kPa × L = J）。</li>
+            <li>循环效率题先判断哪些段是吸热。</li>
+            <li>卡诺公式用开尔文：$\eta=1-T_c/T_h$。</li>
+            <li>「绝热」直接写 $Q=0$，$\Delta U=W_{\text{on}}$。</li>
+          </ol></div>
+        <div class="mini"><h4><span class="en">Traps</span><span class="zh">陷阱</span></h4>
+          <ol>
+            <li class="en">Forgetting that $\Delta U=0$ for an isothermal process of an ideal gas.</li>
+            <li class="en">Counting the enclosed area as $Q_{\text{in}}$ rather than net work.</li>
+            <li class="en">Using °C in Carnot's formula.</li>
+            <li class="en">Saying entropy always increases in a refrigerator — the room's entropy rises more than the fridge interior falls; total $\Delta S\ge0$.</li>
+            <li class="en">Believing an adiabatic expansion is isothermal — it cools.</li>
+          </ol>
+          <ol class="zh">
+            <li>忘记理想气体等温过程 $\Delta U=0$。</li>
+            <li>把闭合面积当成 $Q_{\text{in}}$（它是净功）。</li>
+            <li>卡诺公式用摄氏度。</li>
+            <li>说冰箱里熵减少矛盾——房间熵增加更多，总熵 $\Delta S\ge0$。</li>
+            <li>以为绝热膨胀是等温——实际上会降温。</li>
+          </ol></div>
+      </div>
+      <div class="eq"><span>$$\Delta U=Q+W,\quad W_{\text{on}}=-p\Delta V,\quad \eta=\frac{W_{\text{out}}}{Q_{\text{in}}},\quad \eta_{\text{Carnot}}=1-\frac{T_c}{T_h},\quad \Delta S=\frac{Q}{T}$$</span><span class="tag">formula bank</span></div>
+    </section>
+
+    <section class="card" id="practice">
+      <div class="k"><span class="en">Practice</span><span class="zh">仿真练习</span></div>
+      <h2><span class="en">Six HL exam-style questions with full solutions</span><span class="zh">六道 HL 仿真题（含完整解答与评分点）</span></h2>
+      <div class="qlist">
+        <div class="q">
+          <div class="qhead"><span class="qno">Q1</span><span class="qtag">MCQ · 1 mark</span><span class="qtag ao">AO1</span></div>
+          <div class="qtext">
+            <p class="en">In an adiabatic compression of an ideal gas, which row is correct?</p>
+            <p class="zh">理想气体绝热压缩时，下列哪一行正确？</p>
+            <ul class="choices">
+              <li><b>A</b> $Q=0$, $W&gt;0$, $\Delta U&gt;0$</li>
+              <li><b>B</b> $Q&gt;0$, $W&gt;0$, $\Delta U&gt;0$</li>
+              <li><b>C</b> $Q=0$, $W&lt;0$, $\Delta U&lt;0$</li>
+              <li><b>D</b> $Q&lt;0$, $W&gt;0$, $\Delta U=0$</li>
+            </ul>
+          </div>
+          <details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary>
+            <div class="solbody"><p><span class="ansline">Ans A</span></p>
+              <p class="en">Adiabatic → $Q=0$; compression → work done on gas $W&gt;0$; so $\Delta U=Q+W&gt;0$ and temperature rises.</p>
+              <p class="zh">绝热 → $Q=0$；压缩 → 外界做功 $W&gt;0$；故 $\Delta U&gt;0$，温度升高。</p></div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q2</span><span class="qtag">First law · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A gas expands at a constant pressure of 150 kPa from 0.020 m³ to 0.035 m³ while absorbing 5.2 kJ of heat. (a) Calculate the work done by the gas. (b) Determine the change in internal energy.</p>
+            <p class="zh">气体在恒定压强 150 kPa 下从 0.020 m³ 膨胀到 0.035 m³，同时吸收 5.2 kJ 热量。(a) 求气体对外做功；(b) 求内能变化。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $W_{\text{by}}=p\Delta V=150\times10^3(0.015)=2.25\times10^3$ J (2.25 kJ).</p>
+              <p class="en">(b) IB convention: $W_{\text{on}}=-2.25$ kJ; $\Delta U=Q+W=5.2-2.25=+2.95$ kJ (internal energy rises).</p>
+              <p class="zh">(a) $W_{\text{by}}=p\Delta V=2.25\times10^3$ J；(b) $W_{\text{on}}=-2.25$ kJ，$\Delta U=Q+W=5.2-2.25=+2.95$ kJ。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q3</span><span class="qtag">PV diagram · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A gas goes around a rectangular cycle: 100 kPa → 300 kPa at constant volume 10 L, then expands to 30 L at 300 kPa, then 300 → 100 kPa at 30 L, then compresses back to 10 L at 100 kPa. Calculate the net work done by the gas per cycle.</p>
+            <p class="zh">气体沿矩形循环：在 10 L 定容下 100→300 kPa；在 300 kPa 等压膨胀到 30 L；在 30 L 定容下 300→100 kPa；再在 100 kPa 等压压缩回 10 L。求每循环气体对外净功。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">Only the two isobaric legs do work: $W_{\text{out}}=p_{\text{high}}\Delta V_{\text{exp}}-p_{\text{low}}\Delta V_{\text{comp}}=(300-100)\times10^3\times(30-10)\times10^{-3}=200\times10^3\times0.020=4.0\times10^3$ J.</p>
+              <p class="en">Equivalently, area $=\Delta p\,\Delta V=(200\ \mathrm{kPa})(20\ \mathrm L)=4000$ J.</p>
+              <p class="zh">只有两段等压过程做功：$W_{\text{out}}=(300-100)\times10^3\times(30-10)\times10^{-3}=4.0\times10^3$ J，即矩形面积 $\Delta p\,\Delta V$。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q4</span><span class="qtag">Heat engine · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A power station takes in 2.4 × 10⁹ J of heat per second from burning fuel at 800 K and discards heat to a river at 300 K. (a) Calculate the maximum possible efficiency. (b) Calculate the maximum electrical power output. (c) The actual output is 800 MW. Determine the actual efficiency.</p>
+            <p class="zh">某电站每秒从 800 K 燃料吸收 2.4×10⁹ J 热量，并向 300 K 的河水放热。(a) 求最大可能效率；(b) 求最大电功率输出；(c) 实际输出 800 MW，求实际效率。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $\eta_{\text{Carnot}}=1-300/800=0.625=62.5\%$.</p>
+              <p class="en">(b) $P_{\max}=0.625(2.4\times10^9)=1.5\times10^9$ W = 1.5 GW.</p>
+              <p class="en">(c) $\eta_{\text{actual}}=8.0\times10^8/2.4\times10^9=0.333=33.3\%$.</p>
+              <p class="zh">(a) $\eta_{\text{Carnot}}=1-300/800=62.5\%$；(b) $P_{\max}=1.5$ GW；(c) $\eta_{\text{actual}}=800/2400=33.3\%$。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q5</span><span class="qtag">Entropy · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A block of metal at 500 K transfers 2000 J of heat to a reservoir at 300 K. Calculate (a) the entropy change of the metal, (b) the entropy change of the reservoir, (c) the total entropy change. Take the metal's temperature to be approximately constant during the transfer.</p>
+            <p class="zh">500 K 金属块向 300 K 热库传递 2000 J 热量。求 (a) 金属的熵变；(b) 热库的熵变；(c) 总熵变。假设传热过程中金属温度近似不变。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $\Delta S_{\text{metal}}=-Q/T_{\text{metal}}=-2000/500=-4.0$ J K⁻¹.</p>
+              <p class="en">(b) $\Delta S_{\text{res}}=+2000/300=+6.67$ J K⁻¹.</p>
+              <p class="en">(c) $\Delta S_{\text{total}}=+2.67$ J K⁻¹ &gt; 0 — consistent with the second law (spontaneous heat flow from hot to cold).</p>
+              <p class="zh">(a) $\Delta S_{\text{金属}}=-2000/500=-4.0$ J K⁻¹；(b) $\Delta S_{\text{热库}}=+2000/300=+6.67$ J K⁻¹；(c) 总熵变 $+2.67$ J K⁻¹ &gt; 0，符合第二定律。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q6</span><span class="qtag">Explain · 4 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext">
+            <p class="en">Explain, in terms of the first and second laws of thermodynamics, why a proposed engine that takes 100 kJ of heat from the sea at 290 K and delivers 100 kJ of work with no other energy transfer is impossible.</p>
+            <p class="zh">用热力学第一、第二定律解释：某「永动机」从 290 K 的海水中吸热 100 kJ，并输出 100 kJ 功、无其他能量交换，为什么不可能？</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">It would not violate the first law ($Q=W$, $\Delta U=0$ for the cycle). It violates the second law: a heat engine must reject some heat $Q_{\text{out}}&gt;0$ to a colder reservoir to complete a cycle; with a single reservoir at 290 K it would need to convert heat completely into work, which the Kelvin–Planck statement forbids. Equivalently, $\eta=1$ would require $T_c=0$ K in the Carnot formula, since $\eta_{\max}=1-T_c/T_h&lt;1$ for $T_h=290$ K and $T_c&gt;0$.</p>
+              <p class="zh">它不违反第一定律（循环中 $Q=W$，$\Delta U=0$），但违反第二定律：热机必须向较冷热源放出部分热量 $Q_{\text{out}}&gt;0$ 才能完成循环；只有一个 290 K 热源意味着把热完全变成功，开尔文–普朗克表述不允许。等价地，若 $T_h=290$ K、$T_c&gt;0$，则 $\eta_{\max}=1-T_c/T_h&lt;1$，不可能达到 100%。</p>
+            </div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="pastpapers">
+      <div class="k"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></div>
+      <h2><span class="en">Real IB questions on thermodynamics (HL)</span><span class="zh">热力学真题（HL）</span></h2>
+      <p class="en">New-syllabus questions from the 2025–2026 papers. Click a row to preview the original question-paper PDF right here (full-screen viewer, with a new-tab link inside).</p>
+      <p class="zh">取自 2025–2026 新大纲试卷，点击任意一行即在页面内全屏预览原卷 PDF（查看器右上角也可新标签打开）。</p>
+      <div class="pplist">
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q13</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">13. An ideal gas X at temperature T has internal energy U. A second ideal gas Y at temperature 2T has internal energy U 2 . Which gas has more…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q14</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">14. Cycle XYZX is composed of an isothermal, an adiabatic and an isovolumetric process. P Z X Y V What can be said about the change in internal…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q15</span><span class="mk">1 mark</span><span class="ans">Ans B</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">15. Consider a system of three coins. What is the entropy of a state in which two coins show heads and one coin shows tails? A. kB ln(2) B. kB ln(3)…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_SL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A SL TZ1 · Q9</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">9. An ideal gas X at temperature T has internal energy U. A second ideal gas Y at temperature 2T has internal energy U 2 . Which gas has more…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A HL TZ1 · Q15</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">15. A thermal energy of 7.0 J is removed from an ideal gas, and a work of 2.0 J is done by the gas. What is the change in the internal energy of the…</span></a>
+<a class="pp" href="../papers/2026-05_P2_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P2 HL TZ1 · Q5</span><span class="mk">10 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">5. The working substance of a heat engine is 0.12 mol of an ideal gas. The engine can be modelled as a Carnot cycle, shown in the pressure–volume…</span></a>
+<a class="pp" href="../papers/2025-11_P2_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P2 HL TZ3 · Q5</span><span class="mk">6 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">5. The graph shows the cycle of a heat engine operating with an ideal monatomic gas. It consists of three stages: an isothermal A → B, an isobaric B…</span></a>
+      </div>
+    </section>
+
+    <nav class="pagenav" id="pagenav"><!-- PAGENAV:START -->
+<a class="pv" href="b3-gas-laws.html"><small>← Previous · 上一节</small><span class="en">§B.3 Gas laws</span><span class="zh">§B.3 气体定律</span></a>
+<a class="pv home" href="../index.html">Contents · 目录</a>
+<a class="pv next" href="b5-current-and-circuits.html"><small>Next · 下一节 →</small><span class="en">§B.5 Current and circuits</span><span class="zh">§B.5 电流与电路</span></a>
+<!-- PAGENAV:END --></nav>
+  </main>
+</div>
+
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../assets/ibphys.js"></script>
+<script>
+IBPInitTopic();
+
+/* ===== LAB 1 · First law ledger ===== */
+(function(){
+  var cv=document.getElementById('cv1'), $=function(id){return document.getElementById(id)};
+  var procEl=$('l1proc'), rEl=$('l1r');
+  var W=820, H=420, n=1, R=8.31, Ti=300, Vi=0.025, Cv=1.5*R, Cp=2.5*R, gam=5/3;
+  var st={f:0, playing:false, raf:0, last:0};
+  function P(){return {m:procEl.value, r:+rEl.value};}
+  function stateAt(f){
+    var p=P(), r=p.r, Vf=Vi*r, Tf, pf;
+    if(p.m==='iso'){ Tf=Ti; pf=n*R*Tf/Vf; }
+    else if(p.m==='isob'){ pf=n*R*Ti/Vi; Tf=Ti*r; }
+    else if(p.m==='isoc'){ Tf=Ti*r; pf=n*R*Tf/Vi; }
+    else { Tf=Ti*Math.pow(r,-2/3); pf=n*R*Tf/Vf; }
+    // current interpolated along path
+    var V=Vi+(Vf-Vi)*f, T;
+    if(p.m==='iso') T=Ti;
+    else if(p.m==='isob') T=Ti+(Tf-Ti)*f;
+    else if(p.m==='isoc') T=Ti+(Tf-Ti)*f;
+    else T=Ti*Math.pow(V/Vi,-2/3);
+    var pp=n*R*T/V;
+    var W_on = p.m==='isoc'?0 : (p.m==='iso' ? -n*R*Ti*Math.log(V/Vi) : (p.m==='adi' ? n*Cv*(T-Ti) : -pp*(V-Vi)));
+    var Q = p.m==='adi'?0 : (p.m==='iso' ? n*R*Ti*Math.log(V/Vi) : (p.m==='isoc' ? n*Cv*(T-Ti) : n*Cp*(T-Ti)));
+    var dU = n*Cv*(T-Ti);
+    return {m:p.m, r:r, V:V, Vf:Vf, T:T, Tf:Tf, p:pp, pf:pf, p0:n*R*Ti/Vi, W:W_on, Q:Q, dU:dU};
+  }
+  function final(){ return stateAt(1); }
+  function update(){
+    var q=stateAt(st.f);
+    $('l1rv').textContent=(+rEl.value).toFixed(2);
+    $('l1q').innerHTML=(q.Q>=0?'+':'−')+Math.abs(q.Q).toFixed(0)+' <small>J</small>';
+    $('l1w').innerHTML=(q.W>=0?'+':'−')+Math.abs(q.W).toFixed(0)+' <small>J</small>';
+    $('l1u').innerHTML=(q.dU>=0?'+':'−')+Math.abs(q.dU).toFixed(0)+' <small>J</small>';
+    $('l1dt').innerHTML=(q.T-Ti>=0?'+':'−')+Math.abs(q.T-Ti).toFixed(1)+' <small>K</small>';
+    var names={iso:IBP.t('isothermal','等温'),isob:IBP.t('isobaric','等压'),isoc:IBP.t('isochoric','等容'),adi:IBP.t('adiabatic','绝热')};
+    $('b1proc').textContent=names[q.m];
+    $('l1play').textContent = st.playing ? '❚❚ '+IBP.t('Pause','暂停') : '▶ '+IBP.t('Process','过程');
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=stateAt(st.f), fin=final();
+    // pV graph area
+    var gx0=80, gx1=520, gy0=362, gy1=58;
+    var pMax=Math.max(q.p0*1.4, fin.pf*1.25, n*R*Math.max(Ti,fin.Tf)/Vi/1000*0, 250);
+    var pvMax=Math.max(n*R*Ti/Vi, fin.pf*fin.Vf, n*R*fin.Tf/fin.Vf, 600); // Pa*m3? use J
+    var pMaxPa=Math.max(q.p0, fin.pf)*1.35;
+    var Vmax=Math.max(Vi, fin.Vf)*1.25;
+    // redo in kPa/L scale for nice ticks
+    var pkPa=function(pa){return pa/1000;};
+    var pTop=Math.max(pkPa(q.p0), pkPa(fin.pf))*1.35;
+    var Vtop=Math.max(Vi,fin.Vf)*1000*1.25;
+    var mx=function(V){return gx0+(V*1000)/Vtop*(gx1-gx0);};
+    var my=function(pa){return gy0-(pa/1000)/pTop*(gy0-gy1);};
+    c.font='11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+    for(var k=0;k<=4;k++){
+      var px=gx0+(gx1-gx0)*k/4, py=gy0-(gy0-gy1)*k/4;
+      c.strokeStyle='rgba(148,163,184,.10)'; c.beginPath(); c.moveTo(px,gy1); c.lineTo(px,gy0); c.moveTo(gx0,py); c.lineTo(gx1,py); c.stroke();
+      c.fillStyle='#8ea0bd'; c.textAlign='center'; c.textBaseline='top'; c.fillText((Vtop*k/4).toFixed(1), px, gy0+6);
+      c.textAlign='right'; c.textBaseline='middle'; c.fillText((pTop*k/4).toFixed(0), gx0-7, py);
+    }
+    c.strokeStyle='rgba(226,232,240,.5)'; c.lineWidth=1.5; c.beginPath(); c.moveTo(gx0,gy1); c.lineTo(gx0,gy0); c.lineTo(gx1,gy0); c.stroke();
+    c.fillStyle='#8ea0bd'; c.textAlign='right'; c.textBaseline='bottom'; c.fillText('V / L', gx1, gy0+24);
+    c.save(); c.translate(22,(gy0+gy1)/2); c.rotate(-Math.PI/2); c.textAlign='center'; c.textBaseline='middle'; c.fillText('p / kPa',0,0); c.restore();
+    // path
+    c.save(); c.beginPath(); c.rect(gx0,gy1,gx1-gx0,gy0-gy1); c.clip();
+    c.strokeStyle='#fbbf24'; c.lineWidth=2.8; c.beginPath();
+    var N=120;
+    for(var i=0;i<=N;i++){
+      var ff=q.r===1?0:(st.f*1)*i/N; var qi=stateAt(ff);
+      var X=mx(qi.V), Y=my(qi.p);
+      if(i===0)c.moveTo(X,Y); else c.lineTo(X,Y);
+    }
+    c.stroke(); c.restore();
+    // initial & current points
+    c.fillStyle='#94a3b8'; c.beginPath(); c.arc(mx(Vi),my(q.p0),5,0,6.3); c.fill();
+    IBP.label(c,IBP.t('start','初态'), mx(Vi)-8, my(q.p0)-14, {color:'#94a3b8',size:11,align:'right'});
+    var cx=mx(q.V), cy=my(q.p);
+    c.fillStyle='rgba(251,191,36,.25)'; c.beginPath(); c.arc(cx,cy,13,0,6.3); c.fill();
+    c.fillStyle='#fde68a'; c.beginPath(); c.arc(cx,cy,6.5,0,6.3); c.fill();
+    // ledger panel right
+    var bx=590;
+    c.fillStyle='rgba(255,255,255,.03)'; c.strokeStyle='rgba(148,163,184,.2)'; c.beginPath(); c.roundRect(bx-20,58,214,306,14); c.fill(); c.stroke();
+    c.fillStyle='#e2e8f0'; c.font='700 12.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top'; c.fillText(IBP.t('First-law ledger','第一定律账本'), bx, 74);
+    var maxAbs=Math.max(Math.abs(q.Q), Math.abs(q.W), Math.abs(q.dU), 50);
+    function bar(i,label,val,color){
+      var y=112+i*78;
+      c.fillStyle=color; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+      c.fillText(label, bx, y);
+      c.fillStyle='#f8fafc'; c.textAlign='right'; c.fillText((val>=0?'+':'−')+Math.abs(val).toFixed(0)+' J', bx+174, y);
+      c.fillStyle='rgba(148,163,184,.16)'; c.beginPath(); c.roundRect(bx,y+5,174,15,5); c.fill();
+      c.fillStyle=color; c.beginPath(); c.roundRect(bx,y+5,Math.max(2,174*Math.abs(val)/maxAbs),15,5); c.fill();
+    }
+    bar(0,'Q '+IBP.t('(into gas)','（吸热）'),q.Q,'#fb7185');
+    bar(1,'W '+IBP.t('(on gas)','（外界做功）'),q.W,'#38bdf8');
+    bar(2,'ΔU',q.dU,'#34d399');
+    c.fillStyle='#cbd5e1'; c.font='700 12.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='middle';
+    c.fillText('ΔU = Q + W', bx, 344);
+    c.fillStyle='#94a3b8'; c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.fillText('T = '+q.T.toFixed(1)+' K   p = '+(q.p/1000).toFixed(1)+' kPa', bx, 368);
+    // bottom note
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText(IBP.t('1 mol monatomic ideal gas · T_i = 300 K · V_i = 25 L','1 mol 单原子理想气体 · 初态 300 K · 25 L'), 62, H-22);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function stop(){st.playing=false; cancelAnimationFrame(st.raf); $('l1play').textContent='▶ '+IBP.t('Process','过程');}
+  function loop(ts){
+    if(!st.playing)return;
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    st.f=Math.min(1, st.f+dt*0.55);
+    update(); redraw();
+    if(st.f>=1){stop(); return;}
+    st.raf=requestAnimationFrame(loop);
+  }
+  $('l1play').addEventListener('click',function(){
+    if(st.playing){stop(); return;}
+    if(st.f>=1) st.f=0;
+    st.playing=true; st.last=0; $('l1play').textContent='❚❚ '+IBP.t('Pause','暂停');
+    st.raf=requestAnimationFrame(loop);
+  });
+  $('l1reset').addEventListener('click',function(){stop(); st.f=0; update(); redraw();});
+  [procEl,rEl].forEach(function(el){el.addEventListener('input',function(){stop(); st.f=0; update(); redraw();});el.addEventListener('change',function(){stop(); st.f=0; update(); redraw();});});
+  IBP.onLang(function(){update(); redraw();});
+  update();
+})();
+
+/* ===== LAB 2 · pV cycle engine ===== */
+(function(){
+  var cv=document.getElementById('cv2'), $=function(id){return document.getElementById(id)};
+  var plEl=$('l2pl'), phEl=$('l2ph'), vlEl=$('l2vl'), vhEl=$('l2vh');
+  var W=820, H=440, n=1, R=8.31, Cv=1.5*R, Cp=2.5*R;
+  var st={ph:0, playing:false, raf:0, last:0};
+  function P(){
+    var pl=+plEl.value, ph=+phEl.value, vl=+vlEl.value, vh=+vhEl.value;
+    if(ph<=pl+20) ph=pl+20; if(vh<=vl+2) vh=vl+2;
+    return {pl:pl, ph:ph, vl:vl, vh:vh};
+  }
+  function calc(){
+    var q=P();
+    var V1=q.vl*1e-3, V2=q.vh*1e-3, p1=q.pl*1e3, p2=q.ph*1e3;
+    // corners: 1=(pl,vl) T1; 2=(ph,vl) T2; 3=(ph,vh) T3; 4=(pl,vh) T4
+    var T1=p1*V1/(n*R), T2=p2*V1/(n*R), T3=p2*V2/(n*R), T4=p1*V2/(n*R);
+    // 1->2 isochoric heating Q12=nCv(T2-T1); 2->3 isobaric heating Q23=nCp(T3-T2); 3->4 Q34<0; 4->1 Q41<0
+    var Q12=n*Cv*(T2-T1), Q23=n*Cp*(T3-T2), Q34=n*Cv*(T4-T3), Q41=n*Cp*(T1-T4);
+    var Qin=Q12+Q23, Qout=-(Q34+Q41), Wout=(p2-p1)*(V2-V1);
+    var eff=Qin>0?Wout/Qin:0;
+    var etaC=1-Math.min(T1,T4)/Math.max(T2,T3);
+    return {q:q, corners:[[q.vl,q.pl],[q.vl,q.ph],[q.vh,q.ph],[q.vh,q.pl]], T:[T1,T2,T3,T4], Qin:Qin, Qout:Qout, Wout:Wout, eff:eff, etaC:etaC};
+  }
+  function update(){
+    var r=calc(), q=r.q;
+    $('l2plv').textContent=q.pl; $('l2phv').textContent=q.ph; $('l2vlv').textContent=q.vl; $('l2vhv').textContent=q.vh;
+    $('l2qin').innerHTML=(r.Qin/1000).toFixed(2)+' <small>kJ</small>';
+    $('l2wout').innerHTML=(r.Wout/1000).toFixed(2)+' <small>kJ</small>';
+    $('l2eff').innerHTML=(r.eff*100).toFixed(1)+' <small>%</small>';
+    $('l2carnot').innerHTML=(r.etaC*100).toFixed(1)+' <small>%</small>';
+    $('b2w').textContent='W_out = '+(r.Wout/1000).toFixed(2)+' kJ';
+    $('l2play').textContent = st.playing ? '❚❚ '+IBP.t('Pause','暂停') : '▶ '+IBP.t('Cycle','循环');
+  }
+  function pathPoint(r,f){
+    // f in [0,4)
+    var c=r.corners, i=Math.floor(f)%4, u=f-Math.floor(f);
+    var A=c[i], B=c[(i+1)%4];
+    return [A[0]+(B[0]-A[0])*u, A[1]+(B[1]-A[1])*u];
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var r=calc(), q=r.q;
+    var gx0=80, gx1=530, gy0=372, gy1=60;
+    var Vtop=Math.max(60, q.vh*1.18), pTop=Math.max(420, q.ph*1.18);
+    var mx=function(V){return gx0+V/Vtop*(gx1-gx0);};
+    var my=function(p){return gy0-p/pTop*(gy0-gy1);};
+    c.font='11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+    for(var k=0;k<=5;k++){
+      var px=gx0+(gx1-gx0)*k/5, py=gy0-(gy0-gy1)*k/5;
+      c.strokeStyle='rgba(148,163,184,.10)'; c.beginPath(); c.moveTo(px,gy1); c.lineTo(px,gy0); c.moveTo(gx0,py); c.lineTo(gx1,py); c.stroke();
+      c.fillStyle='#8ea0bd'; c.textAlign='center'; c.textBaseline='top'; c.fillText((Vtop*k/5).toFixed(0), px, gy0+6);
+      c.textAlign='right'; c.textBaseline='middle'; c.fillText((pTop*k/5).toFixed(0), gx0-7, py);
+    }
+    c.strokeStyle='rgba(226,232,240,.5)'; c.lineWidth=1.5; c.beginPath(); c.moveTo(gx0,gy1); c.lineTo(gx0,gy0); c.lineTo(gx1,gy0); c.stroke();
+    c.fillStyle='#8ea0bd'; c.textAlign='right'; c.textBaseline='bottom'; c.fillText('V / L', gx1, gy0+24);
+    c.save(); c.translate(22,(gy0+gy1)/2); c.rotate(-Math.PI/2); c.textAlign='center'; c.textBaseline='middle'; c.fillText('p / kPa',0,0); c.restore();
+    // cycle path & filled area
+    var c4=r.corners;
+    c.beginPath(); c.moveTo(mx(c4[0][0]),my(c4[0][1]));
+    for(var i=1;i<4;i++)c.lineTo(mx(c4[i][0]),my(c4[i][1]));
+    c.closePath(); c.fillStyle='rgba(251,191,36,.14)'; c.fill();
+    c.strokeStyle='#fbbf24'; c.lineWidth=2.6; c.stroke();
+    // arrows on each side
+    for(var i=0;i<4;i++){
+      var A=c4[i], B=c4[(i+1)%4];
+      var ax=mx(A[0]), ay=my(A[1]), bx=mx(B[0]), by=my(B[1]);
+      var ux=bx-ax, uy=by-ay, L=Math.hypot(ux,uy)||1; ux/=L; uy/=L;
+      var m0x=(ax+bx)/2, m0y=(ay+by)/2;
+      IBP.arrow(c, m0x-ux*14, m0y-uy*14, m0x+ux*14, m0y+uy*14, '#fde68a', 2.4, 9);
+    }
+    // corner labels & temperatures
+    for(var i=0;i<4;i++){
+      IBP.label(c, String(i+1), mx(c4[i][0])+ (i%3===0?10:-14), my(c4[i][1])+(i<2?-12:12), {color:'#94a3b8',size:11,align:'center'});
+    }
+    // moving state point
+    var pt=pathPoint(r, st.ph===0?0:st.ph);
+    var cx=mx(pt[0]), cy=my(pt[1]);
+    c.fillStyle='rgba(251,191,36,.28)'; c.beginPath(); c.arc(cx,cy,13,0,6.3); c.fill();
+    c.fillStyle='#fde68a'; c.beginPath(); c.arc(cx,cy,6.5,0,6.3); c.fill();
+    IBP.label(c, IBP.t('area = W_out','面积 = W_out'), mx((q.vl+q.vh)/2), my((q.pl+q.ph)/2), {color:'#fde68a',size:13,align:'center',weight:700});
+    // right ledger
+    var bx=600;
+    c.fillStyle='rgba(255,255,255,.03)'; c.strokeStyle='rgba(148,163,184,.2)'; c.beginPath(); c.roundRect(bx-22,60,204,300,14); c.fill(); c.stroke();
+    c.fillStyle='#e2e8f0'; c.font='700 12.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top'; c.fillText(IBP.t('Energy per cycle','每循环能量'), bx, 76);
+    var rows=[
+      [IBP.t('Q in (2→3, 1→2)','吸热 Q_in'), (r.Qin/1000).toFixed(2)+' kJ', '#fb7185'],
+      [IBP.t('W out (area)','净功 W_out'), (r.Wout/1000).toFixed(2)+' kJ', '#34d399'],
+      [IBP.t('Q out (4→1, 3→4)','放热 Q_out'), (r.Qout/1000).toFixed(2)+' kJ', '#38bdf8'],
+      ['η', (r.eff*100).toFixed(1)+' %', '#fbbf24'],
+      ['η Carnot', (r.etaC*100).toFixed(1)+' %', '#a78bfa']
+    ];
+    rows.forEach(function(row,i){
+      var y=118+i*46;
+      c.fillStyle='#94a3b8'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='middle'; c.fillText(row[0], bx, y);
+      c.fillStyle=row[2]; c.font='700 13.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.fillText(row[1], bx+164, y+16);
+    });
+    c.fillStyle='#94a3b8'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText(IBP.t('Clockwise loop → net work output. Larger temperature span → higher Carnot limit.','顺时针循环 → 净输出功。温差越大 → 卡诺极限越高。'), 62, H-22);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function stop(){st.playing=false; cancelAnimationFrame(st.raf); $('l2play').textContent='▶ '+IBP.t('Cycle','循环');}
+  function loop(ts){
+    if(!st.playing)return;
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    st.ph=(st.ph+dt*0.8)%4;
+    redraw();
+    st.raf=requestAnimationFrame(loop);
+  }
+  $('l2play').addEventListener('click',function(){
+    if(st.playing){stop(); return;}
+    st.playing=true; st.last=0; $('l2play').textContent='❚❚ '+IBP.t('Pause','暂停');
+    st.raf=requestAnimationFrame(loop);
+  });
+  $('l2reset').addEventListener('click',function(){stop(); st.ph=0; update(); redraw();});
+  [plEl,phEl,vlEl,vhEl].forEach(function(el){el.addEventListener('input',function(){var p=P(); plEl.value=p.pl; phEl.value=p.ph; vlEl.value=p.vl; vhEl.value=p.vh; update(); redraw();});});
+  IBP.onLang(function(){update(); redraw();});
+  update();
+})();
+
+/* ===== LAB 3 · Carnot limit ===== */
+(function(){
+  var cv=document.getElementById('cv3'), $=function(id){return document.getElementById(id)};
+  var thEl=$('l3th'), tcEl=$('l3tc'), fEl=$('l3f');
+  var W=820, H=400;
+  function P(){
+    var th=+thEl.value, tc=+tcEl.value;
+    if(tc>=th-30) tc=th-30;
+    if(tc<200) tc=200;
+    return {th:th, tc:tc, f:+fEl.value/100};
+  }
+  function update(){
+    var p=P();
+    if(+tcEl.value>p.th-30) tcEl.value=p.th-30;
+    var etaC=1-p.tc/p.th, eta=etaC*p.f;
+    $('l3thv').textContent=p.th; $('l3tcv').textContent=p.tc; $('l3fv').textContent=Math.round(p.f*100)+'%';
+    $('l3c').innerHTML=(etaC*100).toFixed(1)+' <small>%</small>';
+    $('l3r').innerHTML=(eta*100).toFixed(1)+' <small>%</small>';
+    $('l3w').innerHTML=(eta*100).toFixed(0)+' <small>J</small>';
+    $('l3q').innerHTML=((1-eta)*100).toFixed(0)+' <small>J</small>';
+    $('b3eta').textContent='η_Carnot = '+(etaC*100).toFixed(1)+'%';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var p=P(), etaC=1-p.tc/p.th, eta=etaC*p.f;
+    var Qin=100, Wout=eta*100, Qout=100-Wout;
+    // hot reservoir top
+    var hx=70, hy=40, hw=310, hh=58;
+    c.fillStyle='rgba(251,113,133,.22)'; c.strokeStyle='rgba(251,113,133,.7)'; c.lineWidth=1.6; c.beginPath(); c.roundRect(hx,hy,hw,hh,12); c.fill(); c.stroke();
+    c.fillStyle='#fecdd3'; c.font='700 13px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='middle';
+    c.fillText(IBP.t('HOT reservoir','高温热源')+'  '+p.th+' K', hx+16, hy+hh/2-8);
+    c.fillStyle='#fda4af'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.fillText(IBP.t('supplies Q_in = 100 J','提供 Q_in = 100 J'), hx+16, hy+hh/2+12);
+    // cold reservoir bottom
+    var cy2=300;
+    c.fillStyle='rgba(56,189,248,.18)'; c.strokeStyle='rgba(56,189,248,.65)'; c.beginPath(); c.roundRect(hx,cy2,hw,58,12); c.fill(); c.stroke();
+    c.fillStyle='#bae6fd'; c.font='700 13px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.fillText(IBP.t('COLD reservoir','低温热源')+'  '+p.tc+' K', hx+16, cy2+20);
+    c.fillStyle='#7dd3fc'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.fillText('Q_out = '+Qout.toFixed(1)+' J', hx+16, cy2+40);
+    // engine body
+    var ex=110, ey=160, ew=250, eh=104;
+    var gr=c.createLinearGradient(ex,ey,ex+ew,ey+eh); gr.addColorStop(0,'#1e293b'); gr.addColorStop(1,'#0f172a');
+    c.fillStyle=gr; c.strokeStyle='rgba(226,232,240,.4)'; c.lineWidth=2; c.beginPath(); c.roundRect(ex,ey,ew,eh,18); c.fill(); c.stroke();
+    c.fillStyle='#f8fafc'; c.font='700 15px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle';
+    c.fillText(IBP.t('HEAT ENGINE','热机'), ex+ew/2, ey+34);
+    c.fillStyle='#fde68a'; c.font='700 22px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.fillText('η = '+(eta*100).toFixed(1)+'%', ex+ew/2, ey+70);
+    // arrows: Qin from hot to engine
+    IBP.arrow(c, ex+ew/2-40, hy+hh+6, ex+ew/2-40, ey-8, '#fb7185', 9, 12);
+    IBP.label(c,'Q_in 100 J', ex+ew/2-56, (hy+hh+ey)/2, {color:'#fecdd3',size:12,align:'right'});
+    // W out to right
+    var wx=ex+ew, wlen=140*Math.max(0.15,eta/0.7);
+    IBP.arrow(c, wx+8, ey+eh/2, Math.min(770, wx+8+wlen), ey+eh/2, '#34d399', 10, 13);
+    IBP.label(c,'W = '+Wout.toFixed(1)+' J', Math.min(770, wx+8+wlen)+6, ey+eh/2-20, {color:'#6ee7b7',size:13,weight:700});
+    IBP.label(c,IBP.t('useful work','有用功'), Math.min(770, wx+8+wlen)+6, ey+eh/2+22, {color:'#6ee7b7',size:11});
+    // Qout engine to cold
+    var qlen=90*Math.max(0.1,(Qout/100)/0.7);
+    IBP.arrow(c, ex+ew/2-40, ey+eh+6, ex+ew/2-40, Math.min(cy2-6, ey+eh+6+qlen), '#38bdf8', 9, 12);
+    IBP.label(c,'Q_out '+Qout.toFixed(1)+' J', ex+ew/2-56, (ey+eh+cy2)/2, {color:'#7dd3fc',size:12,align:'right'});
+    // right panel: comparison bars
+    var bx=470;
+    c.fillStyle='rgba(255,255,255,.03)'; c.strokeStyle='rgba(148,163,184,.2)'; c.beginPath(); c.roundRect(bx-16,84,300,236,14); c.fill(); c.stroke();
+    c.fillStyle='#e2e8f0'; c.font='700 12.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top'; c.fillText(IBP.t('Efficiency ladder','效率阶梯'), bx, 98);
+    function effBar(i,label,val,color){
+      var y=136+i*56;
+      c.fillStyle='#94a3b8'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom'; c.fillText(label+'  '+(val*100).toFixed(1)+'%', bx, y);
+      c.fillStyle='rgba(148,163,184,.16)'; c.beginPath(); c.roundRect(bx,y+5,246,15,5); c.fill();
+      c.fillStyle=color; c.beginPath(); c.roundRect(bx,y+5,Math.max(2,246*val),15,5); c.fill();
+    }
+    effBar(0, IBP.t('This engine','该热机'), eta, '#34d399');
+    effBar(1, IBP.t('Carnot limit (reversible)','卡诺极限（可逆）'), etaC, '#fbbf24');
+    effBar(2, IBP.t('Typical coal plant ~40%','典型煤电 ~40%'), 0.40, '#64748b');
+    c.fillStyle='#94a3b8'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+    c.fillText('η_Carnot = 1 − '+p.tc+'/'+p.th+' = '+(etaC*100).toFixed(1)+'%', bx, 304);
+    c.fillText(IBP.t('No real engine reaches the yellow bar.','真实热机永远达不到黄条。'), bx, 322);
+    c.fillStyle='#94a3b8'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText(IBP.t('The first law balances the energy; the second law limits how much can become work.','第一定律管能量平衡；第二定律管最多有多少能变成功。'), 62, H-22);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  [thEl,tcEl,fEl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});});
+  IBP.onLang(function(){update(); redraw();});
+  update();
+})();
+
+/* ============================================================
+   LAB 4 · Adiabatic compression — measuring γ
+   ============================================================ */
+(function(){
+  var cv=document.getElementById('cv4'), $=function(id){return document.getElementById(id)};
+  var rEl=$('l4r'), gEl=$('l4gas'), W=820, H=450;
+  var P0=1.0e5;
+  var st={piston:null, playing:false, raf:0, last:0, frac:1, from:1, to:4};
+  var runs=[];
+  function sim(r,g){ var P=P0*Math.pow(r,g); return {r:r, g:g, P:P, x:Math.log(r), y:Math.log(P/P0)}; }
+  function fit(){
+    if(runs.length<2) return null;
+    var sxx=0,sxy=0;
+    runs.forEach(function(o){ sxx+=o.x*o.x; sxy+=o.x*o.y; });
+    return sxx?sxy/sxx:null;
+  }
+  function update(){
+    var r=+rEl.value, g=+gEl.value, q=sim(r,g), sl=fit();
+    $('l4rv').textContent=r.toFixed(1);
+    $('l4P').innerHTML=(q.P/1e5).toFixed(2)+' <small>×10⁵ Pa</small>';
+    $('l4x').textContent=q.x.toFixed(3);
+    $('l4y').textContent=q.y.toFixed(3);
+    if(sl){ $('l4gg').innerHTML=sl.toFixed(3)+' '; $('b4gfit').textContent='γ = '+sl.toFixed(3); }
+    else { $('l4gg').innerHTML='— '; $('b4gfit').textContent='record points'; }
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var r=+rEl.value, g=+gEl.value, q=sim(r,g), sl=fit();
+    var rr = st.playing? (st.from+(st.to-st.from)*Math.min(1,st.frac)) : r;
+    // ---- syringe (left)
+    var x0=66, x1=278, cy=206, rh=64;
+    // barrel
+    c.fillStyle='rgba(15,23,42,.6)'; c.beginPath(); c.roundRect(x0,cy-rh/2,x1-x0,rh,12); c.fill();
+    c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=2.2; c.beginPath(); c.roundRect(x0,cy-rh/2,x1-x0,rh,12); c.stroke();
+    // gas fill: length proportion 1/rr of full
+    var gasW=(x1-x0-10)/rr, gx0=x0+5;
+    var hot=Math.max(0,Math.min(1,(rr-1)/7));
+    var gg=c.createLinearGradient(gx0,cy-rh/2,gx0+gasW,cy+rh/2);
+    gg.addColorStop(0,'rgba(56,189,248,.45)'); gg.addColorStop(1,'rgba(251,146,60,'+(0.25+0.5*hot).toFixed(2)+')');
+    c.fillStyle=gg; c.beginPath(); c.roundRect(gx0,cy-rh/2+5,Math.max(4,gasW),rh-10,6); c.fill();
+    // gas molecules
+    for(var i=0;i<16;i++){
+      var mx=gx0+8+((i*37.3+ (st.playing?st.frac*40:0))%(Math.max(8,gasW-10)));
+      var my=cy-rh/2+11+((i*53.7)%(rh-22));
+      c.fillStyle='rgba(226,232,240,.8)'; c.beginPath(); c.arc(mx,my,2.1,0,6.3); c.fill();
+    }
+    // piston
+    var px=gx0+gasW+4;
+    c.fillStyle='#cbd5e1'; c.beginPath(); c.roundRect(px,cy-rh/2+3,10,rh-6,3); c.fill();
+    c.fillStyle='#94a3b8'; c.fillRect(px+8,cy-8,44,16);
+    // thumb pad
+    c.fillStyle='#e2e8f0'; c.beginPath(); c.roundRect(px+52,cy-12,12,24,4); c.fill();
+    // end cap
+    c.fillStyle='#94a3b8'; c.fillRect(x1-6,cy-rh/2-6,8,rh+12);
+    // valve/nozzle
+    c.fillStyle='#64748b'; c.beginPath(); c.roundRect(x1+2,cy-7,16,14,4); c.fill();
+    // pressure gauge dial on top
+    var dx=x0+50, dy=cy-rh/2-34;
+    c.fillStyle='#0f172a'; c.beginPath(); c.arc(dx,dy,26,0,6.3); c.fill();
+    c.strokeStyle='#94a3b8'; c.lineWidth=2.2; c.stroke();
+    var Pnow=P0*Math.pow(rr,g);
+    var pr=Math.min(1,(Pnow-1e5)/(8e5));
+    var ang=-Math.PI*0.8+Math.PI*1.6*pr;
+    c.strokeStyle='#fbbf24'; c.lineWidth=2.6; c.beginPath(); c.moveTo(dx,dy); c.lineTo(dx+18*Math.cos(ang),dy+18*Math.sin(ang)); c.stroke();
+    c.fillStyle='#94a3b8'; c.beginPath(); c.arc(dx,dy,3,0,6.3); c.fill();
+    c.fillStyle='#94a3b8'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+    c.fillText(IBP.t('pressure gauge','压强表'), dx, dy+31);
+    // volume readout
+    c.fillStyle='#e0f2fe'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+    c.fillText('V₀ / V = '+rr.toFixed(1), x0+(x1-x0)/2, cy+rh/2+10);
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+    c.fillText(IBP.t('sealed air · fast piston','密闭空气 · 快速推活塞'), x0+(x1-x0)/2, cy+rh/2+30);
+    // ---- log-log graph (right)
+    var gx=390, gy=72, gw=375, gh=290;
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    var xMax=2.2, yMax=3.8;
+    function X(v){return gx+gw*v/xMax;} function Y(v){return gy+gh-(gh-8)*v/yMax;}
+    for(var j=1;j<=4;j++){
+      c.strokeStyle='rgba(148,163,184,.12)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(gx,Y(j*yMax/4)); c.lineTo(gx+gw,Y(j*yMax/4)); c.stroke();
+      c.beginPath(); c.moveTo(X(j*xMax/4),gy); c.lineTo(X(j*xMax/4),gy+gh); c.stroke();
+    }
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('ln(P/P₀)', gx+6, gy-6);
+    c.textAlign='right'; c.fillText('ln(V₀/V)', gx+gw, gy+gh+16);
+    for(var k=1;k<=4;k++){
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+      c.fillText((k*xMax/4).toFixed(1), X(k*xMax/4), gy+gh+4);
+      c.textAlign='right'; c.textBaseline='middle'; c.fillText((k*yMax/4).toFixed(1), gx-5, Y(k*yMax/4));
+    }
+    if(sl){
+      var xEnd=Math.min(xMax, yMax/sl);
+      c.strokeStyle='rgba(251,191,36,.95)'; c.lineWidth=2.2;
+      c.beginPath(); c.moveTo(X(0),Y(0)); c.lineTo(X(xEnd),Y(sl*xEnd)); c.stroke();
+      c.fillStyle='#fde68a'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+      c.fillText('slope = γ = '+sl.toFixed(3), gx+12, gy+10);
+    }
+    runs.forEach(function(o){
+      c.fillStyle='#38bdf8'; c.beginPath(); c.arc(X(o.x),Y(o.y),4.4,0,6.3); c.fill();
+      c.strokeStyle='rgba(15,23,42,.6)'; c.lineWidth=1; c.stroke();
+    });
+    // live point
+    var cx=X(q.x), cyy=Y(q.y);
+    c.strokeStyle='rgba(255,255,255,.8)'; c.lineWidth=1.3;
+    c.beginPath(); c.moveTo(cx-7,cyy); c.lineTo(cx+7,cyy); c.moveTo(cx,cyy-7); c.lineTo(cx,cyy+7); c.stroke();
+    // gamma badge colour
+    $('b4gset').textContent='γ set = '+g.toFixed(2);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function stop(){ st.playing=false; cancelAnimationFrame(st.raf); }
+  function loop(ts){
+    if(!st.playing) return;
+    if(!st.last) st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts; st.frac+=dt*1.6;
+    if(st.frac>=1){ st.playing=false; redraw(); return; }
+    redraw(); st.raf=requestAnimationFrame(loop);
+  }
+  $('l4rec').addEventListener('click',function(){
+    var q=sim(+rEl.value,+gEl.value);
+    if(!runs.some(function(o){return Math.abs(o.r-q.r)<1e-6;})) runs.push(q);
+    st.from=st.piston||1; st.to=q.r; st.frac=0; st.playing=true; st.last=0;
+    update(); redraw(); st.raf=requestAnimationFrame(loop);
+  });
+  $('l4clear').addEventListener('click',function(){ runs=[]; update(); redraw(); });
+  rEl.addEventListener('input',function(){ update(); redraw(); });
+  gEl.addEventListener('change',function(){ update(); redraw(); });
+  IBP.onLang(function(){ update(); redraw(); });
+  [2,3,5,7].forEach(function(r){ runs.push(sim(r,1.40)); });
+  update(); redraw();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="D">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>§D.2 Electric and magnetic fields · 电场与磁场 | IB DP Physics · Visual Lab</title>
+<script>(function(){try{var l=localStorage.getItem('ibphys_lang_v1');if(l==='zh'||l==='en')document.documentElement.setAttribute('data-lang',l);}catch(e){}})();</script>
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/ibphys.css">
+</head>
+<body data-theme="D">
+<header class="topbar"><div class="inner">
+  <a class="brand" href="../index.html"><span class="logo">φ</span><span><span class="bname">IB DP Physics · Visual Lab</span><br><span class="bsub">Theme D · Fields</span></span></a>
+  <div class="crumb"><span class="sep">/</span><span>Theme D</span><span class="sep">/</span><b>§D.2</b><span class="en">Electric and magnetic fields</span><span class="zh">电场与磁场</span></div>
+  <div class="spacer"></div><a class="backlink" href="../index.html">← <span class="en">Contents</span><span class="zh">目录</span></a>
+  <div class="langswitch" role="group" aria-label="Language"><button type="button" data-lang-btn="en" aria-pressed="true">EN</button><button type="button" data-lang-btn="zh" aria-pressed="false">中文</button></div>
+</div></header>
+
+<div class="page">
+  <aside class="sidebar"><div class="sidebox">
+    <div class="sidelabel"><span class="en">On this page</span><span class="zh">本页目录</span></div>
+    <a href="#charge"><span class="en">1 · Charge &amp; Coulomb's law</span><span class="zh">1 · 电荷与库仑定律</span></a>
+    <a href="#efield"><span class="en">2 · Electric fields &amp; potential</span><span class="zh">2 · 电场与电势</span></a>
+    <a href="#magnetic"><span class="en">3 · Magnetic fields</span><span class="zh">3 · 磁场</span></a>
+    <a href="#forces"><span class="en">4 · Forces on currents</span><span class="zh">4 · 电流受到的磁力</span></a>
+    <a href="#lab1"><span class="en">Lab 1 · Two-charge field explorer</span><span class="zh">实验 1 · 双电荷场探索器</span></a>
+    <a href="#lab2"><span class="en">Lab 2 · Wire &amp; compass</span><span class="zh">实验 2 · 通电直导线与指南针</span></a>
+    <a href="#lab3"><span class="en">Lab 3 · Oil-drop balance (Millikan)</span><span class="zh">实验 3 · 油滴平衡（密立根）</span></a>
+    <a href="#lab4"><span class="en">Lab 4 · Current balance F = BIL</span><span class="zh">实验 4 · 电流天平 F = BIL</span></a>
+    <a href="#derive"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></a>
+      <a href="#bookex"><span class="en">Book worked examples</span><span class="zh">教材例题精解</span></a>
+      <a href="#exam"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></a>
+    <a href="#practice"><span class="en">Practice questions</span><span class="zh">仿真练习</span></a>
+    <a href="#pastpapers"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></a>
+    <div class="sidefoot"><span class="en">Book §D.2 · pp. 442–470<br>4 interactive labs · 7 exam-style questions</span><span class="zh">教材 §D.2 · 第 442–470 页<br>4 个互动实验 · 7 道仿真考题</span></div>
+  </div></aside>
+
+  <main class="maincol">
+    <section class="thero">
+      <div class="kicker"><span class="chip acc">D.2</span><span class="chip">SL + HL</span><span class="en">Two kinds of charge, one field idea</span><span class="zh">两种电荷，同一种「场」思想</span></div>
+      <h1><span class="en">Electric and magnetic fields</span><span class="zh">电场与磁场</span></h1>
+      <p class="tlead"><span class="en">Charges create electric fields; moving charges (currents) create magnetic fields. Both are described by field lines and by a field strength that tells you the force per unit charge or per amp-metre. Their patterns are symmetric, quantised and full of right-hand rules.</span><span class="zh">电荷产生电场；运动电荷（电流）产生磁场。两者都用场线和场强描述：电场强度给出单位电荷受力，磁感应强度给出单位电流—长度受力。</span></p>
+      <div class="tmeta"><span><i></i><span class="en">Book pp. 442–470</span><span class="zh">教材 p.442–470</span></span><span><i></i><span class="en">4 labs</span><span class="zh">4 个实验</span></span><span><i></i><span class="en">6 practice questions</span><span class="zh">6 道练习</span></span><span><i></i><span class="en">2025 syllabus</span><span class="zh">2025 新大纲</span></span></div>
+    </section>
+
+    <section class="card" id="charge">
+      <div class="k"><span class="en">01 · Charge &amp; Coulomb's law</span><span class="zh">01 · 电荷与库仑定律</span></div>
+      <h2><span class="en">Quantised, conserved, and inverse-square</span><span class="zh">量子化、守恒、平方反比</span></h2>
+      <p class="en">Electric charge comes in two types, positive and negative; like charges repel, opposite charges attract. Charge is <strong>quantised</strong> in units of the elementary charge $e=1.60\times10^{-19}$ C (Millikan's oil-drop experiment) and <strong>conserved</strong>: charge is neither created nor destroyed, only transferred (friction, contact, induction, earthing).</p>
+      <p class="zh">电荷分正负两种；同号相斥、异号相吸。电荷是<strong>量子化</strong>的，基本电荷 $e=1.60\times10^{-19}$ C（密立根油滴实验），并且<strong>守恒</strong>：电荷只能转移（摩擦、接触、感应、接地），不能创造或消灭。</p>
+      <div class="eq"><span>$$F=k\frac{q_1q_2}{r^2},\qquad k=\frac{1}{4\pi\varepsilon_0}=8.99\times10^9\ \text{N m}^2\text{ C}^{-2}$$</span><span class="tag">Coulomb's law</span></div>
+      <ul>
+        <li class="en">The force acts along the line joining point charges; for spheres outside, treat each as a point charge at its centre. Unlike gravity, the force can be repulsive (sign of $q_1q_2$): use magnitude in $F$ and decide direction by signs.</li>
+        <li class="zh">力沿两电荷连线；球外等效为球心点电荷。与引力不同，库仑力可排斥（看 $q_1q_2$ 符号）：用大小公式，方向由电荷符号判断。</li>
+        <li class="en">Doubling either charge doubles $F$; doubling separation quarters $F$; the force is mutual (Newton's third law) even if one charge is huge.</li>
+        <li class="zh">任一电荷翻倍 $F$ 翻倍；距离翻倍 $F$ 变四分之一；力是相互的（牛顿第三定律），即使一个电荷很大。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="efield">
+      <div class="k"><span class="en">02 · Electric fields &amp; potential</span><span class="zh">02 · 电场与电势</span></div>
+      <h2><span class="en">From field lines to volts per metre</span><span class="zh">从电场线到伏特每米</span></h2>
+      <div class="eq"><span>$$E=\frac{F}{q}=\frac{kQ}{r^2},\qquad E=\frac{V}{d}\ (\text{uniform field between parallel plates}),\qquad V_e=\frac{kQ}{r},\qquad E_p=k\frac{q_1q_2}{r}$$</span><span class="tag">electric field &amp; potential</span></div>
+      <ul>
+        <li class="en"><strong>Electric field lines</strong> show the direction of force on a positive test charge: they leave positive charges and enter negative charges, never cross, and are denser where the field is stronger. Between oppositely charged parallel plates the field is uniform (equally spaced parallel lines) with $E=V/d$, and $d$ is plate separation in metres.</li>
+        <li class="zh"><strong>电场线</strong>表示正检验电荷受力方向：从正电荷出发、进入负电荷，不相交，越密场越强。带等量异号电荷的平行板之间为匀强电场（等距平行线），$E=V/d$，$d$ 为板间距（m）。</li>
+        <li class="en">The <strong>electric potential</strong> $V_e$ (volts, J C⁻¹) is a scalar, zero at infinity. Equipotential surfaces are perpendicular to field lines. Work moving charge $q$ through potential difference $\Delta V$: $W=q\Delta V$ (eV is convenient: $1\ \text{eV}=1.60\times10^{-19}$ J).</li>
+        <li class="zh"><strong>电势</strong> $V_e$（伏特，J C⁻¹）是标量，取无穷远为零。等势面垂直于电场线。电荷 $q$ 通过电势差 $\Delta V$ 做功 $W=q\Delta V$（用 eV 方便：$1\ \text{eV}=1.60\times10^{-19}$ J）。</li>
+        <li class="en">Point charges: $V_e=kQ/r$ (positive charge → positive potential); the field is the negative gradient of potential, $E=-\Delta V/\Delta r$. The work to assemble two charges from infinity is $E_p=kq_1q_2/r$, positive for like charges, negative for opposite.</li>
+        <li class="zh">点电荷：$V_e=kQ/r$（正电荷 → 正电势）；电场是电势的负梯度 $E=-\Delta V/\Delta r$。从无穷远聚拢两电荷所需能量 $E_p=kq_1q_2/r$，同号为正、异号为负。</li>
+      </ul>
+      <div class="warnbox"><b><span class="en">Signs and units</span><span class="zh">符号与单位</span></b>
+        <span class="en"> In $V_e=kQ/r$, $Q$ carries its sign; in $E=V/d$, use the magnitude of the voltage and remember $V$ here is the <em>potential difference</em>. Convert cm → m and µC → C before calculating; $1\ \mu\text{C}=10^{-6}$ C, $1\ \text{nC}=10^{-9}$ C.</span>
+        <span class="zh">$V_e=kQ/r$ 中 $Q$ 带符号；$E=V/d$ 中用电压大小，且 $V$ 指<em>电势差</em>。计算前 cm→m、µC→C：$1\ \mu\text{C}=10^{-6}$ C，$1\ \text{nC}=10^{-9}$ C。</span>
+      </div>
+    </section>
+
+    <section class="card" id="magnetic">
+      <div class="k"><span class="en">03 · Magnetic fields</span><span class="zh">03 · 磁场</span></div>
+      <h2><span class="en">No isolated poles — fields loop around currents</span><span class="zh">没有孤立磁极——场线环绕电流</span></h2>
+      <p class="en">Magnetic field lines run from north to south outside a permanent magnet and continue through the magnet from south to north. The direction at any point is the direction a compass north pole points; the <strong>magnetic field strength</strong> $B$ (tesla, T = N A⁻¹ m⁻¹) is what a current experiences: $F=BIL\sin\theta$.</p>
+      <p class="zh">永久磁铁外部磁感线从 N 到 S，内部从 S 到 N。某点磁场方向即小指南针 N 极指向；<strong>磁感应强度</strong> $B$（特斯拉，T = N A⁻¹ m⁻¹）由电流受力定义：$F=BIL\sin\theta$。</p>
+      <div class="eq"><span>$$B=\frac{\mu_0 I}{2\pi r}\ (\text{long straight wire}),\qquad \mu_0=4\pi\times10^{-7}\ \text{T m A}^{-1},\qquad B=\mu_0 n I\ (\text{inside a solenoid, }n=N/L)$$</span><span class="tag">field around currents</span></div>
+      <ul>
+        <li class="en"><strong>Right-hand grip rule</strong> (straight wire): thumb along current $I$, fingers curl in the direction of the circular magnetic field lines around the wire. Reverse $I$ → reverse $B$.</li>
+        <li class="zh"><strong>右手螺旋定则</strong>（直导线）：拇指指向电流 $I$，四指弯曲方向即环绕导线的圆形磁感线方向。电流反向 → 磁场反向。</li>
+        <li class="en">For a <strong>solenoid</strong>, fingers curl with the current around the turns, thumb points to the north pole inside. (Or right hand on the coil: current anticlockwise seen from the N pole.) Inside a solenoid the field is strong and nearly uniform; outside it looks like a bar magnet's field.</li>
+        <li class="zh"><strong>螺线管</strong>：四指顺电流绕向，拇指指向管内 N 极（从 N 极看电流逆时针）。管内磁场强且近似均匀；管外像条形磁铁。</li>
+        <li class="en">$B\propto I$ and $B\propto1/r$ for a long wire. Superposition: fields from several wires or magnet poles add as vectors.</li>
+        <li class="zh">长直导线 $B\propto I$、$B\propto1/r$。叠加：多根导线或磁极的磁场按矢量相加。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="forces">
+      <div class="k"><span class="en">04 · Forces on currents &amp; charges</span><span class="zh">04 · 电流与电荷的磁力</span></div>
+      <h2><span class="en">$F=BIL\sin\theta$ — maximum when perpendicular</span><span class="zh">$F=BIL\sin\theta$——垂直时最大</span></h2>
+      <div class="eq"><span>$$F=BIL\sin\theta,\qquad B=\frac{F}{IL}\ (\text{perpendicular}),\qquad F=qvB\sin\theta\ (\text{moving charge})$$</span><span class="tag">magnetic force</span></div>
+      <ul>
+        <li class="en">$L$ is the length of wire <em>in the field</em>; $\theta$ is the angle between the wire (current direction) and the magnetic field. Parallel: $F=0$; perpendicular: $F=BIL$ max; the force is always perpendicular to both $I$ and $B$.</li>
+        <li class="zh">$L$ 是<em>处于磁场中</em>的导线长度；$\theta$ 为导线（电流方向）与磁场的夹角。平行时 $F=0$；垂直时 $F=BIL$ 最大；力总垂直于 $I$ 与 $B$ 所在平面。</li>
+        <li class="en">Direction: Fleming's left-hand rule for motors — fir<strong>st</strong> finger = <strong>f</strong>ield (N→S), se<strong>c</strong>ond = <strong>c</strong>urrent, thu<strong>m</strong>b = motion/force. (Or right-hand cross-product rule: $F$ along $I\times B$.)</li>
+        <li class="zh">方向：电动机左手定则——拇指受力、食指磁场（N→S）、中指电流。（或右手叉乘：$F$ 沿 $I\times B$。）</li>
+        <li class="en">A current in a field is the basis of loudspeakers, motors and mass spectrometers (next topic). Moving charges also feel this force, $F=qvB\sin\theta$ — the gateway to D.3.</li>
+        <li class="zh">磁场中电流受力是扬声器、电动机与质谱仪的基础（下节）。运动电荷同样受力 $F=qvB\sin\theta$——通向 D.3。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="comic">
+      <div class="k"><span class="en">05 · Concept comic</span><span class="zh">05 · 概念漫画</span></div>
+      <h2><span class="en">Fields at a glance</span><span class="zh">一眼看懂两种场</span></h2>
+      <div class="comic"><div class="cgrid">
+        <div class="panel"><span class="num">1</span><svg viewBox="0 0 200 156" role="img" aria-label="Like charges repel">
+          <rect width="200" height="156" fill="#fff7ed"/>
+          <circle cx="62" cy="78" r="20" fill="#ef4444" stroke="#7f1d1d" stroke-width="2.5"/><text x="62" y="84" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">+</text>
+          <circle cx="138" cy="78" r="20" fill="#f97316" stroke="#7f1d1d" stroke-width="2.5"/><text x="138" y="84" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">+</text>
+          <path d="M86 78 l-10 -6 v12 z M114 78 l10 -6 v12 z" fill="#dc2626"/>
+          <text x="26" y="136" class="lab" fill="#334155">1 · Like charges repel.</text>
+        </svg></div>
+        <div class="panel"><span class="num">2</span><svg viewBox="0 0 200 156" role="img" aria-label="Uniform field between plates">
+          <rect width="200" height="156" fill="#eff6ff"/>
+          <rect x="26" y="28" width="148" height="12" rx="3" fill="#f59e0b" stroke="#78350f" stroke-width="2"/>
+          <rect x="26" y="112" width="148" height="12" rx="3" fill="#3b82f6" stroke="#1e3a8a" stroke-width="2"/>
+          <g stroke="#475569" stroke-width="1.8"><path d="M50 42 V108 M80 42 V108 M110 42 V108 M140 42 V108" marker-end=""/></g>
+          <g fill="#475569"><path d="M50 110 l-4 -8 h8 z M80 110 l-4 -8 h8 z M110 110 l-4 -8 h8 z M140 110 l-4 -8 h8 z"/></g>
+          <text x="148" y="24" class="lab" fill="#92400e">+</text><text x="148" y="144" class="lab" fill="#1e3a8a">−</text>
+          <text x="14" y="76" class="lab" fill="#1e3a8a">E = V/d</text>
+        </svg></div>
+        <div class="panel"><span class="num">3</span><svg viewBox="0 0 200 156" role="img" aria-label="Right hand grip rule around wire">
+          <rect width="200" height="156" fill="#f0fdf4"/>
+          <circle cx="100" cy="78" r="34" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+          <circle cx="100" cy="78" r="9" fill="#1f2937"/>
+          <circle cx="100" cy="78" r="2.2" fill="#fbbf24"/>
+          <path d="M100 28 a50 50 0 1 1 -34 86" fill="none" stroke="#16a34a" stroke-width="3" marker-end=""/>
+          <text x="132" y="32" class="lab" fill="#166534">I ↑</text>
+          <text x="14" y="140" class="lab" fill="#334155">3 · Fingers curl with B.</text>
+        </svg></div>
+        <div class="panel"><span class="num">4</span><svg viewBox="0 0 200 156" role="img" aria-label="Wire in magnetic field feels force">
+          <rect width="200" height="156" fill="#faf5ff"/>
+          <rect x="30" y="36" width="140" height="80" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+          <g stroke="#7c3aed" stroke-width="1.6"><path d="M48 52 h16 M74 52 h16 M100 52 h16 M126 52 h16 M48 74 h16 M74 74 h16 M100 74 h16 M126 74 h16 M48 96 h16 M74 96 h16 M100 96 h16 M126 96 h16"/></g>
+          <line x1="100" y1="36" x2="100" y2="118" stroke="#f59e0b" stroke-width="5" stroke-linecap="round"/>
+          <path d="M48 128 l22 -6 l4 12 l-22 6 z" fill="#fca5a5" stroke="#991b1b" stroke-width="1.6"/>
+          <path d="M138 116 v22 m-6 -6 l6 8 6 -8" class="ink" stroke="#dc2626" stroke-width="2.2"/>
+          <text x="12" y="24" class="lab" fill="#5b21b6">B into page</text>
+          <text x="12" y="146" class="lab" fill="#334155">4 · F = BIL sin θ.</text>
+        </svg></div>
+      </div>
+      <div class="cbar"><span class="ctitle"><span class="en">Charge → field → force</span><span class="zh">电荷 → 场 → 力</span></span><span class="ccap"><span class="en">Electric fields start on + and end on −; magnetic fields make closed loops around currents. A current or moving charge crossing a magnetic field is pushed perpendicular to both.</span><span class="zh">电场线起于正电荷止于负电荷；磁感线环绕电流闭合。电流或运动电荷穿过磁场时受到垂直于两者的力。</span></span></div>
+      </div>
+    </section>
+
+    <section class="lab" id="lab1">
+      <div class="labhead"><div class="labnum">01</div><div class="labt">
+        <div class="labk"><span class="en">Interactive Lab · Two-charge field explorer</span><span class="zh">互动实验 · 双电荷场探索器</span></div>
+        <h3><span class="en">Set the charges and separation — see the field arrows turn from dipole to repulsion</span><span class="zh">改变电量与间距——看场箭头从偶极变为排斥</span></h3>
+        <p><span class="en">Arrows show the resultant electric field $E=kQ/r^2$ sampled on a grid; colour and size scale with field strength. Try a dipole (+ / −), like charges (+ / +) and one charge switched off.</span><span class="zh">箭头为网格点上的合电场 $E=kQ/r^2$；颜色与大小随场强变化。试试偶极（+ / −）、同号（+ / +）以及关闭一个电荷。</span></p>
+      </div></div>
+      <div class="stagewrap"><div class="stage"><canvas id="cv1"></canvas>
+        <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b1q">q₁ = +2.0 nC · q₂ = −2.0 nC</span><span class="badge" id="b1max">E_max scale</span></div>
+      </div></div>
+      <div class="controls">
+        <div class="ctl"><label>$q_1$ / nC</label><input id="l1q1" type="range" min="-5" max="5" step="0.5" value="2"><span class="v" id="l1q1v">+2.0</span></div>
+        <div class="ctl"><label>$q_2$ / nC</label><input id="l1q2" type="range" min="-5" max="5" step="0.5" value="-2"><span class="v" id="l1q2v">−2.0</span></div>
+        <div class="ctl"><label><span class="en">separation</span><span class="zh">间距</span></label><input id="l1d" type="range" min="1.5" max="5.5" step="0.1" value="3.0"><span class="v" id="l1dv">3.0</span></div>
+        <select id="l1preset" aria-label="preset"><option value="2,-2">Dipole + / −</option><option value="2,2">Like + / +</option><option value="-2,-2">Like − / −</option><option value="2,0">Single +</option></select>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$F_{12}$ <span class="en">(Coulomb)</span><span class="zh">（库仑力）</span></div><div class="rv" id="l1rF">— <small>N</small></div></div>
+        <div class="ro"><div class="rl">$E$ <span class="en">at midpoint</span><span class="zh">中点场强</span></div><div class="rv" id="l1rE">— <small>N C⁻¹</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">field pattern</span><span class="zh">场图类型</span></div><div class="rv" id="l1rtyp" style="font-size:13px">dipole</div></div>
+      </div>
+      <div class="labnote"><span class="en">Note: arrows point the way a <em>positive</em> test charge would be pushed — away from +, toward −. At the exact midpoint of a dipole the field is strong; between like charges it cancels to zero!</span><span class="zh">提示：箭头指向<em>正</em>检验电荷受力方向——离开 +、朝向 −。偶极中点场强最大；同号电荷中点互相抵消为零！</span></div>
+    </section>
+
+    <section class="lab" id="lab2">
+      <div class="labhead"><div class="labnum">02</div><div class="labt">
+        <div class="labk"><span class="en">Interactive Lab · Wire &amp; compass</span><span class="zh">互动实验 · 通电直导线与指南针</span></div>
+        <h3><span class="en">Reverse the current, slide the compass — see the right-hand grip rule live</span><span class="zh">反转电流、移动指南针——实时观察右手螺旋定则</span></h3>
+        <p><span class="en">Top view of a long straight wire coming out of the page. The concentric circles are magnetic field lines; compass needles align tangentially. $B=\mu_0I/(2\pi r)$, $\mu_0=4\pi\times10^{-7}$ T m A⁻¹.</span><span class="zh">长直导线俯视图，电流垂直纸面向外。同心圆为磁感线，指南针沿切线排列。$B=\mu_0I/(2\pi r)$，$\mu_0=4\pi\times10^{-7}$ T m A⁻¹。</span></p>
+      </div></div>
+      <div class="stagewrap"><div class="stage"><canvas id="cv2"></canvas>
+        <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b2I">I = 10 A · out of page</span><span class="badge" id="b2B">B = 2.00×10⁻⁵ T</span></div>
+      </div></div>
+      <div class="controls">
+        <div class="ctl"><label>$I$ / A</label><input id="l2I" type="range" min="-20" max="20" step="1" value="10"><span class="v" id="l2Iv">10</span></div>
+        <div class="ctl"><label>$r$ / cm</label><input id="l2r" type="range" min="2" max="20" step="1" value="10"><span class="v" id="l2rv">10</span></div>
+        <button type="button" class="lbtn" id="l2flip">Reverse I</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$B=\mu_0I/(2\pi r)$</div><div class="rv" id="l2rB">2.00×10⁻⁵ <small>T</small></div></div>
+        <div class="ro"><div class="rl">$B$ / µT</div><div class="rv" id="l2rBu">20.0 <small>µT</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">compare Earth field</span><span class="zh">与地磁场比</span></div><div class="rv" id="l2rratio">0.4 ×</div></div>
+        <div class="ro accent"><div class="rl"><span class="en">direction</span><span class="zh">绕向</span></div><div class="rv" id="l2rdir" style="font-size:13px">anti-clockwise</div></div>
+      </div>
+      <div class="labnote"><span class="en">Try: I = 20 A at r = 2 cm gives B = 200 µT — four times Earth's ~50 µT. Reverse the current and every compass flips.</span><span class="zh">试试：I = 20 A、r = 2 cm 时 B = 200 µT，约为地磁场 50 µT 的四倍。电流反向，所有指南针翻转。</span></div>
+    </section>
+
+    <section class="lab" id="lab3">
+      <div class="labhead">
+        <div class="labnum">03</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Required practical: balancing an oil drop (Millikan)</span><span class="zh">互动实验 · 必做实验：油滴平衡（密立根）</span></div>
+          <h3><span class="en">Tune the p.d. until the drop hangs still — record $(d,V)$ and fit $V=\frac{mg}{q}\,d$ to find $q$ and $n$</span><span class="zh">调节电势差使油滴悬停——记录 $(d,V)$，拟合 $V=\frac{mg}{q}\,d$ 求 $q$ 与 $n$</span></h3>
+          <p><span class="en">A droplet of mass $m=1.00\times10^{-14}$ kg carries $n$ excess electrons. Between plates a distance $d$ apart the field is $E=V/d$ and the upward electric force $qE$ balances the weight $mg$ when $V=\frac{mg}{q}d$ — a straight line through the origin whose gradient is $mg/q$. Tune $V$, record several pairs $(d,V)$, fit the gradient and recover $q=\dfrac{mg}{\text{gradient}}$ and $n=q/e$.</span><span class="zh">质量 $m=1.00\times10^{-14}$ kg 的油滴带 $n$ 个多余电子。相距 $d$ 的两板间 $E=V/d$；当 $V=\frac{mg}{q}d$ 时向上的电场力 $qE$ 与重力 $mg$ 平衡——这是过原点的直线，斜率 $mg/q$。调节 $V$，记录多组 $(d,V)$，拟合斜率后求 $q=\dfrac{mg}{\text{斜率}}$ 与 $n=q/e$。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv3"></canvas>
+          <div class="overlay"><span class="badge amber" id="b3bal">falling</span><span class="badge green" id="b3q">n = 5.0 e</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label><span class="en">p.d. $V$</span><span class="zh">电势差 $V$</span> / V</label><input id="l3V" type="range" min="0" max="4000" step="10" value="2450"><span class="v" id="l3Vv">2450</span></div>
+        <div class="ctl"><label><span class="en">separation $d$</span><span class="zh">板间距 $d$</span> / mm</label><input id="l3d" type="range" min="6" max="30" step="1" value="20"><span class="v" id="l3dv">20</span></div>
+        <button type="button" class="lbtn amber" id="l3rec">● <span class="en">Record $(d,V)$</span><span class="zh">记录 $(d,V)$</span></button>
+        <button type="button" class="lbtn ghost" id="l3clr">Clear</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$E=V/d$</div><div class="rv" id="l3rE">122.5 <small>kV m⁻¹</small></div></div>
+        <div class="ro"><div class="rl">$q=\dfrac{mgd}{V}$</div><div class="rv" id="l3rq">8.0 <small>×10⁻¹⁹ C</small></div></div>
+        <div class="ro"><div class="rl">$n=q/e$</div><div class="rv" id="l3rn">5.0 <small>e</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">Fitted gradient $V/d$</span><span class="zh">拟合斜率 $V/d$</span></div><div class="rv" id="l3rsl">— </div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> at balance $qE=mg$ with $E=V/d$, so $V=\frac{mg}{q}d$ — $V$ against $d$ is a straight line whose gradient is $mg/q$. <b>Do it yourself:</b> the four starting points were taken at $d=8,14,20,26$ mm; move $V$ until the drop stops moving (badge turns green "balanced"), record the pair, then Clear and collect three more. Fit through the origin, compute $q$ and $n=q/1.60\times10^{-19}$ C — you should get $n=5$ exactly, because $q$ can only change in whole electrons (charge is quantised).</span><span class="zh"><b>实验逻辑：</b>平衡时 $qE=mg$ 且 $E=V/d$，故 $V=\frac{mg}{q}d$——$V$–$d$ 图是直线，斜率 $mg/q$。<b>自己动手：</b>起始四点取在 $d=8、14、20、26$ mm；拖动 $V$ 直到油滴静止（角标变绿「balanced」），记录该点；Clear 后再采三组。过原点拟合，算 $q$ 与 $n=q/1.60\times10^{-19}$ C——应恰好得 $n=5$，因为电荷只能按整个电子改变（电荷量子化）。</span></div>
+    </section>
+
+    <section class="lab" id="lab4">
+      <div class="labhead">
+        <div class="labnum">04</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Required practical: current balance $F=BIL$</span><span class="zh">互动实验 · 必做实验：电流天平 $F=BIL$</span></div>
+          <h3><span class="en">Measure the force on a wire for several currents — plot $F$ against $I$, the gradient is $BL$ and gives the field $B$</span><span class="zh">测不同电流下导线受力——作 $F$–$I$ 图，斜率即 $BL$，由此得磁场 $B$</span></h3>
+          <p><span class="en">A horizontal wire of length $L$ sits in a magnetic field $B=50$ mT pointing into the page. With current $I$ it feels $F=BIL$ upwards, so the electronic balance under it reads a mass $m=F/g$. Record $(I,F)$ for several currents at fixed $L$: $F$ against $I$ is a straight line through the origin with gradient $BL$, so $B=\text{gradient}/L$. Doubling $L$ doubles the gradient.</span><span class="zh">长 $L$ 的水平导线处在垂直纸面向里的磁场 $B=50$ mT 中。通电流 $I$ 时受向上的力 $F=BIL$，下方电子天平的读数 $m=F/g$。固定 $L$，在几个电流下记录 $(I,F)$：$F$–$I$ 是过原点直线，斜率 $BL$，故 $B=\text{斜率}/L$。$L$ 加倍，斜率也加倍。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv4"></canvas>
+          <div class="overlay"><span class="badge amber" id="b4F">F = 5.0 mN</span><span class="badge green" id="b4B">B = 50.0 mT</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label><span class="en">current $I$</span><span class="zh">电流 $I$</span> / A</label><input id="l4I" type="range" min="0.5" max="5" step="0.1" value="2"><span class="v" id="l4Iv">2.0</span></div>
+        <div class="ctl"><label><span class="en">length in field $L$</span><span class="zh">磁场中长度 $L$</span> / cm</label><input id="l4L" type="range" min="2" max="8" step="0.5" value="5"><span class="v" id="l4Lv">5.0</span></div>
+        <button type="button" class="lbtn" id="l4on"><span class="en">On / off</span><span class="zh">通/断</span></button>
+        <button type="button" class="lbtn amber" id="l4rec">● <span class="en">Record $(I,F)$</span><span class="zh">记录 $(I,F)$</span></button>
+        <button type="button" class="lbtn ghost" id="l4clr">Clear</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$F=BIL$</div><div class="rv" id="l4rF">5.00 <small>mN</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">balance reading $F/g$</span><span class="zh">天平读数 $F/g$</span></div><div class="rv" id="l4rm">0.510 <small>g</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Predicted $B L$</span><span class="zh">理论值 $B L$</span></div><div class="rv" id="l4rBL">2.50 <small>×10⁻³ N A⁻¹</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">Fitted gradient $F/I$</span><span class="zh">拟合斜率 $F/I$</span></div><div class="rv" id="l4rsl">— </div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> $F=BIL$ is linear in $I$ for a fixed $L$, so a graph of $F$ against $I$ is a straight line through the origin with gradient $BL$ (unit N A⁻¹). <b>Do it yourself:</b> keep $L=5.0$ cm (the four starting points are $I=1,2,3,4$ A), record each $(I,F)$, fit the gradient and divide by $L=0.050$ m — you should recover $B=50$ mT. Then Clear, change $L$ to $8.0$ cm and repeat: the gradient rises by 8/5, while the recovered $B$ stays 50 mT, which is the point of the experiment.</span><span class="zh"><b>实验逻辑：</b>固定 $L$ 时 $F=BIL$ 对 $I$ 是线性的，$F$–$I$ 图为过原点直线，斜率 $BL$（单位 N A⁻¹）。<b>自己动手：</b>保持 $L=5.0$ cm（起始四点取 $I=1、2、3、4$ A），逐组记录并拟合斜率，再除以 $L=0.050$ m——应得 $B=50$ mT。再 Clear，把 $L$ 改成 $8.0$ cm 重测：斜率变为 8/5 倍，但反推出的 $B$ 仍是 50 mT，这正是本实验的意义。</span></div>
+    </section>
+
+    <section class="card" id="derive">
+      <div class="k"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></div>
+      <h2><span class="en">Where $E=V/d$, $E=kQ/r²$ and $B=\mu_0I/2\pi r$ come from</span><span class="zh">$E=V/d$、$E=kQ/r²$、$B=\mu_0I/2\pi r$ 的由来</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Derivation, line by line</span><span class="zh">逐步推导</span></h4><ol><li><span class="en">Move charge $q$ across plates distance $d$: work $W=qV=Fd=qEd$ → $E=V/d$ (uniform field).</span><span class="zh">电荷 $q$ 移动板距 $d$：$W=qV=Fd=qEd$ → $E=V/d$（匀强场）。</span></li><li><span class="en">By Coulomb's law $F=kQq/r²$ on a test charge $q$: $E=F/q=kQ/r²$, pointing away from positive $Q$.</span><span class="zh">库仑定律 $F=kQq/r²$ 除以检验电荷 $q$：$E=F/q=kQ/r²$，正电荷 $Q$ 的场向外。</span></li><li><span class="en">Around a long straight wire symmetry makes $B$ constant on a circle; Ampère's law $\mu_0I=B(2πr)$ → $B=\mu_0I/(2πr)$ (HL).</span><span class="zh">长直导线：圆上 $B$ 大小相同；安培环路定理 $\mu_0I=B(2πr)$ → $B=\mu_0I/(2πr)$（HL）。</span></li><li><span class="en">A solenoid of $n=N/L$ turns per metre: field along the axis adds to $B=\mu_0nI$; force on a current in a field is $F=BIL\sin\theta$.</span><span class="zh">螺线管每米 $n=N/L$ 匝：轴向磁场叠加得 $B=\mu_0nI$；磁场中电流受力 $F=BIL\sin\theta$。</span></li></ol></div>
+        <div class="mini"><h4><span class="en">Using the formulas &amp; avoiding slips</span><span class="zh">公式用法与易错点</span></h4><ul><li><span class="en">Convert µC/nC → C, cm → m, µT → T before substituting; $k=8.99\times10^9$ N m² C⁻², $\mu_0=4π\times10^{-7}$ T m A⁻¹.</span><span class="zh">代入前 µC/nC→C、cm→m、µT→T；$k=8.99\times10^9$，$\mu_0=4π\times10^{-7}$。</span></li><li><span class="en">Potential is a scalar: add $V=kQ/r$ with the sign of $Q$; field is a vector: add $E$ components with directions.</span><span class="zh">电势是标量：按 $Q$ 符号相加 $V=kQ/r$；电场是矢量：按方向合成 $E$ 分量。</span></li><li><span class="en">$E=V/d$ is uniform only between large parallel plates; $B=µ_0I/2πr$ only outside a long straight wire with $r$ in metres.</span><span class="zh">$E=V/d$ 仅在大型平行板间均匀；$B=µ_0I/2πr$ 仅适用长直导线外、$r$ 用 m。</span></li><li><span class="en">For $F=BIL\sin\theta$, $\theta$ is between the wire and $B$: parallel gives zero, perpendicular gives $BIL$.</span><span class="zh">$F=BIL\sin\theta$ 中 $\theta$ 是导线与 $B$ 的夹角：平行 $F=0$，垂直 $F=BIL$。</span></li></ul></div>
+      </div>
+      <div class="eq"><span>$$F=k\frac{q_1q_2}{r^2},\quad E=\frac Fq=\frac{kQ}{r^2},\quad E=\frac Vd,\quad V_e=\frac{kQ}{r},\quad B=\frac{\mu_0I}{2\pi r},\quad B=\mu_0nI,\quad F=BIL\sin\theta$$</span><span class="tag">derivation chain</span></div>
+      <p><span class="en">Two quick checks — cover the answer, solve, then compare.</span><span class="zh">两道即时自检——先遮住答案自己算，再对照。</span></p>
+      <div class="qlist"><div class="q"><div class="qhead"><span class="qno">C1</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">Charges $+4.0\ \mu$C and $-2.0\ \mu$C are 0.20 m apart. Find the force on each and the field at their midpoint.</span><span class="zh">$+4.0\ \mu$C 与 $-2.0\ \mu$C 相距 0.20 m。求彼此作用力与中点场强。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$F=k(4\times10^{-6})(2\times10^{-6})/0.20²=1.80$ N attractive; midpoint $r=0.10$ m: $E=3.60\times10^6+1.80\times10^6=5.40\times10^6$ N C⁻¹ toward the negative charge.</span><span class="zh">$F=1.80$ N 吸引；中点 $E=5.40\times10^6$ N C⁻¹，指向负电荷。</span></p></div></details></div><div class="q"><div class="qhead"><span class="qno">C2</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A long wire carries 15 A. Find $B$ at 3.0 cm from it, and the force on a 0.50 m length of wire carrying 5.0 A perpendicular to a 0.20 T field.</span><span class="zh">长直导线通 15 A，求距其 3.0 cm 处 $B$，以及长 0.50 m、通 5.0 A 的导线在 0.20 T 垂直场中受力。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$B=4π\times10^{-7}(15)/(2π(0.030))=1.0\times10^{-4}$ T; $F=BIL=0.20(5.0)(0.50)=0.50$ N.</span><span class="zh">$B=1.0\times10^{-4}$ T；$F=0.50$ N。</span></p></div></details></div></div>
+    </section>
+
+    <section class="card bookex" id="bookex">
+      <div class="k"><span class="en">Allum · Worked examples</span><span class="zh">教材例题</span></div>
+      <h2><span class="en">The book's own worked examples</span><span class="zh">书中例题原解</span></h2>
+      <p><span class="en">Five representative worked examples from <em>Physics for the IB Diploma</em> (Allum, 3rd ed.), kept in the book's order, data and method — the uniform field between parallel plates, the inverse-square field around a point charge, balancing an oil drop (Millikan), the field strength from the force on a current, and reading equipotentials to find potential differences and energy transfer.</span><span class="zh">《Physics for the IB Diploma》（Allum，第 3 版）本节 13 道例题中精选 5 道代表题，保留原书顺序、数据与解法——平行板间的匀强电场、点电荷周围的平方反比电场、油滴平衡（密立根）、由通电导线受力求磁感应强度、以及由等势线求电势差与能量转移。</span></p>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example D2.3</span><span class="bexpage">p. 452</span></div>
+        <div class="bexq">
+          <p><span class="en">Parallel metal plates are separated by a distance of $0.50$ cm. Determine the potential difference needed to create an electric field of one million V m⁻¹.</span><span class="zh">两块平行金属板相距 $0.50$ cm。要产生 $10^6$ V m⁻¹ 的电场，需要加多大的电势差？</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p>$E=\dfrac{V}{d}$</p>
+          <p>$1.0\times10^{6}=\dfrac{V}{0.0050}$</p>
+          <p>$V=5.0\times10^{3}$ V</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Between parallel plates the field is uniform, so $E=V/d$ (and V m⁻¹ is just another name for N C⁻¹). Convert $d=0.50$ cm $=5.0\times10^{-3}$ m first, then $V=Ed=10^{6}\times5.0\times10^{-3}=5.0$ kV — a few kilovolts across half a centimetre is typical of a demonstration plate set.</span><span class="zh">平行板间为匀强电场，故 $E=V/d$（V m⁻¹ 与 N C⁻¹ 是同一单位）。先把 $d=0.50$ cm 换成 $5.0\times10^{-3}$ m，再 $V=Ed=10^{6}\times5.0\times10^{-3}=5.0$ kV——半厘米上加几 kV，正是演示用平行板电源的常见量级。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example D2.4</span><span class="bexpage">p. 453</span></div>
+        <div class="bexq">
+          <p><span class="en">Determine the electric field strength at a distance of $1.0$ m from a charge of $+2.9\times10^{-6}$ C.</span><span class="zh">求距 $+2.9\times10^{-6}$ C 的点电荷 $1.0$ m 处的电场强度。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p>$E=\dfrac{kq}{r^{2}}=\dfrac{(8.99\times10^{9})\times(+2.9\times10^{-6})}{1.0^{2}}$</p>
+          <p>$=260$ N C⁻¹</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Around a point charge $E=kq/r^2$ falls off as the inverse square; the sign of $q$ sets the direction — the field points away from a positive charge, toward a negative one (Figure D2.22). To combine fields at a point, add them as vectors: the book's example of $420$ N C⁻¹ to the left plus $550$ N C⁻¹ to the right gives $130$ N C⁻¹ to the right.</span><span class="zh">点电荷周围 $E=kq/r^2$ 按平方反比衰减；$q$ 的正负决定方向——正电荷的场向外，负电荷的场向内（图 D2.22）。同一点上的场要按矢量相加：书中例——向左 $420$ N C⁻¹ 与向右 $550$ N C⁻¹ 合成得向右 $130$ N C⁻¹。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example D2.6</span><span class="bexpage">p. 456</span></div>
+        <div class="bexq">
+          <p><span class="en">What potential difference across parallel metal plates separated by $2.1$ cm is necessary to keep an oil drop of mass $2.7\times10^{-14}$ kg stationary if it has five excess electrons?</span><span class="zh">两块相距 $2.1$ cm 的平行金属板间加多大电势差，才能使质量 $2.7\times10^{-14}$ kg、带有 5 个多余电子的油滴保持静止？</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p>$mg=\dfrac{Vq}{d}$</p>
+          <p>$2.7\times10^{-14}\times9.8=\dfrac{(V\times5\,(1.60\times10^{-19}))}{2.1\times10^{-2}}$</p>
+          <p>$V=6.9\times10^{4}$ V（按原书印刷保留，见方法要点）</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Stationary means the electric force $Eq=Vq/d$ upwards balances the weight $mg$. Here $q=5e=8.0\times10^{-19}$ C and $V=mgd/q$, which evaluates to $6.9\times10^{3}$ V — the book prints $6.9\times10^{4}$ V (a factor-of-ten typographical slip, kept as printed in the answer line above). The book also notes that the buoyancy force on the drop is neglected here; it is tiny, but for very accurate work it is included (and the drop mass is better found from its density or from Stokes' law).</span><span class="zh">静止意味着向上的电场力 $Eq=Vq/d$ 与重力 $mg$ 平衡。这里 $q=5e=8.0\times10^{-19}$ C，$V=mgd/q=6.9\times10^{3}$ V——原书印作 $6.9\times10^{4}$ V（差了 10 倍的印刷笔误，上面答案行按原样保留）。原书另注：此处忽略了油滴所受浮力；它非常小，但高精度测量时要计入（油滴质量最好由密度或由斯托克斯定律定）。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example D2.7</span><span class="bexpage">p. 461</span></div>
+        <div class="bexq">
+          <p><span class="en">Calculate the magnetic field strength that produces a force of $5.0\times10^{-4}$ N on each metre length of a long straight conductor carrying a constant current of $2.0$ A. (The field and the current are perpendicular to each other.)</span><span class="zh">长直导线通以 $2.0$ A 的恒定电流，每米长度受磁场力 $5.0\times10^{-4}$ N，且磁场与电流垂直。求该磁场的磁感应强度。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p>$B=\dfrac{F}{IL}=\dfrac{5.0\times10^{-4}}{1.0\times2.0}$</p>
+          <p>$=2.5\times10^{-4}$ T</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">The force on a current perpendicular to a magnetic field is $F=BIL$ (Figure D2.44), so $B=F/(IL)$. "Per metre length" means $L=1.0$ m. The unit of $B$ is $\text{N A}^{-1}\text{ m}^{-1}=1$ tesla (T); 1 T is a very strong field, so millitesla and microtesla are what you meet in the lab.</span><span class="zh">电流垂直于磁场时受力 $F=BIL$（图 D2.44），故 $B=F/(IL)$。「每米长度」即 $L=1.0$ m。$B$ 的单位是 $\text{N A}^{-1}\text{ m}^{-1}=1$ 特斯拉（T）；1 T 是很强的磁场，实验室里常见的是毫特与微特。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example D2.12</span><span class="bexpage">p. 468</span></div>
+        <div class="bexq">
+          <p><span class="en">Consider Figure D2.57, which shows equipotential lines around a conducting sphere (circles labelled 20 V, 40 V, 60 V, 80 V and 100 V from outside in; A lies on the 60 V circle, B on the 40 V circle, C and D both on the 20 V circle). <b>a</b> State whether the sphere is positively or negatively charged. <b>b</b> Calculate the potential difference when moving from: <b>i</b> C to A <b>ii</b> C to D. <b>c</b> Determine how much work is done when a charge of $+2.0$ C moves from B to C.</span><span class="zh">图 D2.57 给出一个导体球周围的等势线（由外向内的圆依次标 20 V、40 V、60 V、80 V、100 V；A 在 60 V 圆上，B 在 40 V 圆上，C 与 D 都在 20 V 圆上）。<b>a</b> 判断球带正电还是负电。<b>b</b> 求下列移动的电势差：<b>i</b> 由 C 到 A；<b>ii</b> 由 C 到 D。<b>c</b> 求把 $+2.0$ C 的电荷由 B 移到 C 时所做的功。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> Positively charged (potentials are positive)</p>
+          <p><span class="part">b</span> <b>i</b> $(+60)-(+20)=+40$ V &nbsp;&nbsp; <b>ii</b> $(+20)-(+20)=+0$ V</p>
+          <p><span class="part">c</span> $W=-q\Delta V_e=2.0\times[(+20)-(+40)]=-40$ J</p>
+          <p>The negative sign shows that electric potential energy falls. (A freely moving positive charge will be repelled from the positive sphere and gain kinetic energy.)</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Potential difference is always final minus initial, $\Delta V=V_f-V_i$ (so C → A is $60-20=+40$ V); points on the same equipotential (C and D) need zero energy to move between. Equipotentials close together mean a strong field. As printed, the book's line $W=-q\Delta V_e$ evaluates to $-40$ J, i.e. $\Delta E_p=q\Delta V_e=-40$ J: the field does $+40$ J of work and the charge gains 40 J of kinetic energy. Keep the book's wording, but state clearly whether your quantity is work done by the field or change in potential energy.</span><span class="zh">电势差一律是「末减初」，$\Delta V=V_f-V_i$（故 C→A 为 $60-20=+40$ V）；同一等势面上的点（C 与 D）之间移动不需要能量。等势线越密表示场越强。按原书印刷，$W=-q\Delta V_e$ 一行算出 $-40$ J，即 $\Delta E_p=q\Delta V_e=-40$ J：电场做 $+40$ J 的功，正电荷获得 40 J 动能。保留原书写法，但作答时要说明自己的量是「电场做的功」还是「电势能的变化」。</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="exam">
+      <div class="k"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></div>
+      <h2><span class="en">Field mark-scheme habits</span><span class="zh">场题得分习惯</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Do</span><span class="zh">应该</span></h4><ol>
+          <li class="en">Convert nC → C ($10^{-9}$), cm → m ($10^{-2}$), µT → T ($10^{-6}$) first.</li>
+          <li class="en">For $E=V/d$, use the plate separation in metres and remember $E$ is uniform only between plates.</li>
+          <li class="en">Draw field lines starting on + and ending on −; never draw them crossing.</li>
+          <li class="en">For F=BIL, take $\theta$ between current and field; when perpendicular use F=BIL directly.</li>
+          <li class="en">State the right-hand rule explicitly: thumb current, fingers B.</li>
+        </ol>
+        <ol class="zh"><li>先换算 nC→C（$10^{-9}$）、cm→m（$10^{-2}$）、µT→T（$10^{-6}$）。</li><li>$E=V/d$ 用板间距（m），且匀强仅适用于板间。</li><li>电场线画成起于 + 止于 −，绝不交叉。</li><li>F=BIL 中 $\theta$ 为电流与磁场夹角；垂直时直接用 F=BIL。</li><li>写清右手定则：拇指电流，四指磁场。</li></ol></div>
+        <div class="mini"><h4><span class="en">Traps</span><span class="zh">陷阱</span></h4><ol>
+          <li class="en">Forgetting the sign of $Q$ in $V_e=kQ/r$ when adding potentials.</li>
+          <li class="en">Using $r$ as separation for both charges but forgetting to halve it in Coulomb's law for the midpoint.</li>
+          <li class="en">Thinking a magnetic field is stronger at the poles of a wire or that $B$ points along the wire.</li>
+          <li class="en">Using $B=\mu_0I/2\pi r$ with $r$ in cm.</li>
+          <li class="en">Mixing $E=F/q$ (N C⁻¹) with $E=V/d$ (V m⁻¹) units without converting.</li>
+        </ol>
+        <ol class="zh"><li>叠加电势时忘了 $Q$ 的符号。</li><li>库里仑中点题中距离写成总间距而非一半。</li><li>以为导线周围磁场沿导线方向或两端更强。</li><li>$B=\mu_0I/2\pi r$ 中 $r$ 用 cm。</li><li>$E=F/q$（N C⁻¹）与 $E=V/d$（V m⁻¹）不换算。</li></ol></div>
+      </div>
+      <div class="eq"><span>$$F=k\frac{q_1q_2}{r^2},\quad E=\frac Fq=\frac{kQ}{r^2},\quad E=\frac Vd,\quad V_e=\frac{kQ}{r},\quad B=\frac{\mu_0I}{2\pi r},\quad B=\mu_0nI,\quad F=BIL\sin\theta,\quad F=qvB\sin\theta$$</span><span class="tag">formula bank</span></div>
+    </section>
+
+    <section class="card" id="practice">
+      <div class="k"><span class="en">Practice</span><span class="zh">仿真练习</span></div>
+      <h2><span class="en">Six exam-style questions with full solutions</span><span class="zh">六道仿真题（含完整解答与评分点）</span></h2>
+      <div class="qlist">
+        <div class="q"><div class="qhead"><span class="qno">Q1</span><span class="qtag">MCQ · 1 mark</span><span class="qtag ao">AO1</span></div>
+          <div class="qtext"><p class="en">Two point charges $+2.0\ \mu$C and $+3.0\ \mu$C are 0.30 m apart in air. What is the magnitude of the electrostatic force between them?</p><p class="zh">两点电荷 $+2.0\ \mu$C 与 $+3.0\ \mu$C 相距 0.30 m，库仑力大小是多少？</p>
+          <ul class="choices"><li><b>A</b> 0.20 N</li><li><b>B</b> 0.60 N</li><li><b>C</b> 1.8 N</li><li><b>D</b> 6.0 N</li></ul></div>
+          <details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans B</span></p><p class="en">$F=8.99\times10^9\times(2.0\times10^{-6})(3.0\times10^{-6})/(0.30)^2=0.599$ N ≈ 0.60 N.</p><p class="zh">$F=8.99\times10^9\times6.0\times10^{-12}/0.09=0.60$ N。</p></div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q2</span><span class="qtag">Parallel plates · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">Two parallel plates are 4.0 mm apart and connected to a 120 V supply. (a) Calculate the electric field strength between the plates. (b) Determine the force on an electron ($q=1.60\times10^{-19}$ C) between the plates. (c) State the direction of the force relative to the field.</p><p class="zh">两平行板相距 4.0 mm，接 120 V 电源。(a) 求板间电场强度；(b) 求板间电子（$q=1.60\times10^{-19}$ C）受力；(c) 说明受力方向与电场方向的关系。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $E=V/d=120/0.0040=3.0\times10^4$ V m⁻¹ (N C⁻¹) [2].</p>
+            <p class="en">(b) $F=qE=1.60\times10^{-19}\times3.0\times10^4=4.8\times10^{-15}$ N [1].</p>
+            <p class="en">(c) Opposite to the field (toward the positive plate), because the electron is negative [1].</p>
+            <p class="zh">(a) $E=3.0\times10^4$ V m⁻¹；(b) $F=4.8\times10^{-15}$ N；(c) 与电场反向（指向正极板）。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q3</span><span class="qtag">Coulomb &amp; field · 5 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">A point charge $Q=+5.0$ nC is isolated in air. (a) Calculate the electric field strength 15 cm from $Q$. (b) Calculate the electric potential at that point. (c) Determine the work done to bring a $+2.0$ nC charge from infinity to that point.</p><p class="zh">点电荷 $Q=+5.0$ nC 孤立在空气中。(a) 求距 $Q$ 15 cm 处场强；(b) 求该点电势；(c) 求把 $+2.0$ nC 电荷从无穷远移到该点所需的功。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $E=kQ/r^2=(8.99\times10^9)(5.0\times10^{-9})/(0.15)^2=2.00\times10^3$ N C⁻¹ [2].</p>
+            <p class="en">(b) $V_e=kQ/r=(8.99\times10^9)(5.0\times10^{-9})/0.15=3.00\times10^2$ V [1–2].</p>
+            <p class="en">(c) $W=q\Delta V=(2.0\times10^{-9})(3.00\times10^2)=6.0\times10^{-7}$ J [1].</p>
+            <p class="zh">(a) $E=2.00\times10^3$ N C⁻¹；(b) $V_e=300$ V；(c) $W=6.0\times10^{-7}$ J。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q4</span><span class="qtag">Wire &amp; solenoid · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">A long straight wire carries a current of 8.0 A. (a) Calculate the magnetic field strength 5.0 cm from the wire. (b) A solenoid of length 0.25 m has 500 turns and carries 2.0 A. Calculate the field inside it. (c) State the rule used to find the field direction.</p><p class="zh">长直导线通 8.0 A 电流。(a) 求距导线 5.0 cm 处磁感应强度；(b) 长 0.25 m、500 匝的螺线管通 2.0 A，求管内磁场；(c) 说出判断磁场方向的定则。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $B=\mu_0I/2\pi r=(4\pi\times10^{-7})(8.0)/(2\pi\times0.050)=3.2\times10^{-5}$ T = 32 µT [2].</p>
+            <p class="en">(b) $n=N/L=500/0.25=2000$ m⁻¹; $B=\mu_0nI=(4\pi\times10^{-7})(2000)(2.0)=5.03\times10^{-3}$ T ≈ 5.0 mT [1–2].</p>
+            <p class="en">(c) Right-hand grip rule (thumb along current, fingers give B).</p>
+            <p class="zh">(a) $B=3.2\times10^{-5}$ T = 32 µT；(b) $B=5.0\times10^{-3}$ T；(c) 右手螺旋定则。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q5</span><span class="qtag">Force on wire · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">A straight wire of length 0.40 m carrying 3.0 A lies in a uniform magnetic field of 0.25 T. (a) Calculate the maximum force on the wire. (b) Calculate the force when the wire makes 30° with the field. (c) Describe how the force direction changes if the current is reversed.</p><p class="zh">长 0.40 m、通 3.0 A 的直导线处于 0.25 T 匀强磁场中。(a) 求最大受力；(b) 求导线与磁场成 30° 时的受力；(c) 电流反向时受力方向如何变化？</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $F=BIL=0.25\times3.0\times0.40=0.30$ N (wire ⊥ field) [2].</p>
+            <p class="en">(b) $F=BIL\sin30^\circ=0.30\times0.50=0.15$ N [1].</p>
+            <p class="en">(c) Reversing the current reverses the force direction (opposite), magnitude unchanged [1].</p>
+            <p class="zh">(a) $F=0.30$ N；(b) $F=0.30\sin30^\circ=0.15$ N；(c) 电流反向则力反向，大小不变。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q6</span><span class="qtag">Explain · 4 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext"><p class="en">A student wants to produce a uniform electric field between two plates and a strong uniform magnetic field inside a solenoid. Explain the charge arrangement and the geometry needed in each case, and one way to reverse each field.</p><p class="zh">学生想在两板间产生匀强电场，在螺线管内产生强匀强磁场。解释各自的电荷布置与几何结构，并各说出一种反转场的方法。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">Uniform electric field: use two large parallel conducting plates with opposite charges, close together compared with their size; field lines are parallel, equally spaced, perpendicular to plates, $E=V/d$; edges show fringing so test near the centre [2]. Reverse by reversing the battery polarity / swapping which plate is positive [1].</p>
+            <p class="en">Uniform magnetic field: use a long solenoid (coil with many closely spaced turns); inside, the field is nearly uniform and strong along the axis because each turn's field adds; $B=\mu_0nI$ [1–2]. Reverse by reversing current direction (or turning the battery).</p>
+            <p class="zh">匀强电场：两块大平行导体板带等量异号电荷，板间距远小于板尺寸；板间场线平行等距、垂直于板，$E=V/d$；边缘有边缘效应，取中央区域。反转：交换电池两极。匀强磁场：长螺线管密绕多匝，每匝磁场叠加，管内沿轴向近似匀强，$B=\mu_0nI$。反转：电流反向。</p>
+          </div></details></div>
+      </div>
+    </section>
+
+    <section class="card" id="pastpapers">
+      <div class="k"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></div>
+      <h2><span class="en">Real IB questions on electric and magnetic fields</span><span class="zh">电场与磁场真题</span></h2>
+      <p class="en">New-syllabus questions from the 2025–2026 papers. Click a row to preview the original question-paper PDF right here (full-screen viewer, with a new-tab link inside).</p>
+      <p class="zh">取自 2025–2026 新大纲试卷，点击任意一行即在页面内全屏预览原卷 PDF（查看器右上角也可新标签打开）。</p>
+      <div class="pplist"><a class="pp" href="../papers/2026-05_P1A_HL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ2 · Q27</span><span class="mk">1 mark</span><span class="ans">Ans D</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">27. Two positive charges, q and 3q, are brought together. Which diagram best represents the electric field lines for this situation? A. B. 3q q q 3q…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q28</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">28. The diagram shows some magnetic field lines of a magnet and a compass needle placed near it. The needle aligns as shown. Y X What is the nature…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_SL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A SL TZ2 · Q18</span><span class="mk">1 mark</span><span class="ans">Ans D</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">18. Two positive charges, q and 3q, are brought together. Which diagram best represents the electric field lines for this situation? A. B. 3q q q 3q…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_SL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A SL TZ1 · Q19</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">19. The diagram shows some magnetic field lines of a magnet and a compass needle placed near it. The needle aligns as shown. Y X What is the nature…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A HL TZ1 · Q26</span><span class="mk">1 mark</span><span class="ans">Ans D</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">26. Two point charges, +Q and -Q, are at a distance d from each other. What is the magnitude of the electric field strength midway between the…</span></a>
+<a class="pp" href="../papers/2026-05_P2_HL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P2 HL TZ2 · Q4</span><span class="mk">5 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">4. Two electric point charges, R and S, are 5.0 cm apart. R S 5.0 cm The graph shows the variation of the resultant electric field strength due to…</span></a>
+<a class="pp" href="../papers/2026-05_P2_HL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P2 HL TZ2 · Q9</span><span class="mk">20 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">9. Two bar magnets are aligned with their opposite poles facing each other. The diagram shows the pattern of the magnetic field lines produced by the…</span></a></div>
+      <p class="pastnote"><span class="en">Tip: for field-line diagrams, count the lines leaving a charge — the number of lines is proportional to the charge magnitude.</span><span class="zh">提示：看电场线图时数从一个电荷发出的线数——线数与电荷量成正比。</span></p>
+    </section>
+
+    <section class="lab" id="lab3d">
+  <div class="labhead"><div class="labnum">3D</div><div class="labt">
+    <div class="labk"><span class="en">3D Interactive Lab · Uniform field between parallel plates</span><span class="zh">3D 互动实验 · 平行板间的匀强电场</span></div>
+    <h3><span class="en">Rotate the plates: the field is uniform inside, E = V/d; a test charge feels F = qE</span><span class="zh">旋转两块板：板间场是匀强的，E = V/d；试探电荷受力 F = qE</span></h3>
+    <p><span class="en">The left plate is positive, the right plate negative; arrows show the uniform field pointing from + to −. Change the voltage V and separation d — watch E = V/d and the force on a positive test charge. Drag to orbit, scroll to zoom, double-click to reset.</span><span class="zh">左板带正电、右板带负电，箭头表示由 + 指向 − 的匀强场。改变电压 V 与板距 d——观察 E = V/d 与正试探电荷所受的力。拖拽旋转、滚轮缩放、双击复位。</span></p>
+  </div></div>
+  <div class="stagewrap"><div class="stage"><canvas id="kib2" style="width:100%;height:400px;display:block"></canvas></div></div>
+  <div class="controls">
+    <div class="ctl"><label><span class="en">Voltage V / V</span><span class="zh">电压 V / V</span></label><input id="kib2v" type="range" min="10" max="500" step="5" value="120"><span class="v" id="kib2vv">120</span></div>
+    <div class="ctl"><label><span class="en">Separation d / mm</span><span class="zh">板距 d / mm</span></label><input id="kib2d" type="range" min="2" max="20" step="0.5" value="6"><span class="v" id="kib2dv">6.0</span></div>
+    <button type="button" class="lbtn ghost" id="kib2reset">Reset</button>
+  </div>
+  <div class="readout">
+    <div class="ro"><div class="rl">E = V/d</div><div class="rv" id="kib2e">—</div></div>
+    <div class="ro accent"><div class="rl">F = qE (q = +e)</div><div class="rv" id="kib2f">—</div></div>
+  </div>
+  <div class="labnote"><span class="en">Try: halve d at fixed V → E doubles. The field is uniform, so the force on the test charge is the same everywhere between the plates.</span><span class="zh">试试：V 不变、d 减半 → E 翻倍。板间是匀强场，所以试探电荷在板间任何位置受力都一样。</span></div>
+  <script src="../assets/k3d.js"></script>
+  <script>
+  (function(){
+    var cv=document.getElementById('kib2');
+    var k=K3D(cv,{az:0.7,el:0.3,dist:6.6});
+    var vS=document.getElementById('kib2v'), dS=document.getElementById('kib2d');
+    var vV=document.getElementById('kib2vv'), dV=document.getElementById('kib2dv');
+    var eO=document.getElementById('kib2e'), fO=document.getElementById('kib2f');
+    k.onDraw(function(t,dt){
+      var V=parseFloat(vS.value), d=parseFloat(dS.value);
+      var E=V/(d/1000); // V/m
+      var F=1.602e-19*E; // N
+      var half=0.35+0.65*(d/20); // visual scale
+      k.begin();
+      // plates in yz-plane at x=-half, x=+half
+      var h=1.3;
+      function plate(x,fill,stroke){
+        var pts=[[x,-h,-h],[x,h,-h],[x,h,h],[x,-h,h]];
+        k.poly(pts,fill,stroke,0.55,1.6);
+        for(var a=-1;a<=1;a+=2)for(var b=-1;b<=1;b+=2){}
+        // charge signs grid
+        for(var yy=-1;yy<=1;yy++)for(var zz=-1;zz<=1;zz++){
+          k.text([x,yy*0.85,zz*0.85],(x<0?'+':'−'),(x<0?'#dc2626':'#2563eb'),16);
+        }
+      }
+      plate(-half,'#fee2e2','#fca5a5');
+      plate(half,'#dbeafe','#93c5fd');
+      // uniform field arrows +x
+      var pul=0.92+0.08*Math.sin(t*2.2);
+      for(var yy=-1;yy<=1;yy++)for(var zz=-1;zz<=1;zz++){
+        var p0=[-half+0.08, yy*0.85, zz*0.85];
+        var p1=[half-0.08, yy*0.85, zz*0.85];
+        k.arrow(p0,p1,'#4f46e5',1.6,7);
+      }
+      // test charge moving along field line (positive charge drifts +x slowly)
+      var frac=0.5+0.35*Math.sin(t*1.1);
+      var qp=[-half+frac*(2*half), 0.0, 0.0];
+      k.sphere(qp,0.11,'#e11d48',{stroke:'#fff'});
+      k.text([qp[0],qp[1]+0.26,qp[2]],'+q','#e11d48',12.5);
+      k.arrow(qp,[qp[0]+0.55,qp[1],qp[2]],'#f97316',2.8,11);
+      k.text([qp[0]+0.62,qp[1]-0.2,qp[2]],'F','#b45309',12.5);
+      k.pill(12,12,360,28,'E = V/d = '+E.toFixed(0)+' V/m   (匀强：处处同向同大小)');
+      k.pill(12,46,360,28,'F = eE = '+F.toExponential(2)+' N');
+      k.end();
+      eO.innerHTML=E.toFixed(0)+' <small>V m⁻¹</small>';
+      fO.innerHTML=F.toExponential(2)+' <small>N</small>';
+    });
+    function upd(){vV.textContent=parseFloat(vS.value).toFixed(0);dV.textContent=parseFloat(dS.value).toFixed(1);k.redraw();}
+    vS.addEventListener('input',upd); dS.addEventListener('input',upd);
+    document.getElementById('kib2reset').addEventListener('click',function(){k.reset();});
+    upd(); k.play();
+  })();
+  </script>
+</section>
+
+    <nav class="pagenav" id="pagenav"><!-- PAGENAV:START -->
+<a class="pv" href="d1-gravitational-fields.html"><small>← Previous · 上一节</small><span class="en">§D.1 Gravitational fields</span><span class="zh">§D.1 引力场</span></a>
+<a class="pv home" href="../index.html">Contents · 目录</a>
+<a class="pv next" href="d3-motion-in-electromagnetic-fields.html"><small>Next · 下一节 →</small><span class="en">§D.3 Motion in electromagnetic fields</span><span class="zh">§D.3 电磁场中的运动</span></a>
+<!-- PAGENAV:END --></nav>
+  </main>
+</div>
+
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../assets/ibphys.js"></script>
+<script>
+IBPInitTopic();
+
+/* ===== LAB 1 · Two-charge field explorer ===== */
+(function(){
+  var cv=document.getElementById('cv1'), $=function(id){return document.getElementById(id)};
+  var q1El=$('l1q1'), q2El=$('l1q2'), dEl=$('l1d'), preEl=$('l1preset');
+  var W=820, H=430, k=8.99e9;
+  function P(){return {q1:+q1El.value, q2:+q2El.value, d:+dEl.value};}
+  function fmt(q){return (q>0?'+':'')+q.toFixed(1);}
+  function calc(){
+    var p=P(), d=p.d, q1=p.q1*1e-9, q2=p.q2*1e-9;
+    var F = (p.q1===0||p.q2===0) ? 0 : k*Math.abs(q1*q2)/(d*d);
+    // midpoint field: distance d/2 in metres (scale 1 slider unit = 0.01 m? use 0.02 m per unit)
+    var rmid=p.d*0.02/2;
+    var Emid = (p.q1===0?0:k*q1/(rmid*rmid)) + (p.q2===0?0:k*q2/(rmid*rmid)); // both point same direction at midpoint (from left charge to right charge)
+    // For like charges vectors oppose; with both same sign, sum as k*q1/r^2 (pointing right for +) + k*q2/r^2 pointing left for + => q1 - q2 effectively
+    if(p.q1>0 && p.q2>0) Emid=k*(q1-q2)/(rmid*rmid);
+    else if(p.q1<0 && p.q2<0) Emid=k*(q2-q1)/(rmid*rmid)*-1; // just compute properly below
+    // robust: field from q1 at midpoint points +x if q1>0 else -x; from q2 points -x if q2>0 else +x
+    var E1 = k*Math.abs(q1)/(rmid*rmid) * (p.q1>0?1: (p.q1<0?-1:0));
+    var E2 = k*Math.abs(q2)/(rmid*rmid) * (p.q2>0?-1: (p.q2<0?1:0));
+    var Em = (p.q1===0&&p.q2===0)?0: (E1+E2);
+    var type = p.q1*p.q2>0 ? IBP.t('like charges — repel','同号电荷——相斥') : (p.q1*p.q2<0 ? IBP.t('dipole — attract','偶极——相吸') : IBP.t('single charge','单电荷'));
+    return {p:p, F:F, Emid:Em, type:type};
+  }
+  function update(){
+    var q=calc(), p=q.p;
+    $('l1q1v').textContent=fmt(p.q1).replace('-','−'); $('l1q2v').textContent=fmt(p.q2).replace('-','−');
+    $('l1dv').textContent=p.d.toFixed(1);
+    $('l1rF').innerHTML=(q.F>1e-9?q.F.toExponential(2):'0')+' <small>N</small>';
+    $('l1rE').innerHTML=Math.abs(q.Emid).toExponential(2)+' <small>N C⁻¹</small>';
+    $('l1rtyp').textContent=q.type;
+    $('b1q').textContent='q₁ = '+fmt(p.q1).replace('-','−')+' nC · q₂ = '+fmt(p.q2).replace('-','−')+' nC';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc(), p=q.p, cx=410, cy=212;
+    var dpx=p.d*58; // 3.0 → 174 px
+    var x1=cx-dpx/2, x2=cx+dpx/2;
+    // charges scaled symbols
+    function charge(x,y,val){
+      var r=10+Math.abs(val)*3.2;
+      if(val===0){ c.fillStyle='rgba(148,163,184,.18)'; c.beginPath(); c.arc(x,y,r*0.7,0,6.3); c.fill(); return; }
+      var g=c.createRadialGradient(x-r*0.3,y-r*0.35,r*0.1,x,y,r);
+      if(val>0){g.addColorStop(0,'#fca5a5'); g.addColorStop(1,'#dc2626');} else {g.addColorStop(0,'#93c5fd'); g.addColorStop(1,'#2563eb');}
+      c.fillStyle=g; c.beginPath(); c.arc(x,y,r,0,6.3); c.fill();
+      c.strokeStyle=val>0?'#7f1d1d':'#1e3a8a'; c.lineWidth=2; c.stroke();
+      c.fillStyle='#fff'; c.font='700 '+Math.round(r*0.95)+'px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle';
+      c.fillText(val>0?'+':'−', x, y+1);
+    }
+    // vector field grid
+    var gx0=64, gx1=W-40, gy0=48, gy1=H-52, nx=15, ny=8;
+    // compute scale from max field at points (cap)
+    var maxE=1;
+    for(var i=0;i<nx;i++)for(var j=0;j<ny;j++){
+      var xx=gx0+(gx1-gx0)*i/(nx-1), yy=gy0+(gy1-gy0)*j/(ny-1);
+      var E=fieldAt(xx,yy), mag=Math.hypot(E.x,E.y); if(mag>maxE) maxE=mag;
+    }
+    for(var i=0;i<nx;i++)for(var j=0;j<ny;j++){
+      var xx=gx0+(gx1-gx0)*i/(nx-1), yy=gy0+(gy1-gy0)*j/(ny-1);
+      if(Math.hypot(xx-x1,yy-cy)<26 || Math.hypot(xx-x2,yy-cy)<26) continue;
+      var E=fieldAt(xx,yy), mag=Math.hypot(E.x,E.y);
+      if(mag<maxE*0.004) continue;
+      var len=10+26*Math.pow(mag/maxE,0.32);
+      var ux=E.x/mag, uy=E.y/mag;
+      var t=Math.min(1,Math.pow(mag/maxE,0.35));
+      var col='rgba('+Math.round(125+130*t)+','+Math.round(211-90*t)+','+Math.round(252-170*t)+','+(0.30+0.55*t).toFixed(2)+')';
+      IBP.arrow(c, xx-ux*len/2, yy-uy*len/2, xx+ux*len/2, yy+uy*len/2, col, 1.7+1.3*t, 5+3*t);
+    }
+    function fieldAt(x,y){
+      var dx1=x-x1, dy1=y-cy, r1=Math.hypot(dx1,dy1), dx2=x-x2, dy2=y-cy, r2=Math.hypot(dx2,dy2);
+      var q1=p.q1*1e-9, q2=p.q2*1e-9, Ex=0, Ey=0;
+      if(p.q1!==0 && r1>1){ var f=k*q1/(r1*r1*r1); Ex+=f*dx1; Ey+=f*dy1; }
+      if(p.q2!==0 && r2>1){ var f2=k*q2/(r2*r2*r2); Ex+=f2*dx2; Ey+=f2*dy2; }
+      return {x:Ex,y:Ey};
+    }
+    // separation bracket
+    c.strokeStyle='rgba(226,232,240,.5)'; c.lineWidth=1.4;
+    c.beginPath(); c.moveTo(x1,cy+120); c.lineTo(x2,cy+120); c.moveTo(x1,cy+114); c.lineTo(x1,cy+126); c.moveTo(x2,cy+114); c.lineTo(x2,cy+126); c.stroke();
+    IBP.label(c, 'd = '+p.d.toFixed(1)+' (arb.)', cx, cy+132, {color:'#cbd5e1',size:12,align:'center'});
+    // midpoint marker
+    c.strokeStyle='rgba(251,191,36,.6)'; c.lineWidth=1.2; c.setLineDash([3,4]);
+    c.beginPath(); c.moveTo(cx,cy-104); c.lineTo(cx,cy+104); c.stroke(); c.setLineDash([]);
+    IBP.label(c, IBP.t('midpoint','中点'), cx, cy-112, {color:'#fde68a',size:11,align:'center'});
+    // charges
+    charge(x1,cy,p.q1); charge(x2,cy,p.q2);
+    // force arrows between if both nonzero
+    if(p.q1!==0 && p.q2!==0){
+      var attract=p.q1*p.q2<0;
+      var fa=attract?1:-1; // attract: left arrow points right (+x) toward q2
+      IBP.arrow(c, x1+fa*26, 64, x1+fa*(26+34), 64, '#fbbf24', 2.4, 9);
+      IBP.label(c, 'F₁₂', x1+fa*(26+40), 64, {color:'#fde68a',size:12,align:fa>0?'left':'right'});
+      IBP.arrow(c, x2-fa*26, 64, x2-fa*(26+34), 64, '#fbbf24', 2.4, 9);
+      IBP.label(c, 'F₂₁', x2-fa*(26+40), 64, {color:'#fde68a',size:12,align:fa>0?'right':'left'});
+    }
+    // note
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('E = kQ/r²   k = 8.99×10⁹ N m² C⁻²   '+IBP.t('arrow direction = force on + test charge','箭头方向 = 正检验电荷受力方向'), 56, H-20);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  [q1El,q2El,dEl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});});
+  preEl.addEventListener('change',function(){
+    var v=preEl.value.split(','); q1El.value=v[0]; q2El.value=v[1]; update(); redraw();
+  });
+  IBP.onLang(function(){update(); redraw();});
+  update(); redraw();
+})();
+
+/* ===== LAB 2 · Wire & compass ===== */
+(function(){
+  var cv=document.getElementById('cv2'), $=function(id){return document.getElementById(id)};
+  var IEl=$('l2I'), rEl=$('l2r'), flipBtn=$('l2flip');
+  var W=820, H=420, MU0=4*Math.PI*1e-7;
+  function P(){return {I:+IEl.value, r:+rEl.value};}
+  function calc(){
+    var p=P(), B=MU0*Math.abs(p.I)/(2*Math.PI*(p.r/100));
+    return {p:p, B:B};
+  }
+  function update(){
+    var q=calc(), p=q.p;
+    $('l2Iv').textContent=p.I; $('l2rv').textContent=p.r;
+    $('l2rB').innerHTML=q.B.toExponential(2)+' <small>T</small>';
+    $('l2rBu').innerHTML=(q.B*1e6).toFixed(1)+' <small>µT</small>';
+    $('l2rratio').textContent=(q.B/5e-5).toFixed(1)+' ×';
+    var ccw=p.I>0;
+    $('l2rdir').textContent = p.I===0 ? '—' : IBP.t(ccw?'anti-clockwise':'clockwise', ccw?'逆时针':'顺时针');
+    $('b2I').textContent='I = '+p.I+' A · '+(p.I>0?IBP.t('out of page','垂直向外'):(p.I<0?IBP.t('into page','垂直向里'):IBP.t('no current','无电流')));
+    $('b2B').textContent='B = '+q.B.toExponential(2)+' T';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc(), p=q.p, cx=410, cy=208;
+    var cw=p.I>=0; // +I out of page => B anti-clockwise in screen coords (since y down, anti-clockwise visually)
+    // field circles
+    var rfar=185;
+    for(var rad=54; rad<=rfar; rad+=44){
+      c.strokeStyle='rgba(56,189,248,'+(0.65-rad/rfar*0.32).toFixed(2)+')'; c.lineWidth=2;
+      c.beginPath(); c.arc(cx,cy,rad,0,6.3); c.stroke();
+      // arrow heads on circles
+      if(p.I!==0){
+        for(var k=0;k<4;k++){
+          var a=k*Math.PI/2+0.5;
+          var px=cx+rad*Math.cos(a), py=cy+rad*Math.sin(a);
+          var tx = cw ? Math.sin(a) : -Math.sin(a);
+          var ty = cw ? -Math.cos(a) : Math.cos(a);
+          IBP.arrow(c, px-tx*6, py-ty*6, px+tx*6, py+ty*6, '#38bdf8', 2.2, 8);
+        }
+      }
+    }
+    // compass at radius r on the right
+    var rr=p.r*6.6+30;
+    var ang=-0.6;
+    var bx=cx+rr*Math.cos(ang), by=cy+rr*Math.sin(ang);
+    // radial guide
+    c.strokeStyle='rgba(226,232,240,.35)'; c.lineWidth=1.3; c.setLineDash([4,4]);
+    c.beginPath(); c.moveTo(cx,cy); c.lineTo(bx,by); c.stroke(); c.setLineDash([]);
+    IBP.label(c, 'r = '+p.r+' cm', (cx+bx)/2, (cy+by)/2-10, {color:'#cbd5e1',size:12,align:'center'});
+    // compass body
+    c.fillStyle='rgba(15,23,42,.85)'; c.strokeStyle='#94a3b8'; c.lineWidth=2;
+    c.beginPath(); c.arc(bx,by,17,0,6.3); c.fill(); c.stroke();
+    // tangent direction: for +I out, B anticlockwise (screen: rotate radial by -90 visual => vector (sin? at angle ang position, ccw tangent = (sin ang, -cos ang) in y-down? At ang=0 right point, ccw visually is up (0,-1). yes)
+    var tx, ty;
+    if(p.I===0){ tx=1; ty=0; }
+    else if(cw){ tx=Math.sin(ang); ty=-Math.cos(ang); } else { tx=-Math.sin(ang); ty=Math.cos(ang); }
+    // red north half, blue south half
+    c.lineCap='round';
+    c.strokeStyle='#ef4444'; c.lineWidth=4; c.beginPath(); c.moveTo(bx,by); c.lineTo(bx+tx*13,by+ty*13); c.stroke();
+    c.strokeStyle='#60a5fa'; c.lineWidth=4; c.beginPath(); c.moveTo(bx,by); c.lineTo(bx-tx*13,by-ty*13); c.stroke();
+    c.fillStyle='#f8fafc'; c.beginPath(); c.arc(bx,by,3,0,6.3); c.fill();
+    IBP.label(c, 'N', bx+tx*24, by+ty*24, {color:'#fca5a5',size:11,align:'center'});
+    // multiple small compasses around nearer circle
+    for(var k2=0;k2<8;k2++){
+      var a2=k2*Math.PI/4+0.2, r2=110;
+      var px2=cx+r2*Math.cos(a2), py2=cy+r2*Math.sin(a2);
+      var ux2=cw?Math.sin(a2):-Math.sin(a2), uy2=cw?-Math.cos(a2):Math.cos(a2);
+      c.strokeStyle='rgba(248,250,252,.35)'; c.lineWidth=1; c.beginPath(); c.arc(px2,py2,6,0,6.3); c.stroke();
+      c.strokeStyle='rgba(248,113,113,.9)'; c.lineWidth=2; c.beginPath(); c.moveTo(px2-ux2*5,py2-uy2*5); c.lineTo(px2+ux2*5,py2+uy2*5); c.stroke();
+    }
+    // wire cross-section
+    var wg=c.createRadialGradient(cx-5,cy-5,2,cx,cy,20);
+    wg.addColorStop(0,'#fde68a'); wg.addColorStop(1,'#b45309');
+    c.fillStyle=wg; c.beginPath(); c.arc(cx,cy,19,0,6.3); c.fill();
+    c.strokeStyle='#78350f'; c.lineWidth=2; c.stroke();
+    if(p.I>0){
+      c.strokeStyle='#111827'; c.lineWidth=2.4; c.beginPath(); c.arc(cx,cy,8,0,6.3); c.stroke();
+      c.fillStyle='#111827'; c.beginPath(); c.arc(cx,cy,2.5,0,6.3); c.fill();
+    } else if(p.I<0){
+      c.strokeStyle='#111827'; c.lineWidth=2.4; c.beginPath(); c.moveTo(cx-7,cy-7); c.lineTo(cx+7,cy+7); c.moveTo(cx+7,cy-7); c.lineTo(cx-7,cy+7); c.stroke();
+    }
+    IBP.label(c, p.I>0?IBP.t('current out ⊙','电流向外 ⊙'):(p.I<0?IBP.t('current in ⊗','电流向内 ⊗'):IBP.t('I = 0','I = 0')), cx, cy+36, {color:'#fde68a',size:12,align:'center'});
+    // labels
+    IBP.label(c, IBP.t('B = μ₀I / 2πr   — circles around the wire','B = μ₀I / 2πr —— 环绕导线的同心圆'), 56, 42, {color:'#cbd5e1',size:12});
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('μ₀ = 4π×10⁻⁷ T m A⁻¹   '+IBP.t('Earth field ≈ 50 µT','地磁场约 50 µT'), 56, H-20);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  IEl.addEventListener('input',function(){update(); redraw();});
+  rEl.addEventListener('input',function(){update(); redraw();});
+  flipBtn.addEventListener('click',function(){ IEl.value=-IEl.value; update(); redraw(); });
+  IBP.onLang(function(){update(); redraw();});
+  update(); redraw();
+})();
+
+/* LAB 3 · Required practical: balancing an oil drop (Millikan) — V against d, gradient mg/q */
+(function(){
+  var cv=document.getElementById('cv3'), $=function(id){return document.getElementById(id)};
+  var VEl=$('l3V'), dEl=$('l3d'), W=820, H=455;
+  var G=9.81, M=1.00e-14, ECH=1.60e-19, Q=5*ECH;
+  var st={pos:0.5, last:0};
+  var runs=[8,14,20,26].map(function(mm){ return {d:mm, V:Math.round(M*G*(mm*1e-3)/Q)}; });
+  function sim(V, dmm){
+    var dd=dmm*1e-3, E=V/dd, Fnet=Q*E-M*G;
+    return {V:+V, mm:+dmm, d:dd, E:E, Fnet:Fnet, ratio:Fnet/(M*G)};
+  }
+  function fit(){
+    if(runs.length<2) return null;
+    var sxx=0, sxy=0;
+    runs.forEach(function(o){ var dm=o.d*1e-3; sxx+=dm*dm; sxy+=dm*o.V; });
+    return sxx?sxy/sxx:null;
+  }
+  function update(){
+    var q=sim(+VEl.value, +dEl.value), m=fit();
+    $('l3Vv').textContent=(+VEl.value);
+    $('l3dv').textContent=(+dEl.value);
+    $('l3rE').innerHTML=(q.E/1000).toFixed(1)+' <small>kV m⁻¹</small>';
+    var qq=Q;
+    $('l3rq').innerHTML=(qq/1e-19).toFixed(1)+' <small>×10⁻¹⁹ C</small>';
+    $('l3rn').innerHTML=(qq/ECH).toFixed(1)+' <small>e</small>';
+    $('b3bal').textContent=Math.abs(q.ratio)<0.01?IBP.t('balanced: qE = mg','平衡：qE = mg'):(q.ratio>0?IBP.t('rising','上升'):IBP.t('falling','下降'));
+    $('b3bal').className='badge '+(Math.abs(q.ratio)<0.01?'green':'amber');
+    if(m){
+      $('l3rsl').innerHTML=(m/1e5).toFixed(3)+' <small>×10⁵ V m⁻¹</small>';
+      var qf=M*G/m;
+      $('b3q').textContent='n = '+(qf/ECH).toFixed(1)+' e  ·  q = '+(qf/1e-19).toFixed(1)+'×10⁻¹⁹ C';
+    } else { $('l3rsl').innerHTML='— '; $('b3q').textContent=IBP.t('record more points','再多记几组'); }
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=sim(+VEl.value, +dEl.value), m=fit();
+    // ---------- left: plates and drop ----------
+    var cx=200, yT=112, yB=338, halfW=125, gap=yB-yT;
+    // field arrows
+    for(var i=0;i<6;i++){
+      var fx=cx-halfW+22+i*(2*halfW-44)/5;
+      IBP.arrow(c, fx, yT+14, fx, yB-14, 'rgba(56,189,248,.28)', 1.3, 6);
+    }
+    IBP.label(c, 'E = V/d', cx-halfW+6, yT+34, {color:'#7dd3fc', size:11});
+    // plates
+    c.fillStyle='#dc2626'; c.fillRect(cx-halfW, yT-12, 2*halfW, 12);
+    c.fillStyle='#2563eb'; c.fillRect(cx-halfW, yB, 2*halfW, 12);
+    for(var j=0;j<7;j++){
+      var px=cx-halfW+26+j*(2*halfW-52)/6;
+      IBP.label(c, '+', px, yT-6, {align:'center', color:'#fff', size:11, weight:700, baseline:'middle'});
+      IBP.label(c, '−', px, yB+6, {align:'center', color:'#fff', size:12, weight:700, baseline:'middle'});
+    }
+    IBP.label(c, IBP.t('positive plate (+)','正极板 (+)'), cx-halfW, yT-26, {align:'left', color:'#fca5a5', size:10.5});
+    IBP.label(c, IBP.t('negative plate (−)','负极板 (−)'), cx-halfW, yB+28, {align:'left', color:'#93c5fd', size:10.5});
+    // gap dimension
+    c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=1; c.setLineDash([3,4]);
+    c.beginPath(); c.moveTo(cx+halfW+16,yT); c.lineTo(cx+halfW+16,yB); c.stroke(); c.setLineDash([]);
+    IBP.label(c, 'd = '+q.mm+' mm', cx+halfW+22, (yT+yB)/2, {color:'#cbd5e1', size:11});
+    // drop
+    var dy=yB-12-st.pos*gap;
+    var dg=c.createRadialGradient(cx-3,dy-3,1,cx,dy,11);
+    dg.addColorStop(0,'#bae6fd'); dg.addColorStop(.6,'#38bdf8'); dg.addColorStop(1,'#0369a1');
+    c.fillStyle=dg; c.beginPath(); c.arc(cx,dy,11,0,6.3); c.fill();
+    c.strokeStyle='rgba(224,242,254,.7)'; c.lineWidth=1.2; c.stroke();
+    IBP.label(c, 'n e', cx, dy+1, {align:'center', color:'#0c4a6e', size:10, weight:700, baseline:'middle'});
+    // forces on the drop
+    var fl=Math.min(64, 30*q.ratio*q.ratio/0.5+0);
+    var up=30*Math.min(2.2, Q*q.E/(M*G)), dn=30;
+    IBP.arrow(c, cx+34, dy, cx+34, dy-up, '#4ade80', 2, 7);
+    IBP.label(c, 'qE', cx+40, dy-up/2, {color:'#86efac', size:10.5});
+    IBP.arrow(c, cx+82, dy, cx+82, dy+dn, '#f87171', 2, 7);
+    IBP.label(c, 'mg', cx+88, dy+dn/2, {color:'#fca5a5', size:10.5});
+    IBP.label(c, IBP.t('oil drop  m = 1.00×10⁻¹⁴ kg','油滴  m = 1.00×10⁻¹⁴ kg'), 34, 60, {color:'#cbd5e1', size:11});
+    // ---------- right: V against d ----------
+    var gx=476, gy=80, gw=316, gh=270;
+    var dmax=30, vmax=4000;
+    function X(d){return gx+gw*d/dmax;}
+    function Y(v){return gy+gh-gh*Math.min(1.05,v/vmax);}
+    c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    for(var k=0;k<=4;k++){
+      c.strokeStyle='rgba(148,163,184,.12)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(gx,Y(k*vmax/4)); c.lineTo(gx+gw,Y(k*vmax/4)); c.stroke();
+      c.beginPath(); c.moveTo(X(k*dmax/4),gy); c.lineTo(X(k*dmax/4),gy+gh); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+      c.textAlign='right'; c.textBaseline='middle'; c.fillText((k*vmax/4).toFixed(0), gx-6, Y(k*vmax/4));
+      c.textAlign='center'; c.textBaseline='top'; c.fillText(String(Math.round(k*dmax/4*10)/10), X(k*dmax/4), gy+gh+4);
+    }
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+    c.textAlign='left'; c.textBaseline='bottom'; c.fillText('V / V', gx+4, gy-6);
+    c.textAlign='right'; c.textBaseline='top'; c.fillText('d / mm', gx+gw, gy+gh+20);
+    if(m){
+      c.strokeStyle='#fbbf24'; c.lineWidth=2; c.beginPath();
+      c.moveTo(X(0),Y(0)); var yend=Math.min(vmax, m*dmax*1e-3);
+      c.lineTo(X(dmax), Y(yend)); c.stroke();
+      IBP.label(c, 'gradient = '+(m/1e5).toFixed(2)+'×10⁵ V m⁻¹', gx+10, gy+8, {color:'#fde68a', size:10.5});
+      IBP.label(c, 'q = mg / gradient', gx+10, gy+24, {color:'#fde68a', size:10.5});
+    } else {
+      IBP.label(c, IBP.t('record at least 2 points','至少记录 2 组数据'), gx+10, gy+8, {color:'#94a3b8', size:10.5});
+    }
+    runs.forEach(function(o){
+      c.fillStyle='#38bdf8'; c.beginPath(); c.arc(X(o.d), Y(o.V), 4.5, 0, 6.3); c.fill();
+      c.strokeStyle='rgba(15,23,42,.7)'; c.lineWidth=1.1; c.stroke();
+    });
+    // current working point
+    c.strokeStyle='rgba(74,222,128,.75)'; c.lineWidth=1.3; c.setLineDash([3,3]);
+    c.beginPath(); c.moveTo(gx, Y(q.V)); c.lineTo(X(q.mm), Y(q.V)); c.lineTo(X(q.mm), gy+gh); c.stroke(); c.setLineDash([]);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(ts){
+    if(!st.last) st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    var q=sim(+VEl.value, +dEl.value);
+    var vr=Math.max(-1.3, Math.min(1.3, q.ratio));
+    if(Math.abs(q.ratio)>0.01){
+      st.pos=Math.max(0.03, Math.min(0.97, st.pos - vr*dt*0.09));
+    }
+    redraw();
+    requestAnimationFrame(tick);
+  }
+  [VEl,dEl].forEach(function(el){ el.addEventListener('input',function(){ update(); }); });
+  $('l3rec').addEventListener('click', function(){ runs.push({d:+dEl.value, V:+VEl.value}); update(); });
+  $('l3clr').addEventListener('click', function(){ runs=[]; update(); });
+  IBP.onLang(function(){ update(); });
+  update(); requestAnimationFrame(tick);
+})();
+
+/* LAB 4 · Required practical: current balance — F = BIL, gradient of F against I gives B */
+(function(){
+  var cv=document.getElementById('cv4'), $=function(id){return document.getElementById(id)};
+  var IEl=$('l4I'), LEl=$('l4L'), W=820, H=455;
+  var B0=0.050, G=9.81;
+  var st={on:true, phase:0, last:0};
+  var runs=[1,2,3,4].map(function(I){ return {I:I, F:B0*I*0.050}; });
+  function sim(I, Lcm){
+    var Lm=Lcm/100, F=st.on?B0*I*Lm:0;
+    return {I:+I, Lcm:+Lcm, Lm:Lm, F:F, m:F/G};
+  }
+  function fit(){
+    if(runs.length<2) return null;
+    var sxx=0, sxy=0;
+    runs.forEach(function(o){ sxx+=o.I*o.I; sxy+=o.I*o.F; });
+    return sxx?sxy/sxx:null;
+  }
+  function update(){
+    var q=sim(+IEl.value, +LEl.value), g=fit();
+    $('l4Iv').textContent=(+IEl.value).toFixed(1);
+    $('l4Lv').textContent=(+LEl.value).toFixed(1);
+    $('l4rF').innerHTML=(q.F*1000).toFixed(2)+' <small>mN</small>';
+    $('l4rm').innerHTML=(q.m*1000).toFixed(3)+' <small>g</small>';
+    $('l4rBL').innerHTML=(B0*q.Lm*1000).toFixed(2)+' <small>×10⁻³ N A⁻¹</small>';
+    $('b4F').textContent='F = '+(q.F*1000).toFixed(1)+' mN';
+    if(g){
+      $('l4rsl').innerHTML=(g*1000).toFixed(2)+' <small>×10⁻³ N A⁻¹</small>';
+      $('b4B').textContent='B = '+(g/q.Lm*1000).toFixed(1)+' mT';
+    } else { $('l4rsl').innerHTML='— '; $('b4B').textContent=IBP.t('record more points','再多记几组'); }
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=sim(+IEl.value, +LEl.value), g=fit();
+    // ---------- left: field, wire, balance ----------
+    var x0=58, x1=412, y0=118, y1=330;
+    for(var ix=0; ix<11; ix++) for(var iy=0; iy<6; iy++){
+      var xx=x0+14+ix*32, yy=y0+16+iy*32;
+      c.strokeStyle='rgba(148,163,184,.30)'; c.lineWidth=1.2;
+      c.beginPath(); c.moveTo(xx-3.5,yy-3.5); c.lineTo(xx+3.5,yy+3.5); c.moveTo(xx+3.5,yy-3.5); c.lineTo(xx-3.5,yy+3.5); c.stroke();
+    }
+    IBP.label(c, IBP.t('B = 50 mT into the page','B = 50 mT 垂直纸面向里'), x0+2, y0-10, {color:'#94a3b8', size:10.5});
+    // wire
+    var cx=235, wy=224, wl=Math.max(50, q.Lcm*30), bh=9;
+    var wg=c.createLinearGradient(0,wy-bh/2,0,wy+bh/2);
+    wg.addColorStop(0,'#fbbf24'); wg.addColorStop(.5,'#d97706'); wg.addColorStop(1,'#78350f');
+    c.fillStyle=wg; c.fillRect(cx-wl/2, wy-bh/2, wl, bh);
+    if(st.on){
+      // moving charge dots
+      for(var k=0;k<6;k++){
+        var f=((k/6)+st.phase*0.35)%1;
+        var dx=cx-wl/2+8+f*(wl-16);
+        c.fillStyle='rgba(254,243,199,.95)'; c.beginPath(); c.arc(dx, wy, 2.2, 0, 6.3); c.fill();
+      }
+    }
+    IBP.label(c, 'I = '+q.I.toFixed(1)+' A', cx-wl/2-6, wy-2, {align:'right', color:'#fcd34d', size:10.5});
+    IBP.label(c, 'L = '+q.Lcm.toFixed(1)+' cm', cx+wl/2+6, wy-2, {color:'#fcd34d', size:10.5});
+    // force arrow up
+    var fl=Math.max(0, Math.min(76, q.F*3800));
+    if(fl>4){
+      IBP.arrow(c, cx, wy-bh/2-2, cx, wy-bh/2-2-fl, '#4ade80', 2.4, 8);
+      IBP.label(c, 'F = BIL = '+(q.F*1000).toFixed(1)+' mN', cx+8, wy-bh/2-6-fl/2, {color:'#86efac', size:11});
+    } else {
+      IBP.label(c, IBP.t('current off — no force','断电——无电流，无力'), cx+12, wy-26, {color:'#94a3b8', size:10.5});
+    }
+    // post to balance
+    c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=2;
+    c.beginPath(); c.moveTo(cx, wy+bh/2); c.lineTo(cx, 352); c.stroke();
+    // balance body
+    c.fillStyle='#1e293b'; c.strokeStyle='rgba(148,163,184,.6)'; c.lineWidth=1.4;
+    var bx=170, by=352, bw=176, bh2=54, rr=8;
+    c.beginPath(); c.moveTo(bx+rr,by); c.lineTo(bx+bw-rr,by); c.quadraticCurveTo(bx+bw,by,bx+bw,by+rr); c.lineTo(bx+bw,by+bh2-rr); c.quadraticCurveTo(bx+bw,by+bh2,bx+bw-rr,by+bh2); c.lineTo(bx+rr,by+bh2); c.quadraticCurveTo(bx,by+bh2,bx,by+bh2-rr); c.lineTo(bx,by+rr); c.quadraticCurveTo(bx,by,bx+rr,by); c.fill(); c.stroke();
+    c.fillStyle='#0b1220'; c.fillRect(bx+14, by+10, bw-28, 30);
+    IBP.label(c, (q.m*1000).toFixed(3)+' g', cx, by+25, {align:'center', color:'#4ade80', size:15, weight:700, baseline:'middle'});
+    IBP.label(c, IBP.t('electronic balance','电子天平'), cx, by+bh2+10, {align:'center', color:'#94a3b8', size:9.5});
+    // ---------- right: F against I ----------
+    var gx=476, gy=80, gw=316, gh=270;
+    var imax=5, fmx=0.012;
+    runs.forEach(function(o){ fmx=Math.max(fmx, o.F); });
+    fmx=Math.max(fmx, q.F);
+    var fmax=Math.max(0.012, Math.ceil(fmx*1000/4)*4/1000);
+    function X(I){return gx+gw*I/imax;}
+    function Y(F){return gy+gh-gh*Math.min(1.05,F/fmax);}
+    c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    for(var k=0;k<=4;k++){
+      c.strokeStyle='rgba(148,163,184,.12)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(gx,Y(k*fmax/4)); c.lineTo(gx+gw,Y(k*fmax/4)); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+      c.textAlign='right'; c.textBaseline='middle'; c.fillText((k*fmax/4*1000).toFixed(0), gx-6, Y(k*fmax/4));
+    }
+    for(var k=0;k<=5;k++){
+      c.strokeStyle='rgba(148,163,184,.12)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(X(k*imax/5),gy); c.lineTo(X(k*imax/5),gy+gh); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+      c.textAlign='center'; c.textBaseline='top'; c.fillText((k*imax/5).toFixed(0), X(k*imax/5), gy+gh+4);
+    }
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+    c.textAlign='left'; c.textBaseline='bottom'; c.fillText('F / mN', gx+4, gy-6);
+    c.textAlign='right'; c.textBaseline='top'; c.fillText('I / A', gx+gw, gy+gh+20);
+    if(g){
+      var yend=Math.min(fmax, g*imax);
+      c.strokeStyle='#fbbf24'; c.lineWidth=2; c.beginPath();
+      c.moveTo(X(0),Y(0)); c.lineTo(X(imax),Y(yend)); c.stroke();
+      IBP.label(c, 'gradient = '+(g*1000).toFixed(2)+'×10⁻³ N A⁻¹', gx+10, gy+8, {color:'#fde68a', size:10.5});
+      IBP.label(c, 'B = gradient / L = '+(g/q.Lm*1000).toFixed(1)+' mT', gx+10, gy+24, {color:'#fde68a', size:10.5});
+    } else {
+      IBP.label(c, IBP.t('record at least 2 points','至少记录 2 组数据'), gx+10, gy+8, {color:'#94a3b8', size:10.5});
+    }
+    runs.forEach(function(o){
+      c.fillStyle='#38bdf8'; c.beginPath(); c.arc(X(o.I), Y(o.F), 4.5, 0, 6.3); c.fill();
+      c.strokeStyle='rgba(15,23,42,.7)'; c.lineWidth=1.1; c.stroke();
+    });
+    c.strokeStyle='rgba(74,222,128,.75)'; c.lineWidth=1.3; c.setLineDash([3,3]);
+    c.beginPath(); c.moveTo(gx, Y(q.F)); c.lineTo(X(q.I), Y(q.F)); c.lineTo(X(q.I), gy+gh); c.stroke(); c.setLineDash([]);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(ts){
+    if(!st.last) st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    if(st.on) st.phase+=dt;
+    redraw();
+    requestAnimationFrame(tick);
+  }
+  [IEl,LEl].forEach(function(el){ el.addEventListener('input',function(){ update(); }); });
+  $('l4on').addEventListener('click', function(){ st.on=!st.on; update(); });
+  $('l4rec').addEventListener('click', function(){ runs.push({I:+IEl.value, F:sim(+IEl.value,+LEl.value).F}); update(); });
+  $('l4clr').addEventListener('click', function(){ runs=[]; update(); });
+  IBP.onLang(function(){ update(); });
+  update(); requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

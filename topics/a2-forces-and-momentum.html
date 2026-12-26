@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="A">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>§A.2 Forces and momentum · 力与动量 | IB DP Physics · Visual Lab</title>
+<script>(function(){try{var l=localStorage.getItem('ibphys_lang_v1');if(l==='zh'||l==='en')document.documentElement.setAttribute('data-lang',l);}catch(e){}})();</script>
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/ibphys.css">
+</head>
+<body data-theme="A">
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../index.html">
+      <span class="logo">φ</span>
+      <span><span class="bname">IB DP Physics · Visual Lab</span><br><span class="bsub">Theme A · Space, time and motion</span></span>
+    </a>
+    <div class="crumb"><span class="sep">/</span><span>Theme A</span><span class="sep">/</span><b>§A.2</b><span class="en">Forces and momentum</span><span class="zh">力与动量</span></div>
+    <div class="spacer"></div>
+    <a class="backlink" href="../index.html">← <span class="en">Contents</span><span class="zh">目录</span></a>
+    <div class="langswitch" role="group" aria-label="Language">
+      <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang-btn="zh" aria-pressed="false">中文</button>
+    </div>
+  </div>
+</header>
+
+<div class="page">
+  <aside class="sidebar">
+    <div class="sidebox">
+      <div class="sidelabel"><span class="en">On this page</span><span class="zh">本页目录</span></div>
+      <a href="#concept"><span class="en">1 · Forces &amp; Newton's laws</span><span class="zh">1 · 力与牛顿定律</span></a>
+      <a href="#friction"><span class="en">2 · Friction &amp; inclined planes</span><span class="zh">2 · 摩擦与斜面</span></a>
+      <a href="#momentum"><span class="en">3 · Momentum &amp; impulse</span><span class="zh">3 · 动量与冲量</span></a>
+      <a href="#collisions"><span class="en">4 · Collisions &amp; explosions</span><span class="zh">4 · 碰撞与爆炸</span></a>
+      <a href="#circular"><span class="en">5 · Circular motion</span><span class="zh">5 · 圆周运动</span></a>
+      <a href="#lab1"><span class="en">Lab 1 · Incline &amp; friction</span><span class="zh">实验 1 · 斜面与摩擦</span></a>
+      <a href="#lab2"><span class="en">Lab 2 · Collision table</span><span class="zh">实验 2 · 碰撞实验台</span></a>
+      <a href="#lab3"><span class="en">Lab 3 · Circular motion</span><span class="zh">实验 3 · 圆周运动</span></a>
+      <a href="#lab4"><span class="en">Lab 4 · Hooke's law springs</span><span class="zh">实验 4 · 胡克定律弹簧</span></a>
+      <a href="#derive"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></a>
+      <a href="#bookex"><span class="en">Book worked examples</span><span class="zh">教材例题精解</span></a>
+      <a href="#exam"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></a>
+      <a href="#practice"><span class="en">Practice questions</span><span class="zh">仿真练习</span></a>
+      <a href="#pastpapers"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></a>
+      <div class="sidefoot">
+        <span class="en">Book §A.2 · pp. 31–84<br>4 interactive labs · 7 exam-style questions</span>
+        <span class="zh">教材 §A.2 · 第 31–84 页<br>4 个互动实验 · 7 道仿真考题</span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="maincol">
+    <section class="thero">
+      <div class="kicker"><span class="chip acc">A.2</span><span class="chip">SL + HL</span><span class="en">Why motion changes</span><span class="zh">运动为何改变</span></div>
+      <h1><span class="en">Forces and momentum</span><span class="zh">力与动量</span></h1>
+      <p class="tlead"><span class="en">Forces change motion. Put them on a free-body diagram, add them up as vectors, and Newton's three laws tell you what happens next — from a block on a ramp to a rocket recoiling in space.</span><span class="zh">力改变运动。把力画进受力图，按矢量相加，牛顿三定律就告诉你接下来发生什么——从斜面上的木块到太空中的反冲。</span></p>
+      <div class="tmeta">
+        <span><i></i><span class="en">Book pp. 31–84</span><span class="zh">教材 p.31–84</span></span>
+        <span><i></i><span class="en">4 labs</span><span class="zh">4 个实验</span></span>
+        <span><i></i><span class="en">6 practice questions</span><span class="zh">6 道练习</span></span>
+        <span><i></i><span class="en">2025 syllabus</span><span class="zh">2025 新大纲</span></span>
+      </div>
+    </section>
+
+    <section class="card" id="concept">
+      <div class="k"><span class="en">01 · Forces &amp; Newton's laws</span><span class="zh">01 · 力与牛顿定律</span></div>
+      <h2><span class="en">Three laws that run the mechanical world</span><span class="zh">统治力学世界的三定律</span></h2>
+      <p class="en">A <strong>force</strong> is a push or a pull that can change an object's shape or state of motion. Forces are vectors, measured in newtons ($1\ \mathrm{N}=1\ \mathrm{kg\,m\,s^{-2}}$). Contact forces (normal, friction, tension, air drag) act where surfaces touch; field forces (weight, electric, magnetic) act at a distance. <strong>Mass</strong> is the property resisting changes in motion; <strong>weight</strong> is the gravitational force on that mass, $W=mg$.</p>
+      <p class="zh"><strong>力</strong>是能改变物体形状或运动状态的推与拉，单位为牛顿（$1\ \mathrm{N}=1\ \mathrm{kg\,m\,s^{-2}}$），是矢量。接触力（支持力、摩擦力、张力、阻力）作用于接触处；场力（重力、电场力、磁场力）隔空作用。<strong>质量</strong>是抵抗运动状态改变的属性；<strong>重力</strong>是质量受到的引力，$W=mg$。</p>
+      <div class="grid3">
+        <div class="mini">
+          <h4><span class="en">Newton's 1st law</span><span class="zh">牛顿第一定律</span></h4>
+          <p class="en">If the resultant force is zero, the object stays at rest or moves with constant velocity.</p>
+          <p class="zh">合外力为零时，物体保持静止或匀速直线运动。</p>
+        </div>
+        <div class="mini">
+          <h4><span class="en">Newton's 2nd law</span><span class="zh">牛顿第二定律</span></h4>
+          <p class="en">The resultant force equals the rate of change of momentum: $\Sigma \mathbf{F}=m\mathbf{a}$ (constant mass).</p>
+          <p class="zh">合外力等于动量变化率：$\Sigma \mathbf{F}=m\mathbf{a}$（质量不变）。</p>
+        </div>
+        <div class="mini">
+          <h4><span class="en">Newton's 3rd law</span><span class="zh">牛顿第三定律</span></h4>
+          <p class="en">If A exerts a force on B, B exerts an equal and opposite force on A — same type, on different bodies.</p>
+          <p class="zh">A 对 B 施力时，B 对 A 施加等大反向的力——同性质、作用在不同物体上。</p>
+        </div>
+      </div>
+      <div class="eq"><span>$$\Sigma \mathbf F=m\mathbf a,\qquad W=mg,\qquad \mathbf p=m\mathbf v,\qquad \Sigma\mathbf F=\frac{\Delta \mathbf p}{\Delta t}$$</span><span class="tag">key relations</span></div>
+      <ul>
+        <li class="en"><strong>Free-body diagram (FBD):</strong> one object only, drawn as a point; show every external force with an arrow from the object. Never draw "ma" or forces exerted by the object on something else.</li>
+        <li class="zh"><strong>受力图（FBD）：</strong>只画一个研究对象（可简化为一点）；画出作用在它身上的所有外力。不要画 "ma"，也不要画物体对别人的力。</li>
+        <li class="en"><strong>Equilibrium:</strong> $\Sigma F_x=0$ and $\Sigma F_y=0$. Resolve forces along convenient perpendicular axes — often *along* and *perpendicular* to an incline.</li>
+        <li class="zh"><strong>平衡：</strong>$\Sigma F_x=0$ 且 $\Sigma F_y=0$。沿互相垂直的方便方向分解——斜面问题通常沿斜面与垂直斜面。</li>
+      </ul>
+      <div class="warnbox"><b><span class="en">Weight vs mass:</span><span class="zh">重力 vs 质量：</span></b>
+        <span class="en"> Weight is a force in newtons and changes with location ($g$ on the Moon is $1.6\ \mathrm{m\,s^{-2}}$); mass in kilograms is the same everywhere. A balance measures mass; a spring scale measures weight.</span>
+        <span class="zh">重力是力（牛顿），随地点变化（月球 $g\approx1.6\ \mathrm{m\,s^{-2}}$）；质量（千克）在任何地方都一样。天平测质量，弹簧秤测重力。</span>
+      </div>
+    </section>
+
+    <section class="card" id="friction">
+      <div class="k"><span class="en">02 · Friction &amp; inclines</span><span class="zh">02 · 摩擦与斜面</span></div>
+      <h2><span class="en">Friction, normal force and the ramp problem</span><span class="zh">摩擦力、支持力与斜面问题</span></h2>
+      <p class="en">On a surface, the <strong>normal force</strong> $N$ presses perpendicular to the contact. Friction opposes relative sliding: static friction adjusts up to a maximum $f_{s,\max}=\mu_s N$; kinetic friction is roughly constant, $f_k=\mu_k N$, usually with $\mu_k<\mu_s$.</p>
+      <p class="zh">表面上<strong>支持力</strong> $N$ 垂直于接触面；摩擦力阻碍相对滑动：静摩擦可在 $f_{s,\max}=\mu_s N$ 以内自动调节；滑动摩擦近似恒定 $f_k=\mu_k N$，通常 $\mu_k<\mu_s$。</p>
+      <div class="grid2">
+        <div class="mini">
+          <h4><span class="en">Block on an incline ($\theta$)</span><span class="zh">斜面上的木块（倾角 $\theta$）</span></h4>
+          <p class="en">Resolution gives $N=mg\cos\theta$ and a down-slope component $mg\sin\theta$. It slides when $\tan\theta>\mu_s$.</p>
+          <p class="zh">分解得 $N=mg\cos\theta$，沿斜面向下的分量为 $mg\sin\theta$。当 $\tan\theta>\mu_s$ 时开始下滑。</p>
+        </div>
+        <div class="mini">
+          <h4><span class="en">Pulled along the incline</span><span class="zh">沿斜面施加拉力 $F$</span></h4>
+          <p class="en">Taking up-slope as positive: $a=\dfrac{F-mg\sin\theta-\mu N}{m}$ with $N=mg\cos\theta$. Check $\Sigma F=0$ for static.</p>
+          <p class="zh">取沿斜面向上为正：$a=\dfrac{F-mg\sin\theta-\mu N}{m}$，$N=mg\cos\theta$。静止时用 $\Sigma F=0$ 判断。</p>
+        </div>
+      </div>
+      <div class="eq"><span>$$N=mg\cos\theta,\qquad f_{\max}=\mu N,\qquad a=\frac{F-mg\sin\theta-\mu\,mg\cos\theta}{m}\quad(\text{sliding up})$$</span><span class="tag">incline</span></div>
+      <div class="callout"><b><span class="en">Terminal velocity:</span><span class="zh">终端速度：</span></b>
+        <span class="en"> As a body falls, drag increases with speed until drag $+$ buoyancy balances weight; the resultant force becomes zero, acceleration stops, and it falls at constant terminal speed.</span>
+        <span class="zh">下落时阻力随速度增大，直至阻力（加浮力）与重力平衡；合外力为零、加速度为零，之后以恒定终端速度下落。</span>
+      </div>
+    </section>
+
+    <section class="card" id="momentum">
+      <div class="k"><span class="en">03 · Momentum &amp; impulse</span><span class="zh">03 · 动量与冲量</span></div>
+      <h2><span class="en">Why airbags save lives</span><span class="zh">安全气囊为什么能救命</span></h2>
+      <p class="en">Linear momentum is the product of mass and velocity: $\mathbf p=m\mathbf v$, unit $\mathrm{kg\,m\,s^{-1}}$, and it is a <strong>vector</strong>. Newton's second law in its general form says the resultant force is the rate of change of momentum. Multiply by time: the <strong>impulse</strong> $J=F\Delta t=\Delta p$ — the area under an $F$–$t$ graph.</p>
+      <p class="zh">动量是质量与速度的乘积：$\mathbf p=m\mathbf v$，单位 $\mathrm{kg\,m\,s^{-1}}$，是<strong>矢量</strong>。牛顿第二定律的一般形式是「合外力等于动量变化率」。两边乘时间得到<strong>冲量</strong> $J=F\Delta t=\Delta p$——即 $F$–$t$ 图下的面积。</p>
+      <div class="eq"><span>$$J=\int F\,dt=\Delta p=mv-mu,\qquad F_{\text{avg}}=\frac{\Delta p}{\Delta t}$$</span><span class="tag">impulse</span></div>
+      <p class="en">For the same $\Delta p$, extending the collision time $\Delta t$ reduces the average force. Airbags, crumple zones and bending knees do exactly that. Always fix a positive direction before you plug in signs: a ball hitting a wall and bouncing back has $\Delta p=mv-(-mu)=m(v+u)$.</p>
+      <p class="zh">同样的 $\Delta p$，若碰撞时间 $\Delta t$ 更长，平均力就更小。安全气囊、溃缩区和屈膝落地做的就是这件事。代入前先规定正方向：小球撞墙反弹时 $\Delta p=mv-(-mu)=m(v+u)$。</p>
+    </section>
+
+    <section class="card" id="collisions">
+      <div class="k"><span class="en">04 · Collisions &amp; explosions</span><span class="zh">04 · 碰撞与爆炸</span></div>
+      <h2><span class="en">Momentum is conserved — energy is not always</span><span class="zh">动量守恒——动能不一定守恒</span></h2>
+      <p class="en">If no external resultant force acts along a direction, total momentum along that direction is conserved: $\Sigma p_{\text{before}}=\Sigma p_{\text{after}}$. In <strong>elastic</strong> collisions kinetic energy is also conserved; in <strong>inelastic</strong> collisions some KE is converted to internal energy, sound and deformation; <strong>perfectly inelastic</strong> means the bodies stick together.</p>
+      <p class="zh">若某方向上合外力为零，该方向总动量守恒：$\Sigma p_{\text{前}}=\Sigma p_{\text{后}}$。<strong>弹性碰撞</strong>中动能也守恒；<strong>非弹性碰撞</strong>部分动能转为内能、声与形变；<strong>完全非弹性</strong>即碰后粘在一起。</p>
+      <div class="eq"><span>$$m_1u_1+m_2u_2=m_1v_1+m_2v_2,\qquad \tfrac12 m_1u_1^2+\tfrac12 m_2u_2^2\ \overset{\text{elastic}}{=}\ \tfrac12 m_1v_1^2+\tfrac12 m_2v_2^2$$</span><span class="tag">1-D collisions</span></div>
+      <table class="tbl">
+        <thead><tr><th><span class="en">Type</span><span class="zh">类型</span></th><th><span class="en">Momentum</span><span class="zh">动量</span></th><th><span class="en">Kinetic energy</span><span class="zh">动能</span></th><th><span class="en">After collision</span><span class="zh">碰后</span></th></tr></thead>
+        <tbody>
+          <tr><td><span class="en">Elastic</span><span class="zh">弹性</span></td><td>✓ <span class="en">conserved</span><span class="zh">守恒</span></td><td>✓ <span class="en">conserved</span><span class="zh">守恒</span></td><td><span class="en">separate</span><span class="zh">分开</span></td></tr>
+          <tr><td><span class="en">Inelastic</span><span class="zh">非弹性</span></td><td>✓</td><td>✗ <span class="en">lost</span><span class="zh">减少</span></td><td><span class="en">separate (or stick)</span><span class="zh">分开或粘合</span></td></tr>
+          <tr><td><span class="en">Perfectly inelastic</span><span class="zh">完全非弹性</span></td><td>✓</td><td>✗ <span class="en">maximum loss</span><span class="zh">损失最大</span></td><td><span class="en">one combined body</span><span class="zh">合为一体</span></td></tr>
+          <tr><td><span class="en">Explosion / recoil</span><span class="zh">爆炸 / 反冲</span></td><td>✓ <span class="en">(initially at rest, total p = 0)</span><span class="zh">（初动量为零）</span></td><td>✗ <span class="en">increases</span><span class="zh">增加</span></td><td><span class="en">push apart</span><span class="zh">互相推开</span></td></tr>
+        </tbody>
+      </table>
+      <div class="okbox"><b><span class="en">Two-body shortcut (elastic, head-on):</span><span class="zh">两体弹性对心碰撞速算：</span></b>
+        <span class="en"> $v_1=\dfrac{m_1-m_2}{m_1+m_2}u_1+\dfrac{2m_2}{m_1+m_2}u_2$, $v_2=\dfrac{2m_1}{m_1+m_2}u_1+\dfrac{m_2-m_1}{m_1+m_2}u_2$. Equal masses simply <em>swap</em> velocities.</span>
+        <span class="zh">$v_1=\dfrac{m_1-m_2}{m_1+m_2}u_1+\dfrac{2m_2}{m_1+m_2}u_2$，$v_2=\dfrac{2m_1}{m_1+m_2}u_1+\dfrac{m_2-m_1}{m_1+m_2}u_2$。质量相等时直接<em>交换速度</em>。</span>
+      </div>
+    </section>
+
+    <section class="card" id="circular">
+      <div class="k"><span class="en">05 · Circular motion</span><span class="zh">05 · 圆周运动</span></div>
+      <h2><span class="en">Uniform circular motion needs a net force toward the centre</span><span class="zh">匀速圆周运动需要指向圆心的合外力</span></h2>
+      <p class="en">Speed may be constant, but velocity keeps turning, so there is an acceleration of constant magnitude $a=\dfrac{v^2}{r}=\omega^2 r$ pointing to the centre. The required <strong>centripetal force</strong> $F=\dfrac{mv^2}{r}=m\omega^2r$ is not a new force — it is supplied by tension, gravity, friction, or the normal force.</p>
+      <p class="zh">速率可以不变，但速度方向不断改变，因此存在大小恒定、指向圆心的加速度 $a=\dfrac{v^2}{r}=\omega^2r$。所需<strong>向心力</strong> $F=\dfrac{mv^2}{r}=m\omega^2r$ 不是新的力——由张力、重力、摩擦力或支持力提供。</p>
+      <div class="eq"><span>$$\omega=\frac{2\pi}{T}=2\pi f,\quad v=\omega r,\quad a_c=\frac{v^2}{r}=\omega^2r,\quad F_c=\frac{mv^2}{r}=m\omega^2r$$</span><span class="tag">uniform circular motion</span></div>
+      <ul>
+        <li class="en"><strong>Flat bend:</strong> static friction supplies $F_c$: $\mu_s mg \ge mv^2/r$ → $v_{\max}=\sqrt{\mu_s gr}$.</li>
+        <li class="zh"><strong>水平弯道：</strong>静摩擦提供 $F_c$：$\mu_s mg\ge mv^2/r$ → $v_{\max}=\sqrt{\mu_s gr}$。</li>
+        <li class="en"><strong>Vertical circle:</strong> at the top, gravity and tension both point down: $T+mg=\dfrac{mv^2}{r}$; minimum speed to stay taut is $v=\sqrt{gr}$.</li>
+        <li class="zh"><strong>竖直圆周：</strong>最高点重力与张力都向下：$T+mg=\dfrac{mv^2}{r}$；保持绷紧的最小速度 $v=\sqrt{gr}$。</li>
+        <li class="en"><strong>Non-uniform circular motion (HL):</strong> acceleration has both a centripetal component ($v^2/r$) and a tangential component ($\Delta v/\Delta t$).</li>
+        <li class="zh"><strong>非匀速圆周运动（HL）：</strong>加速度同时有向心分量（$v^2/r$）与切向分量（$\Delta v/\Delta t$）。</li>
+      </ul>
+    </section>
+
+    <!-- ================= LAB 1 ================= -->
+    <section class="lab" id="lab1">
+      <div class="labhead">
+        <div class="labnum">01</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Incline &amp; friction</span><span class="zh">互动实验 · 斜面与摩擦</span></div>
+          <h3><span class="en">Pull the block up the ramp — find when friction wins</span><span class="zh">沿斜面拉木块——看摩擦力何时赢</span></h3>
+          <p><span class="en">Arrows show every force in the free-body diagram. If the driving force cannot beat $mg\sin\theta+\mu N$, the block stays put.</span><span class="zh">箭头画出受力图中的每个力。若驱动力敌不过 $mg\sin\theta+\mu N$，木块保持静止。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv1"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b1state">at rest</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$m$ / kg</label><input id="l1m" type="range" min="1" max="20" step="1" value="5"><span class="v" id="l1mv">5</span></div>
+        <div class="ctl"><label>$F$ / N</label><input id="l1f" type="range" min="0" max="200" step="1" value="60"><span class="v" id="l1fv">60</span></div>
+        <div class="ctl"><label>$\theta$ / °</label><input id="l1th" type="range" min="0" max="60" step="1" value="25"><span class="v" id="l1thv">25</span></div>
+        <div class="ctl"><label>$\mu$</label><input id="l1mu" type="range" min="0" max="0.8" step="0.05" value="0.20"><span class="v" id="l1muv">0.20</span></div>
+        <button type="button" class="lbtn amber" id="l1play">▶ Slide</button>
+        <button type="button" class="lbtn ghost" id="l1reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$mg\sin\theta$</div><div class="rv" id="l1down">20.7 <small>N</small></div></div>
+        <div class="ro"><div class="rl">$N=mg\cos\theta$</div><div class="rv" id="l1n">44.5 <small>N</small></div></div>
+        <div class="ro"><div class="rl">$\mu N$</div><div class="rv" id="l1fric">8.9 <small>N</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">Acceleration</span><span class="zh">加速度</span></div><div class="rv" id="l1acc">0.00 <small>m s⁻²</small></div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Force colour code:</b> amber = weight $mg$ (always straight down), sky = normal $N$, green = applied $F$, rose = friction. In the diagram the arrows are scaled to their magnitudes.</span><span class="zh"><b>颜色说明：</b>琥珀 = 重力 $mg$（始终竖直向下），天蓝 = 支持力 $N$，绿 = 拉力 $F$，玫红 = 摩擦力。图中箭头长度按力的大小成比例。</span></div>
+    </section>
+
+    <!-- ================= LAB 2 ================= -->
+    <section class="lab" id="lab2">
+      <div class="labhead">
+        <div class="labnum">02</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Collision table</span><span class="zh">互动实验 · 碰撞实验台</span></div>
+          <h3><span class="en">Momentum always balances — watch what happens to kinetic energy</span><span class="zh">动量永远守恒——看动能怎么变</span></h3>
+          <p><span class="en">Set masses, velocities and elasticity $e$: $e=1$ elastic, $e=0$ perfectly inelastic (stick together). Presets show the classic cases.</span><span class="zh">设置质量、速度与恢复系数 $e$：$e=1$ 弹性，$e=0$ 完全非弹性（粘合）。预设按钮给出典型情形。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv2"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b2type">elastic</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$m_1$ / kg</label><input id="l2m1" type="range" min="0.5" max="10" step="0.5" value="2"><span class="v" id="l2m1v">2.0</span></div>
+        <div class="ctl"><label>$u_1$ / m s⁻¹</label><input id="l2u1" type="range" min="-8" max="8" step="0.5" value="4"><span class="v" id="l2u1v">+4.0</span></div>
+        <div class="ctl"><label>$m_2$ / kg</label><input id="l2m2" type="range" min="0.5" max="10" step="0.5" value="2"><span class="v" id="l2m2v">2.0</span></div>
+        <div class="ctl"><label>$u_2$ / m s⁻¹</label><input id="l2u2" type="range" min="-8" max="8" step="0.5" value="0"><span class="v" id="l2u2v">0.0</span></div>
+        <div class="ctl"><label>$e$</label><input id="l2e" type="range" min="0" max="1" step="0.05" value="1"><span class="v" id="l2ev">1.00</span></div>
+        <button type="button" class="lbtn amber" id="l2run">▶ Collide</button>
+        <button type="button" class="lbtn ghost" id="l2reset">Reset</button>
+      </div>
+      <div class="controls" style="padding-top:0">
+        <button type="button" class="lbtn" data-cp="2,4,2,0,1">elastic · equal mass</button>
+        <button type="button" class="lbtn" data-cp="4,4,1,0,1">heavy hits light</button>
+        <button type="button" class="lbtn" data-cp="2,3,2,0,0">stick together</button>
+        <button type="button" class="lbtn" data-cp="2,3,2,-3,1">head-on elastic</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$v_1'$</div><div class="rv" id="l2v1">0.0 <small>m s⁻¹</small></div></div>
+        <div class="ro"><div class="rl">$v_2'$</div><div class="rv" id="l2v2">4.0 <small>m s⁻¹</small></div></div>
+        <div class="ro accent"><div class="rl">$p$ <span class="en">(before = after)</span><span class="zh">（前 = 后）</span></div><div class="rv" id="l2p">+8.0 <small>kg m s⁻¹</small></div></div>
+        <div class="ro"><div class="rl">$E_k$ <span class="en">before</span><span class="zh">碰前</span></div><div class="rv" id="l2k1">16.0 <small>J</small></div></div>
+        <div class="ro"><div class="rl">$E_k$ <span class="en">after</span><span class="zh">碰后</span></div><div class="rv" id="l2k2">16.0 <small>J</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">KE lost</span><span class="zh">动能损失</span></div><div class="rv" id="l2kl">0%</div></div>
+      </div>
+    </section>
+
+    <!-- ================= LAB 3 ================= -->
+    <section class="lab" id="lab3">
+      <div class="labhead">
+        <div class="labnum">03</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Circular motion</span><span class="zh">互动实验 · 圆周运动</span></div>
+          <h3><span class="en">Cut the string and the ball flies straight — no force, no turn</span><span class="zh">松开绳子的那一刻，小球沿直线飞走——没有力就没有转弯</span></h3>
+          <p><span class="en">Velocity (amber) is always tangent; the centripetal force (sky) always points to the centre. Toggle "release" mid-flight to see Newton's first law in action.</span><span class="zh">速度（琥珀）总沿切线；向心力（天蓝）总指向圆心。飞行中打开「松手」看牛顿第一定律。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv3"></canvas>
+          <div class="overlay"><span class="badge amber" id="b3v">v = 6.0 m s⁻¹</span><span class="badge" id="b3T">T = 2.09 s</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$r$ / m</label><input id="l3r" type="range" min="0.5" max="5" step="0.1" value="2.0"><span class="v" id="l3rv">2.0</span></div>
+        <div class="ctl"><label>$m$ / kg</label><input id="l3m" type="range" min="0.1" max="5" step="0.1" value="1.0"><span class="v" id="l3mv">1.0</span></div>
+        <div class="ctl"><label>$v$ / m s⁻¹</label><input id="l3v" type="range" min="1" max="15" step="0.5" value="6"><span class="v" id="l3vv">6.0</span></div>
+        <button type="button" class="lbtn amber" id="l3play">❚❚ Pause</button>
+        <button type="button" class="lbtn" id="l3rel">✂ Release</button>
+        <button type="button" class="lbtn ghost" id="l3reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$\omega$</div><div class="rv" id="l3w">3.00 <small>rad s⁻¹</small></div></div>
+        <div class="ro"><div class="rl">$T$</div><div class="rv" id="l3Tv">2.09 <small>s</small></div></div>
+        <div class="ro"><div class="rl">$a_c=v^2/r$</div><div class="rv" id="l3a">18.0 <small>m s⁻²</small></div></div>
+        <div class="ro accent"><div class="rl">$F_c=mv^2/r$</div><div class="rv" id="l3F">18.0 <small>N</small></div></div>
+      </div>
+    </section>
+
+    <section class="lab" id="lab4">
+      <div class="labhead">
+        <div class="labnum">04</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Required practical: Hooke's law</span><span class="zh">互动实验 · 必做实验：验证胡克定律</span></div>
+          <h3><span class="en">Hang masses, record extension, then let the $F$–$x$ slope give $k$</span><span class="zh">挂砝码、记伸长，用 $F$–$x$ 图斜率求 $k$</span></h3>
+          <p><span class="en">Record readings at several loads. Below the limit of proportionality the points lie on a straight line through the origin; beyond it the spring softens.</span><span class="zh">在多个载重下记录读数。比例极限以内各点落在过原点的直线上；超过后弹簧变软、偏离直线。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv4"></canvas>
+          <div class="overlay"><span class="badge" id="b4k">k = 25 N m⁻¹</span><span class="badge green" id="b4fit">k from slope</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label><span class="en">Load</span><span class="zh">载重</span> / g</label><input id="l4m" type="range" min="0" max="800" step="20" value="300"><span class="v" id="l4mv">300</span></div>
+        <button type="button" class="lbtn amber" id="l4add">● <span class="en">Record reading</span><span class="zh">记录读数</span></button>
+        <button type="button" class="lbtn ghost" id="l4clear">Clear</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">Weight $F=mg$</span><span class="zh">重力 $F=mg$</span></div><div class="rv" id="l4F">2.94 <small>N</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Extension $x$</span><span class="zh">伸长量 $x$</span></div><div class="rv" id="l4x">11.8 <small>cm</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">$k$ from slope</span><span class="zh">斜率求 $k$</span></div><div class="rv" id="l4k">— <small>N m⁻¹</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Readings</span><span class="zh">数据点</span></div><div class="rv" id="l4n">4</div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> $F=kx$ predicts a straight line through the origin. $k$ is the gradient $\Delta F/\Delta x$ in N m⁻¹ — record at least six loads, spread evenly, and keep every reading below the limit of proportionality. The dashed line marks $F_{\text{prop}}=5.0$ N: above it the extension grows faster than Hooke's law predicts.</span><span class="zh"><b>实验逻辑：</b>$F=kx$ 预言一条过原点的直线。$k$ 就是斜率 $\Delta F/\Delta x$（N m⁻¹）——至少记录六组均匀分布的载重，并让所有读数都在比例极限以下。虚线标出 $F_{\text{prop}}=5.0$ N：超过后伸长量增长得比胡克定律预言的更快。</span></div>
+    </section>
+
+    <section class="card" id="derive">
+      <div class="k"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></div>
+      <h2><span class="en">Why $F\Delta t=\Delta p$ and why $a=v^2/r$</span><span class="zh">为什么 $F\Delta t=\Delta p$，为什么 $a=v^2/r$</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Derivation, line by line</span><span class="zh">逐步推导</span></h4><ol><li><span class="en">Newton's second law: $F=ma=m\dfrac{v-u}{\Delta t}$ → $F\Delta t=mv-mu=\Delta p$ (impulse = change in momentum).</span><span class="zh">牛顿第二定律：$F=ma=m\dfrac{v-u}{\Delta t}$ → $F\Delta t=mv-mu=\Delta p$（冲量 = 动量变化）。</span></li><li><span class="en">For a system with no external force, the impulses between parts cancel (Newton's third law), so total momentum is conserved.</span><span class="zh">系统不受外力时，内部各部分的冲量成对抵消（牛顿第三定律），总动量守恒。</span></li><li><span class="en">Circular motion: the velocity vector turns through angle $\theta$ in time $\Delta t$; the change $\Delta v$ points to the centre with magnitude $v\theta=v\omega\Delta t$.</span><span class="zh">圆周运动：速度矢量在 $\Delta t$ 内转过 $\theta$，变化量 $\Delta v$ 指向圆心，大小 $v\theta=v\omega\Delta t$。</span></li><li><span class="en">Hence $a_c=\dfrac{\Delta v}{\Delta t}=v\omega=\dfrac{v^2}{r}$, and $F_c=\dfrac{mv^2}{r}=m\omega^2r$.</span><span class="zh">故 $a_c=\dfrac{\Delta v}{\Delta t}=v\omega=\dfrac{v^2}{r}$，$F_c=\dfrac{mv^2}{r}=m\omega^2r$。</span></li></ol></div>
+        <div class="mini"><h4><span class="en">Using the formulas &amp; avoiding slips</span><span class="zh">公式用法与易错点</span></h4><ul><li><span class="en">Momentum is a vector: assign + and − signs before writing $p_1+p_2=p_1'+p_2'$.</span><span class="zh">动量是矢量：写 $p_1+p_2=p_1'+p_2'$ 前先定正负号。</span></li><li><span class="en">Impulse from a $F$–$t$ graph is the area; the <em>average</em> force is $\Delta p/\Delta t$ (airbags stretch $\Delta t$).</span><span class="zh">$F$–$t$ 图面积即冲量；<em>平均</em>力 $=\Delta p/\Delta t$（安全气囊延长 $\Delta t$）。</span></li><li><span class="en">Friction $f\le\mu N$; use $=\mu N$ only at the point of slipping (limiting friction).</span><span class="zh">$f\le\mu N$；只有在将滑未滑时才取 $=\mu N$（最大静摩擦）。</span></li><li><span class="en">Centripetal force is the <em>resultant</em> toward the centre — never add an extra 'centrifugal force' in an inertial frame.</span><span class="zh">向心力是指向圆心的<em>合力</em>——惯性系中不要再额外加「离心力」。</span></li></ul></div>
+      </div>
+      <div class="eq"><span>$$F=\frac{\Delta p}{\Delta t},\quad m_1u_1+m_2u_2=m_1v_1+m_2v_2,\quad a_c=\frac{v^2}{r}=\omega^2r,\quad T=\frac{2\pi r}{v}$$</span><span class="tag">derivation chain</span></div>
+      <p><span class="en">Two quick checks — cover the answer, solve, then compare.</span><span class="zh">两道即时自检——先遮住答案自己算，再对照。</span></p>
+      <div class="qlist"><div class="q"><div class="qhead"><span class="qno">C1</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A 1500 kg car rounding a bend of radius 60 m at 20 m s⁻¹: find the centripetal force and the maximum speed if $\mu_s=0.70$.</span><span class="zh">1500 kg 汽车以 20 m s⁻¹ 过半径 60 m 的弯，求向心力及 $\mu_s=0.70$ 时的最大速度。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$F=mv^2/r=1500(400)/60=1.0\times10^4$ N; $v_{\max}=\sqrt{\mu g r}=\sqrt{0.70(9.81)(60)}=20.3$ m s⁻¹.</span><span class="zh">$F=1.0\times10^4$ N；$v_{\max}=20.3$ m s⁻¹。</span></p></div></details></div><div class="q"><div class="qhead"><span class="qno">C2</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A 0.20 kg ball hits a wall at 8.0 m s⁻¹ and rebounds at 6.0 m s⁻¹. If contact lasts 0.050 s, find the average force on the ball.</span><span class="zh">0.20 kg 球以 8.0 m s⁻¹ 撞墙、以 6.0 m s⁻¹ 反弹，接触 0.050 s，求球受到的平均力。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">Take away from wall as +: $\Delta p=0.20(6.0+8.0)=2.8$ kg m s⁻¹; $F=2.8/0.050=56$ N; force is toward the wall.</span><span class="zh">取离墙为正：$\Delta p=2.8$ kg m s⁻¹；$F=56$ N，方向指向墙。</span></p></div></details></div></div>
+    </section>
+
+        <section class="card bookex" id="bookex">
+      <div class="k"><span class="en">Allum · Worked examples</span><span class="zh">教材例题</span></div>
+      <h2><span class="en">The book's own worked examples</span><span class="zh">书中例题原解</span></h2>
+      <p><span class="en">Selected worked examples from <em>Physics for the IB Diploma</em> (Allum, 3rd ed.), kept in the book's order, data and method — weight and Hooke's law, the inclined plane, and recoil.</span><span class="zh">以下为《Physics for the IB Diploma》（Allum，第 3 版）本节精选例题，保留原书顺序、数据与解法——重力与胡克定律、斜面受力、后坐速度。</span></p>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example A2.1</span><span class="bexpage">p. 32</span></div>
+        <div class="bexq">
+          <p><span class="en">An astronaut has a mass of $58.6$ kg. Calculate her weight using data from the preceding paragraphs: <b>a</b> on the Earth's surface <b>b</b> in a satellite 250 km above the surface ($g=9.1$ N kg⁻¹) <b>c</b> on the surface of the Moon <b>d</b> on the surface of Mars <b>e</b> in 'deep space', a very long way from any planet or star.</span><span class="zh">宇航员质量 $58.6$ kg。用上文数据计算她的重力：<b>a</b> 在地球表面 <b>b</b> 在距地面 250 km 的卫星中（$g=9.1$ N kg⁻¹）<b>c</b> 在月球表面 <b>d</b> 在火星表面 <b>e</b> 在远离一切行星与恒星的「深空」。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $F_g=mg=58.6\times9.8=5.7\times10^2$ N</p>
+          <p><span class="part">b</span> $F_g=mg=58.6\times9.1=5.3\times10^2$ N, which is only 7% lower than on the Earth's surface</p>
+          <p><span class="part">c</span> $F_g=mg=58.6\times1.6=94$ N</p>
+          <p><span class="part">d</span> $F_g=mg=58.6\times3.7=217$ N</p>
+          <p><span class="part">e</span> $0$ N — truly weightless</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Mass is a property of the body and does not change; weight $F_g=mg$ is the gravitational force on it and varies with the local field strength $g$ (9.8, 9.1, 1.6, 3.7, 0 N kg⁻¹).</span><span class="zh">质量是物体自身的属性，不随位置改变；重力 $F_g=mg$ 随当地场强 $g$ 变化（此处依次为 9.8、9.1、1.6、3.7、0 N kg⁻¹）。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example A2.3</span><span class="bexpage">p. 41</span></div>
+        <div class="bexq">
+          <p><span class="en">When a weight of $12.7$ N was applied to a spring its length was $15.1$ cm. When the force increased to $18.3$ N, the length increased to $18.1$ cm because the extension was proportional to the force.</span><span class="zh">弹簧受 $12.7$ N 拉力时长度为 $15.1$ cm；拉力增至 $18.3$ N 时长度变为 $18.1$ cm，因为伸长量与拉力成正比。</span></p>
+          <p><span class="en"><b>a</b> Determine the spring constant. <b>b</b> Calculate the length of the spring when the force was $15.0$ N. <b>c</b> Explain why it is impossible to be sure what the length of the spring would be if the force was $25$ N.</span><span class="zh"><b>a</b> 求劲度系数。<b>b</b> 求拉力为 $15.0$ N 时弹簧的长度。<b>c</b> 解释为何无法确定拉力为 $25$ N 时弹簧的长度。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $k=\dfrac{\Delta F}{\Delta x}=\dfrac{18.3-12.7}{18.1-15.1}=1.87$ N cm⁻¹, which is the same as $187$ N m⁻¹.</p>
+          <p><span class="part">b</span> <span class="en">Consider the extension from a length of $15.1$ cm:</span><span class="zh">从 $15.1$ cm 起算伸长量：</span> $\Delta x=\dfrac{\Delta F}{k}=\dfrac{15.0-12.7}{1.87}=1.23$ cm</p>
+          <p><span class="en">So that, length</span> $=15.1+1.23=16.3$ cm.</p>
+          <p><span class="part">c</span> <span class="en">The spring may have passed its limit of proportionality.</span><span class="zh">弹簧可能已超过比例极限。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">$k$ is a slope $\Delta F/\Delta x$: use two readings, never one. Convert N cm⁻¹ → N m⁻¹ by multiplying by 100. Extrapolating past the proportionality limit is unsafe.</span><span class="zh">$k$ 是斜率 $\Delta F/\Delta x$：必须用两组读数，不能用单点。N cm⁻¹ 乘 100 得 N m⁻¹。超出比例极限后不能外推。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example A2.6</span><span class="bexpage">p. 52</span></div>
+        <div class="bexq">
+          <p><span class="en"><b>a</b> Draw a free-body diagram for an object which is stationary on a slope (inclined plane) which makes an angle of $35^\circ$ with the horizontal. <b>b</b> The object has a mass of $12.7$ kg and just begins to slide down the slope if the angle is $35^\circ$. Using $g=9.81$ N kg⁻¹, calculate the component of the weight for this angle: <b>i</b> down the slope <b>ii</b> perpendicular into the slope. <b>c</b> State values of the frictional force and the normal force acting on the object. <b>d</b> Determine the coefficient of static friction in this situation.</span><span class="zh"><b>a</b> 画出静止在倾角 $35^\circ$ 斜面上的物体受力图。<b>b</b> 物体质量 $12.7$ kg，在 $35^\circ$ 时刚好开始下滑。取 $g=9.81$ N kg⁻¹，求重力的分量：<b>i</b> 沿斜面向下 <b>ii</b> 垂直压向斜面。<b>c</b> 写出物体所受摩擦力与支持力。<b>d</b> 求此情形下的静摩擦因数。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> <span class="en">See Figure A2.38, which represents the object as a point. The resultant contact force from the slope on the object must be equal and opposite to the weight, $F_g$. The contact force can be considered as the combination of two perpendicular components: $F_N$ perpendicular to the slope, and $F_f$, the frictional force stopping the object from sliding down the slope.</span><span class="zh">见图 A2.38：把物体画成一个点。斜面对物体的合力必须与重力 $F_g$ 等大反向。该接触力可分解为两个垂直分量：垂直斜面的支持力 $F_N$，以及阻止物体下滑的摩擦力 $F_f$。</span></p>
+          <p><span class="part">b i</span> <span class="en">Component down slope</span> $=mg\sin35^\circ=12.7\times9.81\times0.574=71.5$ N</p>
+          <p><span class="part">b ii</span> <span class="en">Component into slope</span> $=mg\cos35^\circ=12.7\times9.81\times0.819=102$ N</p>
+          <p><span class="part">c</span> <span class="en">Frictional force equals component down the slope, but in the opposite direction $=71.5$ N up the slope. Normal force equals component into the slope, but in the opposite direction $=102$ N upwards.</span><span class="zh">摩擦力等于沿斜面向下的分量、方向相反：$71.5$ N 沿斜面向上。支持力等于压向斜面的分量、方向相反：$102$ N 垂直斜面向上。</span></p>
+          <p><span class="part">d</span> $F_f=\mu_sF_N$ → $\mu_s=\dfrac{F_f}{F_N}=\dfrac{71.5}{102}=0.70$ (= $\tan\theta$)</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Resolve along and perpendicular to the slope, not horizontally/vertically. "Just begins to slide" means limiting friction, so $F_f=\mu_sF_N$ and $\mu_s=\tan\theta$ — the mass cancels.</span><span class="zh">沿斜面与垂直斜面分解，不要沿水平/竖直分解。「刚好开始滑动」意味着达到最大静摩擦，故 $F_f=\mu_sF_N$ 且 $\mu_s=\tan\theta$，质量约掉。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example A2.12</span><span class="bexpage">p. 69</span></div>
+        <div class="bexq">
+          <p><span class="en">A rifle of mass $1.54$ kg fires a bullet of mass $22$ g at a speed of $250$ m s⁻¹. Calculate the recoil speed of the rifle.</span><span class="zh">质量 $1.54$ kg 的步枪射出质量 $22$ g、速度 $250$ m s⁻¹ 的子弹。求步枪的后坐速度。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="en">Total momentum before = total momentum after</span><span class="zh">碰前总动量 = 碰后总动量</span></p>
+          <p>$0=(1.54\times v)+(0.022\times250)$</p>
+          <p>$v=-3.6$ m s⁻¹</p>
+          <p><span class="en">The '−' sign shows us that the gun moves in the opposite direction to the bullet's velocity.</span><span class="zh">负号表示枪的运动方向与子弹速度方向相反。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Choose the rifle + bullet as the system: before firing total momentum is zero, and no external horizontal force acts, so the vector sum stays zero. Convert grams to kilograms before substituting.</span><span class="zh">把枪与子弹看作系统：击发前总动量为零，水平方向无外力，故矢量和始终为零。代入前克先化为千克。</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="exam">
+      <div class="k"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></div>
+      <h2><span class="en">How IB marks forces &amp; momentum</span><span class="zh">IB 如何给力与动量打分</span></h2>
+      <div class="grid2">
+        <div class="mini">
+          <h4><span class="en">Sentece starters that earn marks</span><span class="zh">拿分句式</span></h4>
+          <p class="en">"The resultant force is zero, therefore by Newton's first law the velocity is constant." · "By Newton's third law, the wall pushes the ball with an equal and opposite force." · "Momentum is conserved because the external resultant force on the system is negligible."</p>
+          <p class="zh">「合外力为零，由牛顿第一定律速度保持不变。」·「由牛顿第三定律，墙对球施加等大反向的力。」·「系统所受合外力可忽略，故动量守恒。」</p>
+        </div>
+        <div class="mini">
+          <h4><span class="en">Common slips</span><span class="zh">常见失分</span></h4>
+          <ol>
+            <li class="en">Writing $N=mg$ on an incline (must be $mg\cos\theta$).</li>
+            <li class="en">Forgetting direction for momentum — treat it as scalar.</li>
+            <li class="en">Claiming KE conserved in an inelastic collision.</li>
+            <li class="en">Adding centrifugal force to an FBD (it does not exist in the inertial frame).</li>
+            <li class="en">Using $F=\mu N$ when the block is static and $F<f_{\max}$.</li>
+          </ol>
+          <ol class="zh">
+            <li>斜面上误写 $N=mg$（应为 $mg\cos\theta$）。</li>
+            <li>把动量当标量、忽略方向。</li>
+            <li>非弹性碰撞仍说动能守恒。</li>
+            <li>受力图里画「离心力」（惯性系中不存在）。</li>
+            <li>静摩擦未达最大时就用 $f=\mu N$。</li>
+          </ol>
+        </div>
+      </div>
+      <div class="eq"><span>$$\text{Forces: } \Sigma F=ma \quad\Longleftrightarrow\quad \text{Momentum: } \Sigma F=\frac{\Delta p}{\Delta t}\quad\Longleftrightarrow\quad \text{Impulse: } \Delta p=\text{area under }F\text{--}t$$</span><span class="tag">one idea, three faces</span></div>
+    </section>
+
+    <section class="card" id="practice">
+      <div class="k"><span class="en">Practice</span><span class="zh">仿真练习</span></div>
+      <h2><span class="en">Six exam-style questions with full solutions</span><span class="zh">六道仿真题（含完整解答与评分点）</span></h2>
+      <div class="qlist">
+        <div class="q">
+          <div class="qhead"><span class="qno">Q1</span><span class="qtag">MCQ · 1 mark</span><span class="qtag ao">AO1</span></div>
+          <div class="qtext">
+            <p class="en">A constant resultant force of 12 N acts on a 3.0 kg trolley that is initially at rest. What is its speed after 4.0 s?</p>
+            <p class="zh">12 N 的恒定合外力作用在初始静止的 3.0 kg 小车上，4.0 s 后小车的速率是多少？</p>
+            <ul class="choices"><li><b>A</b> 4.0 m s⁻¹</li><li><b>B</b> 9.0 m s⁻¹</li><li><b>C</b> 16 m s⁻¹</li><li><b>D</b> 48 m s⁻¹</li></ul>
+          </div>
+          <details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary>
+            <div class="solbody"><p><span class="ansline">Ans C</span></p>
+              <p class="en">$a=F/m=12/3.0=4.0$ m s⁻²; $v=u+at=0+4.0(4.0)=16$ m s⁻¹.</p>
+              <p class="zh">$a=F/m=4.0$ m s⁻²；$v=at=16$ m s⁻¹。</p></div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q2</span><span class="qtag">Structured · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A 5.0 kg block is pulled up a 25° incline by a force of 60 N parallel to the slope. The coefficient of kinetic friction is 0.20. Calculate (a) the normal force, (b) the friction force, (c) the acceleration of the block.</p>
+            <p class="zh">5.0 kg 木块在 25° 斜面上受到沿斜面向上的 60 N 拉力，滑动摩擦系数 0.20。求 (a) 支持力；(b) 摩擦力；(c) 木块加速度。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $N=mg\cos\theta=5.0(9.81)\cos25^\circ=44.5$ N.</p>
+              <p class="en">(b) $f=\mu N=0.20(44.5)=8.9$ N (down the slope).</p>
+              <p class="en">(c) Along slope: $ma=F-mg\sin\theta-f$ → $a=\dfrac{60-5.0(9.81)\sin25^\circ-8.9}{5.0}=\dfrac{60-20.7-8.9}{5.0}=6.07$ m s⁻².</p>
+              <p class="zh">(a) $N=mg\cos\theta=44.5$ N；(b) $f=0.20\times44.5=8.9$ N（沿斜面向下）；(c) $a=\dfrac{60-20.7-8.9}{5.0}=6.1$ m s⁻²。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q3</span><span class="qtag">Impulse · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A 0.15 kg ball hits a wall horizontally at 8.0 m s⁻¹ and rebounds horizontally at 6.0 m s⁻¹. The contact time is 0.040 s. Determine (a) the change in momentum of the ball; (b) the average force exerted by the wall on the ball.</p>
+            <p class="zh">0.15 kg 小球以 8.0 m s⁻¹ 水平撞墙，并以 6.0 m s⁻¹ 水平反弹，接触时间 0.040 s。求 (a) 小球动量变化量；(b) 墙对球的平均力。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">Take away from wall as positive: $u=-8.0$, $v=+6.0$. $\Delta p=m(v-u)=0.15(6.0-(-8.0))=2.1$ kg m s⁻¹ away from wall.</p>
+              <p class="en">$F=\Delta p/\Delta t=2.1/0.040=53$ N away from wall (3 marks: sign convention, Δp, division, 2 s.f.).</p>
+              <p class="zh">取离墙方向为正：$u=-8.0$，$v=+6.0$。$\Delta p=0.15(6.0+8.0)=2.1$ kg m s⁻¹，方向离墙。</p>
+              <p class="zh">$F=2.1/0.040=53$ N，方向离墙。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q4</span><span class="qtag">Collisions · 5 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A 2.0 kg trolley moving at 3.0 m s⁻¹ collides with a stationary 1.0 kg trolley. They stick together on a frictionless track. (a) Find their common velocity after the collision. (b) Show that the collision is inelastic by calculating the kinetic energy lost.</p>
+            <p class="zh">2.0 kg 小车以 3.0 m s⁻¹ 撞上静止的 1.0 kg 小车并粘在一起（轨道光滑）。(a) 求碰后共同速度；(b) 计算损失的动能，说明为非弹性碰撞。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $p$ conserved: $2.0(3.0)+0=(2.0+1.0)v$ → $v=2.0$ m s⁻¹ in original direction.</p>
+              <p class="en">(b) $E_{k,i}=\tfrac12(2.0)(3.0)^2=9.0$ J; $E_{k,f}=\tfrac12(3.0)(2.0)^2=6.0$ J; lost $=3.0$ J. Since KE is not conserved, the collision is inelastic (perfectly inelastic because they stick).</p>
+              <p class="zh">(a) 动量守恒：$6.0=3.0v$ → $v=2.0$ m s⁻¹，方向不变。</p>
+              <p class="zh">(b) 碰前 $E_k=9.0$ J，碰后 $=6.0$ J，损失 $3.0$ J。动能不守恒，故非弹性（粘合即完全非弹性）。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q5</span><span class="qtag">Circular motion · 5 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A 1200 kg car rounds a flat curve of radius 45 m. The maximum static friction between tyres and road is 0.70 times the normal force. Calculate (a) the maximum speed without skidding, (b) the centripetal acceleration at this speed.</p>
+            <p class="zh">1200 kg 汽车通过半径 45 m 的水平弯道，轮胎与路面最大静摩擦为支持力的 0.70 倍。求 (a) 不侧滑的最大速率；(b) 该速率下的向心加速度。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">Friction supplies the centripetal force: $\mu mg=\dfrac{mv^2}{r}$ → $v=\sqrt{\mu gr}=\sqrt{0.70(9.81)(45)}=17.6$ m s⁻¹.</p>
+              <p class="en">(b) $a_c=v^2/r=\mu g=0.70(9.81)=6.87$ m s⁻² (independent of mass and radius!).</p>
+              <p class="zh">静摩擦提供向心力：$\mu mg=mv^2/r$ → $v=\sqrt{0.70(9.81)(45)}=17.6$ m s⁻¹。</p>
+              <p class="zh">(b) $a_c=v^2/r=\mu g=6.87$ m s⁻²（与质量、半径无关）。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q6</span><span class="qtag">Explain · 4 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext">
+            <p class="en">A passenger standing on a bus is thrown forward when the bus brakes suddenly. Explain this using Newton's laws, and state why a headrest helps when a bus is hit from behind.</p>
+            <p class="zh">公交车急刹车时，站着的乘客会向前倾。用牛顿定律解释这一现象，并说明被追尾时头枕为什么有用。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">When the bus brakes, the passenger's lower body is slowed by friction from the floor, but the upper body tends to keep its forward velocity because no forward force slows it (Newton's first law / inertia). The passenger consequently leans forward. A headrest applies a forward force to the head when the bus accelerates forward suddenly (hit from behind), preventing whiplash by not leaving the head behind.</p>
+              <p class="zh">刹车时，乘客下半身受地面摩擦减速，而上半身由于惯性没有受到足够向后的力，保持原来向前的速度（牛顿第一定律），于是前倾。被追尾时车突然加速，头枕对头部施加向前的力，避免头部因惯性留在原地造成挥鞭伤。</p>
+            </div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="pastpapers">
+      <div class="k"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></div>
+      <h2><span class="en">Real IB questions on forces, momentum &amp; circular motion</span><span class="zh">力、动量与圆周运动真题</span></h2>
+      <p class="en">New-syllabus questions from the 2025–2026 papers. Click a row to preview the original question-paper PDF right here (full-screen viewer, with a new-tab link inside).</p>
+      <p class="zh">取自 2025–2026 新大纲试卷，点击任意一行即在页面内全屏预览原卷 PDF（查看器右上角也可新标签打开）。</p>
+      <div class="pplist">
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q2</span><span class="mk">1 mark</span><span class="ans">Ans D</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">2. A balloon of mass m falls vertically through the air with terminal velocity. The buoyancy force acting on the balloon has magnitude Fb. What is…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q3</span><span class="mk">1 mark</span><span class="ans">Ans B</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">3. A ball of mass 0.0030 kg is fired with a speed of 10 m s⁻¹ from a toy gun of mass 0.60 kg, which is initially stationary. The net external force…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ3 · Q4</span><span class="mk">1 mark</span><span class="ans">Ans B</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">4. A force acts on a body for 3.0 s, so that its momentum increases by 12 kg m s⁻¹. What is the impulse applied to the body? A. 4.0 N s B. 12 N s C.…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ2 · Q5</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">5. Two blocks, P and Q, have mass m and 2m and speed 2v and v respectively. They move in opposite directions on a frictionless surface as shown. They…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ2 · Q6</span><span class="mk">1 mark</span><span class="ans">Ans D</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">6. A car moves with speed v on a circular horizontal road of radius R. The coefficient of static friction between the road and the car tyres is μ.…</span></a>
+<a class="pp" href="../papers/2025-11_P2_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P2 HL TZ3 · Q6</span><span class="mk">4 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">6. Two blocks of mass m and 2m are connected with a string that goes over a pulley of mass m. diagram not to scale axle pulley m m 2m When the blocks…</span></a>
+<a class="pp" href="../papers/2025-05_P2_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-05</span><span class="code">P2 HL TZ1 · Q1</span><span class="mk">6 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">1. (a) A car of mass 1600 kg accelerates from rest. The graph shows how the resultant force F acting in the direction of motion of the car varies…</span></a>
+      </div>
+      <p class="pastnote"><span class="en">Tip: for each 1-mark MCQ, justify your answer in one sentence before you look at the answer key.</span><span class="zh">每道 1 分选择题，先在心里用一句话说明理由，再对照答案。</span></p>
+    </section>
+
+    <nav class="pagenav" id="pagenav"><!-- PAGENAV:START -->
+<a class="pv" href="a1-kinematics.html"><small>← Previous · 上一节</small><span class="en">§A.1 Kinematics</span><span class="zh">§A.1 运动学</span></a>
+<a class="pv home" href="../index.html">Contents · 目录</a>
+<a class="pv next" href="a3-work-energy-and-power.html"><small>Next · 下一节 →</small><span class="en">§A.3 Work, energy and power</span><span class="zh">§A.3 功、能量与功率</span></a>
+<!-- PAGENAV:END --></nav>
+  </main>
+</div>
+
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../assets/ibphys.js"></script>
+<script>
+IBPInitTopic();
+
+/* ============================================================
+   LAB 1 · Incline & friction
+   ============================================================ */
+(function(){
+  var cv=document.getElementById('cv1'), $=function(id){return document.getElementById(id)};
+  var mEl=$('l1m'), fEl=$('l1f'), thEl=$('l1th'), muEl=$('l1mu');
+  var W=820, H=430, g=9.81;
+  var st={frac:0.45, playing:false, raf:0, last:0};
+  function params(){return {m:+mEl.value, F:+fEl.value, th:+thEl.value, mu:+muEl.value};}
+  function calc(){
+    var p=params(), th=p.th*Math.PI/180;
+    var mg=p.m*g, N=mg*Math.cos(th), down=mg*Math.sin(th), fmax=p.mu*N, drive=p.F-down;
+    var state='rest', a=0;
+    if(drive>fmax+1e-9){ a=(drive-fmax)/p.m; state='up'; }
+    else if(drive<-fmax-1e-9){ a=(drive+fmax)/p.m; state='down'; }
+    return {p:p, N:N, down:down, fmax:fmax, drive:drive, a:a, state:state, mg:mg};
+  }
+  function updateReadout(){
+    var c=calc(), p=c.p;
+    $('l1mv').textContent=p.m; $('l1fv').textContent=p.F; $('l1thv').textContent=p.th+'°'; $('l1muv').textContent=p.mu.toFixed(2);
+    $('l1down').innerHTML=c.down.toFixed(1)+' <small>N</small>';
+    $('l1n').innerHTML=c.N.toFixed(1)+' <small>N</small>';
+    $('l1fric').innerHTML=c.fmax.toFixed(1)+' <small>N</small>';
+    $('l1acc').innerHTML=(c.a>=0?'+':'')+c.a.toFixed(2)+' <small>m s⁻²</small>';
+    $('b1state').textContent = c.state==='rest' ? IBP.t('at rest — static friction holds','静止——静摩擦锁住') :
+      (c.state==='up' ? IBP.t('accelerates up the ramp','沿斜面向上加速') : IBP.t('accelerates down the ramp','沿斜面向下加速'));
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc(), p=q.p, th=p.th*Math.PI/180;
+    var baseX=110, baseY=H-64, baseW=560;
+    var apex={x:baseX+baseW, y:baseY-baseW*Math.tan(th)};
+    if(apex.y<40){ apex.y=40; baseW=Math.min(600, (baseY-apex.y)/Math.tan(th||0.001)); apex.x=baseX+baseW; }
+    c.strokeStyle='rgba(226,232,240,.4)'; c.lineWidth=1.5; c.beginPath(); c.moveTo(60,baseY); c.lineTo(W-40,baseY); c.stroke();
+    c.fillStyle='rgba(99,102,241,.13)'; c.beginPath(); c.moveTo(baseX,baseY); c.lineTo(apex.x,apex.y); c.lineTo(baseX,baseY-0.01); c.closePath(); c.fill();
+    c.strokeStyle='rgba(165,180,252,.85)'; c.lineWidth=2; c.beginPath(); c.moveTo(baseX,baseY); c.lineTo(apex.x,apex.y); c.moveTo(baseX,baseY); c.lineTo(apex.x,baseY); c.stroke();
+    if(p.th>1){
+      c.strokeStyle='rgba(251,191,36,.85)'; c.lineWidth=1.6; c.beginPath(); c.arc(baseX,baseY,46,-th,0); c.stroke();
+      c.fillStyle='#fde68a'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='middle';
+      c.fillText(p.th+'°', baseX+56*Math.cos(th/2), baseY-56*Math.sin(th/2)+4);
+    }
+    // block position along the slope
+    var bux=Math.cos(th), buy=-Math.sin(th);
+    var L=Math.hypot(apex.x-baseX, apex.y-baseY);
+    var bx=baseX+st.frac*L*bux, by=baseY+st.frac*L*buy;
+    var bw=74, bh=40;
+    c.save(); c.translate(bx,by); c.rotate(-th);
+    c.fillStyle='rgba(2,6,23,.35)'; c.beginPath(); c.ellipse(0,4,bw*0.46,6,0,0,6.3); c.fill();
+    var grad=c.createLinearGradient(-bw/2,-bh,bw/2,0); grad.addColorStop(0,'#fbbf24'); grad.addColorStop(1,'#d97706');
+    c.fillStyle=grad; c.beginPath(); c.roundRect(-bw/2,-bh,bw,bh,8); c.fill();
+    c.fillStyle='rgba(15,23,42,.55)'; c.beginPath(); c.roundRect(-bw/2+10,-bh-9,26,11,4); c.fill();
+    c.fillStyle='#1f1300'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle';
+    c.fillText(p.m+' kg',0,-bh/2);
+    c.restore();
+    // force arrows from block centre
+    var cx=bx, cy=by-bh/2;
+    var maxF=Math.max(q.mg, p.F, q.N, q.fmax, 20), k=70/maxF;
+    IBP.arrow(c,cx,cy,cx,cy+q.mg*k,'#fbbf24',2.4,8);
+    IBP.label(c,'mg = '+q.mg.toFixed(0)+' N',cx+6,cy+q.mg*k+12,{color:'#fde68a',size:11.5});
+    var nx=Math.sin(th), ny=-Math.cos(th);
+    IBP.arrow(c,cx,cy,cx+nx*q.N*k,cy+ny*q.N*k,'#38bdf8',2.4,8);
+    IBP.label(c,'N = '+q.N.toFixed(0)+' N',cx+nx*q.N*k+8,cy+ny*q.N*k-4,{color:'#7dd3fc',size:11.5});
+    var fdir = q.state==='up' ? -1 : 1;
+    if(q.fmax>0.05){
+      var fx=uux(fdir), fy=uuy(fdir);
+      IBP.arrow(c,cx,cy,cx+fx*q.fmax*k,cy+fy*q.fmax*k,'#fb7185',2.4,8);
+      IBP.label(c,'μN = '+q.fmax.toFixed(0)+' N',cx+fx*q.fmax*k+6,cy+fy*q.fmax*k+12,{color:'#fda4af',size:11.5});
+    }
+    if(p.F>0.1){
+      IBP.arrow(c,cx,cy,cx+bux*p.F*k,cy+buy*p.F*k,'#34d399',2.4,8);
+      IBP.label(c,'F = '+p.F+' N',cx+bux*p.F*k+4,cy+buy*p.F*k-10,{color:'#6ee7b7',size:11.5});
+    }
+    function uux(d){return Math.cos(th)*d;}
+    function uuy(d){return Math.sin(th)*d;}
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('a = '+(q.a>=0?'+':'')+q.a.toFixed(2)+' m s⁻²   ·   '+IBP.t('friction limit μN = ','摩擦上限 μN = ')+q.fmax.toFixed(1)+' N', 62, baseY+30);
+    if(q.state==='rest'){
+      c.fillStyle='#86efac'; c.textAlign='right'; c.fillText(IBP.t('static friction supplies ','静摩擦提供 ')+(-q.drive).toFixed(1)+' N', W-42, 32);
+    }
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function stop(){st.playing=false; cancelAnimationFrame(st.raf); $('l1play').textContent='▶ '+IBP.t('Slide','滑动');}
+  function loop(ts){
+    if(!st.playing)return;
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    var q=calc();
+    if(Math.abs(q.a)<0.01){ stop(); return; }
+    st.frac += (q.a>0?1:-1)*Math.min(0.35, Math.abs(q.a)*0.045)*dt*2.2;
+    if(st.frac>0.84){st.frac=0.84; stop(); return;}
+    if(st.frac<0.10){st.frac=0.10; stop(); return;}
+    redraw(); st.raf=requestAnimationFrame(loop);
+  }
+  $('l1play').addEventListener('click',function(){
+    if(st.playing){stop(); return;}
+    var q=calc();
+    if(Math.abs(q.a)<0.01){ redraw(); return; }
+    if(st.frac>=0.84 && q.a>0) st.frac=0.12;
+    if(st.frac<=0.10 && q.a<0) st.frac=0.82;
+    st.playing=true; st.last=0; $('l1play').textContent='❚❚ '+IBP.t('Pause','暂停');
+    st.raf=requestAnimationFrame(loop);
+  });
+  $('l1reset').addEventListener('click',function(){stop(); st.frac=0.45; updateReadout(); redraw();});
+  [mEl,fEl,thEl,muEl].forEach(function(el){el.addEventListener('input',function(){stop(); st.frac=0.45; updateReadout(); redraw();});});
+  IBP.onLang(function(){updateReadout(); redraw();});
+  updateReadout();
+})();
+
+/* ============================================================
+   LAB 2 · Collision table
+   ============================================================ */
+(function(){
+  var cv=document.getElementById('cv2'), $=function(id){return document.getElementById(id)};
+  var m1El=$('l2m1'), u1El=$('l2u1'), m2El=$('l2m2'), u2El=$('l2u2'), eEl=$('l2e');
+  var W=820, H=420;
+  var st={t:0, playing:false, raf:0, last:0, phase:'before'};
+  function params(){return {m1:+m1El.value, u1:+u1El.value, m2:+m2El.value, u2:+u2El.value, e:+eEl.value};}
+  function solve(){
+    var p=params(), M=p.m1+p.m2;
+    var v1=((p.m1-p.e*p.m2)*p.u1+(1+p.e)*p.m2*p.u2)/M;
+    var v2=((p.m2-p.e*p.m1)*p.u2+(1+p.e)*p.m1*p.u1)/M;
+    var k1=0.5*p.m1*p.u1*p.u1+0.5*p.m2*p.u2*p.u2;
+    var k2=0.5*p.m1*v1*v1+0.5*p.m2*v2*v2;
+    var pb=p.m1*p.u1+p.m2*p.u2, pa=p.m1*v1+p.m2*v2;
+    return {p:p, v1:v1, v2:v2, k1:k1, k2:k2, pb:pb, pa:pa};
+  }
+  function updateReadout(){
+    var q=solve(), p=q.p;
+    $('l2m1v').textContent=p.m1.toFixed(1); $('l2m2v').textContent=p.m2.toFixed(1);
+    $('l2u1v').textContent=(p.u1>=0?'+':'')+p.u1.toFixed(1); $('l2u2v').textContent=(p.u2>=0?'+':'')+p.u2.toFixed(1);
+    $('l2ev').textContent=p.e.toFixed(2);
+    $('l2v1').innerHTML=(q.v1>=0?'+':'')+q.v1.toFixed(2)+' <small>m s⁻¹</small>';
+    $('l2v2').innerHTML=(q.v2>=0?'+':'')+q.v2.toFixed(2)+' <small>m s⁻¹</small>';
+    $('l2p').innerHTML=(q.pb>=0?'+':'')+q.pb.toFixed(1)+' <small>kg m s⁻¹</small>';
+    $('l2k1').innerHTML=q.k1.toFixed(1)+' <small>J</small>';
+    $('l2k2').innerHTML=q.k2.toFixed(1)+' <small>J</small>';
+    var loss=q.k1>1e-9?Math.max(0,(1-q.k2/q.k1)*100):0;
+    $('l2kl').innerHTML=loss.toFixed(1)+'%';
+    $('b2type').textContent = p.e>0.999 ? IBP.t('elastic · e = 1','弹性 · e = 1') : (p.e<0.001 ? IBP.t('perfectly inelastic · e = 0','完全非弹性 · e = 0') : IBP.t('partly elastic · e = ','部分弹性 · e = ')+p.e.toFixed(2));
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=solve(), p=q.p;
+    var ty=270, scale=38;
+    c.fillStyle='rgba(148,163,184,.10)'; c.fillRect(40,ty,740,14);
+    c.strokeStyle='rgba(226,232,240,.35)'; c.lineWidth=1.5; c.beginPath(); c.moveTo(40,ty); c.lineTo(780,ty); c.stroke();
+    var xStart1=260, xStart2=560;
+    var w1=30+p.m1*9, w2=30+p.m2*9;
+    var gap=(xStart2-w2/2)-(xStart1+w1/2);
+    var tcol=(p.u1-p.u2)>1e-6 ? gap/((p.u1-p.u2)*scale) : Infinity;
+    var x1,x2,vNow1,vNow2;
+    if(st.phase==='after'){
+      x1=350; x2=350+ (w1+w2)/2 + 10; vNow1=q.v1; vNow2=q.v2;
+    } else {
+      var t=st.t;
+      if(t<=tcol || !isFinite(tcol)){ x1=xStart1+p.u1*t*scale; x2=xStart2+p.u2*t*scale; vNow1=p.u1; vNow2=p.u2; }
+      else { var dt2=t-tcol; x1=xStart1+p.u1*tcol*scale+q.v1*dt2*scale; x2=xStart2+p.u2*tcol*scale+q.v2*dt2*scale; vNow1=q.v1; vNow2=q.v2; }
+    }
+    function block(x,w,m,color,label,vel){
+      c.save();
+      c.fillStyle='rgba(0,0,0,.3)'; c.beginPath(); c.ellipse(x,ty+4,w*0.5,6,0,0,6.3); c.fill();
+      c.fillStyle=color; c.beginPath(); c.roundRect(x-w/2,ty-54,w,50,10); c.fill();
+      c.fillStyle='rgba(15,23,42,.28)'; c.beginPath(); c.roundRect(x-w/2+6,ty-66,w-12,12,4); c.fill();
+      c.fillStyle='#0b1220'; c.font='700 13px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle';
+      c.fillText(label,x,ty-29);
+      c.fillStyle='#e2e8f0'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+      c.fillText(m.toFixed(1)+' kg', x, ty-76);
+      var av=Math.max(-74,Math.min(74,vel*12));
+      if(Math.abs(av)>3) IBP.arrow(c,x,ty-96,x+av,ty-96,'#fbbf24',2.4,7);
+      c.fillStyle='#fde68a'; c.textAlign='center'; c.textBaseline='bottom';
+      c.fillText((vel>=0?'+':'')+vel.toFixed(1)+' m s⁻¹', x, ty-102);
+      c.restore();
+    }
+    block(x1,w1,p.m1,'#fbbf24','1',vNow1);
+    block(x2,w2,p.m2,'#38bdf8','2',vNow2);
+    // KE bars
+    var maxK=Math.max(q.k1,q.k2,1);
+    function bar(y,label,val,color){
+      c.fillStyle='#94a3b8'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='middle';
+      c.fillText(label, 54, y);
+      c.fillStyle='rgba(148,163,184,.16)'; c.beginPath(); c.roundRect(190,y-9,400,18,6); c.fill();
+      c.fillStyle=color; c.beginPath(); c.roundRect(190,y-9,Math.max(2,400*val/maxK),18,6); c.fill();
+      c.fillStyle='#e2e8f0'; c.fillText(val.toFixed(1)+' J', 604, y);
+    }
+    bar(336, IBP.t('KE before','碰前动能'), q.k1, '#38bdf8');
+    bar(368, IBP.t('KE after','碰后动能'), q.k2, '#fbbf24');
+    c.fillStyle='#94a3b8'; c.textAlign='left'; c.textBaseline='middle';
+    c.fillText(IBP.t('momentum','动量'), 54, 400);
+    c.fillStyle='#6ee7b7';
+    c.fillText('Σp = '+(q.pb>=0?'+':'')+q.pb.toFixed(1)+' → '+(q.pa>=0?'+':'')+q.pa.toFixed(1)+' kg m s⁻¹  ✓ '+IBP.t('conserved','守恒'), 190, 400);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function stop(){st.playing=false; cancelAnimationFrame(st.raf); $('l2run').textContent='▶ '+IBP.t('Collide','碰撞');}
+  function loop(ts){
+    if(!st.playing)return;
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    st.t+=dt;
+    if(st.t>3.4){stop(); st.phase='after'; updateReadout(); redraw(); return;}
+    redraw(); st.raf=requestAnimationFrame(loop);
+  }
+  $('l2run').addEventListener('click',function(){
+    if(st.playing){stop(); return;}
+    st.t=0; st.phase='before'; st.playing=true; st.last=0; $('l2run').textContent='❚❚ '+IBP.t('Pause','暂停');
+    st.raf=requestAnimationFrame(loop);
+  });
+  $('l2reset').addEventListener('click',function(){stop(); st.t=0; st.phase='before'; redraw();});
+  [m1El,u1El,m2El,u2El,eEl].forEach(function(el){el.addEventListener('input',function(){stop(); st.t=0; st.phase='before'; updateReadout(); redraw();});});
+  document.querySelectorAll('[data-cp]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      stop(); var v=btn.getAttribute('data-cp').split(',');
+      m1El.value=v[0]; u1El.value=v[1]; m2El.value=v[2]; u2El.value=v[3]; eEl.value=v[4];
+      st.t=0; st.phase='before'; updateReadout(); redraw();
+    });
+  });
+  IBP.onLang(function(){updateReadout(); redraw();});
+  updateReadout();
+})();
+
+/* ============================================================
+   LAB 3 · Circular motion
+   ============================================================ */
+(function(){
+  var cv=document.getElementById('cv3'), $=function(id){return document.getElementById(id)};
+  var rEl=$('l3r'), mEl=$('l3m'), vEl=$('l3v');
+  var W=820, H=440;
+  var st={ang:-Math.PI/2, playing:true, released:false, rx:0, ry:0, rdx:0, rdy:0, raf:0, last:0};
+  function params(){return {r:+rEl.value, m:+mEl.value, v:+vEl.value};}
+  function updateReadout(){
+    var p=params(), w=p.v/p.r, T=2*Math.PI/w, a=p.v*p.v/p.r, F=p.m*a;
+    $('l3rv').textContent=p.r.toFixed(1); $('l3mv').textContent=p.m.toFixed(1); $('l3vv').textContent=p.v.toFixed(1);
+    $('l3w').innerHTML=w.toFixed(2)+' <small>rad s⁻¹</small>';
+    $('l3Tv').innerHTML=T.toFixed(2)+' <small>s</small>';
+    $('l3a').innerHTML=a.toFixed(1)+' <small>m s⁻²</small>';
+    $('l3F').innerHTML=F.toFixed(1)+' <small>N</small>';
+    $('b3v').textContent='v = '+p.v.toFixed(1)+' m s⁻¹';
+    $('b3T').textContent='T = '+T.toFixed(2)+' s';
+    $('l3play').textContent = st.playing ? '❚❚ '+IBP.t('Pause','暂停') : '▶ '+IBP.t('Play','播放');
+  }
+  var C={x:410,y:220};
+  function radiusPx(p){return Math.min(p.r*66, 170);}
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var p=params(), rad=radiusPx(p);
+    c.strokeStyle='rgba(148,163,184,.28)'; c.setLineDash([6,6]); c.lineWidth=1.6;
+    c.beginPath(); c.arc(C.x,C.y,rad,0,6.3); c.stroke(); c.setLineDash([]);
+    c.fillStyle='rgba(148,163,184,.55)'; c.beginPath(); c.arc(C.x,C.y,5,0,6.3); c.fill();
+    c.fillStyle='#94a3b8'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+    c.fillText(IBP.t('centre · F_c points here','圆心 · 向心力指向这里'), C.x+10, C.y+10);
+    var bx,by,tx=-Math.sin(st.ang), ty=Math.cos(st.ang);
+    if(!st.released){
+      bx=C.x+rad*Math.cos(st.ang); by=C.y+rad*Math.sin(st.ang);
+      c.strokeStyle='rgba(226,232,240,.35)'; c.lineWidth=1.6; c.beginPath(); c.moveTo(C.x,C.y); c.lineTo(bx,by); c.stroke();
+      c.fillStyle='#94a3b8'; c.textAlign='center'; c.textBaseline='middle';
+      c.fillText('r = '+p.r.toFixed(1)+' m', (C.x+bx)/2, (C.y+by)/2-14);
+      var vlen=Math.min(100,p.v*7);
+      IBP.arrow(c,bx,by,bx+tx*vlen,by+ty*vlen,'#fbbf24',2.6,9);
+      IBP.label(c,'v',bx+tx*(vlen+14),by+ty*(vlen+14),{color:'#fde68a',size:13,weight:700,align:'center'});
+      var F=p.m*p.v*p.v/p.r, flen=Math.min(96, 20+F*1.0);
+      var nx=(C.x-bx)/rad, ny=(C.y-by)/rad;
+      IBP.arrow(c,bx,by,bx+nx*flen,by+ny*flen,'#38bdf8',2.6,9);
+      IBP.label(c,'F_c = '+F.toFixed(1)+' N', bx+nx*(flen+16), by+ny*(flen+16),{color:'#7dd3fc',size:12,align:'center'});
+    } else {
+      bx=C.x+st.rx; by=C.y+st.ry;
+      // tangent line trail
+      c.strokeStyle='rgba(251,191,36,.35)'; c.setLineDash([5,5]); c.beginPath();
+      c.moveTo(bx-st.rdx*180,by-st.rdy*180); c.lineTo(bx,by); c.stroke(); c.setLineDash([]);
+      IBP.label(c,IBP.t('released → straight-line motion (Newton 1)','松手 → 沿切线匀速直线（牛顿第一定律）'), bx+16, by+4,{color:'#fda4af',size:12});
+    }
+    c.fillStyle='rgba(251,191,36,.22)'; c.beginPath(); c.arc(bx,by,16,0,6.3); c.fill();
+    c.fillStyle='#fde68a'; c.beginPath(); c.arc(bx,by,8,0,6.3); c.fill();
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText(IBP.t('Top view · seen from above','俯视图 · 从上向下看'), 60, H-32);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(ts){
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    var p=params();
+    if(st.playing){
+      if(!st.released){ st.ang+=(p.v/p.r)*dt*0.55; }
+      else { var spd=p.v*3.8; st.rx+=st.rdx*spd*dt; st.ry+=st.rdy*spd*dt; }
+      redraw();
+    }
+    st.raf=requestAnimationFrame(tick);
+  }
+  $('l3play').addEventListener('click',function(){st.playing=!st.playing; st.last=0; updateReadout();});
+  $('l3rel').addEventListener('click',function(){
+    if(st.released) return;
+    st.released=true;
+    var p=params(), rad=radiusPx(p);
+    st.rx=rad*Math.cos(st.ang); st.ry=rad*Math.sin(st.ang);
+    st.rdx=-Math.sin(st.ang); st.rdy=Math.cos(st.ang);
+    redraw();
+  });
+  $('l3reset').addEventListener('click',function(){
+    st.ang=-Math.PI/2; st.released=false; st.rx=0; st.ry=0; st.playing=true; st.last=0;
+    updateReadout(); redraw();
+  });
+  [rEl,mEl,vEl].forEach(function(el){el.addEventListener('input',function(){st.released=false; st.rx=0; st.ry=0; updateReadout(); redraw();});});
+  IBP.onLang(function(){updateReadout(); redraw();});
+  updateReadout();
+  st.raf=requestAnimationFrame(tick);
+})();
+
+/* ============================================================
+   LAB 4 · Hooke's law (required practical)
+   ============================================================ */
+(function(){
+  var cv=document.getElementById('cv4'), $=function(id){return document.getElementById(id)};
+  var mEl=$('l4m'), W=820, H=455;
+  var K=25, FLIM=5.0, G=9.81; // N m^-1, N, m s^-2
+  var pts=[]; // {m(g), F, x(m)}
+  function ext(F){
+    if(F<=FLIM) return F/K;
+    return FLIM/K + (F-FLIM)/(0.28*K); // softened past proportionality limit
+  }
+  function reading(){ var m=+mEl.value, F=m/1000*G; return {m:m, F:F, x:ext(F)}; }
+  function fit(){
+    if(pts.length<2) return null;
+    var sxx=0,sxf=0,n=0;
+    pts.forEach(function(o){ if(o.F<=FLIM){ sxx+=o.x*o.x; sxf+=o.x*o.F; n++; } });
+    if(n<2) return null;
+    return {k:sxf/sxx, n:n};
+  }
+  function update(){
+    var r=reading(), f=fit();
+    $('l4mv').textContent=r.m; $('l4n').textContent=pts.length;
+    $('l4F').innerHTML=r.F.toFixed(2)+' <small>N</small>';
+    $('l4x').innerHTML=(r.x*100).toFixed(1)+' <small>cm</small>';
+    if(f) { $('l4k').innerHTML=f.k.toFixed(1)+' <small>N m⁻¹</small>'; $('b4fit').textContent='k = '+f.k.toFixed(1)+' N m⁻¹'; }
+    else { $('l4k').innerHTML='— <small>N m⁻¹</small>'; $('b4fit').textContent='record more readings'; }
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var r=reading();
+    // ---- stand + spring (left)
+    var topY=52, x0=150;
+    // clamp/stand
+    c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=5; c.lineCap='round';
+    c.beginPath(); c.moveTo(x0-70,30); c.lineTo(x0+70,30); c.stroke();
+    c.fillStyle='rgba(148,163,184,.55)'; c.beginPath(); c.roundRect(x0-14,24,28,14,4); c.fill();
+    // spring path
+    var natPx=0, extPx=r.x*330; // 330 px per metre
+    var yEnd=topY+40+extPx;
+    c.strokeStyle='#7dd3fc'; c.lineWidth=2.6; c.lineJoin='round';
+    c.beginPath();
+    var segs=15, yStart=topY+16, amp=15;
+    c.moveTo(x0,yStart);
+    for(var i=1;i<=segs;i++){
+      var y=yStart+(yEnd-yStart)*i/segs;
+      var dx=(i%2?1:-1)*amp*(i===segs?0.35:1);
+      c.lineTo(x0+dx,y);
+    }
+    c.lineTo(x0,yEnd);
+    c.stroke();
+    // natural length marker
+    var yNat=topY+40;
+    c.strokeStyle='rgba(148,163,184,.4)'; c.setLineDash([4,4]); c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(x0-58,yNat); c.lineTo(x0+66,yNat); c.stroke();
+    c.setLineDash([]);
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+    c.fillText(IBP.t('natural length','原长')+' L₀', x0-62, yNat);
+    // mass hanger
+    c.strokeStyle='rgba(226,232,240,.65)'; c.lineWidth=2;
+    c.beginPath(); c.moveTo(x0,yEnd); c.lineTo(x0,yEnd+12); c.stroke();
+    var bw=54+Math.min(26,+mEl.value/40), bh=26;
+    c.fillStyle='rgba(2,6,23,.4)'; c.beginPath(); c.roundRect(x0-bw/2+3,yEnd+14+3,bw,bh,7); c.fill();
+    var gg=c.createLinearGradient(x0-bw/2,yEnd+14,x0+bw/2,yEnd+14+bh);
+    gg.addColorStop(0,'#fbbf24'); gg.addColorStop(1,'#b45309');
+    c.fillStyle=gg; c.beginPath(); c.roundRect(x0-bw/2,yEnd+14,bw,bh,7); c.fill();
+    c.fillStyle='#1f1300'; c.font='700 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle';
+    c.fillText((+mEl.value)+' g', x0, yEnd+14+bh/2);
+    // extension arrow
+    if(extPx>3){
+      var ax=x0+86;
+      c.strokeStyle='#fbbf24'; c.lineWidth=1.6;
+      c.beginPath(); c.moveTo(ax,yNat); c.lineTo(ax,yEnd); c.stroke();
+      c.fillStyle='#fbbf24'; c.beginPath(); c.moveTo(ax,yEnd); c.lineTo(ax-4,yEnd-8); c.lineTo(ax+4,yEnd-8); c.closePath(); c.fill();
+      c.fillStyle='#fde68a'; c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='middle';
+      c.fillText(IBP.t('x = ','x = ')+(r.x*100).toFixed(1)+' cm', ax+9, (yNat+yEnd)/2);
+    }
+    // ---- graph (right)
+    var gx=408, gy=74, gw=360, gh=300;
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    var xMax=0.40, FMax=8.0; // m, N
+    function X(x){return gx+gw*x/xMax;} function Y(F){return gy+gh-(gh-10)*F/FMax;}
+    // grid
+    c.strokeStyle='rgba(148,163,184,.12)'; c.lineWidth=1;
+    for(var j=1;j<=4;j++){ var yy=Y(j*2); c.beginPath(); c.moveTo(gx,yy); c.lineTo(gx+gw,yy); c.stroke(); }
+    for(var j2=1;j2<=4;j2++){ var xx=X(j2*0.10); c.beginPath(); c.moveTo(xx,gy); c.lineTo(xx,gy+gh); c.stroke(); }
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('F / N', gx+6, gy-6);
+    c.textAlign='right'; c.fillText('x / m', gx+gw, gy+gh+16);
+    // proportionality limit line
+    c.strokeStyle='rgba(251,113,133,.7)'; c.setLineDash([6,5]); c.lineWidth=1.4;
+    c.beginPath(); c.moveTo(gx,Y(FLIM)); c.lineTo(gx+gw,Y(FLIM)); c.stroke(); c.setLineDash([]);
+    c.fillStyle='#fda4af'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText(IBP.t('limit of proportionality ','比例极限 ')+FLIM.toFixed(1)+' N', gx+8, Y(FLIM)-4);
+    // recorded points
+    pts.forEach(function(o){
+      var px=X(o.x), py=Y(o.F);
+      c.fillStyle=o.F>FLIM?'#fb7185':'#38bdf8';
+      c.beginPath(); c.arc(px,py,4.2,0,6.3); c.fill();
+      c.strokeStyle='rgba(15,23,42,.6)'; c.lineWidth=1; c.stroke();
+    });
+    // fitted line (linear points only)
+    var f=fit();
+    if(f){
+      var xEnd=Math.min(xMax, FLIM/K);
+      c.strokeStyle='rgba(251,191,36,.95)'; c.lineWidth=2.2;
+      c.beginPath(); c.moveTo(X(0),Y(0)); c.lineTo(X(xEnd),Y(f.k*xEnd)); c.stroke();
+      c.fillStyle='#fde68a'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+      c.fillText(IBP.t('gradient = k = ','斜率 = k = ')+f.k.toFixed(1)+' N m⁻¹', gx+12, gy+10);
+    }
+    // current reading live marker
+    var pr=reading();
+    c.strokeStyle='rgba(255,255,255,.75)'; c.lineWidth=1.3;
+    c.beginPath(); c.moveTo(X(pr.x)-8,Y(pr.F)); c.lineTo(X(pr.x)+8,Y(pr.F)); c.moveTo(X(pr.x),Y(pr.F)-8); c.lineTo(X(pr.x),Y(pr.F)+8); c.stroke();
+    if(pr.F>FLIM){
+      c.fillStyle='#fda4af'; c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='bottom';
+      c.fillText(IBP.t('beyond proportionality — do not use for k','超过比例极限——不要用于求 k'), gx+gw, gy+gh-6);
+    }
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function seed(){
+    pts=[100,200,300,400].map(function(m){return {m:m, F:m/1000*G, x:ext(m/1000*G)};});
+  }
+  $('l4add').addEventListener('click',function(){
+    var r=reading();
+    if(!pts.some(function(o){return Math.abs(o.m-r.m)<1;})) pts.push(r);
+    update(); redraw();
+  });
+  $('l4clear').addEventListener('click',function(){ pts=[]; update(); redraw(); });
+  mEl.addEventListener('input',function(){ update(); redraw(); });
+  IBP.onLang(function(){ update(); redraw(); });
+  seed(); update(); redraw();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="C">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>§C.5 Doppler effect · 多普勒效应 | IB DP Physics · Visual Lab</title>
+<script>(function(){try{var l=localStorage.getItem('ibphys_lang_v1');if(l==='zh'||l==='en')document.documentElement.setAttribute('data-lang',l);}catch(e){}})();</script>
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/ibphys.css">
+</head>
+<body data-theme="C">
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../index.html">
+      <span class="logo">φ</span>
+      <span><span class="bname">IB DP Physics · Visual Lab</span><br><span class="bsub">Theme C · Wave behaviour</span></span>
+    </a>
+    <div class="crumb"><span class="sep">/</span><span>Theme C</span><span class="sep">/</span><b>§C.5</b><span class="en">Doppler effect</span><span class="zh">多普勒效应</span></div>
+    <div class="spacer"></div>
+    <a class="backlink" href="../index.html">← <span class="en">Contents</span><span class="zh">目录</span></a>
+    <div class="langswitch" role="group" aria-label="Language">
+      <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang-btn="zh" aria-pressed="false">中文</button>
+    </div>
+  </div>
+</header>
+
+<div class="page">
+  <aside class="sidebar">
+    <div class="sidebox">
+      <div class="sidelabel"><span class="en">On this page</span><span class="zh">本页目录</span></div>
+      <a href="#idea"><span class="en">1 · The Doppler idea</span><span class="zh">1 · 多普勒效应核心</span></a>
+      <a href="#sound"><span class="en">2 · Sound formulas</span><span class="zh">2 · 声波公式</span></a>
+      <a href="#shock"><span class="en">3 · Shock waves &amp; Mach number</span><span class="zh">3 · 激波与马赫数</span></a>
+      <a href="#light"><span class="en">4 · Light, redshift &amp; galaxies</span><span class="zh">4 · 光、红移与星系</span></a>
+      <a href="#lab1"><span class="en">Lab 1 · Moving source wavefronts</span><span class="zh">实验 1 · 运动波源的波前</span></a>
+      <a href="#lab2"><span class="en">Lab 2 · Redshift explorer</span><span class="zh">实验 2 · 红移探索器</span></a>
+      <a href="#lab3"><span class="en">Lab 3 · Doppler formula</span><span class="zh">实验 3 · 多普勒公式</span></a>
+      <a href="#lab4"><span class="en">Lab 4 · Doppler speed gun</span><span class="zh">实验 4 · 多普勒测速枪</span></a>
+      <a href="#derive"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></a>
+      <a href="#bookex"><span class="en">Book worked examples</span><span class="zh">教材例题精解</span></a>
+      <a href="#exam"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></a>
+      <a href="#practice"><span class="en">Practice questions</span><span class="zh">仿真练习</span></a>
+      <a href="#pastpapers"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></a>
+      <div class="sidefoot">
+        <span class="en">Book §C.5 · pp. 400–410<br>4 interactive labs · 7 exam-style questions</span>
+        <span class="zh">教材 §C.5 · 第 400–410 页<br>4 个互动实验 · 7 道仿真考题</span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="maincol">
+    <section class="thero">
+      <div class="kicker"><span class="chip acc">C.5</span><span class="chip">SL + HL</span><span class="en">Motion changes the note</span><span class="zh">运动改变音调</span></div>
+      <h1><span class="en">Doppler effect</span><span class="zh">多普勒效应</span></h1>
+      <p class="tlead"><span class="en">When a source and an observer move relative to each other, the observer measures a different frequency from the one emitted. The same physics shifts spectral lines from receding galaxies — our main evidence that the universe expands.</span><span class="zh">波源与观察者有相对运动时，观察者测到的频率与发射频率不同。同一物理使退行星系的光谱线移动——这是宇宙膨胀的主要证据。</span></p>
+      <div class="tmeta">
+        <span><i></i><span class="en">Book pp. 400–410</span><span class="zh">教材 p.400–410</span></span>
+        <span><i></i><span class="en">4 labs</span><span class="zh">4 个实验</span></span>
+        <span><i></i><span class="en">6 practice questions</span><span class="zh">6 道练习</span></span>
+        <span><i></i><span class="en">2025 syllabus</span><span class="zh">2025 新大纲</span></span>
+      </div>
+    </section>
+
+    <section class="card" id="idea">
+      <div class="k"><span class="en">01 · The Doppler idea</span><span class="zh">01 · 多普勒效应核心</span></div>
+      <h2><span class="en">Wavefronts bunch up in front, stretch out behind</span><span class="zh">波前在前方挤紧，在后方拉开</span></h2>
+      <p class="en">Consider a source emitting wavefronts at frequency $f$ with wave speed $v$. If the source is <strong>at rest</strong>, the wavefronts are equally spaced by $\lambda=v/f$ in every direction, and a stationary observer receives $f$ wavefronts per second.</p>
+      <p class="zh">设波源以频率 $f$ 发射波前，波速 $v$。波源<strong>静止</strong>时，各方向波前间距都是 $\lambda=v/f$，静止观察者每秒收到 $f$ 个波前。</p>
+      <div class="grid2">
+        <div class="mini">
+          <h4><span class="en">Source moving toward observer</span><span class="zh">波源朝向观察者运动</span></h4>
+          <p class="en">Each new wavefront is emitted from a position closer to the observer, so the wavefronts in front are compressed: smaller $\lambda'$, <strong>higher frequency</strong> $f'$. Behind the source they are stretched: larger $\lambda'$, lower frequency.</p>
+          <p class="zh">每个新波前都在更靠近观察者的位置发出，前方波前被压缩：$\lambda'$ 更小、<strong>频率更高</strong> $f'$。波源后方则被拉开：$\lambda'$ 更大、频率更低。</p>
+        </div>
+        <div class="mini">
+          <h4><span class="en">Observer moving toward source</span><span class="zh">观察者朝向波源运动</span></h4>
+          <p class="en">Wavelength in the medium is unchanged, but the observer meets wavefronts more often: the relative speed is $v+u_o$, so the received frequency is higher: $f'=f(v+u_o)/v$.</p>
+          <p class="zh">介质中的波长不变，但观察者更频繁地遇到波前：相对速度 $v+u_o$，收到频率更高：$f'=f(v+u_o)/v$。</p>
+        </div>
+      </div>
+      <div class="callout"><b><span class="en">What changes and what does not</span><span class="zh">什么变了、什么没变</span></b>
+        <span class="en"> The source always emits the same frequency $f$. The shift is in the <em>observed</em> frequency $f'$, caused by relative motion along the line joining source and observer. Motion perpendicular to that line gives no Doppler shift at that instant. For sound, the medium matters — the formulas refer to velocities relative to the still air.</span>
+        <span class="zh">波源发射的频率 $f$ 始终不变。改变的是<em>观察到的</em>频率 $f'$，由波源与观察者连线方向上的相对运动引起。垂直于连线的运动在该瞬间不产生多普勒频移。对声波来说介质很重要——公式中的速度都相对静止空气。</span>
+      </div>
+    </section>
+
+    <section class="card" id="sound">
+      <div class="k"><span class="en">02 · Sound formulas (HL)</span><span class="zh">02 · 声波公式（HL）</span></div>
+      <h2><span class="en">Two formulas and a sign rule</span><span class="zh">两个公式与一条符号规则</span></h2>
+      <div class="eq"><span>$$\text{moving source: } f'=f\,\frac{v}{v\mp u_s},\qquad \text{moving observer: } f'=f\,\frac{v\pm u_o}{v}$$</span><span class="tag">Doppler equations</span></div>
+      <table class="tbl">
+        <thead><tr><th><span class="en">Situation</span><span class="zh">情形</span></th><th>$f'$</th><th><span class="en">Effect</span><span class="zh">效果</span></th></tr></thead>
+        <tbody>
+          <tr><td><span class="en">Source toward observer</span><span class="zh">波源朝向观察者</span></td><td>$f\dfrac{v}{v-u_s}$</td><td><span class="en">higher (blue/high pitch)</span><span class="zh">更高（音调升高）</span></td></tr>
+          <tr><td><span class="en">Source away</span><span class="zh">波源远离</span></td><td>$f\dfrac{v}{v+u_s}$</td><td><span class="en">lower</span><span class="zh">更低</span></td></tr>
+          <tr><td><span class="en">Observer toward source</span><span class="zh">观察者朝向波源</span></td><td>$f\dfrac{v+u_o}{v}$</td><td><span class="en">higher</span><span class="zh">更高</span></td></tr>
+          <tr><td><span class="en">Observer away</span><span class="zh">观察者远离</span></td><td>$f\dfrac{v-u_o}{v}$</td><td><span class="en">lower</span><span class="zh">更低</span></td></tr>
+        </tbody>
+      </table>
+      <ul>
+        <li class="en"><strong>Sign rule:</strong> the sign that makes $f'$ larger is always "toward". For the source the velocity sits in the <em>denominator</em> (source toward → subtract $u_s$ → smaller denominator → higher $f'$); for the observer it sits in the <em>numerator</em> (toward → add $u_o$).</li>
+        <li class="zh"><strong>符号规则：</strong>让 $f'$ 变大的符号永远是「靠近」。波源速度在<em>分母</em>（靠近 → 减 $u_s$ → 分母小 → $f'$ 高）；观察者速度在<em>分子</em>（靠近 → 加 $u_o$）。</li>
+        <li class="en">Both moving (same line): the effects multiply: $f'=f\dfrac{v+u_o}{v-u_s}$ with velocities positive toward each other. For the exam you normally apply one moving object at a time.</li>
+        <li class="zh">两者都动（同一直线）：效果相乘 $f'=f\dfrac{v+u_o}{v-u_s}$，速度以相互靠近为正。考试通常一次只动一个。</li>
+        <li class="en">The formulas assume motion along the line joining source and observer and speeds much less than $v$ (for sound $u\ll v$). All speeds are measured relative to the air.</li>
+        <li class="zh">公式假设运动沿波源—观察者连线，且速度远小于 $v$（声波 $u\ll v$）。所有速度均相对空气测量。</li>
+      </ul>
+      <div class="callout"><b><span class="en">Worked example</span><span class="zh">例题</span></b>
+        <span class="en"> A 480 Hz siren moves toward a stationary observer at 50.0 m s⁻¹. On a hot day $v=350$ m s⁻¹: $f'=480\times350/(350-50)=560$ Hz. On a cold day $v=330$: $f'=480\times330/(330-50)=566$ Hz. The shift is larger on the cold day because $u_s/v$ is a larger fraction of the wave speed.</span>
+        <span class="zh">480 Hz 警笛以 50.0 m s⁻¹ 朝向静止观察者运动。热天 $v=350$：$f'=480\times350/300=560$ Hz。冷天 $v=330$：$f'=480\times330/280=566$ Hz。冷天频移更大，因为 $u_s/v$ 占波速比例更大。</span>
+      </div>
+    </section>
+
+    <section class="card" id="shock">
+      <div class="k"><span class="en">03 · Shock waves &amp; Mach number</span><span class="zh">03 · 激波与马赫数</span></div>
+      <h2><span class="en">When the source outruns its own waves</span><span class="zh">当波源跑得比自己的波还快</span></h2>
+      <p class="en">If the source speed $u_s$ exceeds the wave speed $v$, the source is always ahead of every wavefront it has emitted. The wavefronts pile up along a cone (in 3D) behind the source — a <strong>shock wave</strong>. For an aircraft this arrives at the ground as a <strong>sonic boom</strong>.</p>
+      <p class="zh">若波源速度 $u_s$ 超过波速 $v$，波源总跑在自己发出的所有波前之前。波前在波源后方沿一个圆锥面（三维）堆积——形成<strong>激波</strong>。飞机产生的激波到达地面就是<strong>音爆</strong>。</p>
+      <div class="eq"><span>$$\text{Mach number } M=\frac{u_s}{v},\qquad \sin\theta=\frac{v}{u_s}=\frac{1}{M}\quad(\theta=\text{half-angle of shock cone})$$</span><span class="tag">Mach cone</span></div>
+      <ul>
+        <li class="en">$M=1$ is the speed of sound (Mach 1); $M=2$ means twice the speed of sound. "Supersonic" means $M&gt;1$.</li>
+        <li class="zh">$M=1$ 为声速（马赫 1）；$M=2$ 为两倍声速。「超音速」即 $M&gt;1$。</li>
+        <li class="en">The half-angle of the cone satisfies $\sin\theta=v/u_s$; faster aircraft → smaller $M^{-1}$ → narrower cone (e.g. $M=2$ → $\theta=30^\circ$).</li>
+        <li class="zh">锥半角满足 $\sin\theta=v/u_s$；飞机越快 → $1/M$ 越小 → 锥越窄（如 $M=2$ → $\theta=30^\circ$）。</li>
+        <li class="en">A sonic boom is heard whenever the cone sweeps past an observer — not only at the instant the aircraft breaks the sound barrier. Concorde and Tupolev Tu-144 were the only supersonic airliners.</li>
+        <li class="zh">只要激波锥扫过观察者就会听到音爆——并非只在飞机突破音障的瞬间。协和与图-144 是仅有的超音速客机。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="light">
+      <div class="k"><span class="en">04 · Light, redshift &amp; galaxies</span><span class="zh">04 · 光、红移与星系</span></div>
+      <h2><span class="en">The same shift in spectral lines</span><span class="zh">光谱线中的同一种移动</span></h2>
+      <p class="en">Light needs no medium, and the Doppler formula for light is different from the sound one. For speeds much smaller than $c$ ($v\ll c$), the fractional changes are equal:</p>
+      <p class="zh">光不需要介质，其多普勒公式与声波不同。当速度远小于光速（$v\ll c$）时，相对变化相等：</p>
+      <div class="eq"><span>$$\frac{\Delta f}{f}=\frac{\Delta\lambda}{\lambda}\approx\frac{v}{c}\qquad(v\ll c)$$</span><span class="tag">EM Doppler shift</span></div>
+      <ul>
+        <li class="en"><strong>Redshift:</strong> source receding → observed wavelength longer (towards red), frequency lower. <strong>Blueshift:</strong> source approaching → wavelength shorter, frequency higher.</li>
+        <li class="zh"><strong>红移：</strong>波源退行 → 观测波长变长（向红端）、频率变低。<strong>蓝移：</strong>波源靠近 → 波长变短、频率变高。</li>
+        <li class="en">Astronomers identify elements by their spectral lines (e.g. hydrogen Balmer lines at 410, 434, 486 and 656 nm in the rest frame). If the whole pattern is shifted by the same factor, the galaxy/star is moving along the line of sight.</li>
+        <li class="zh">天文学家通过光谱线证认元素（如氢的巴耳末线在静止系为 410、434、486、656 nm）。若整组谱线同比例移动，说明星系/恒星有视线方向运动。</li>
+        <li class="en">Nearly all distant galaxies show redshift: their lines are shifted to longer wavelengths, and the shift increases with distance — evidence that the universe is expanding (Hubble).</li>
+        <li class="zh">几乎所有遥远星系都显示红移：谱线移向更长波长，且红移随距离增大——宇宙膨胀的证据（哈勃）。</li>
+        <li class="en">Applications: radar speed traps, Doppler weather radar, ultrasound blood-flow measurement, detecting exoplanets by the star's wobble (alternating red/blue shift).</li>
+        <li class="zh">应用：雷达测速、多普勒天气雷达、超声血流测量、通过恒星摆动（红蓝移交替）探测系外行星。</li>
+      </ul>
+      <div class="warnbox"><b><span class="en">Do not use the sound formula for light.</span><span class="zh">不要把声波公式用于光。</span></b>
+        <span class="en"> The sound formula $f'=fv/(v\pm u)$ relies on a medium. For light the shift is $\Delta\lambda/\lambda\approx v/c$ (for $v\ll c$), and redshift means the object is <em>receding</em> (moving away), not approaching.</span>
+        <span class="zh">声波公式 $f'=fv/(v\pm u)$ 依赖介质。对光，频移为 $\Delta\lambda/\lambda\approx v/c$（$v\ll c$），且红移意味着天体在<em>退行</em>（远离），不是靠近。</span>
+      </div>
+    </section>
+
+    <!-- LAB 1 -->
+    <section class="lab" id="lab1">
+      <div class="labhead">
+        <div class="labnum">01</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Moving source wavefronts</span><span class="zh">互动实验 · 运动波源的波前</span></div>
+          <h3><span class="en">Drag the source speed from rest to Mach 1.4 — watch wavefronts compress, stretch and form a cone</span><span class="zh">把波源速度从静止拖到马赫 1.4——看波前压缩、拉伸并形成激波锥</span></h3>
+          <p><span class="en">Each circle is a wavefront emitted earlier. Ahead the spacing is $(v-u_s)/f$; behind it is $(v+u_s)/f$. Once $u_s&gt;v$ the source outruns its waves and a Mach cone forms.</span><span class="zh">每个圆是一列较早发出的波前。前方间距 $(v-u_s)/f$；后方 $(v+u_s)/f$。一旦 $u_s&gt;v$，波源跑在波前之前，形成马赫锥。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv1"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b1m">Mach 0.50</span><span class="badge" id="b1f">f ahead = 1000 Hz</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$u_s/v$ (Mach)</label><input id="l1u" type="range" min="0" max="1.4" step="0.02" value="0.5"><span class="v" id="l1uv">0.50</span></div>
+        <button type="button" class="lbtn amber" id="l1play">❚❚ Pause</button>
+        <button type="button" class="lbtn ghost" id="l1reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$f_{\text{ahead}}=\dfrac{fv}{v-u_s}$</div><div class="rv" id="l1rfa">1000 <small>Hz</small></div></div>
+        <div class="ro"><div class="rl">$f_{\text{behind}}=\dfrac{fv}{v+u_s}$</div><div class="rv" id="l1rfb">333 <small>Hz</small></div></div>
+        <div class="ro"><div class="rl">$\lambda_{\text{ahead}}=(v-u_s)/f$</div><div class="rv" id="l1rla">0.34 <small>m</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">Mach cone half-angle</span><span class="zh">马赫锥半角</span></div><div class="rv" id="l1rmc">—</div></div>
+      </div>
+      <div class="labnote"><span class="en">Model: sound speed 340 m s⁻¹, source frequency 500 Hz. For Mach ≥ 1 no stationary observer ahead receives the sound before the shock arrives.</span><span class="zh">模型：声速 340 m s⁻¹，波源频率 500 Hz。马赫 ≥ 1 时，前方静止观察者在激波到达前收不到声音。</span></div>
+    </section>
+
+    <!-- LAB 2 -->
+    <section class="lab" id="lab2">
+      <div class="labhead">
+        <div class="labnum">02</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Redshift explorer</span><span class="zh">互动实验 · 红移探索器</span></div>
+          <h3><span class="en">Slide a galaxy from approaching to receding — its absorption lines shift together</span><span class="zh">拖动星系从靠近到退行——吸收线整体移动</span></h3>
+          <p><span class="en">Top strip: laboratory rest wavelengths of hydrogen Balmer lines (410, 434, 486, 656 nm). Bottom strip: the same galaxy spectrum observed. Positive velocity = receding (redshift). Model uses $\Delta\lambda/\lambda=v/c$ (valid for $v\ll c$).</span><span class="zh">上条：实验室静止系氢巴耳末线（410、434、486、656 nm）。下条：观测到的同一星系光谱。正速度 = 退行（红移）。模型用 $\Delta\lambda/\lambda=v/c$（$v\ll c$ 适用）。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv2"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b2z">z ≈ 0.050</span><span class="badge green" id="b2dir">receding · redshift</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$v$ / km s⁻¹ <span class="en">(+ receding)</span><span class="zh">（正 = 退行）</span></label><input id="l2v" type="range" min="-15000" max="30000" step="500" value="15000"><span class="v" id="l2vv">15000</span></div>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$\beta=v/c$</div><div class="rv" id="l2rb">0.0500</div></div>
+        <div class="ro"><div class="rl">$\Delta\lambda/\lambda\approx v/c$</div><div class="rv" id="l2rs">0.0500</div></div>
+        <div class="ro"><div class="rl">Hα <span class="en">rest 656.3 nm →</span><span class="zh">静止 656.3 nm →</span></div><div class="rv" id="l2rha">689.1 <small>nm</small></div></div>
+        <div class="ro accent"><div class="rl">$\Delta\lambda$ (Hα)</div><div class="rv" id="l2rd">+32.8 <small>nm</small></div></div>
+      </div>
+      <div class="labnote"><span class="en">Set $v=0$: lines sit exactly at their rest wavelengths. Negative $v$ (approach) shifts them toward blue/violet.</span><span class="zh">设 $v=0$：谱线正好在静止波长处。负 $v$（靠近）使谱线向蓝/紫端移动。</span></div>
+    </section>
+
+    <!-- LAB 3 -->
+    <section class="lab" id="lab3">
+      <div class="labhead">
+        <div class="labnum">03</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Doppler formula</span><span class="zh">互动实验 · 多普勒公式</span></div>
+          <h3><span class="en">Move the source, the observer, or both — check $f'=f\dfrac{v+u_o}{v-u_s}$</span><span class="zh">移动波源、观察者或两者——验证 $f'=f\dfrac{v+u_o}{v-u_s}$</span></h3>
+          <p><span class="en">Velocities are signed: positive = moving toward the other object, negative = moving away. For the two exam cases set the other velocity to zero. Wave speed $v=340$ m s⁻¹, emitted frequency $f=500$ Hz.</span><span class="zh">速度带符号：正 = 朝对方运动，负 = 远离。考试两种情形只需把另一个速度设为 0。波速 $v=340$ m s⁻¹，发射频率 $f=500$ Hz。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv3"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b3f">f′ = 600 Hz</span><span class="badge" id="b3lam">λ′ = 0.57 m</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$u_s$ / m s⁻¹ <span class="en">(+ toward observer)</span><span class="zh">（正 = 朝观察者）</span></label><input id="l3us" type="range" min="-100" max="100" step="2" value="60"><span class="v" id="l3usv">+60</span></div>
+        <div class="ctl"><label>$u_o$ / m s⁻¹ <span class="en">(+ toward source)</span><span class="zh">（正 = 朝波源）</span></label><input id="l3uo" type="range" min="-100" max="100" step="2" value="0"><span class="v" id="l3uov">0</span></div>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$f'$</div><div class="rv" id="l3rf">600 <small>Hz</small></div></div>
+        <div class="ro"><div class="rl">$\lambda'=(v-u_s)/f$</div><div class="rv" id="l3rlam">0.56 <small>m</small></div></div>
+        <div class="ro"><div class="rl">$\Delta f=f'-f$</div><div class="rv" id="l3rdf">+100 <small>Hz</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">shift</span><span class="zh">频移</span></div><div class="rv" id="l3rpct">+20.0%</div></div>
+      </div>
+      <div class="labnote"><span class="en">Try: source +60 m/s with observer 0 → 608.7 Hz. Then set source 0 and observer +60 → 588.2 Hz. The source's motion changes $f'$ more strongly than the same observer speed.</span><span class="zh">试试：波源 +60 m/s、观察者 0 → 608.7 Hz；改为波源 0、观察者 +60 → 588.2 Hz。同等速度下波源运动引起的频移更大。</span></div>
+    </section>
+
+    <section class="lab" id="lab4">
+      <div class="labhead">
+        <div class="labnum">04</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Required practical: Doppler speed gun</span><span class="zh">互动实验 · 必做实验：多普勒测速枪</span></div>
+          <h3><span class="en">Shoot a 20.6 GHz beam at a moving car, read the beat $\Delta f$, plot $\Delta f$–$v$</span><span class="zh">用 20.6 GHz 波束照运动汽车，读拍频 $\Delta f$，作 $\Delta f$–$v$ 图</span></h3>
+          <p><span class="en">The reflected wave is shifted by $\Delta f=2f_0v/c$. Plot $\Delta f$ against $v$: a straight line through the origin with gradient $2f_0/c$; conversely $v=\dfrac{c\,\Delta f}{2f_0}$.</span><span class="zh">反射波频移 $\Delta f=2f_0v/c$。作 $\Delta f$–$v$ 图：过原点直线的斜率 $2f_0/c$；反过来 $v=\dfrac{c\,\Delta f}{2f_0}$。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv4"></canvas>
+          <div class="overlay"><span class="badge amber" id="b4fset">f₀ = 20.6 GHz</span><span class="badge green" id="b4vfit">v from beat</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$v$ / m s⁻¹</label><input id="l4v" type="range" min="5" max="45" step="1" value="30"><span class="v" id="l4vv">30</span></div>
+        <button type="button" class="lbtn amber" id="l4rec">● <span class="en">Record $(v,\Delta f)$</span><span class="zh">记录 $(v,\Delta f)$</span></button>
+        <button type="button" class="lbtn ghost" id="l4clear">Clear</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">Beat frequency $\Delta f=2f_0v/c$</span><span class="zh">拍频 $\Delta f=2f_0v/c$</span></div><div class="rv" id="l4df">4.12 <small>kHz</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">$v$ from beat</span><span class="zh">由拍频求 $v$</span></div><div class="rv" id="l4vm">30.0 <small>m s⁻¹</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">$v$ / km h⁻¹</span><span class="zh">$v$ / km h⁻¹</span></div><div class="rv" id="l4kmh">108 <small>km h⁻¹</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">slope $2f_0/c$</span><span class="zh">斜率 $2f_0/c$</span></div><div class="rv" id="l4sl">— <small>Hz per m s⁻¹</small></div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> $f_0=20.6$ GHz, $c=3.00\times10^8$ m s⁻¹ — exactly the book's speed-gun numbers (Worked example C5.2). At $v=36$ m s⁻¹ the beat should be $4.96$ kHz. <b>Do it yourself:</b> record $v=10,20,30,40$ m s⁻¹; plot $\Delta f$ against $v$ and check the gradient is $2f_0/c\approx137$ Hz per m s⁻¹. (Approaching target gives the same beat magnitude; a negative sign only marks direction.)</span><span class="zh"><b>实验逻辑：</b>$f_0=20.6$ GHz、$c=3.00\times10^8$ m s⁻¹——正是书中测速枪例题 C5.2 的数据。$v=36$ m s⁻¹ 时拍频应为 $4.96$ kHz。<b>自己动手：</b>记录 $v=10,20,30,40$ m s⁻¹，作 $\Delta f$–$v$ 图，检验斜率 $2f_0/c\approx137$ Hz per m s⁻¹。（迎面而来拍频大小相同，负号仅表示方向。）</span></div>
+    </section>
+
+    <section class="card" id="derive">
+      <div class="k"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></div>
+      <h2><span class="en">Where each Doppler sign comes from (sound vs light)</span><span class="zh">多普勒每个正负号的来历（声波 vs 光）</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Derivation, line by line</span><span class="zh">逐步推导</span></h4><ol><li><span class="en">Source moving toward observer at $u_s$: wavefronts emitted during time $t$ are compressed into length $(v-u_s)t$; dividing by $N=ft$ gives $\lambda'=(v-u_s)/f$.</span><span class="zh">波源以 $u_s$ 靠近：时间 $t$ 内发出的波前被压在长 $(v-u_s)t$ 内；除以 $N=ft$ 得 $\lambda'=(v-u_s)/f$。</span></li><li><span class="en">Observer hears $f'=v/\lambda'=fv/(v-u_s)$; away: replace $u_s\to-u_s$ → $fv/(v+u_s)$.</span><span class="zh">观察者听到 $f'=v/\lambda'=fv/(v-u_s)$；远离把 $u_s$ 换号 → $fv/(v+u_s)$。</span></li><li><span class="en">Observer moving toward source at $u_o$: relative speed past wavefronts is $v+u_o$, so $f'=(v+u_o)/\lambda=f(v+u_o)/v$.</span><span class="zh">观察者以 $u_o$ 靠近：相对波前速度 $v+u_o$，故 $f'=(v+u_o)/\lambda=f(v+u_o)/v$。</span></li><li><span class="en">Light has no medium; for $v\ll c$, $\Delta f/f=\Delta\lambda/\lambda\approx v/c$. Receding → longer $\lambda$ (redshift).</span><span class="zh">光无介质；$v\ll c$ 时 $\Delta f/f=\Delta\lambda/\lambda\approx v/c$。退行 → $\lambda$ 变长（红移）。</span></li></ol></div>
+        <div class="mini"><h4><span class="en">Using the formulas &amp; avoiding slips</span><span class="zh">公式用法与易错点</span></h4><ul><li><span class="en">Source moves → $u_s$ in the denominator; observer moves → $u_o$ in the numerator. The sign that gives 'toward' raises $f'$.</span><span class="zh">波源动 → $u_s$ 在分母；观察者动 → $u_o$ 在分子。使「靠近」的符号使 $f'$ 升高。</span></li><li><span class="en">Sound velocities are measured relative to the air, and motion along the line joining source and observer. Light: use relative velocity, never the sound formula.</span><span class="zh">声速相对空气，且运动沿连线。光用相对速度，绝不用声波公式。</span></li><li><span class="en">Mach number $M=u_s/v$; for $M>1$, shock half-angle $\sin\theta=v/u_s=1/M$ (derive from wavefronts trailing behind).</span><span class="zh">马赫数 $M=u_s/v$；$M>1$ 激波半角 $\sin\theta=v/u_s=1/M$（由落后波前几何得）。</span></li><li><span class="en">A stationary source still gives $f'=f$; the source frequency never changes — only the received frequency does.</span><span class="zh">波源静止仍有 $f'=f$；波源发射频率始终不变，变的只是接收到频率。</span></li></ul></div>
+      </div>
+      <div class="eq"><span>$$f'=f\frac{v}{v\mp u_s},\quad f'=f\frac{v\pm u_o}{v},\quad \frac{\Delta\lambda}{\lambda}\approx\frac vc\ (v\ll c),\quad M=\frac{u_s}{v},\quad \sin\theta=\frac1M$$</span><span class="tag">derivation chain</span></div>
+      <p><span class="en">Two quick checks — cover the answer, solve, then compare.</span><span class="zh">两道即时自检——先遮住答案自己算，再对照。</span></p>
+      <div class="qlist"><div class="q"><div class="qhead"><span class="qno">C1</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A 700 Hz siren approaches a stationary listener at 34 m s⁻¹; $v=340$ m s⁻¹. Find the heard frequency, then the frequency after it passes.</span><span class="zh">700 Hz 警笛以 34 m s⁻¹ 靠近静止听者，$v=340$。求听到频率及驶离后的频率。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$f'=700(340)/(306)=777.8$ Hz; after: $700(340)/(374)=636.4$ Hz.</span><span class="zh">$f'=778$ Hz；驶离后 $636$ Hz。</span></p></div></details></div><div class="q"><div class="qhead"><span class="qno">C2</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A galaxy's spectral line is observed at 784 nm while its rest wavelength is 700 nm. Estimate its recessional speed.</span><span class="zh">星系谱线静止波长 700 nm，观测 784 nm，估算退行速度。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$\Delta\lambda/\lambda=84/700=0.120$; $v\approx0.120c=3.6\times10^7$ m s⁻¹ (model assumes $v\ll c$; actual redshift is relativistic).</span><span class="zh">$\Delta\lambda/\lambda=0.120$；$v\approx0.120c=3.6\times10^7$ m s⁻¹（模型用 $v\ll c$）。</span></p></div></details></div></div>
+    </section>
+
+        <section class="card bookex" id="bookex">
+      <div class="k"><span class="en">Allum · Worked examples</span><span class="zh">教材例题</span></div>
+      <h2><span class="en">The book's own worked examples</span><span class="zh">书中例题原解</span></h2>
+      <p><span class="en">All four worked examples from <em>Physics for the IB Diploma</em> (Allum, 3rd ed.) for this subtopic, kept in the book's order, data and method — a passing train, a police speed gun, galactic redshift, and a moving sound source at two temperatures.</span><span class="zh">《Physics for the IB Diploma》（Allum，第 3 版）本节全部四道例题，保留原书顺序、数据与解法——驶过的火车、警用测速枪、星系红移、两种气温下的运动声源。</span></p>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example C5.1</span><span class="bexpage">p. 402</span></div>
+        <div class="bexq">
+          <p><span class="en">A train travelling at a constant speed approaches a station where it will not stop. The driver of the train sounds a warning horn, of frequency $200$ Hz, as the train approaches and then passes through the station. Sketch graphs (on the same axes) to show how the frequency heard by: <b>a</b> the driver varies with time <b>b</b> the people at the station varies with time.</span><span class="zh">一列匀速行驶的火车驶近但不停靠车站。司机在驶近并穿过车站时鸣笛，频率 $200$ Hz。在同一坐标上画图表示：<b>a</b> 司机听到的频率随时间变化；<b>b</b> 站台上的人听到的频率随时间变化。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="en">The driver hears the constant frequency of $200$ Hz at all times (the source is at rest relative to the driver). The people at the station hear a frequency higher than $200$ Hz while the train approaches, dropping suddenly to a frequency lower than $200$ Hz as it passes (Figure C5.4). There is a sudden change, not a gradual one, because the relative motion reverses at the moment of passage.</span><span class="zh">司机始终听到恒定的 $200$ Hz（波源相对司机静止）。站台上的人在火车驶近时听到高于 $200$ Hz 的频率，驶过时突降到低于 $200$ Hz 的频率（图 C5.4）。变化是突变的而不是渐变的，因为相对运动方向在经过瞬间反转。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">"Top tip" from the book: direct approach/recession gives a sudden jump in frequency as the source passes; a gradual change only happens when the motion does not pass close to the observer. The source frequency never changes — only the received one.</span><span class="zh">书中「Top tip」：正对驶近/远离的波源经过时频率突变；只有运动不靠近观察者时才是渐变。波源频率始终不变——变的只是接收频率。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example C5.2</span><span class="bexpage">p. 405</span></div>
+        <div class="bexq">
+          <p><span class="en"><b>a</b> Calculate the change of frequency which will be detected by a police speed gun using a frequency of $20.6$ GHz when it is directed at a car moving directly away at a speed of $130$ km h⁻¹ ($36.1$ m s⁻¹). <b>b</b> State what change of frequency would be detected if the vehicle was moving directly <em>towards</em> the speed gun, at the same speed.</span><span class="zh"><b>a</b> 警用测速枪频率 $20.6$ GHz，正对以 $130$ km h⁻¹（$36.1$ m s⁻¹）远离的汽车，求探测到的频率变化。<b>b</b> 若汽车以同样速率正对测速枪驶来，频率变化如何？</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $\dfrac{\Delta f}{f_0}=\dfrac{2v}{c}$</p>
+          <p>$\Delta f=2\times36.1\times\dfrac{20.6\times10^9}{3.00\times10^8}=4.96\times10^3$ Hz <span class="en">(decrease)</span><span class="zh">（减小）</span></p>
+          <p><span class="part">b</span> <span class="en">The same magnitude as in part <b>a</b>, but the frequency would increase, rather than decrease.</span><span class="zh">变化大小与 <b>a</b> 相同，但频率增大而非减小。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">The factor 2 is because the wave travels <em>to</em> the car and back: double Doppler shift for radar. $\Delta f/f=2v/c$ requires $v\ll c$; the shift is tiny (kHz for GHz) but measurable as a beat.</span><span class="zh">因子 2 来自波射往返：雷达是双程多普勒。$\Delta f/f=2v/c$ 要求 $v\ll c$；频移很小（GHz 对应 kHz）但可用拍频测出。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example C5.3</span><span class="bexpage">p. 407</span></div>
+        <div class="bexq">
+          <p><span class="en">A line in the hydrogen spectrum has a wavelength of $4.86\times10^{-7}$ m. When detected on Earth from a distant galaxy, the same line has a wavelength of $5.21\times10^{-7}$ m. Determine the speed with which the galaxy is moving away from Earth. This is commonly called its <em>recession speed</em>.</span><span class="zh">氢光谱某谱线波长为 $4.86\times10^{-7}$ m。在地球上观测某遥远星系，同一谱线波长为 $5.21\times10^{-7}$ m。求该星系远离地球的速度，即<em>退行速度</em>。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p>$\Delta\lambda=(5.21\times10^{-7})-(4.86\times10^{-7})=3.5\times10^{-8}$ m</p>
+          <p>$\dfrac{\Delta\lambda}{\lambda}\simeq\dfrac{v}{c}$</p>
+          <p>$\dfrac{3.5\times10^{-8}}{4.86\times10^{-7}}=\dfrac{v}{3.00\times10^8}$</p>
+          <p>$v=2.16\times10^7$ m s⁻¹</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Redshift: $\lambda$ increases, so $\Delta\lambda>0$ means receding. $\Delta\lambda/\lambda$ is dimensionless; the low-speed formula $\Delta\lambda/\lambda\approx v/c$ is what the book expects here.</span><span class="zh">红移：$\lambda$ 变长，$\Delta\lambda>0$ 表示退行。$\Delta\lambda/\lambda$ 无量纲；课本在此用低速式 $\Delta\lambda/\lambda\approx v/c$。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example C5.4</span><span class="bexpage">p. 410</span></div>
+        <div class="bexq">
+          <p><span class="en"><b>a</b> A source of sound emitting a frequency of $480$ Hz is moving directly towards a stationary observer at $50.0$ m s⁻¹. If it is a hot day and the speed of sound is $350$ m s⁻¹, calculate the frequency received. <b>b</b> What frequency would be heard on a cold day when the speed of sound was $330$ m s⁻¹? <b>c</b> Explain why the speed of sound is less on a colder day.</span><span class="zh"><b>a</b> 声源频率 $480$ Hz，以 $50.0$ m s⁻¹ 正对静止观察者运动。炎热日声速 $350$ m s⁻¹，求接收频率。<b>b</b> 寒冷日声速 $330$ m s⁻¹ 时听到的频率？<b>c</b> 解释为何较冷天气声速更小。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $f'=f\left(\dfrac{v}{v-u_s}\right)=\dfrac{(480\times350)}{(350-50)}=560$ Hz</p>
+          <p><span class="part">b</span> $f'=\dfrac{(480\times330)}{(330-50)}=566$ Hz</p>
+          <p><span class="part">c</span> <span class="en">Sound is transferred through air by moving air molecules. On a colder day the molecules will have a lower average speed.</span><span class="zh">声音靠空气分子的运动传递。较冷天气分子平均速率更低。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Moving source → $u_s$ in the <em>denominator</em> with a minus sign for approach (higher $f$). The Doppler formula changes $f$ via the ratio $v/(v-u_s)$, so the answer depends on $v$ too — $566$ Hz vs $560$ Hz — even though the source frequency is unchanged.</span><span class="zh">运动波源 → $u_s$ 在<em>分母</em>，靠近取减号（$f$ 升高）。多普勒式通过比值 $v/(v-u_s)$ 改频，故结果也依赖 $v$——$566$ Hz 与 $560$ Hz 不同，尽管波源频率不变。</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="exam">
+      <div class="k"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></div>
+      <h2><span class="en">Doppler mark-scheme habits</span><span class="zh">多普勒题得分习惯</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Do</span><span class="zh">应该</span></h4>
+          <ol>
+            <li class="en">Decide first whether it is the source or the observer that moves — then pick the formula.</li>
+            <li class="en">Use the sign that gives higher frequency for "toward".</li>
+            <li class="en">In explanations, describe wavefront compression/stretching ahead/behind, not "the waves speed up".</li>
+            <li class="en">For light use $\Delta\lambda/\lambda=v/c$ (for $v\ll c$); positive Δλ = redshift = receding.</li>
+            <li class="en">For shock waves use $M=u_s/v$ and $\sin\theta=v/u_s$.</li>
+          </ol>
+          <ol class="zh">
+            <li>先判断动的是波源还是观察者，再选公式。</li>
+            <li>用「靠近时频率升高」确定符号。</li>
+            <li>解释题写波前的压缩/拉伸，不要说「波变快了」。</li>
+            <li>光用 $\Delta\lambda/\lambda=v/c$（$v\ll c$）；Δλ 为正即红移＝退行。</li>
+            <li>激波题用 $M=u_s/v$ 与 $\sin\theta=v/u_s$。</li>
+          </ol></div>
+        <div class="mini"><h4><span class="en">Traps</span><span class="zh">陷阱</span></h4>
+          <ol>
+            <li class="en">Putting $u_s$ in the numerator or $u_o$ in the denominator.</li>
+            <li class="en">Using the sound formula for starlight.</li>
+            <li class="en">Mixing up redshift and blueshift: receding → longer λ → red.</li>
+            <li class="en">Forgetting that the source frequency itself does not change.</li>
+            <li class="en">For Mach cone using $\tan\theta$ or $\cos\theta$ instead of $\sin\theta=v/u_s$.</li>
+            <li class="en">For sound, measuring speeds relative to the source instead of the air.</li>
+          </ol>
+          <ol class="zh">
+            <li>把 $u_s$ 放进分子、$u_o$ 放进分母。</li>
+            <li>用声波公式处理星光。</li>
+            <li>混淆红移与蓝移：退行 → λ 变长 → 红。</li>
+            <li>忘记波源自身频率并未改变。</li>
+            <li>马赫锥用 $\tan\theta$ 或 $\cos\theta$ 而不是 $\sin\theta=v/u_s$。</li>
+            <li>声波速度相对波源而不是空气。</li>
+          </ol></div>
+      </div>
+      <div class="eq"><span>$$f'=f\frac{v}{v\mp u_s},\quad f'=f\frac{v\pm u_o}{v},\quad M=\frac{u_s}{v},\quad \sin\theta=\frac{1}{M},\quad \frac{\Delta\lambda}{\lambda}\approx\frac{v}{c}\ (v\ll c)$$</span><span class="tag">formula bank</span></div>
+    </section>
+
+    <section class="card" id="practice">
+      <div class="k"><span class="en">Practice</span><span class="zh">仿真练习</span></div>
+      <h2><span class="en">Six exam-style questions with full solutions</span><span class="zh">六道仿真题（含完整解答与评分点）</span></h2>
+      <div class="qlist">
+        <div class="q">
+          <div class="qhead"><span class="qno">Q1</span><span class="qtag">MCQ · 1 mark</span><span class="qtag ao">AO1</span></div>
+          <div class="qtext">
+            <p class="en">A source emits sound of frequency 600 Hz and moves toward a stationary observer at 30 m s⁻¹. The speed of sound is 340 m s⁻¹. What frequency does the observer hear?</p>
+            <p class="zh">波源发射 600 Hz 声波，以 30 m s⁻¹ 朝静止观察者运动，声速 340 m s⁻¹。观察者听到的频率是多少？</p>
+            <ul class="choices"><li><b>A</b> 550 Hz</li><li><b>B</b> 600 Hz</li><li><b>C</b> 658 Hz</li><li><b>D</b> 720 Hz</li></ul>
+          </div>
+          <details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary>
+            <div class="solbody"><p><span class="ansline">Ans C</span></p>
+              <p class="en">Source toward: $f'=f\dfrac{v}{v-u_s}=600\times\dfrac{340}{340-30}=658$ Hz.</p>
+              <p class="zh">波源靠近：$f'=600\times\dfrac{340}{310}=658$ Hz。</p></div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q2</span><span class="qtag">Ambulance · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">An ambulance siren emits 500 Hz. The ambulance moves at 25.0 m s⁻¹ past a stationary observer. Take $v=340$ m s⁻¹. Calculate (a) the frequency heard while approaching, (b) the frequency heard after passing (receding), (c) the change in frequency as it passes.</p>
+            <p class="zh">救护车警笛 500 Hz，以 25.0 m s⁻¹ 经过静止观察者，$v=340$ m s⁻¹。求 (a) 接近时听到的频率；(b) 驶离后的频率；(c) 经过时频率的变化。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $f'=500\times340/(340-25.0)=539.7$ Hz ≈ 540 Hz [2].</p>
+              <p class="en">(b) $f'=500\times340/(340+25.0)=465.8$ Hz ≈ 466 Hz [1].</p>
+              <p class="en">(c) Drop = 539.7 − 465.8 ≈ 74 Hz [1]. (Note: the source itself keeps emitting 500 Hz throughout.)</p>
+              <p class="zh">(a) $f'=539.7$ Hz ≈ 540 Hz；(b) $f'=465.8$ Hz ≈ 466 Hz；(c) 下降约 74 Hz（波源本身始终发 500 Hz）。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q3</span><span class="qtag">Moving observer · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A stationary loudspeaker emits a 450 Hz tone. A car drives directly toward it at 20.0 m s⁻¹, then directly away at the same speed. Take $v=340$ m s⁻¹. (a) Calculate the frequency heard in each case. (b) Explain why the wavelength in the air is the same in both cases.</p>
+            <p class="zh">静止扬声器发出 450 Hz 声音。汽车先以 20.0 m s⁻¹ 正对扬声器驶来，再以同速驶离。$v=340$ m s⁻¹。(a) 求两种情况听到的频率；(b) 解释为什么空气中波长两种情况相同。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) Toward: $f'=f(v+u_o)/v=450\times360/340=476.5$ Hz ≈ 476 Hz [1–2]. Away: $f'=450\times320/340=423.5$ Hz ≈ 424 Hz [1].</p>
+              <p class="en">(b) The source is stationary, so the emitted wavefronts are spaced by $\lambda=v/f=340/450=0.756$ m in the air; the observer's motion changes the rate at which wavefronts are met, not the spacing [1].</p>
+              <p class="zh">(a) 靠近：$f'=476.5$ Hz；远离：$f'=423.5$ Hz；(b) 波源静止，空气中波前间距 $\lambda=v/f=0.756$ m 不变；观察者运动改变的是遇到波前的速率，而不是间距。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q4</span><span class="qtag">Galaxy redshift · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">The Hα line has a rest wavelength of 656.3 nm. In the spectrum of a distant galaxy the same line is observed at 689.1 nm. (a) Calculate the redshift $\Delta\lambda/\lambda$. (b) Determine the recessional speed of the galaxy. (c) State whether the galaxy is approaching or receding.</p>
+            <p class="zh">Hα 线静止波长 656.3 nm，在遥远星系光谱中观测到位于 689.1 nm。(a) 求红移 $\Delta\lambda/\lambda$；(b) 求星系退行速度；(c) 判断星系靠近还是远离。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $\Delta\lambda=689.1-656.3=32.8$ nm; $\Delta\lambda/\lambda=32.8/656.3=0.04998\approx0.0500$ [1–2].</p>
+              <p class="en">(b) $v\approx c\,\Delta\lambda/\lambda=3.00\times10^8\times0.0500=1.50\times10^7$ m s⁻¹ $=1.50\times10^4$ km s⁻¹ [1].</p>
+              <p class="en">(c) Wavelength increased (shifted to red) → receding [1].</p>
+              <p class="zh">(a) $\Delta\lambda/\lambda=0.0500$；(b) $v=1.50\times10^7$ m s⁻¹；(c) 波长变长（红移）→ 退行。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q5</span><span class="qtag">Shock wave · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A jet aircraft flies horizontally at a speed of 510 m s⁻¹ at a height where the speed of sound is 340 m s⁻¹. (a) Calculate its Mach number. (b) Calculate the half-angle of the shock cone. (c) Explain why a person on the ground hears a sonic boom when the cone sweeps over them, even if the aircraft is already far ahead.</p>
+            <p class="zh">喷气机以 510 m s⁻¹ 水平飞行，所在高度声速 340 m s⁻¹。(a) 求马赫数；(b) 求激波锥半角；(c) 解释为什么即使飞机已飞远，激波锥扫过时地面的人仍听到音爆。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $M=u_s/v=510/340=1.50$ [1].</p>
+              <p class="en">(b) $\sin\theta=v/u_s=1/M=1/1.50=0.667$ → $\theta=41.8^\circ$ [2].</p>
+              <p class="en">(c) All the wavefronts pile up on the conical shock surface, which travels with the aircraft; when the surface reaches the observer there is an abrupt, large pressure change heard as a boom [1].</p>
+              <p class="zh">(a) $M=1.50$；(b) $\sin\theta=1/M$ → $\theta=41.8^\circ$；(c) 所有波前堆在随飞机移动的锥形激波面上，锥面到达观察者时压强突变，听到音爆。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q6</span><span class="qtag">Explain · 4 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext">
+            <p class="en">A person standing beside a road hears a passing car's horn change pitch as it goes by, even though the horn emits a constant frequency. Explain this observation using wavefronts and the Doppler effect.</p>
+            <p class="zh">站在路边的人听到经过汽车的喇叭音调发生变化，而喇叭本身发出恒定频率。用波前与多普勒效应解释。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">As the car approaches, each successive wavefront is emitted from a point closer to the observer, so the wavefronts ahead of the car are compressed: shorter wavelength, higher observed frequency ($f'=fv/(v-u_s)$) — higher pitch [2].</p>
+              <p class="en">After passing, each wavefront is emitted farther away, so the wavefronts are stretched: longer wavelength, lower observed frequency ($f'=fv/(v+u_s)$) — lower pitch [1]. The horn's emitted frequency never changes; only the relative motion changes the spacing of the wavefronts reaching the observer [1].</p>
+              <p class="zh">汽车接近时，后续波前在更靠近观察者的位置发出，前方波前被压缩：波长变短、观测频率升高（$f'=fv/(v-u_s)$）——音调变高。经过后，波前在更远处发出而被拉伸：波长变长、频率降低（$f'=fv/(v+u_s)$）——音调变低。喇叭频率始终不变，只是相对运动改变了到达观察者的波前间距。</p>
+            </div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="pastpapers">
+      <div class="k"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></div>
+      <h2><span class="en">Real IB questions on the Doppler effect</span><span class="zh">多普勒效应真题</span></h2>
+      <p class="en">New-syllabus questions from the 2025–2026 papers. Click a row to preview the original question-paper PDF right here (full-screen viewer, with a new-tab link inside).</p>
+      <p class="zh">取自 2025–2026 新大纲试卷，点击任意一行即在页面内全屏预览原卷 PDF（查看器右上角也可新标签打开）。</p>
+      <div class="pplist">
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ3 · Q22</span><span class="mk">1 mark</span><span class="ans">Ans B</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">22. What is correct about the spectrum of a galaxy that is moving away from Earth? A. Spectral lines are shifted towards blue. B. Spectral lines are…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ3 · Q23</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">23. A train approaches a station at speed v 5 , where v is the speed of sound in air. A sound of wavelength λ is emitted from the train. What is the…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_SL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A SL TZ3 · Q16</span><span class="mk">1 mark</span><span class="ans">Ans B</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">16. What is correct about the spectrum of a galaxy that is moving away from Earth? A. Spectral lines are shifted towards blue. B. Spectral lines are…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A HL TZ1 · Q23</span><span class="mk">1 mark</span><span class="ans">Ans B</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">23. A source S of a sound wave is moving at a constant velocity along a line joining stationary observers X and Y. The diagram shows consecutive…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A HL TZ3 · Q25</span><span class="mk">1 mark</span><span class="ans">Ans D</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">25. A source moving with speed v away from a stationary observer emits light of wavelength λ. The wavelength received by the observer is λ + Δλ. The…</span></a>
+      </div>
+      <p class="pastnote"><span class="en">Tip: for MCQs on galaxy spectra, decide the direction of shift first (red = receding), then match to the wording.</span><span class="zh">提示：星系光谱选择题先判断移动方向（红移 = 退行），再对照选项措辞。</span></p>
+    </section>
+
+    <nav class="pagenav" id="pagenav"><!-- PAGENAV:START -->
+<a class="pv" href="c4-standing-waves-and-resonance.html"><small>← Previous · 上一节</small><span class="en">§C.4 Standing waves and resonance</span><span class="zh">§C.4 驻波与共振</span></a>
+<a class="pv home" href="../index.html">Contents · 目录</a>
+<a class="pv next" href="d1-gravitational-fields.html"><small>Next · 下一节 →</small><span class="en">§D.1 Gravitational fields</span><span class="zh">§D.1 引力场</span></a>
+<!-- PAGENAV:END --></nav>
+  </main>
+</div>
+
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../assets/ibphys.js"></script>
+<script>
+IBPInitTopic();
+
+/* ===== LAB 1 · Moving source wavefronts ===== */
+(function(){
+  var cv=document.getElementById('cv1'), $=function(id){return document.getElementById(id)};
+  var uEl=$('l1u'), playBtn=$('l1play'), resetBtn=$('l1reset');
+  var W=820, H=430, V=70; // px/s wave speed
+  var F=500, VSOUND=340;
+  var st={t:0, waves:[], nextEmit:0, playing:true, last:0, raf:0};
+  var X0=120, YC=215, TMAX=6.4;
+  function P(){return {m:+uEl.value};}
+  function reset(){
+    st.t=0; st.waves=[]; st.nextEmit=0; st.last=0;
+    // pre-populate wavefronts emitted before t = 0 so the pattern is visible at once
+    var m=+uEl.value, u=m*V;
+    for(var k=10;k>=1;k--){
+      var te=-0.55*k;
+      st.waves.push({x:X0+u*te, t:te});
+    }
+  }
+  function update(){
+    var p=P(), m=p.m, u=m*VSOUND;
+    $('l1uv').textContent=m.toFixed(2);
+    if(m<1){
+      var fa=F*VSOUND/(VSOUND-u), fb=F*VSOUND/(VSOUND+u);
+      var la=(VSOUND-u)/F, lb=(VSOUND+u)/F;
+      $('l1rfa').innerHTML=fa.toFixed(0)+' <small>Hz</small>';
+      $('l1rfb').innerHTML=fb.toFixed(0)+' <small>Hz</small>';
+      $('l1rla').innerHTML=la.toFixed(3)+' <small>m</small>';
+      $('l1rmc').innerHTML='—';
+      $('b1f').textContent='f ahead = '+fa.toFixed(0)+' Hz';
+    } else {
+      var ang=Math.asin(1/m)*180/Math.PI;
+      $('l1rfa').innerHTML='<span style="font-size:12px">shock first</span>';
+      $('l1rfb').innerHTML=(F*VSOUND/(VSOUND+u)).toFixed(0)+' <small>Hz</small>';
+      $('l1rla').innerHTML='<span style="font-size:12px">—</span>';
+      $('l1rmc').innerHTML=ang.toFixed(1)+' <small>°</small>';
+      $('b1f').textContent='M = '+m.toFixed(2)+' · θ = '+ang.toFixed(1)+'°';
+    }
+    $('b1m').textContent=(m<1?'Mach ':'Mach ')+m.toFixed(2);
+    $('b1m').className='badge '+(m<1?'amber':'rose');
+    playBtn.textContent = st.playing ? '❚❚ '+IBP.t('Pause','暂停') : '▶ '+IBP.t('Play','播放');
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var p=P(), m=p.m, u=m*V, xs=X0+u*st.t, ys=YC;
+    // wavefront circles
+    for(var i=0;i<st.waves.length;i++){
+      var w=st.waves[i], r=V*(st.t-w.t);
+      if(r<1) continue;
+      var alpha=Math.max(0.18, 0.85 - r/(V*TMAX)*0.55);
+      c.strokeStyle='rgba(56,189,248,'+alpha.toFixed(2)+')'; c.lineWidth=1.8;
+      c.beginPath(); c.arc(w.x,YC,r,0,6.3); c.stroke();
+    }
+    // Mach cone
+    if(m>1 && st.t>0.2){
+      var alphaC=Math.asin(1/m), Lc=700;
+      var ang1=Math.PI-alphaC, ang2=Math.PI+alphaC;
+      c.strokeStyle='rgba(251,113,133,.9)'; c.lineWidth=2.4; c.setLineDash([9,5]);
+      c.beginPath(); c.moveTo(xs,ys); c.lineTo(xs+Lc*Math.cos(ang1), ys+Lc*Math.sin(ang1));
+      c.moveTo(xs,ys); c.lineTo(xs+Lc*Math.cos(ang2), ys+Lc*Math.sin(ang2)); c.stroke(); c.setLineDash([]);
+      IBP.label(c, IBP.t('shock / Mach cone','激波 / 马赫锥'), xs+Lc*Math.cos(ang1)*0.5-8, ys+Lc*Math.sin(ang1)*0.5+4, {color:'#fda4af',size:12,align:'right'});
+      IBP.label(c, 'θ = '+(alphaC*180/Math.PI).toFixed(1)+'°', xs-70, ys-24, {color:'#fda4af',size:11.5,align:'right'});
+    }
+    // source
+    c.fillStyle='rgba(251,191,36,.22)'; c.beginPath(); c.arc(xs,ys,17,0,6.3); c.fill();
+    c.fillStyle='#fbbf24'; c.beginPath(); c.arc(xs,ys,9,0,6.3); c.fill();
+    if(m>0.01){
+      IBP.arrow(c, xs+18, ys-34, xs+18+Math.min(60,m*34), ys-34, '#fde68a', 2.4, 8);
+      IBP.label(c, 'u_s = '+(m*VSOUND).toFixed(0)+' m s⁻¹', xs+20, ys-48, {color:'#fde68a',size:11.5});
+    }
+    // ahead/behind wavelength indicators
+    if(m<1){
+      IBP.label(c, IBP.t('stretched behind → lower f','后方拉伸 → 频率更低'), 60, 42, {color:'#a5b4fc',size:12});
+      IBP.label(c, IBP.t('compressed ahead → higher f','前方压缩 → 频率更高'), W-50, 42, {color:'#7dd3fc',size:12,align:'right'});
+      // brackets near right/left of source
+      var la=V/F*(1-m);
+      if(la>4){
+        c.strokeStyle='rgba(125,211,252,.8)'; c.lineWidth=1.6;
+        var bx1=Math.min(xs+40,W-70), bx2=Math.min(bx1+la*1.8, W-40);
+        c.beginPath(); c.moveTo(bx1,ys+42); c.lineTo(bx2,ys+42); c.moveTo(bx1,ys+36); c.lineTo(bx1,ys+48); c.moveTo(bx2,ys+36); c.lineTo(bx2,ys+48); c.stroke();
+        IBP.label(c, 'λ′ = '+((VSOUND-u)/F).toFixed(2)+' m', (bx1+bx2)/2, ys+58, {color:'#7dd3fc',size:11,align:'center'});
+      }
+    } else {
+      IBP.label(c, IBP.t('source outruns its own wavefronts — no sound arrives ahead before the shock','波源跑在所有波前之前——激波到达前前方收不到声音'), 60, 42, {color:'#fda4af',size:12});
+    }
+    // baseline
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('v = 340 m s⁻¹   f = 500 Hz   '+IBP.t('ring spacing = one wavelength','圆环间距 = 一个波长'), 60, H-20);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function loop(ts){
+    if(!st.last) st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    if(st.playing){
+      st.t+=dt;
+      if(st.t>=st.nextEmit){
+        st.waves.push({x:X0+P().m*V*st.nextEmit, t:st.nextEmit});
+        st.nextEmit+=0.55;
+        if(st.waves.length>20) st.waves.shift();
+      }
+      if(st.t>TMAX){ reset(); }
+      redraw();
+    }
+    st.raf=requestAnimationFrame(loop);
+  }
+  playBtn.addEventListener('click',function(){ st.playing=!st.playing; st.last=0; update(); });
+  resetBtn.addEventListener('click',function(){ reset(); update(); redraw(); });
+  uEl.addEventListener('input',function(){ reset(); update(); redraw(); });
+  IBP.onLang(function(){update(); redraw();});
+  reset(); update(); st.raf=requestAnimationFrame(loop);
+})();
+
+/* ===== LAB 2 · Redshift explorer ===== */
+(function(){
+  var cv=document.getElementById('cv2'), $=function(id){return document.getElementById(id)};
+  var vEl=$('l2v');
+  var W=820, H=430, C=299792.458;
+  var LINES=[410.2,434.0,486.1,656.3];
+  var LMIN=380, LMAX=780;
+  function toRGB(wl){
+    var r=0,g=0,b=0;
+    if(wl<440){r=-(wl-440)/60; b=1;}
+    else if(wl<490){g=(wl-440)/50; b=1;}
+    else if(wl<510){g=1; b=-(wl-510)/20;}
+    else if(wl<580){r=(wl-510)/70; g=1;}
+    else if(wl<645){r=1; g=-(wl-645)/65;}
+    else {r=1; g=0;}
+    function f(x){return Math.round(255*Math.max(0,Math.min(1,x)));}
+    return 'rgb('+f(r)+','+f(g)+','+f(b)+')';
+  }
+  function P(){return {v:+vEl.value};}
+  function calc(){
+    var p=P(), beta=p.v/C, shift=1+beta;
+    return {p:p, beta:beta, shift:shift};
+  }
+  function update(){
+    var q=calc(), p=q.p;
+    $('l2vv').textContent=p.v;
+    $('l2rb').textContent=q.beta.toFixed(4);
+    $('l2rs').textContent=q.beta.toFixed(4);
+    var ha=656.3*q.shift;
+    $('l2rha').innerHTML=ha.toFixed(1)+' <small>nm</small>';
+    var dl=ha-656.3;
+    $('l2rd').innerHTML=(dl>=0?'+':'')+dl.toFixed(1)+' <small>nm</small>';
+    $('b2z').textContent='Δλ/λ ≈ '+q.beta.toFixed(3);
+    if(p.v>500){ $('b2dir').textContent=IBP.t('receding · redshift','退行 · 红移'); $('b2dir').className='badge green'; }
+    else if(p.v<-500){ $('b2dir').textContent=IBP.t('approaching · blueshift','靠近 · 蓝移'); $('b2dir').className='badge amber'; }
+    else { $('b2dir').textContent=IBP.t('at rest · no shift','静止 · 无频移'); $('b2dir').className='badge'; }
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc(), p=q.p, x0=70, x1=W-60, sw=x1-x0;
+    function X(l){ return x0+(l-LMIN)/(LMAX-LMIN)*sw; }
+    // rainbow strips
+    var yTop=100, yBot=245, hStrip=48;
+    for(var px=0;px<sw;px++){
+      var wl=LMIN+(px/sw)*(LMAX-LMIN);
+      c.fillStyle=toRGB(wl);
+      c.fillRect(x0+px,yTop,1,hStrip);
+      c.fillRect(x0+px,yBot,1,hStrip);
+    }
+    // strip frames
+    c.strokeStyle='rgba(226,232,240,.5)'; c.lineWidth=1.4;
+    c.strokeRect(x0,yTop,sw,hStrip); c.strokeRect(x0,yBot,sw,hStrip);
+    // rest lines
+    LINES.forEach(function(l){
+      c.strokeStyle='rgba(2,6,23,.92)'; c.lineWidth=2.4;
+      c.beginPath(); c.moveTo(X(l),yTop+3); c.lineTo(X(l),yTop+hStrip-3); c.stroke();
+    });
+    // observed lines
+    LINES.forEach(function(l){
+      var lo=l*q.shift;
+      if(lo<LMIN||lo>LMAX) return;
+      c.strokeStyle='rgba(2,6,23,.92)'; c.lineWidth=2.8;
+      c.beginPath(); c.moveTo(X(lo),yBot+3); c.lineTo(X(lo),yBot+hStrip-3); c.stroke();
+      // shift arrow from rest position
+      var xr=Math.max(x0,Math.min(x1,X(l))), xo=X(lo);
+      c.strokeStyle='rgba(251,191,36,.75)'; c.lineWidth=1.4; c.setLineDash([4,4]);
+      c.beginPath(); c.moveTo(xr,yTop+hStrip+4); c.lineTo(xr,yBot-4); c.stroke();
+    });
+    c.setLineDash([]);
+    // labels
+    c.fillStyle='#cbd5e1'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText(IBP.t('Laboratory rest spectrum (H Balmer lines)','实验室静止光谱（氢巴耳末线）'), x0, yTop-8);
+    c.fillText(IBP.t('Observed galaxy spectrum','观测到的星系光谱'), x0, yBot-8);
+    // wavelength ticks
+    c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.fillStyle='#94a3b8'; c.textAlign='center'; c.textBaseline='top';
+    for(var wl=400;wl<=750;wl+=50){
+      c.beginPath(); c.strokeStyle='rgba(148,163,184,.6)'; c.lineWidth=1;
+      c.moveTo(X(wl),yBot+hStrip); c.lineTo(X(wl),yBot+hStrip+6); c.stroke();
+      c.fillText(wl, X(wl), yBot+hStrip+9);
+    }
+    c.textAlign='right'; c.fillText(IBP.t('wavelength / nm','波长 / nm'), x1, yBot+hStrip+26);
+    // label only H-alpha above the rest strip (other lines are too close to label)
+    c.textAlign='center'; c.fillStyle='#e2e8f0'; c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textBaseline='bottom';
+    c.fillText('Hα 656', X(656.3), yTop-22);
+    // current shift arrow
+    var dir = p.v>=0 ? 1 : -1;
+    // velocity vector / galaxy icon
+    var gx=110, gy=365;
+    c.fillStyle='rgba(167,139,250,.25)'; c.beginPath(); c.ellipse(gx,gy,26,14,-0.3,0,6.3); c.fill();
+    c.fillStyle='#a78bfa'; c.beginPath(); c.arc(gx,gy,6,0,6.3); c.fill();
+    if(Math.abs(p.v)>500){
+      IBP.arrow(c, gx+30,gy, gx+30+dir*50,gy, dir>0?'#fb7185':'#60a5fa', 2.4, 9);
+      IBP.label(c, (p.v>0?IBP.t('receding ','退行 '):IBP.t('approaching ','靠近 '))+Math.abs(p.v)+' km s⁻¹', gx+34+dir*56, gy-2, {color:p.v>0?'#fda4af':'#93c5fd',size:12,align:dir>0?'left':'right'});
+    } else {
+      IBP.label(c, IBP.t('at rest','静止'), gx+36, gy-2, {color:'#cbd5e1',size:12});
+    }
+    // Halpha observed label
+    var ha=656.3*q.shift;
+    if(ha>=LMIN && ha<=LMAX){
+      c.strokeStyle='rgba(251,191,36,.9)'; c.lineWidth=1.3;
+      c.beginPath(); c.moveTo(X(ha),yBot+hStrip+2); c.lineTo(X(ha),yBot+hStrip+14); c.stroke();
+    }
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText(IBP.t('Δλ/λ ≈ v/c  (valid for v ≪ c)','Δλ/λ ≈ v/c（v ≪ c 适用）'), x0, H-16);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  vEl.addEventListener('input',function(){update(); redraw();});
+  IBP.onLang(function(){update(); redraw();});
+  update(); redraw();
+})();
+
+/* ===== LAB 3 · Doppler formula ===== */
+(function(){
+  var cv=document.getElementById('cv3'), $=function(id){return document.getElementById(id)};
+  var usEl=$('l3us'), uoEl=$('l3uo');
+  var W=820, H=430, V=340, F=500, VDISP=150;
+  var st={t:0, last:0};
+  function P(){return {us:+usEl.value, uo:+uoEl.value};}
+  function calc(){
+    var p=P();
+    var fp=F*(V+p.uo)/(V-p.us);
+    var lam=(V-p.us)/F; // wavelength between source and observer along +x
+    return {p:p, fp:fp, lam:lam};
+  }
+  function update(){
+    var q=calc(), p=q.p;
+    $('l3usv').textContent=(p.us>=0?'+':'')+p.us;
+    $('l3uov').textContent=(p.uo>=0?'+':'')+p.uo;
+    $('l3rf').innerHTML=q.fp.toFixed(1)+' <small>Hz</small>';
+    $('l3rlam').innerHTML=q.lam.toFixed(3)+' <small>m</small>';
+    var df=q.fp-F;
+    $('l3rdf').innerHTML=(df>=0?'+':'')+df.toFixed(1)+' <small>Hz</small>';
+    $('l3rpct').textContent=(df/F*100>=0?'+':'')+(df/F*100).toFixed(1)+'%';
+    $('b3f').textContent='f′ = '+q.fp.toFixed(1)+' Hz';
+    $('b3lam').textContent='λ′ = '+q.lam.toFixed(3)+' m';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc(), p=q.p, yc=205;
+    var xs=170, xo=660;
+    // wavefront lines moving right, spacing = lambda' px scaled
+    var lamPx=Math.max(12, 68*((V-p.us)/V));
+    var speedPx=VDISP*((V+0)/V); // display speed
+    var off=(VDISP*st.t)%lamPx;
+    c.strokeStyle='rgba(56,189,248,.7)'; c.lineWidth=2.2;
+    for(var x=xs+12+off; x<xo+40; x+=lamPx){
+      if(x<xs+10) continue;
+      c.beginPath(); c.moveTo(x,yc-78); c.lineTo(x,yc+78); c.stroke();
+    }
+    // source icon
+    c.fillStyle='rgba(251,191,36,.2)'; c.beginPath(); c.arc(xs,yc,28,0,6.3); c.fill();
+    c.fillStyle='#fbbf24'; c.beginPath(); c.arc(xs,yc,12,0,6.3); c.fill();
+    IBP.label(c, IBP.t('source','波源'), xs, yc+50, {color:'#fde68a',size:12,align:'center'});
+    // observer icon
+    c.fillStyle='rgba(52,211,153,.2)'; c.beginPath(); c.arc(xo,yc,24,0,6.3); c.fill();
+    c.fillStyle='#34d399'; c.beginPath(); c.arc(xo,yc,9,0,6.3); c.fill();
+    IBP.label(c, IBP.t('observer','观察者'), xo, yc+50, {color:'#6ee7b7',size:12,align:'center'});
+    // arrows for motion
+    if(Math.abs(p.us)>2){
+      var dirS=p.us>0?1:-1;
+      IBP.arrow(c, xs+dirS*32, yc-48, xs+dirS*80, yc-48, '#fde68a', 2.4, 9);
+      IBP.label(c, 'u_s = '+p.us+' m s⁻¹', xs+dirS*86, yc-50, {color:'#fde68a',size:11.5,align:dirS>0?'left':'right'});
+    }
+    if(Math.abs(p.uo)>2){
+      var dirO=p.uo>0?-1:1; // toward source is left
+      IBP.arrow(c, xo+dirO*30, yc-48, xo+dirO*78, yc-48, '#6ee7b7', 2.4, 9);
+      IBP.label(c, 'u_o = '+p.uo+' m s⁻¹', xo+dirO*84, yc-50, {color:'#6ee7b7',size:11.5,align:dirO>0?'left':'right'});
+    }
+    // wavelength bracket
+    var bx1=300, bx2=bx1+lamPx;
+    c.strokeStyle='rgba(125,211,252,.8)'; c.lineWidth=1.6;
+    c.beginPath(); c.moveTo(bx1,yc+92); c.lineTo(bx2,yc+92); c.moveTo(bx1,yc+86); c.lineTo(bx1,yc+98); c.moveTo(bx2,yc+86); c.lineTo(bx2,yc+98); c.stroke();
+    IBP.label(c, 'λ′ = '+q.lam.toFixed(3)+' m', (bx1+bx2)/2, yc+104, {color:'#7dd3fc',size:11.5,align:'center'});
+    // formula bottom
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('f′ = f (v + u_o)/(v − u_s) = 500 × ('+V+' + '+p.uo+')/('+V+' − '+p.us+') = '+q.fp.toFixed(1)+' Hz', 60, H-22);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(ts){
+    if(!st.last) st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts; st.t+=dt;
+    if(!document.hidden) redraw();
+    requestAnimationFrame(tick);
+  }
+  [usEl,uoEl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});});
+  IBP.onLang(function(){update(); redraw();});
+  update(); requestAnimationFrame(tick);
+})();
+
+/* ============================================================
+   LAB 4 · Doppler speed gun — beat frequency vs speed
+   ============================================================ */
+(function(){
+  var cv=document.getElementById('cv4'), $=function(id){return document.getElementById(id)};
+  var vEl=$('l4v'), W=820, H=455;
+  var F0=20.6e9, C=3.00e8;
+  var runs=[];
+  var st={car:0, last:0, raf:0};
+  function sim(v){ var df=2*F0*v/C; return {v:v, df:df, vm:C*df/(2*F0)}; }
+  function fit(){
+    if(runs.length<2) return null;
+    var sxx=0,sxy=0;
+    runs.forEach(function(o){ sxx+=o.v*o.v; sxy+=o.v*o.df; });
+    return sxx?sxy/sxx:null;
+  }
+  function update(){
+    var q=sim(+vEl.value), g=fit();
+    $('l4vv').textContent=(+vEl.value);
+    $('l4df').innerHTML=(q.df/1000).toFixed(2)+' <small>kHz</small>';
+    $('l4vm').innerHTML=q.vm.toFixed(1)+' <small>m s⁻¹</small>';
+    $('l4kmh').innerHTML=(q.v*3.6).toFixed(0)+' <small>km h⁻¹</small>';
+    if(g){ $('l4sl').innerHTML=g.toFixed(0)+' <small>Hz per m s⁻¹</small>'; $('b4vfit').textContent='v = '+C*g/(2*F0)/1+ ' m s⁻¹'; }
+    else { $('l4sl').innerHTML='— <small>Hz per m s⁻¹</small>'; $('b4vfit').textContent='record points'; }
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=sim(+vEl.value), g=fit();
+    // ---- road scene (left)
+    var roadY=252;
+    // sky gradient already bg; road
+    c.fillStyle='rgba(148,163,184,.16)'; c.fillRect(40,roadY,340,4);
+    c.fillStyle='rgba(148,163,184,.10)'; c.fillRect(40,roadY+4,340,30);
+    // dashes moving
+    var off=(st.car*1.0)%40;
+    c.strokeStyle='rgba(226,232,240,.4)'; c.lineWidth=2;
+    for(var i=-1;i<9;i++){
+      var x0=48+i*40+off;
+      c.beginPath(); c.moveTo(x0,roadY+16); c.lineTo(x0+20,roadY+16); c.stroke();
+    }
+    // speed gun on tripod (left)
+    var gx0=66, gy0=150;
+    c.fillStyle='#1e293b'; c.beginPath(); c.roundRect(gx0,gy0-20,58,40,7); c.fill();
+    c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=1.6; c.stroke();
+    c.fillStyle='#0f172a'; c.beginPath(); c.arc(gx0+44,gy0,13,0,6.3); c.fill();
+    c.strokeStyle='#38bdf8'; c.lineWidth=2.4; c.beginPath(); c.arc(gx0+44,gy0,7,0,6.3); c.stroke();
+    c.strokeStyle='rgba(148,163,184,.6)'; c.lineWidth=2.4;
+    c.beginPath(); c.moveTo(gx0+18,gy0+20); c.lineTo(gx0+6,roadY+2); c.moveTo(gx0+18,gy0+20); c.lineTo(gx0+30,roadY+2); c.stroke();
+    c.fillStyle='#94a3b8'; c.font='600 10px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+    c.fillText('20.6 GHz', gx0-2, gy0+44);
+    // microwave beam (dashed) to car
+    var carX = 230 + (st.car%50)*-1; if(carX<200) carX=330+ (carX-200);
+    // bounce between gun and car
+    c.strokeStyle='rgba(56,189,248,.35)'; c.lineWidth=1.2; c.setLineDash([4,4]);
+    c.beginPath(); c.moveTo(gx0+58,gy0); c.lineTo(carX-20,gy0+4); c.stroke(); c.setLineDash([]);
+    // car (moving)
+    var cx=carX, cy=roadY-4;
+    c.fillStyle='rgba(2,6,23,.4)'; c.beginPath(); c.ellipse(cx,cy+2,54,7,0,0,6.3); c.fill();
+    var cg=c.createLinearGradient(cx-48,cy-34,cx+48,cy);
+    cg.addColorStop(0,'#38bdf8'); cg.addColorStop(.55,'#0284c7'); cg.addColorStop(1,'#075985');
+    c.fillStyle=cg; c.beginPath(); c.roundRect(cx-46,cy-26,92,22,8); c.fill();
+    c.beginPath(); c.roundRect(cx-26,cy-42,48,20,8); c.fill();
+    c.fillStyle='rgba(224,242,254,.75)'; c.beginPath(); c.roundRect(cx-20,cy-39,36,12,5); c.fill();
+    c.fillStyle='#0f172a';
+    c.beginPath(); c.arc(cx-28,cy-4,9,0,6.3); c.fill(); c.beginPath(); c.arc(cx+28,cy-4,9,0,6.3); c.fill();
+    c.fillStyle='#94a3b8'; c.beginPath(); c.arc(cx-28,cy-4,4,0,6.3); c.fill(); c.beginPath(); c.arc(cx+28,cy-4,4,0,6.3); c.fill();
+    // speed label
+    c.fillStyle='#e0f2fe'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='bottom';
+    c.fillText(q.v+' m s⁻¹  ('+(q.v*3.6).toFixed(0)+' km h⁻¹)', cx, cy-46);
+    // wavefronts compressed in front of car (arrow direction of motion is leftwards toward gun if... draw generic)
+    for(var k=1;k<=4;k++){
+      c.strokeStyle='rgba(251,191,36,'+(0.5-k*0.08).toFixed(2)+')'; c.lineWidth=1.6;
+      c.beginPath(); c.arc(cx-56,cy-14,6+k*7,Math.PI*0.72,Math.PI*1.28); c.stroke();
+    }
+    // beat readout on scene
+    c.fillStyle='#fde68a'; c.font='700 12.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+    c.fillText('Δf = '+(q.df/1000).toFixed(2)+' kHz', 54, 70);
+    // ---- graph Δf vs v (right)
+    var gx=420, gy=78, gw=352, gh=276;
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    var vMax=48, dfMax=7000;
+    function X(v){return gx+gw*v/vMax;} function Y(f){return gy+gh-(gh-8)*f/dfMax;}
+    for(var j=1;j<=4;j++){
+      c.strokeStyle='rgba(148,163,184,.12)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(gx,Y(j*dfMax/4)); c.lineTo(gx+gw,Y(j*dfMax/4)); c.stroke();
+      c.beginPath(); c.moveTo(X(j*vMax/4),gy); c.lineTo(X(j*vMax/4),gy+gh); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+      c.fillText((j*dfMax/4/1000).toFixed(1), gx-5, Y(j*dfMax/4));
+      c.textAlign='center'; c.textBaseline='top';
+      c.fillText((j*vMax/4).toFixed(0), X(j*vMax/4), gy+gh+4);
+    }
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('Δf / kHz', gx+6, gy-6);
+    c.textAlign='right'; c.textBaseline='top'; c.fillText('v / m s⁻¹', gx+gw, gy+gh+20);
+    if(g){
+      var vEnd=Math.min(vMax, dfMax/g);
+      c.strokeStyle='rgba(251,191,36,.95)'; c.lineWidth=2.2;
+      c.beginPath(); c.moveTo(X(0),Y(0)); c.lineTo(X(vEnd),Y(g*vEnd)); c.stroke();
+      c.fillStyle='#fde68a'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+      c.fillText('slope = 2f₀/c = '+g.toFixed(0)+' Hz per m s⁻¹', gx+12, gy+10);
+    }
+    runs.forEach(function(o){
+      c.fillStyle='#38bdf8'; c.beginPath(); c.arc(X(o.v),Y(o.df),4.4,0,6.3); c.fill();
+      c.strokeStyle='rgba(15,23,42,.6)'; c.lineWidth=1; c.stroke();
+    });
+    var lx=X(q.v), ly=Y(q.df);
+    c.strokeStyle='rgba(255,255,255,.8)'; c.lineWidth=1.3;
+    c.beginPath(); c.moveTo(lx-7,ly); c.lineTo(lx+7,ly); c.moveTo(lx,ly-7); c.lineTo(lx,ly+7); c.stroke();
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(ts){
+    if(!st.last) st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    if(!st.paused){ st.car+=dt*36*((+vEl.value)/30); redraw(); }
+    st.raf=requestAnimationFrame(tick);
+  }
+  $('l4rec').addEventListener('click',function(){
+    var q=sim(+vEl.value);
+    if(!runs.some(function(o){return o.v===q.v;})) runs.push(q);
+    update(); redraw();
+  });
+  $('l4clear').addEventListener('click',function(){ runs=[]; update(); redraw(); });
+  vEl.addEventListener('input',function(){ update(); redraw(); });
+  IBP.onLang(function(){ update(); redraw(); });
+  [10,20,30,40].forEach(function(v){ runs.push(sim(v)); });
+  update(); redraw(); st.raf=requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

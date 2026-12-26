@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="E">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>§E.5 Fusion and stars · 核聚变与恒星 | IB DP Physics · Visual Lab</title>
+<script>(function(){try{var l=localStorage.getItem('ibphys_lang_v1');if(l==='zh'||l==='en')document.documentElement.setAttribute('data-lang',l);}catch(e){}})();</script>
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/ibphys.css">
+</head>
+<body data-theme="E">
+<header class="topbar"><div class="inner">
+  <a class="brand" href="../index.html"><span class="logo">φ</span><span><span class="bname">IB DP Physics · Visual Lab</span><br><span class="bsub">Theme E · Nuclear and quantum</span></span></a>
+  <div class="crumb"><span class="sep">/</span><span>Theme E</span><span class="sep">/</span><b>§E.5</b><span class="en">Fusion and stars</span><span class="zh">核聚变与恒星</span></div>
+  <div class="spacer"></div><a class="backlink" href="../index.html">← <span class="en">Contents</span><span class="zh">目录</span></a>
+  <div class="langswitch" role="group" aria-label="Language"><button type="button" data-lang-btn="en" aria-pressed="true">EN</button><button type="button" data-lang-btn="zh" aria-pressed="false">中文</button></div>
+</div></header>
+<div class="page">
+  <aside class="sidebar"><div class="sidebox">
+    <div class="sidelabel"><span class="en">On this page</span><span class="zh">本页目录</span></div>
+    <a href="#fusion"><span class="en">1 · Nuclear fusion</span><span class="zh">1 · 核聚变</span></a>
+    <a href="#balance"><span class="en">2 · Why stars are stable</span><span class="zh">2 · 恒星为何稳定</span></a>
+    <a href="#hr"><span class="en">3 · Reading the HR diagram</span><span class="zh">3 · 读懂赫罗图</span></a>
+    <a href="#evolution"><span class="en">4 · Death of stars &amp; elements</span><span class="zh">4 · 恒星归宿与元素起源</span></a>
+    <a href="#parallax"><span class="en">5 · Measuring distance: parallax</span><span class="zh">5 · 测距：视差</span></a>
+    <a href="#lab1"><span class="en">Lab 1 · HR diagram explorer</span><span class="zh">实验 1 · 赫罗图探索器</span></a>
+    <a href="#lab2"><span class="en">Lab 2 · Stellar parallax</span><span class="zh">实验 2 · 恒星视差</span></a>
+    <a href="#lab3"><span class="en">Lab 3 · Star thermostat</span><span class="zh">实验 3 · 恒星恒温器</span></a>
+    <a href="#lab4"><span class="en">Lab 4 · Mass–luminosity relation</span><span class="zh">实验 4 · 质光关系</span></a>
+    <a href="#derive"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></a>
+      <a href="#bookex"><span class="en">Book worked examples</span><span class="zh">教材例题精解</span></a>
+      <a href="#exam"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></a>
+    <a href="#practice"><span class="en">Practice questions</span><span class="zh">仿真练习</span></a>
+    <a href="#pastpapers"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></a>
+    <div class="sidefoot"><span class="en">Book §E.5 · pp. 585–601<br>4 interactive labs · 7 exam-style questions</span><span class="zh">教材 §E.5 · 第 585–601 页<br>4 个互动实验 · 7 道仿真考题</span></div>
+  </div></aside>
+
+  <main class="maincol">
+    <section class="thero">
+      <div class="kicker"><span class="chip acc">E.5</span><span class="chip">SL + HL</span><span class="en">Stars: gravity vs fusion, for billions of years</span><span class="zh">恒星：引力与聚变，对峙数十亿年</span></div>
+      <h1><span class="en">Fusion and stars</span><span class="zh">核聚变与恒星</span></h1>
+      <p class="tlead"><span class="en">A star is a self-regulating fusion reactor. Gravity pulls inward; radiation from hydrogen fusion pushes outward. Once core hydrogen runs out, the balance breaks and the star's mass decides whether it becomes a white dwarf, a neutron star or a black hole — and where the atoms in your body were forged.</span><span class="zh">恒星是自调节的聚变反应堆。引力向内拉，氢聚变辐射向外推。核心氢耗尽后平衡被打破，恒星质量决定它成为白矮星、中子星还是黑洞——也决定了你身体里的原子从何而来。</span></p>
+      <div class="tmeta"><span><i></i><span class="en">Book pp. 585–601</span><span class="zh">教材 p.585–601</span></span><span><i></i><span class="en">4 labs</span><span class="zh">4 个实验</span></span><span><i></i><span class="en">6 practice questions</span><span class="zh">6 道练习</span></span><span><i></i><span class="en">2025 syllabus</span><span class="zh">2025 新大纲</span></span></div>
+    </section>
+
+    <section class="card" id="fusion">
+      <div class="k"><span class="en">01 · Nuclear fusion</span><span class="zh">01 · 核聚变</span></div>
+      <h2><span class="en">Light nuclei join, mass turns into energy</span><span class="zh">轻核结合，质量化为能量</span></h2>
+      <p class="en">Nuclear fusion is the joining of lighter nuclei into a heavier one, releasing energy because the product has a higher binding energy per nucleon. In main-sequence stars, the dominant process is the <strong>proton–proton chain</strong>: four protons fuse to make a helium-4 nucleus, two positrons and two neutrinos:</p>
+      <p class="zh">核聚变是两个轻核结合成更重的核并释放能量，因为产物的比结合能更高。主序星中主要过程是<strong>质子–质子链</strong>：四个质子结合成氦-4 核、两个正电子与两个中微子：</p>
+      <div class="eq"><span>$$4\,{}^{1}_{1}\text{H}+2e^-\to{}^{4}_{2}\text{He}+2\nu_e+\underbrace{26.7\ \text{MeV}}_{\Delta m\,c^2}$$</span><span class="tag">p–p chain (net)</span></div>
+      <ul>
+        <li class="en">Mass defect: $4(1.007825)-4.002603=0.02870$ u → $0.02870\times931.5=26.7$ MeV per helium nucleus (using atomic masses, which cancel the electron masses neatly). About 0.7% of the mass is converted.</li>
+        <li class="zh">质量亏损：$4(1.007825)-4.002603=0.02870$ u → $0.02870\times931.5=26.7$ MeV 每个氦核（用原子质量可恰好消去电子质量）。约 0.7% 质量转化为能量。</li>
+        <li class="en"><strong>Conditions:</strong> extremely high temperature (~10⁷ K in the Sun) so protons have enough kinetic energy to overcome Coulomb repulsion and come within a few fm for the short-range strong nuclear force; very high density and enough light nuclei. On Earth, tokamaks and laser fusion must reach even higher temperatures (~10⁸ K) because of lower pressures.</li>
+        <li class="zh"><strong>条件：</strong>极高温（太阳约 10⁷ K）使质子有足够动能克服库仑斥力，靠近到几 fm 让短程强相互作用起作用；极高密度且核子足够轻。地球上的托卡马克与激光聚变需更高温（约 10⁸ K），因为压强低。</li>
+        <li class="en">In stars slightly more massive than the Sun, the <strong>CNO cycle</strong> (carbon acting as a catalyst to fuse protons into helium) contributes; in heavier stars it dominates.</li>
+        <li class="zh">略大于太阳的恒星中，<strong>CNO 循环</strong>（碳作催化剂把质子聚变成氦）有贡献；更重恒星中它占主导。</li>
+        <li class="en">Fusion releases more energy per kilogram than fission (~3.4×10¹⁴ J kg⁻¹ for p-p → He vs ~8×10¹³ J kg⁻¹ for U-235) and its fuel (hydrogen) is abundant; the challenge is achieving and containing the plasma.</li>
+        <li class="zh">聚变每千克放能多于裂变（p-p→He 约 3.4×10¹⁴ J kg⁻¹，而 U-235 约 8×10¹³ J kg⁻¹），燃料氢储量丰富；难点在于达到并约束等离子体。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="balance">
+      <div class="k"><span class="en">02 · Why stars are stable</span><span class="zh">02 · 恒星为何稳定</span></div>
+      <h2><span class="en">Hydrostatic equilibrium with negative feedback</span><span class="zh">带负反馈的流体静力学平衡</span></h2>
+      <p class="en">A main-sequence star is in <strong>hydrostatic equilibrium</strong>: the inward pull of gravity on each layer is balanced by the outward pressure of hot gas and radiation from the core. This balance is maintained by <strong>negative feedback</strong>:</p>
+      <p class="zh">主序星处于<strong>流体静力学平衡</strong>：每层受到向内的引力与核心高温气体和辐射的向外压力平衡。平衡由<strong>负反馈</strong>维持：</p>
+      <ul>
+        <li class="en">If the core contracts and heats → fusion rate rises → pressure increases → the core expands and cools → fusion rate falls back. Stability!</li>
+        <li class="zh">若核心收缩升温 → 聚变速率上升 → 压力增大 → 核心膨胀降温 → 聚变速率回落。稳定！</li>
+        <li class="en">If the core expands and cools → fusion rate falls → pressure drops → gravity contracts it again.</li>
+        <li class="zh">若核心膨胀降温 → 聚变速率下降 → 压力减小 → 引力使其重新收缩。</li>
+      </ul>
+      <div class="eq"><span>$$\frac{dP}{dr}=-\rho g\quad(\text{equilibrium}),\qquad L=4\pi R^2\sigma T^4\quad(\text{Stefan–Boltzmann}),\qquad \lambda_{\max}T=b\ (\text{Wien})$$</span><span class="tag">stellar structure &amp; radiation</span></div>
+      <ul>
+        <li class="en"><strong>Luminosity</strong> $L$ is the total power radiated (W); the Sun's $L_\odot=3.83\times10^{26}$ W. It is an intrinsic property, independent of distance.</li>
+        <li class="zh"><strong>光度</strong> $L$ 是辐射总功率（W）；太阳 $L_\odot=3.83\times10^{26}$ W。它是自身属性，与距离无关。</li>
+        <li class="en">Treating a star as a black-body surface of radius $R$ and temperature $T$: $L=4\pi R^2\sigma T^4$, so $\dfrac{R}{R_\odot}=\left(\dfrac{L}{L_\odot}\right)^{1/2}\left(\dfrac{T_\odot}{T}\right)^2$. Doubling both $R$ and $T$ multiplies $L$ by 64.</li>
+        <li class="zh">把恒星视为半径 $R$、温度 $T$ 的黑体表面：$L=4\pi R^2\sigma T^4$，故 $\dfrac{R}{R_\odot}=\left(\dfrac{L}{L_\odot}\right)^{1/2}\left(\dfrac{T_\odot}{T}\right)^2$。半径与温度都翻倍则 $L$ 增大 64 倍。</li>
+        <li class="en">Surface temperature sets colour (Wien's law): blue-white stars are hot (~30 000 K), red stars cool (~3000 K). Apparent brightness depends on $L$ and distance: $b=L/(4\pi d^2)$. Parallax gives $d$; comparing $b$ with $L$ gives distance in a different way (standard candles, not required here).</li>
+        <li class="zh">表面温度决定颜色（维恩定律）：蓝白星热（约 30 000 K），红星冷（约 3000 K）。视亮度由 $L$ 与距离决定：$b=L/(4\pi d^2)$。视差给 $d$；将 $b$ 与 $L$ 比较可另法测距（标准烛光，本节不要求）。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="hr">
+      <div class="k"><span class="en">03 · The Hertzsprung–Russell diagram</span><span class="zh">03 · 赫罗图</span></div>
+      <h2><span class="en">A scatter plot that sorts stars by life stage</span><span class="zh">按生命阶段给恒星分类的散点图</span></h2>
+      <p class="en">Plot luminosity (vertical, usually $\log(L/L_\odot)$) against surface temperature (horizontal, <em>decreasing</em> to the right) or spectral class O B A F G K M. Stars cluster in four main regions:</p>
+      <p class="zh">纵轴为光度（常用 $\log(L/L_\odot)$），横轴为表面温度（向右<em>递减</em>）或光谱型 O B A F G K M。恒星集中在四个区域：</p>
+      <table class="tbl">
+        <thead><tr><th><span class="en">Region</span><span class="zh">区域</span></th><th><span class="en">Temperature</span><span class="zh">温度</span></th><th><span class="en">Luminosity</span><span class="zh">光度</span></th><th><span class="en">Examples / stage</span><span class="zh">示例 / 阶段</span></th></tr></thead>
+        <tbody>
+          <tr><td><strong><span class="en">Main sequence</span><span class="zh">主序带</span></strong></td><td><span class="en">wide: 3000–30 000 K</span><span class="zh">很宽：3000–30 000 K</span></td><td>$10^{-3}$–$10^{5}L_\odot$</td><td><span class="en">fusing hydrogen in core; Sun sits at middle</span><span class="zh">核心氢聚变；太阳居中</span></td></tr>
+          <tr><td><strong><span class="en">Red giants</span><span class="zh">红巨星</span></strong></td><td><span class="en">cool ~3000–5000 K</span><span class="zh">冷，约 3000–5000 K</span></td><td>$10^1$–$10^3L_\odot$</td><td><span class="en">large, luminous; fusing He/other in shells after main sequence</span><span class="zh">大而亮；主序后壳层聚变氦等</span></td></tr>
+          <tr><td><strong><span class="en">Supergiants</span><span class="zh">超巨星</span></strong></td><td><span class="en">wide (red cool to blue hot)</span><span class="zh">宽（红冷到蓝热）</span></td><td>$10^4$–$10^6L_\odot$</td><td><span class="en">huge, short-lived; Betelgeuse, Rigel</span><span class="zh">巨大、短寿；参宿四、参宿七</span></td></tr>
+          <tr><td><strong><span class="en">White dwarfs</span><span class="zh">白矮星</span></strong></td><td><span class="en">hot ~10 000–30 000 K</span><span class="zh">热，约 10 000–30 000 K</span></td><td>$10^{-3}$–$10^{-1}L_\odot$</td><td><span class="en">small, hot, dim remnants of Sun-like stars</span><span class="zh">小而热、暗，类太阳恒星残骸</span></td></tr>
+        </tbody>
+      </table>
+      <ul>
+        <li class="en">Main-sequence stars with larger mass are hotter, far more luminous and use fuel much faster — so they live shorter lives. Roughly $t\propto M/L$; a 10 $M_\odot$ star may live only ~10⁷ years while the Sun lasts ~10¹⁰ years.</li>
+        <li class="zh">主序带上质量越大的恒星越热、光度高得多、烧燃料更快——寿命更短。粗略 $t\propto M/L$；10 $M_\odot$ 恒星可能只活约 10⁷ 年，太阳约 10¹⁰ 年。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="evolution">
+      <div class="k"><span class="en">04 · Death of stars &amp; origin of elements</span><span class="zh">04 · 恒星归宿与元素起源</span></div>
+      <h2><span class="en">Mass decides the final remnant</span><span class="zh">质量决定最终残骸</span></h2>
+      <div class="eq"><span>$$\text{Sun-like }(&lt;\sim1.4M_\odot):\ \text{main sequence}\to\text{red giant}\to\text{planetary nebula}+\text{white dwarf}$$</span><span class="tag">evolution track</span></div>
+      <div class="eq"><span>$$\text{Massive }(&gt;\sim8M_\odot):\ \text{main sequence}\to\text{red supergiant}\to\text{supernova}\to\text{neutron star (or black hole if } \gtrsim 25M_\odot)$$</span><span class="tag">evolution track</span></div>
+      <ul>
+        <li class="en"><strong>Sun-like stars:</strong> core hydrogen exhausted → core contracts, outer layers expand and cool → red giant (helium fusion to carbon/oxygen in core, then shells). Outer layers ejected as a <strong>planetary nebula</strong>; the exposed core becomes a hot, small <strong>white dwarf</strong> that slowly cools.</li>
+        <li class="zh"><strong>类太阳恒星：</strong>核心氢耗尽 → 核心收缩，外层膨胀冷却 → 红巨星（核心氦聚变成碳/氧，随后壳层聚变）。外层抛射为<strong>行星状星云</strong>；暴露的核心成为炽热而小的<strong>白矮星</strong>，缓慢冷却。</li>
+        <li class="en"><strong>Massive stars:</strong> fuse successively heavier elements up to iron; iron fusion is <em>endothermic</em> (below the binding-energy peak) so the core collapses and rebounds in a <strong>supernova</strong>, leaving a neutron star (densest stellar remnant, ~20 km) or, for the most massive, a black hole.</li>
+        <li class="zh"><strong>大质量恒星：</strong>依次聚变到铁；铁聚变是<em>吸能</em>的（结合能曲线峰值之后），故核心坍缩并反弹形成<strong>超新星</strong>，留下中子星（最致密的恒星残骸，约 20 km）；最大质量者成黑洞。</li>
+        <li class="en"><strong>Nucleosynthesis:</strong> Big Bang made H, He and traces of Li; stars fuse H→He→C, O, Ne, Si, Fe. Elements heavier than iron are made mainly during neutron-rich supernova explosions and neutron-star mergers (lower-$A$ side fusion also makes elements up to iron). You are made of star stuff.</li>
+        <li class="zh"><strong>核合成：</strong>大爆炸产生 H、He 和微量 Li；恒星聚变 H→He→C、O、Ne、Si、Fe。比铁重的元素主要在富中子的超新星爆炸与中子星并合中形成（轻核一侧聚变也能生成到铁）。你身上的元素来自恒星。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="parallax">
+      <div class="k"><span class="en">05 · Stellar parallax</span><span class="zh">05 · 恒星视差</span></div>
+      <h2><span class="en">Nearby stars wobble against the background</span><span class="zh">近星相对背景「摆动」</span></h2>
+      <p class="en">As Earth orbits the Sun, a nearby star appears to shift slightly against the distant background stars. The <strong>parallax angle</strong> $p$ is half the maximum annual shift. Using the Earth–Sun distance (1 AU) as baseline:</p>
+      <p class="zh">地球绕太阳公转，近处恒星相对遥远背景星会略微移动。<strong>视差角</strong> $p$ 是全年最大位移的一半。以日地距离（1 AU）为基线：</p>
+      <div class="eq"><span>$$d(\text{parsec})=\frac{1}{p(\text{arcsecond})},\qquad 1\ \text{pc}=3.26\ \text{ly}=3.09\times10^{16}\ \text{m}$$</span><span class="tag">parallax distance</span></div>
+      <ul>
+        <li class="en">1 parsec = distance of a star with parallax 1''. Typical stellar parallaxes are tiny: even the nearest star (Proxima Centauri) has $p\approx0.77''$ → $d\approx1.3$ pc ≈ 4.2 ly.</li>
+        <li class="zh">1 秒差距 = 视差 1'' 的恒星距离。典型视差极小：最近的比邻星 $p\approx0.77''$ → $d\approx1.3$ pc ≈ 4.2 ly。</li>
+        <li class="en">Smaller parallax angle → larger distance; measured by comparing images taken six months apart. Ground telescopes resolve $p$ down to ~0.01'' (100 pc); the Gaia satellite reaches much farther.</li>
+        <li class="zh">视差越小 → 距离越远；用相隔六个月的图像比较。地面望远镜分辨到约 0.01''（100 pc）；盖亚卫星测得更远。</li>
+        <li class="en">Parallax is the first rung of the cosmic distance ladder: it calibrates other methods (e.g. standard candles).</li>
+        <li class="zh">视差是宇宙距离阶梯的第一级：用于校准其他方法（如标准烛光）。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="comic">
+      <div class="k"><span class="en">06 · Concept comic</span><span class="zh">06 · 概念漫画</span></div>
+      <h2><span class="en">A star's life in four frames</span><span class="zh">四格看懂恒星一生</span></h2>
+      <div class="comic"><div class="cgrid">
+        <div class="panel"><span class="num">1</span><svg viewBox="0 0 200 156" role="img" aria-label="Gravity vs radiation equilibrium">
+          <rect width="200" height="156" fill="#fff7ed"/>
+          <circle cx="100" cy="80" r="36" fill="#fde68a" stroke="#b45309" stroke-width="2.2"/>
+          <circle cx="100" cy="80" r="18" fill="#fb923c"/>
+          <g stroke="#dc2626" stroke-width="2.4"><path d="M26 80 h28"/><path d="M54 80 l-9 -6 v12 z" fill="#dc2626"/><path d="M174 80 h-28"/><path d="M146 80 l9 -6 v12 z" fill="#dc2626"/></g>
+          <g stroke="#2563eb" stroke-width="2.4"><path d="M100 34 v-22"/><path d="M100 12 l-6 9 h12 z" fill="#2563eb"/><path d="M100 126 v18"/><path d="M100 144 l-6 -9 h12 z" fill="#2563eb"/></g>
+          <text x="14" y="26" class="lab" fill="#7c2d12">gravity in ↔ radiation out</text>
+          <text x="16" y="148" class="lab" fill="#334155">1 · Balance holds (negative feedback).</text>
+        </svg></div>
+        <div class="panel"><span class="num">2</span><svg viewBox="0 0 200 156" role="img" aria-label="Hydrogen fuses to helium">
+          <rect width="200" height="156" fill="#eff6ff"/>
+          <g><circle cx="36" cy="62" r="10" fill="#ef4444"/><circle cx="62" cy="46" r="10" fill="#ef4444"/><circle cx="62" cy="82" r="10" fill="#ef4444"/><circle cx="88" cy="64" r="10" fill="#ef4444"/></g>
+          <g fill="#fca5a5" font-size="9" font-weight="700"><text x="31" y="65">p</text><text x="57" y="49">p</text><text x="57" y="85">p</text><text x="83" y="67">p</text></g>
+          <path d="M104 64 h28" stroke="#1d4ed8" stroke-width="2.4"/><path d="M136 64 l-8 -5 v10 z" fill="#1d4ed8"/>
+          <circle cx="162" cy="64" r="19" fill="#fbbf24" stroke="#92400e" stroke-width="2.2"/><text x="160" y="68" text-anchor="middle" font-size="10" font-weight="700" fill="#78350f">He</text>
+          <path d="M140 100 l18 -14 M144 116 l22 -8" stroke="#38bdf8" stroke-width="2.2" stroke-dasharray="3 3"/>
+          <text x="14" y="26" class="lab" fill="#1e3a8a">4p → He + 26.7 MeV</text>
+          <text x="16" y="148" class="lab" fill="#334155">2 · Fusion needs ~10⁷ K.</text>
+        </svg></div>
+        <div class="panel"><span class="num">3</span><svg viewBox="0 0 200 156" role="img" aria-label="HR diagram regions">
+          <rect width="200" height="156" fill="#f0fdf4"/>
+          <path d="M30 128 V22 M30 128 H176" class="ink" stroke="#334155" stroke-width="2"/>
+          <path d="M34 42 L166 120" stroke="rgba(59,130,246,.45)" stroke-width="14" stroke-linecap="round"/>
+          <ellipse cx="150" cy="60" rx="22" ry="10" fill="rgba(239,68,68,.35)"/>
+          <ellipse cx="108" cy="36" rx="46" ry="9" fill="rgba(245,158,11,.30)"/>
+          <ellipse cx="70" cy="106" rx="20" ry="9" fill="rgba(14,165,233,.35)"/>
+          <text x="122" y="136" font-size="8" font-weight="700" fill="#1d4ed8">main seq</text><text x="132" y="52" font-size="8" font-weight="700" fill="#b91c1c">giants</text>
+          <text x="60" y="18" font-size="8" font-weight="700" fill="#92400e">supergiants</text><text x="52" y="122" font-size="8" font-weight="700" fill="#0369a1">white dwarfs</text>
+          <text x="16" y="148" class="lab" fill="#334155">3 · HR diagram: L vs T (T decreases →).</text>
+        </svg></div>
+        <div class="panel"><span class="num">4</span><svg viewBox="0 0 200 156" role="img" aria-label="Supernova leaves neutron star or black hole">
+          <rect width="200" height="156" fill="#faf5ff"/>
+          <g stroke="#fbbf24" stroke-width="2.4"><path d="M100 78 L40 44 M100 78 L160 44 M100 78 L34 92 M100 78 L166 92 M100 78 L64 128 M100 78 L136 128 M100 78 V18"/></g>
+          <circle cx="100" cy="78" r="19" fill="#f97316" stroke="#7c2d12" stroke-width="2"/>
+          <circle cx="100" cy="78" r="6" fill="#fef3c7"/>
+          <g stroke="rgba(251,191,36,.5)" stroke-width="3"><circle cx="100" cy="78" r="34" fill="none" stroke-dasharray="5 6"/></g>
+          <text x="14" y="24" class="lab" fill="#5b21b6">supernova → neutron star / black hole</text>
+          <text x="16" y="148" class="lab" fill="#334155">4 · Core collapse for massive stars.</text>
+        </svg></div>
+      </div>
+      <div class="cbar"><span class="ctitle"><span class="en">Fusion builds elements, gravity builds stars</span><span class="zh">聚变造元素，引力造恒星</span></span><span class="ccap"><span class="en">A main-sequence star balances gravity against radiation pressure by negative feedback. Stars lie in clear HR-diagram groups. When fuel runs out, mass decides the remnant; supernovae forge and spread the elements heavier than iron.</span><span class="zh">主序星通过负反馈让引力与辐射压平衡。恒星在赫罗图上分成清晰区域。燃料耗尽后，质量决定残骸；超新星造出并散播比铁更重的元素。</span></span></div>
+      </div>
+    </section>
+
+    <section class="lab" id="lab1">
+      <div class="labhead"><div class="labnum">01</div><div class="labt">
+        <div class="labk"><span class="en">Interactive Lab · HR diagram explorer</span><span class="zh">互动实验 · 赫罗图探索器</span></div>
+        <h3><span class="en">Slide temperature and luminosity — the star's position, colour and radius respond</span><span class="zh">滑动温度与光度——恒星位置、颜色与半径随之变化</span></h3>
+        <p><span class="en">Axes: surface temperature decreasing to the right (log scale), luminosity increasing upward (log scale relative to the Sun). The radius follows $R/R_\odot=(L/L_\odot)^{1/2}(T_\odot/T)^2$; colour follows Wien's law. Put the Sun at $L=1$, $T=5772$ K.</span><span class="zh">坐标：表面温度向右递减（对数），光度向上递增（相对太阳的对数）。半径 $R/R_\odot=(L/L_\odot)^{1/2}(T_\odot/T)^2$；颜色由维恩定律。太阳位于 $L=1$、$T=5772$ K。</span></p>
+      </div></div>
+      <div class="stagewrap"><div class="stage"><canvas id="cv1"></canvas>
+        <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b1T">T = 5772 K</span><span class="badge green" id="b1R">R = 1.00 R☉</span></div>
+      </div></div>
+      <div class="controls">
+        <div class="ctl"><label>$T$ / K</label><input id="l1T" type="range" min="2500" max="30000" step="1" value="5772"><span class="v" id="l1Tv">5772</span></div>
+        <div class="ctl"><label>$\log_{10}(L/L_\odot)$</label><input id="l1L" type="range" min="-3" max="5" step="0.05" value="0"><span class="v" id="l1Lv">0.00</span></div>
+        <select id="l1pre" aria-label="preset"><option value="5772,0">Sun</option><option value="9940,1.5">Sirius A</option><option value="3500,4.5">Betelgeuse (red supergiant)</option><option value="11000,3.8">Rigel (blue supergiant)</option><option value="8000,-0.7">White dwarf</option><option value="3200,-1.9">Red dwarf</option></select>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$L/L_\odot$</div><div class="rv" id="l1rL">1.00</div></div>
+        <div class="ro"><div class="rl">$R/R_\odot$</div><div class="rv" id="l1rR">1.00</div></div>
+        <div class="ro"><div class="rl">$\lambda_{\max}=b/T$</div><div class="rv" id="l1rlam">502 <small>nm</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">star colour</span><span class="zh">恒星颜色</span></div><div class="rv" id="l1rcol" style="font-size:14px">yellow-white</div></div>
+      </div>
+      <div class="labnote"><span class="en">Try the presets: red supergiants are cool yet hugely luminous because their radius is hundreds of times the Sun's. White dwarfs are hotter than the Sun but dim because they are tiny. A star at $T=5772$ K with $10^4L_\odot$ would have $R=100R_\odot$ — a supergiant.</span><span class="zh">试试预设：红超巨星温度低却极亮，因为半径是太阳几百倍；白矮星比太阳热却暗，因为小。若 $T=5772$ K 而 $L=10^4L_\odot$，则 $R=100R_\odot$——超巨星。</span></div>
+    </section>
+
+    <section class="lab" id="lab2">
+      <div class="labhead"><div class="labnum">02</div><div class="labt">
+        <div class="labk"><span class="en">Interactive Lab · Stellar parallax</span><span class="zh">互动实验 · 恒星视差</span></div>
+        <h3><span class="en">Change the parallax angle — the star moves closer/farther and its wobble changes</span><span class="zh">改变视差角——恒星变近/变远，「摆动」大小随之变化</span></h3>
+        <p><span class="en">Earth is shown at two opposite points of its orbit (6 months apart), baseline = 2 AU. Lines from Earth through the nearby star project onto the distant background: the two apparent positions are separated by 2p. Readout $d=1/p$ pc (also ly).</span><span class="zh">地球画在轨道两侧相隔 6 个月的两点，基线 = 2 AU。由地球经近星投到遥远背景得两个视位置，相隔 2p。读数 $d=1/p$ pc（及 ly）。</span></p>
+      </div></div>
+      <div class="stagewrap"><div class="stage"><canvas id="cv2"></canvas>
+        <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b2d">d = 10.0 pc</span><span class="badge green" id="b2ly">32.6 ly</span></div>
+      </div></div>
+      <div class="controls">
+        <div class="ctl"><label>$p$ / arcsecond</label><input id="l2p" type="range" min="0.01" max="1.0" step="0.01" value="0.1"><span class="v" id="l2pv">0.10</span></div>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$d=1/p$</div><div class="rv" id="l2rd">10.0 <small>pc</small></div></div>
+        <div class="ro"><div class="rl">$d$ / ly</div><div class="rv" id="l2rly">32.6 <small>ly</small></div></div>
+        <div class="ro"><div class="rl">$1$ pc / m</div><div class="rv" id="l2rm">3.09×10¹⁶ <small>m</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">apparent wobble</span><span class="zh">视位移</span></div><div class="rv" id="l2rw">大</div></div>
+      </div>
+      <div class="labnote"><span class="en">Try $p=0.77''$ (Proxima Centauri): $d=1.30$ pc = 4.2 ly. Drag $p$ to 0.01'' → $d=100$ pc = 326 ly and the wobble almost vanishes. Parallax is only reliable for nearby stars.</span><span class="zh">试 $p=0.77''$（比邻星）：$d=1.30$ pc = 4.2 ly。拖到 0.01'' → $d=100$ pc = 326 ly，视位移几乎消失。视差只适用于近星。</span></div>
+    </section>
+
+    <section class="lab" id="lab3">
+      <div class="labhead"><div class="labnum">03</div><div class="labt">
+        <div class="labk"><span class="en">Interactive Lab · The star thermostat (negative feedback)</span><span class="zh">互动实验 · 恒星恒温器（负反馈）</span></div>
+        <h3><span class="en">Squeeze the core and let go — watch fusion surge, pressure win, and the star settle back</span><span class="zh">压缩核心后松手——看聚变激增、压力反推、恒星回到平衡</span></h3>
+        <p><span class="en">Hydrostatic equilibrium is a thermostat: compression raises the core temperature, and because fusion rate rises steeply ($\propto T_c^4$) the outward pressure jumps above gravity. The star expands, the core cools, fusion falls back, and the radius overshoots into a damped oscillation around $R=1R_\odot$. Sliders set the initial contraction $\delta$; release lets the feedback run.</span><span class="zh">流体静力学平衡就是一个恒温器：压缩使核心升温，聚变速率陡升（$\propto T_c^4$），向外的压力超过引力。恒星膨胀、核心降温、聚变回落，半径在 $R=1R_\odot$ 附近阻尼振荡。滑块设定初始压缩量 $\delta$，松手后看反馈自行运行。</span></p>
+      </div></div>
+      <div class="stagewrap"><div class="stage"><canvas id="cv3"></canvas>
+        <div class="overlay"><span class="badge amber" id="b3fr">fusion ×1.00</span><span class="badge green" id="b3rad">R = 1.00 R☉</span></div>
+      </div></div>
+      <div class="controls">
+        <div class="ctl"><label><span class="en">Contraction $\delta$</span><span class="zh">压缩量 $\delta$</span> / %</label><input id="l3dc" type="range" min="0" max="10" step="0.5" value="5"><span class="v" id="l3dcv">5.0</span></div>
+        <button type="button" class="lbtn amber" id="l3nudge">▶ <span class="en">Compress &amp; release</span><span class="zh">压缩后释放</span></button>
+        <button type="button" class="lbtn ghost" id="l3reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">Core temperature $T_c/T_{c\odot}$</span><span class="zh">核心温度 $T_c/T_{c\odot}$</span></div><div class="rv" id="l3rT">1.00</div></div>
+        <div class="ro"><div class="rl"><span class="en">Fusion rate (rel.)</span><span class="zh">聚变速率（相对）</span></div><div class="rv" id="l3rP">1.00</div></div>
+        <div class="ro"><div class="rl"><span class="en">Luminosity $L/L_\odot$</span><span class="zh">光度 $L/L_\odot$</span></div><div class="rv" id="l3rL">1.00</div></div>
+        <div class="ro accent"><div class="rl"><span class="en">Radius $R/R_\odot$</span><span class="zh">半径 $R/R_\odot$</span></div><div class="rv" id="l3rR">1.00</div></div>
+      </div>
+      <div class="labnote"><span class="en">Try: $\delta=10\%$ → $T_c$ rises $11\%$, fusion jumps $R^{-4}\approx1.52\times$ (52% up), pressure beats gravity and the star expands back; as it expands past equilibrium it cools, fusion drops below normal, gravity pulls it back — converging to the same $R$ and $L$. This self-regulation is why main-sequence stars are stable for billions of years.</span><span class="zh">试试：$\delta=10\%$ → $T_c$ 升 $11\%$，聚变增至 $R^{-4}\approx1.52$ 倍（+52%），压力胜过引力使恒星膨胀；越过平衡点时核心变冷、聚变低于正常，引力又把它拉回——最终回到同一 $R$ 与 $L$。这种自我调节正是主序星能稳定百亿年的原因。</span></div>
+    </section>
+
+    <section class="lab" id="lab4">
+      <div class="labhead">
+        <div class="labnum">04</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Required practical: mass–luminosity relation</span><span class="zh">互动实验 · 必做实验：质光关系</span></div>
+          <h3><span class="en">Record $(M,L)$ for main-sequence stars — plot $\log L$ against $\log M$, gradient $\approx3.5$, then predict lifetimes</span><span class="zh">记录主序星的 $(M,L)$——作 $\log L$–$\log M$ 图，斜率 $\approx3.5$，据此预言寿命</span></h3>
+          <p><span class="en">For main-sequence stars $L/L_\odot\approx(M/M_\odot)^{3.5}$, so a log–log plot is a straight line of gradient $3.5$. A star's fuel is proportional to $M$ and its burn rate to $L$, so its main-sequence lifetime is $t\approx10\,\text{Gyr}\times\dfrac{M/M_\odot}{L/L_\odot}=10\,\text{Gyr}\times(M/M_\odot)^{-2.5}$ — massive stars are far brighter but live far shorter.</span><span class="zh">主序星 $L/L_\odot\approx(M/M_\odot)^{3.5}$，故双对数图为斜率 $3.5$ 的直线。燃料正比于 $M$、消耗速率正比于 $L$，主序寿命 $t\approx10\,\text{Gyr}\times\dfrac{M/M_\odot}{L/L_\odot}=10\,\text{Gyr}\times(M/M_\odot)^{-2.5}$——大质量恒星亮得多，却短命得多。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv4"></canvas>
+          <div class="overlay"><span class="badge amber" id="b4L">L = 1.0 L☉</span><span class="badge green" id="b4t">t = 10 Gyr</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$M$ / $M_\odot$</label><input id="l4M" type="range" min="0.5" max="20" step="0.1" value="1"><span class="v" id="l4Mv">1.0</span></div>
+        <button type="button" class="lbtn amber" id="l4rec">● <span class="en">Record $(M,L)$</span><span class="zh">记录 $(M,L)$</span></button>
+        <button type="button" class="lbtn ghost" id="l4clear">Clear</button>
+        <button type="button" class="lbtn ghost" id="l4sun">Sun $M=1$</button>
+        <button type="button" class="lbtn ghost" id="l4big">O-type $M=20$</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$L/L_\odot=M^{3.5}$</div><div class="rv" id="l4rL">1.0 <small>L☉</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Surface $T\approx5800\,M^{0.5}$</span><span class="zh">表面温度 $T\approx5800\,M^{0.5}$</span></div><div class="rv" id="l4rT">5800 <small>K</small></div></div>
+        <div class="ro"><div class="rl">$t=10\,\text{Gyr}\times M/L$</div><div class="rv" id="l4rt">10.0 <small>Gyr</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">Fitted gradient</span><span class="zh">拟合斜率</span></div><div class="rv" id="l4rsl">— </div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> plot $\log_{10}(L/L_\odot)$ against $\log_{10}(M/M_\odot)$ for stars from $0.5$ to $20\,M_\odot$; the points lie on a straight line through the origin with gradient $\approx3.5$, the exponent of the mass–luminosity law. <b>Do it yourself:</b> record $M=0.5,1,2,5,10\,M_\odot$ (clear and repeat if you like), fit the gradient, then use each $(M,L)$ to compute the lifetime: the Sun gets $10$ Gyr while a $10\,M_\odot$ star gets only $\sim0.03$ Gyr (about $30$ Myr) despite being $\sim3000\times$ brighter.</span><span class="zh"><b>实验逻辑：</b>对 $0.5$ 到 $20\,M_\odot$ 的恒星作 $\log_{10}(L/L_\odot)$–$\log_{10}(M/M_\odot)$ 图：各点落在过原点的直线上，斜率 $\approx3.5$，即质光律的指数。<b>自己动手：</b>记录 $M=0.5、1、2、5、10\,M_\odot$（可 Clear 重来），拟合斜率，再由每组 $(M,L)$ 算寿命：太阳 $10$ Gyr，而 $10\,M_\odot$ 恒星虽亮约 $3000$ 倍，寿命只有约 $0.03$ Gyr（约 3000 万年）。</span></div>
+    </section>
+
+    <section class="card" id="derive">
+      <div class="k"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></div>
+      <h2><span class="en">p–p energy, hydrostatic balance, $L=4πR²σT⁴$ and parallax</span><span class="zh">p–p 放能、静力学平衡、$L=4πR²σT⁴$ 与视差</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Derivation, line by line</span><span class="zh">逐步推导</span></h4><ol><li><span class="en">p–p chain net: $4\,{}_{1}^{1}\text{H}+2e^-\to{}_{2}^{4}\text{He}+2\nu_e+26.7\ \text{MeV}$; using atomic masses $Δm=4(1.007825)-4.002603=0.02870$ u → $E=0.02870\times931.5=26.7$ MeV.</span><span class="zh">p–p 链净反应：$4\,{}_{1}^{1}\text{H}+2e^-\to{}_{2}^{4}\text{He}+2\nu_e+26.7\ \text{MeV}$；用原子质量 $Δm=4(1.007825)-4.002603=0.02870$ u → $E=26.7$ MeV。</span></li><li><span class="en">Main-sequence equilibrium: inward gravity on each shell is balanced by outward gas/radiation pressure; if the core contracts it heats, fusion speeds up and pressure pushes back (negative feedback).</span><span class="zh">主序平衡：每层向内引力与向外气体/辐射压平衡；核心收缩则升温、聚变加快、压力反推（负反馈）。</span></li><li><span class="en">Black-body luminosity $L=4πR²σT⁴$; divide by solar values: $R/R_☉=√(L/L_☉)(T_☉/T)²$; Wien $λ_{\max}T=2.90\times10^{-3}$ m K sets colour.</span><span class="zh">黑体光度 $L=4πR²σT⁴$；除以太阳值：$R/R_☉=√(L/L_☉)(T_☉/T)²$；维恩 $λ_{\max}T=2.90\times10^{-3}$ m K 定颜色。</span></li><li><span class="en">Parallax: Earth–Sun baseline 1 AU subtends angle $p$ at the star; 1 AU at 1 pc subtends 1 arcsec, so $d(\text{pc})=1/p(\text{arcsec})$; $p$ in radians $=1\,\text{AU}/d$.</span><span class="zh">视差：日地基线 1 AU 在恒星处张角 $p$；1 AU 在 1 pc 处张 1 角秒，故 $d(\text{pc})=1/p(\text{arcsec})$。</span></li></ol></div>
+        <div class="mini"><h4><span class="en">Using the formulas &amp; avoiding slips</span><span class="zh">公式用法与易错点</span></h4><ul><li><span class="en">On the HR diagram $T$ runs <em>backwards</em> (hot left, cool right). Cool + very luminous = red giant/supergiant (large $R$); hot + dim = white dwarf (small $R$).</span><span class="zh">赫罗图 $T$ 轴<em>向左增大</em>。冷而极亮 = 红巨星/超巨星（$R$ 大）；热而暗 = 白矮星（$R$ 小）。</span></li><li><span class="en">Fusion needs ~10⁷ K and high density to overcome Coulomb repulsion; heavier main-sequence stars are hotter, far more luminous and live much shorter ($t∝M/L$).</span><span class="zh">聚变需约 10⁷ K 与高密度以克服库仑斥力；更重主序星更热、光度高得多、寿命短得多（$t∝M/L$）。</span></li><li><span class="en">Sun-like (<~1.4 M☉): red giant → planetary nebula → white dwarf. Massive (>~8 M☉): red supergiant → supernova → neutron star, or black hole for the most massive.</span><span class="zh">类太阳（≲1.4 M☉）：红巨星 → 行星状星云 → 白矮星。大质量（≳8 M☉）：红超巨星 → 超新星 → 中子星，最大者成黑洞。</span></li><li><span class="en">Fusion up to iron releases energy (towards peak of $E_B/A$); heavier elements form in supernovae (and mergers) where iron fusion is endothermic.</span><span class="zh">聚变到铁放能（趋向 $E_B/A$ 峰）；比铁更重元素在超新星（与并合）中形成，铁再聚变吸能。</span></li></ul></div>
+      </div>
+      <div class="eq"><span>$$4\,{}_{1}^{1}\text{H}\to{}_{2}^{4}\text{He}+2e^++2\nu_e+26.7\ \text{MeV},\quad L=4\pi R^2\sigma T^4,\quad \frac{R}{R_\odot}=\sqrt{\frac{L}{L_\odot}}\left(\frac{T_\odot}{T}\right)^2,\quad d=\frac{1}{p''}\ \text{pc}$$</span><span class="tag">derivation chain</span></div>
+      <p><span class="en">Two quick checks — cover the answer, solve, then compare.</span><span class="zh">两道即时自检——先遮住答案自己算，再对照。</span></p>
+      <div class="qlist"><div class="q"><div class="qhead"><span class="qno">C1</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A star has $L=25L_\odot$ and $T=2T_\odot$. Find its radius in solar radii.</span><span class="zh">某恒星 $L=25L_\odot$、$T=2T_\odot$。求半径（太阳半径单位）。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$R/R_☉=√25/(2)^2=5/4=1.25$.</span><span class="zh">$R/R_☉=5/4=1.25$。</span></p></div></details></div><div class="q"><div class="qhead"><span class="qno">C2</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A star's parallax is 0.20 arcsec. Find its distance in pc and ly, and state the parallax if it were 10 times farther away.</span><span class="zh">恒星视差 0.20 角秒。求距离（pc 与 ly），以及远 10 倍时的视差。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$d=1/0.20=5.0$ pc $=16.3$ ly; 10× farther → $d=50$ pc, $p=0.020''$.</span><span class="zh">$d=5.0$ pc $=16.3$ ly；远 10 倍则 $d=50$ pc、$p=0.020''$。</span></p></div></details></div></div>
+    </section>
+
+    <section class="card bookex" id="bookex">
+      <div class="k"><span class="en">Allum · Worked examples</span><span class="zh">教材例题</span></div>
+      <h2><span class="en">The book's own worked examples</span><span class="zh">书中例题原解</span></h2>
+      <p><span class="en">Selected five of the six worked examples in <em>Physics for the IB Diploma</em> (Allum, 3rd ed.), kept in the book's order, data and method — deuterium–tritium fusion energy, the radius of Canopus, Vega's peak wavelength and luminosity, a star's distance from brightness and HR diagram, and the distance to Alpha Centauri in pc, m, ly and AU.</span><span class="zh">《Physics for the IB Diploma》（Allum，第 3 版）本节 6 道例题中精选 5 道，保留原书顺序、数据与解法——氘–氚聚变放能、老人星半径、织女星峰值波长与光度、由亮度与赫罗图求恒星距离、以及半人马座 α 的距离（pc、m、ly、AU）。</span></p>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example E5.1</span><span class="bexpage">p. 585</span></div>
+        <div class="bexq">
+          <p><span class="en">The binding energy per nucleon of hydrogen-2 is $1.11$ MeV. The binding energy per nucleon of hydrogen-3 is $2.83$ MeV. The binding energy per nucleon of helium-4 is much higher: $7.07$ MeV. Calculate: <b>a</b> the energy released in the fusion reaction ${}^{2}_{1}\text{H}+{}^{3}_{1}\text{H}\to{}^{4}_{2}\text{He}+{}^{1}_{0}\text{n}+$ energy <b>b</b> the change in total mass of the nucleons.</span><span class="zh">氢-2 核的每核子结合能为 $1.11$ MeV，氢-3 为 $2.83$ MeV，氦-4 高得多：$7.07$ MeV。计算：<b>a</b> 聚变反应 ${}^{2}_{1}\text{H}+{}^{3}_{1}\text{H}\to{}^{4}_{2}\text{He}+{}^{1}_{0}\text{n}+$ 能量 中释放的能量；<b>b</b> 核子总质量的变化。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> <span class="en">Binding energy of hydrogen-2 nucleus $=2\times1.11=2.22$ MeV</span><span class="zh">氢-2 核的结合能 $=2\times1.11=2.22$ MeV</span></p>
+          <p><span class="en">Binding energy of hydrogen-3 nucleus $=3\times2.83=8.49$ MeV</span><span class="zh">氢-3 核的结合能 $=3\times2.83=8.49$ MeV</span></p>
+          <p><span class="en">Binding energy of one helium-4 nucleus $=4\times7.07=28.28$ MeV</span><span class="zh">氦-4 核的结合能 $=4\times7.07=28.28$ MeV</span></p>
+          <p><span class="en">The neutron has zero binding energy because it is a single particle.</span><span class="zh">中子结合能为零，因为它是单个粒子。</span></p>
+          <p><span class="en">Difference in binding energies = energy released $=28.28-2.22-8.49=17.57$ MeV.</span><span class="zh">结合能之差 = 释放能量 $=28.28-2.22-8.49=17.57$ MeV。</span></p>
+          <p><span class="part">b</span> <span class="en">The mass of the system will reduce by as much as the energy that was released:</span><span class="zh">系统质量的减少与释放的能量相当：</span></p>
+          <p>$\dfrac{17.57}{931.5}=0.019$ u</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Multiply each nucleus's $(E_B/A)$ by its own nucleon number to get total binding energy, then $\Delta E=\sum E_{B,\text{products}}-\sum E_{B,\text{reactants}}$; the free neutron contributes $0$. Convert MeV to u with $1\ \text{u}=931.5$ MeV/c² — here $17.57/931.5\approx0.0189$ u.</span><span class="zh">用各自的 $(E_B/A)$ 乘核子数得总结合能，再求 $\Delta E=\sum E_{B,\text{产物}}-\sum E_{B,\text{反应物}}$；自由中子贡献 $0$。用 $1\ \text{u}=931.5$ MeV/c² 换算：$17.57/931.5\approx0.0189$ u。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example E5.2</span><span class="bexpage">p. 592</span></div>
+        <div class="bexq">
+          <p><span class="en">The large, bright star Canopus has a luminosity $=10\,700L_\odot$ and a surface temperature of $7400$ K. Determine a value for its radius.</span><span class="zh">又大又亮的老人星（Canopus）光度 $=10\,700L_\odot$，表面温度 $7400$ K。求其半径。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p>$L=\sigma AT^4=\sigma(4\pi r^2)T^4$</p>
+          <p>$10\,700\times(3.85\times10^{26}\ \text{W})=(5.67\times10^{-8})\times4\times\pi r^2\times7400^4$</p>
+          <p>$r=4.39\times10^{10}$ m</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Convert $L$ to watts first ($L_\odot=3.85\times10^{26}$ W in this book), then $r=\sqrt{L/(4\pi\sigma T^4)}$. Canopus comes out $\sim63R_\odot$ — a supergiant, exactly where the HR diagram puts a cool ($7400$ K) but extremely luminous star.</span><span class="zh">先把 $L$ 换成瓦（本书取 $L_\odot=3.85\times10^{26}$ W），再用 $r=\sqrt{L/(4\pi\sigma T^4)}$。得 $r\approx63R_\odot$——超巨星，与赫罗图上「较冷（$7400$ K）但极亮」的位置吻合。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example E5.3</span><span class="bexpage">p. 592</span></div>
+        <div class="bexq">
+          <p><span class="en">The main sequence star Vega has a surface temperature of $9600$ K. <b>a</b> Determine the peak wavelength in its spectrum. <b>b</b> Estimate the luminosity of this star.</span><span class="zh">主序星织女星（Vega）表面温度 $9600$ K。<b>a</b> 求其光谱峰值波长。<b>b</b> 估算其光度。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $\lambda_{\max}T=2.9\times10^{-3}$</p>
+          <p>$\lambda_{\max}=\dfrac{2.9\times10^{-3}}{9600}=3.0\times10^{-7}$ m</p>
+          <p><span class="part">b</span> <span class="en">From Figure E5.8, $L\approx50L_\odot$</span><span class="zh">由图 E5.8 读得 $L\approx50L_\odot$</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Wien's law $\lambda_{\max}T=2.9\times10^{-3}$ m K gives the peak wavelength in metres ($3.0\times10^{-7}$ m = $300$ nm, ultraviolet — consistent with a hot A-type star). For luminosity, locate $9600$ K on the main sequence of the HR diagram and read across to $L/L_\odot$.</span><span class="zh">维恩定律 $\lambda_{\max}T=2.9\times10^{-3}$ m K 给出峰值波长（$3.0\times10^{-7}$ m = $300$ nm，紫外——与热 A 型星一致）。光度则在赫罗图主序上找到 $9600$ K 再读出 $L/L_\odot$。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example E5.4</span><span class="bexpage">p. 596</span></div>
+        <div class="bexq">
+          <p><span class="en">The surface temperature of a main sequence star was determined to be $17\,000$ K. <b>a</b> Explain how this value was calculated using information from the star's spectrum. <b>b</b> Use the HR diagram to estimate the luminosity of the star (W). <b>c</b> Determine an approximate distance between this star and Earth if its apparent brightness was measured on Earth to be $3.1\times10^{-9}$ W m⁻² in: <b>i</b> metres <b>ii</b> light years.</span><span class="zh">测得一主序星表面温度 $17\,000$ K。<b>a</b> 说明如何由该星光谱信息算出此值。<b>b</b> 用赫罗图估算该星光度（W）。<b>c</b> 若地球上测得视亮度为 $3.1\times10^{-9}$ W m⁻²，求该星到地球的近似距离：<b>i</b> 米；<b>ii</b> 光年。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> <span class="en">By using Wien's law: $\lambda_{\max}T=2.9\times10^{-3}$ m K</span><span class="zh">由维恩定律：$\lambda_{\max}T=2.9\times10^{-3}$ m K</span></p>
+          <p><span class="part">b</span> $1200L_\odot=1200\times3.8\times10^{26}\approx4.6\times10^{29}$ W</p>
+          <p><span class="part">c</span> <b>i</b> $b=\dfrac{L}{4\pi d^2}$</p>
+          <p>$3.1\times10^{-9}=\dfrac{4.6\times10^{29}}{4\times\pi\times d^2}$</p>
+          <p>$d=3.4\times10^{18}\ \text{m}\approx3\times10^{18}$ m</p>
+          <p><b>ii</b> <span class="en">In light years this is:</span><span class="zh">换成光年：</span></p>
+          <p>$\dfrac{3.4\times10^{18}}{9.46\times10^{15}}\approx4\times10^{2}$ ly</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Spectrum → Wien's law → $T$; $T$ on the main sequence → luminosity from the HR diagram; luminosity + apparent brightness → $d=\sqrt{L/(4\pi b)}$. This is the "spectroscopic parallax" route for stars too far for direct parallax. Convert $L_\odot$ to W ($3.8\times10^{26}$) and divide metres by $9.46\times10^{15}$ to get ly.</span><span class="zh">光谱 → 维恩定律 → $T$；主序上的 $T$ → 赫罗图读光度；光度 + 视亮度 → $d=\sqrt{L/(4\pi b)}$。这是对太远而无法直接测视差的恒星用的「分光视差」路径。把 $L_\odot$ 换成 W（$3.8\times10^{26}$），米除以 $9.46\times10^{15}$ 得 ly。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example E5.6</span><span class="bexpage">p. 599</span></div>
+        <div class="bexq">
+          <p><span class="en">The parallax angle for the star Alpha Centauri is $0.751$ arc-seconds. Calculate its distance from Earth in: <b>a</b> parsec <b>b</b> metre <b>c</b> light years <b>d</b> astronomical units.</span><span class="zh">半人马座 α 的视差角为 $0.751$ 角秒。求它到地球的距离：<b>a</b> 秒差距；<b>b</b> 米；<b>c</b> 光年；<b>d</b> 天文单位。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $\text{distance in parsec}=1/p(\text{arc-second})=1/0.751=1.33$ pc</p>
+          <p><span class="part">b</span> $1.33\times3.09\times10^{16}=4.11\times10^{16}$ m</p>
+          <p><span class="part">c</span> $1.33\times3.26=4.34$ ly</p>
+          <p><span class="part">d</span> $1.33\times2.06\times10^{5}=2.67\times10^{5}$ AU</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Use $d(\text{pc})=1/p(\text{arcsec})$ directly — larger parallax means closer star (inverse relation). Convert with Table E5.3: $1\ \text{pc}=3.09\times10^{16}$ m $=3.26$ ly $=2.06\times10^{5}$ AU; keep the parallax in arc-seconds for the first step, no need to convert to radians.</span><span class="zh">直接用 $d(\text{pc})=1/p(\text{角秒})$——视差越大恒星越近（反比关系）。用表 E5.3 换算：$1\ \text{pc}=3.09\times10^{16}$ m $=3.26$ ly $=2.06\times10^{5}$ AU；第一步保持角秒即可，不必先换弧度。</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="exam">
+      <div class="k"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></div>
+      <h2><span class="en">Stars mark-scheme habits</span><span class="zh">恒星物理题得分习惯</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Do</span><span class="zh">应该</span></h4><ol>
+          <li class="en">State equilibrium as "inward gravitational force balanced by outward radiation/gas pressure", and mention negative feedback.</li>
+          <li class="en">Use ratios to the Sun: $R/R_\odot=\sqrt{L/L_\odot}\,(T_\odot/T)^2$; square root and squares carefully.</li>
+          <li class="en">Convert arcsec → parsec with $d=1/p$; 1 pc = 3.26 ly.</li>
+          <li class="en">On the HR diagram, label axes: $L$ upward, $T$ to the <em>left</em> increasing.</li>
+          <li class="en">For fusion energy, use atomic masses and 1 u = 931.5 MeV/c²; skip positron/neutrino masses only when using atomic masses.</li>
+        </ol>
+        <ol class="zh"><li>平衡要写「向内引力 = 向外辐射/气体压力」，并提负反馈。</li><li>用相对太阳比值：$R/R_\odot=\sqrt{L/L_\odot}(T_\odot/T)^2$；平方与开方别弄反。</li><li>角秒→秒差距：$d=1/p$；1 pc = 3.26 ly。</li><li>赫罗图坐标：$L$ 向上，$T$ 向<em>左</em>增大。</li><li>聚变能量用原子质量，1 u = 931.5 MeV/c²。</li></ol></div>
+        <div class="mini"><h4><span class="en">Traps</span><span class="zh">陷阱</span></h4><ol>
+          <li class="en">Thinking red giants are dim because they are cool — they are very luminous due to huge radius.</li>
+          <li class="en">Using $L\propto T^4$ and forgetting $R^2$; or assuming $R\propto L$.</li>
+          <li class="en">Saying a white dwarf is cold — it is hot but small.</li>
+          <li class="en">Using parallax formula with $p$ in degrees or arcminutes.</li>
+          <li class="en">Saying heavier stars live longer (they burn faster and die younger).</li>
+          <li class="en">Fusion of iron releasing energy (it absorbs energy; supernova supplies it).</li>
+        </ol>
+        <ol class="zh"><li>以为红巨星冷所以暗——它半径巨大所以极亮。</li><li>只用 $L\propto T^4$ 忘了 $R^2$；或以为 $R\propto L$。</li><li>说白矮星冷——它热但小。</li><li>视差公式中 $p$ 用度或角分。</li><li>说大质量恒星寿命更长（烧得更快、死得更早）。</li><li>以为铁聚变放能（实际吸能，由超新星提供能量）。</li></ol></div>
+      </div>
+      <div class="eq"><span>$$4\,{}^{1}_{1}\text{H}+2e^-\to{}^{4}_{2}\text{He}+2\nu+26.7\ \text{MeV},\quad L=4\pi R^2\sigma T^4,\quad \frac{R}{R_\odot}=\left(\frac{L}{L_\odot}\right)^{1/2}\left(\frac{T_\odot}{T}\right)^2,\quad d=\frac{1}{p''}\ \text{pc}$$</span><span class="tag">formula bank</span></div>
+    </section>
+
+    <section class="card" id="practice">
+      <div class="k"><span class="en">Practice</span><span class="zh">仿真练习</span></div>
+      <h2><span class="en">Six exam-style questions with full solutions</span><span class="zh">六道仿真题（含完整解答与评分点）</span></h2>
+      <div class="qlist">
+        <div class="q"><div class="qhead"><span class="qno">Q1</span><span class="qtag">MCQ · 1 mark</span><span class="qtag ao">AO1</span></div>
+          <div class="qtext"><p class="en">A star has surface temperature equal to the Sun's (5772 K) and luminosity $100L_\odot$. What is its radius in units of the Sun's radius?</p><p class="zh">某恒星表面温度与太阳相同（5772 K），光度为 $100L_\odot$，其半径是太阳半径的多少倍？</p>
+          <ul class="choices"><li><b>A</b> 10</li><li><b>B</b> 50</li><li><b>C</b> 100</li><li><b>D</b> 10 000</li></ul></div>
+          <details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans A</span></p><p class="en">$L\propto R^2$ at fixed $T$, so $R/R_\odot=\sqrt{100}=10$.</p><p class="zh">温度相同时 $L\propto R^2$，$R/R_\odot=\sqrt{100}=10$。</p></div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q2</span><span class="qtag">Parallax · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">A star's parallax angle is measured as 0.025 arcseconds. (a) Calculate its distance in parsecs. (b) Convert this to light-years and metres. (c) Explain why parallax is only useful for relatively nearby stars.</p><p class="zh">某恒星视差角测得 0.025 角秒。(a) 求距离（pc）；(b) 换算为 ly 与 m；(c) 解释为什么视差只适用于较近的恒星。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $d=1/p=1/0.025=40$ pc [1–2].</p>
+            <p class="en">(b) $d=40\times3.26=130$ ly; $=40\times3.09\times10^{16}=1.24\times10^{18}$ m [1].</p>
+            <p class="en">(c) As $d$ increases, $p=1/d$ gets tiny; for $d&gt;100$ pc $p&lt;0.01''$, below the angular resolution of most ground telescopes due to atmosphere; too small to measure reliably [1].</p>
+            <p class="zh">(a) $d=40$ pc；(b) $130$ ly $=1.24\times10^{18}$ m；(c) 距离越远 $p=1/d$ 越小；$d&gt;100$ pc 时 $p&lt;0.01''$，低于多数地面望远镜角分辨率，难以测量。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q3</span><span class="qtag">Stefan–Boltzmann · 5 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">Star A has luminosity $16L_\odot$ and surface temperature $2T_\odot$. (a) Calculate its radius in units of $R_\odot$. (b) Star B has the same luminosity as the Sun but surface temperature $0.5T_\odot$. Calculate its radius. (c) State which star has the larger volume and by what factor.</p><p class="zh">恒星 A 光度 $16L_\odot$、表面温度 $2T_\odot$。(a) 求半径（$R_\odot$ 单位）；(b) 恒星 B 光度与太阳相同但温度为 $0.5T_\odot$，求其半径；(c) 哪颗体积更大、大多少倍？</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $R/R_\odot=\sqrt{L/L_\odot}(T_\odot/T)^2=\sqrt{16}\times(1/2)^2=4/4=1.0$ — same radius as the Sun [2–3].</p>
+            <p class="en">(b) $R/R_\odot=\sqrt1\times(1/0.5)^2=4$ [1].</p>
+            <p class="en">(c) Star B is larger; volume $\propto R^3$: $4^3=64$ times the volume of Star A/Sun [1].</p>
+            <p class="zh">(a) $R/R_\odot=4/4=1.0$，与太阳相同；(b) $R/R_\odot=4$；(c) B 更大，体积 $\propto R^3$，$4^3=64$ 倍。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q4</span><span class="qtag">Fusion energy · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">In the p–p chain, four protons fuse to form a helium-4 nucleus with the emission of two positrons and two neutrinos. Use masses: ${}^{1}\text{H}$ atom = 1.007825 u, ${}^{4}\text{He}$ atom = 4.002603 u. (a) Show that the energy released per helium nucleus is about 26.7 MeV. (b) State one condition needed for fusion in the Sun. (c) Explain why fusion of iron-56 with more protons would absorb energy.</p><p class="zh">p–p 链中四个质子聚变成氦-4 核并放出两个正电子与两个中微子。用质量：${}^{1}\text{H}$ 原子 1.007825 u，${}^{4}\text{He}$ 原子 4.002603 u。(a) 证明每个氦核放能约 26.7 MeV；(b) 说出太阳聚变所需的一个条件；(c) 解释为什么铁-56 再与质子聚变会吸能。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $\Delta m=4(1.007825)-4.002603=0.02870$ u; $E=0.02870\times931.5\approx26.7$ MeV [2].</p>
+            <p class="en">(b) Very high temperature (~10⁷ K) so protons overcome Coulomb repulsion; high density; protons are light nuclei [1].</p>
+            <p class="en">(c) Iron-56 lies at the peak of binding energy per nucleon, so any heavier nucleus has <em>lower</em> $E_B/A$; producing it requires net energy input (absorbed, not released) [1].</p>
+            <p class="zh">(a) $\Delta m=0.02870$ u，$E=26.7$ MeV；(b) 极高温（约 10⁷ K）使质子克服库仑斥力、高密度；(c) 铁-56 在比结合能峰顶，更重核 $E_B/A$ 更低，生成它们需净输入能量（吸能）。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q5</span><span class="qtag">Lifetime · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">The Sun will spend about $1.0\times10^{10}$ years on the main sequence. Assuming the same fraction of rest mass is converted to energy, estimate the main-sequence lifetime of a star of $5.0M_\odot$ and luminosity $500L_\odot$. (b) Explain why massive stars live shorter lives despite having more fuel.</p><p class="zh">太阳主序寿命约 $1.0\times10^{10}$ 年。假设相同比例的静质量转化为能量，估算 $5.0M_\odot$、光度 $500L_\odot$ 恒星的主序寿命。(b) 解释为什么大质量恒星燃料更多却寿命更短。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $t\propto M/L$ → $t=1.0\times10^{10}\times\dfrac{5.0}{500}=1.0\times10^{8}$ years [2–3].</p>
+            <p class="en">(b) A massive star has more fuel ($M$) but its luminosity rises much faster with mass ($L\propto M^{3.5}$ roughly); it burns fuel at a far higher rate, so the tank is empty sooner [1].</p>
+            <p class="zh">(a) $t\propto M/L$ → $t=1.0\times10^{10}\times5/500=1.0\times10^8$ 年；(b) 大质量恒星燃料虽多，但光度随质量增长快得多，燃烧速率极高，所以更快耗尽。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q6</span><span class="qtag">Explain · 5 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext"><p class="en">Explain how a main-sequence star remains stable for billions of years, and describe the sequence of events that leads to a white dwarf for a Sun-like star and a neutron star or black hole for a massive star.</p><p class="zh">解释主序星如何稳定存在数十亿年，并描述类太阳恒星形成白矮星、大质量恒星形成中子星或黑洞的过程。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">Stability: gravity pulls inward, while radiation and gas pressure from hydrogen fusion in the core pushes outward; the two balance (hydrostatic equilibrium). If core contracts and heats, fusion speeds up and pressure rises to push back; if it expands and cools, fusion slows and gravity pulls back — negative feedback keeps it stable for billions of years [2–3].</p>
+            <p class="en">Sun-like: core hydrogen runs out → core contracts and heats, outer layers expand and cool → red giant; helium fuses to carbon/oxygen, then outer layers are ejected as a planetary nebula, leaving a hot, dense white dwarf that cools [1–2].</p>
+            <p class="en">Massive star: fuses heavier elements in shells up to iron; iron core cannot release energy by fusion, collapses and rebounds as a supernova; if remnant mass is below ~2–3 $M_\odot$ it becomes a neutron star, otherwise a black hole [1–2].</p>
+            <p class="zh">稳定性：引力向内，核心氢聚变的辐射压与气体压力向外，二者平衡（流体静力学平衡）；核心收缩升温则聚变加快、压力升高反推，膨胀降温则聚变减慢、引力拉回——负反馈维持数十亿年稳定。类太阳：核心氢耗尽 → 核心收缩升温，外层膨胀冷却 → 红巨星；氦聚变成碳/氧，随后外层抛射为行星状星云，留下炽热致密白矮星并逐渐冷却。大质量恒星：逐层聚变直至铁；铁核不能靠聚变放能，坍缩并反弹成超新星；若残骸质量低于约 2–3 $M_\odot$ 则成中子星，否则成黑洞。</p>
+          </div></details></div>
+      </div>
+    </section>
+
+    <section class="card" id="pastpapers">
+      <div class="k"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></div>
+      <h2><span class="en">Real IB questions on fusion and stars</span><span class="zh">聚变与恒星真题</span></h2>
+      <p class="en">New-syllabus questions from the 2025–2026 papers. Click a row to preview the original question-paper PDF right here (full-screen viewer, with a new-tab link inside).</p>
+      <p class="zh">取自 2025–2026 新大纲试卷，点击任意一行即在页面内全屏预览原卷 PDF（查看器右上角也可新标签打开）。</p>
+      <div class="pplist"><a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q36</span><span class="mk">1 mark</span><span class="ans">Ans D</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">36. A nucleus X with mass defect δx undergoes nuclear fusion with another nucleus Y with mass defect δY. The reaction releases energy to the…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ2 · Q39</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">39. The Sun will leave the main sequence to become a red giant in the future. 1 000 000 S 10 000 100 luminosity / L☉ 0.01 10 000 6000 3000 25 000…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q40</span><span class="mk">1 mark</span><span class="ans">Ans D</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">40. A main sequence star has a mass equal to three solar masses. What is the most likely final stage in the evolution of the star? A. Black hole B.…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_SL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A SL TZ1 · Q22</span><span class="mk">1 mark</span><span class="ans">Ans D</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">22. A nucleus X with mass defect δx undergoes nuclear fusion with another nucleus Y with mass defect δY. The reaction releases energy to the…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_SL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A SL TZ1 · Q25</span><span class="mk">1 mark</span><span class="ans">Ans D</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">25. A main sequence star has a mass equal to three solar masses. What is the most likely final stage in the evolution of the star? A. Black hole B.…</span></a>
+<a class="pp" href="../papers/2026-05_P2_SL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P2 SL TZ1 · Q4</span><span class="mk">6 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">4. (a) [1] The following data are given about star X: surface temperature = 4.5 T☉ luminosity = 0.056 L☉ parallax angle = 0.37 arc-second T☉ and L☉…</span></a>
+<a class="pp" href="../papers/2025-11_P2_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P2 HL TZ1 · Q7</span><span class="mk">20 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">7. Star A is a main sequence star. The data for Star A and the Sun are given in a table. Value Surface temperature of Star A 5200 K Surface…</span></a></div>
+      <p class="pastnote"><span class="en">Tip: on HR-diagram MCQs, remember the temperature axis runs backwards (hot on the left). For a red giant, cool + luminous means large radius.</span><span class="zh">提示：赫罗图选择题注意温度轴向左增大（左热右冷）。红巨星「冷 + 亮」意味着半径很大。</span></p>
+    </section>
+
+    <nav class="pagenav" id="pagenav"><!-- PAGENAV:START -->
+<a class="pv" href="e4-fission.html"><small>← Previous · 上一节</small><span class="en">§E.4 Fission</span><span class="zh">§E.4 核裂变</span></a>
+<a class="pv home" href="../index.html">Contents · 目录</a>
+<span class="pv next dis"><small>Next →</small>End of book · 全书完</span>
+<!-- PAGENAV:END --></nav>
+  </main>
+</div>
+
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../assets/ibphys.js"></script>
+<script>
+IBPInitTopic();
+
+/* ===== LAB 1 · HR diagram explorer ===== */
+(function(){
+  var cv=document.getElementById('cv1'), $=function(id){return document.getElementById(id)};
+  var TEl=$('l1T'), LEl=$('l1L'), preEl=$('l1pre');
+  var W=820, H=420, TSUN=5772;
+  function P(){return {T:+TEl.value, lgL:+LEl.value};}
+  function starRGB(T){
+    // approximate colour from temperature (K)
+    var r,g,b;
+    if(T<3000){ r=1; g=0.45; b=0.25; }
+    else if(T<4000){ var u=(T-3000)/1000; r=1; g=0.45+0.35*u; b=0.25+0.35*u; }
+    else if(T<6000){ var u2=(T-4000)/2000; r=1; g=0.80+0.12*u2; b=0.60+0.28*u2; }
+    else if(T<8000){ var u3=(T-6000)/2000; r=1-0.12*u3; g=0.92; b=0.88+0.10*u3; }
+    else if(T<15000){ var u4=(T-8000)/7000; r=0.88-0.38*u4; g=0.92-0.10*u4; b=0.98+0.02*u4; }
+    else { var u5=Math.min(1,(T-15000)/15000); r=0.50-0.20*u5; g=0.82-0.05*u5; b=1.0; }
+    function f(x){return Math.round(255*Math.max(0,Math.min(1,x)));}
+    return 'rgb('+f(r)+','+f(g)+','+f(b)+')';
+  }
+  function calc(){
+    var p=P(), L=Math.pow(10,p.lgL), R=Math.sqrt(L)*Math.pow(TSUN/p.T,2);
+    var lam=2.898e-3/p.T*1e9; // nm
+    var col = p.T<3700?'red':(p.T<5200?'orange':(p.T<6200?'yellow-white':(p.T<8500?'white':(p.T<15000?'blue-white':'blue'))));
+    var colzh={red:'红',orange:'橙',yellow:'黄白','yellow-white':'黄白',white:'白','blue-white':'蓝白',blue:'蓝'}[col];
+    return {p:p, L:L, R:R, lam:lam, col:col, colzh:colzh};
+  }
+  function update(){
+    var q=calc(), p=q.p;
+    $('l1Tv').textContent=p.T; $('l1Lv').textContent=(p.lgL>=0?'+':'')+p.lgL.toFixed(2);
+    $('l1rL').textContent=q.L>=1000?q.L.toExponential(2).replace('e+','×10'):(q.L>=1?q.L.toFixed(2):q.L.toFixed(3));
+    $('l1rR').textContent=q.R>=100?q.R.toFixed(0):(q.R>=10?q.R.toFixed(1):q.R.toFixed(2));
+    $('l1rlam').innerHTML=q.lam.toFixed(0)+' <small>nm</small>';
+    $('l1rcol').textContent=IBP.t(q.col,q.colzh);
+    $('l1rcol').style.color=starRGB(p.T);
+    $('b1T').textContent='T = '+p.T+' K';
+    $('b1R').textContent='R = '+(q.R>=100?q.R.toFixed(0):q.R.toFixed(2))+' R☉';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc(), p=q.p;
+    var x0=88, x1=760, y0=350, y1=54;
+    var logTmin=Math.log10(2500), logTmax=Math.log10(32000);
+    var logLmin=-4, logLmax=6;
+    function X(T){ return x0 + (logTmax-Math.log10(T))/(logTmax-logTmin)*(x1-x0); }
+    function Y(lg){ return y0 - (lg-logLmin)/(logLmax-logLmin)*(y0-y1); }
+    // plot area
+    c.fillStyle='rgba(2,6,23,.35)'; c.beginPath(); c.roundRect(x0-20,y1-16,x1-x0+42,y0-y1+58,12); c.fill();
+    // region blobs
+    // main sequence band from hot bright to cool dim
+    c.save(); c.beginPath();
+    c.moveTo(X(30000),Y(5.0)); c.lineTo(X(24000),Y(4.4)); c.lineTo(X(10000),Y(1.6)); c.lineTo(X(6000),Y(0.0)); c.lineTo(X(4000),Y(-1.8)); c.lineTo(X(3000),Y(-3.0));
+    c.lineTo(X(2600),Y(-2.6)); c.lineTo(X(3300),Y(-0.8)); c.lineTo(X(5000),Y(0.9)); c.lineTo(X(8000),Y(2.2)); c.lineTo(X(20000),Y(4.8)); c.closePath();
+    c.fillStyle='rgba(56,189,248,.13)'; c.fill();
+    c.restore();
+    // giants blob
+    c.save(); c.beginPath(); c.ellipse(X(4200),Y(1.8),118,42,-0.12,0,6.3); c.fillStyle='rgba(251,113,133,.14)'; c.fill();
+    c.beginPath(); c.ellipse(X(4000),Y(-0.7),34,16,0,0,6.3); c.fillStyle='rgba(251,113,133,.15)'; c.fill(); c.restore();
+    // supergiants
+    c.save(); c.beginPath(); c.ellipse(X(6000),Y(4.5),250,42,0,0,6.3); c.fillStyle='rgba(251,191,36,.13)'; c.fill(); c.restore();
+    // white dwarfs
+    c.save(); c.beginPath(); c.ellipse(X(16000),Y(-2.2),120,34,0,0,6.3); c.fillStyle='rgba(167,139,250,.15)'; c.fill(); c.restore();
+    // axes
+    c.strokeStyle='rgba(148,163,184,.6)'; c.lineWidth=1.6;
+    c.beginPath(); c.moveTo(x0,y1); c.lineTo(x0,y0); c.lineTo(x1,y0); c.stroke();
+    // y ticks logL
+    c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.fillStyle='#94a3b8';
+    for(var lg=-4;lg<=6;lg+=2){
+      var yy=Y(lg); c.strokeStyle='rgba(148,163,184,.14)'; c.lineWidth=1; c.beginPath(); c.moveTo(x0,yy); c.lineTo(x1,yy); c.stroke();
+      c.textAlign='right'; c.textBaseline='middle'; c.fillText('10'+String(lg).replace('-','⁻').replace(/[0-9]/g,function(d){return '⁰¹²³⁴⁵⁶⁷⁸⁹'[+d];}), x0-8, yy);
+    }
+    IBP.label(c, 'Luminosity L / L☉', x0, y1-22, {color:'#cbd5e1',size:11.5});
+    // x ticks T
+    [30000,10000,6000,4000,3000].forEach(function(T){
+      var xx=X(T); c.strokeStyle='rgba(148,163,184,.14)'; c.beginPath(); c.moveTo(xx,y1); c.lineTo(xx,y0); c.stroke();
+      c.fillStyle='#94a3b8'; c.textAlign='center'; c.textBaseline='top'; c.fillText((T/1000)+'k', xx, y0+8);
+    });
+    c.textAlign='right'; c.fillStyle='#94a3b8'; c.fillText(IBP.t('surface temperature T / K  (decreases →)','表面温度 T / K（向右递减 →）'), x1, y0+26);
+    // region labels
+    IBP.label(c, IBP.t('MAIN SEQUENCE','主序带'), X(7800), Y(2.9), {color:'#7dd3fc',size:12,align:'center'});
+    IBP.label(c, IBP.t('GIANTS','巨星'), X(4200), Y(1.8), {color:'#fda4af',size:11.5,align:'center'});
+    IBP.label(c, IBP.t('SUPERGIANTS','超巨星'), X(6000), Y(5.2), {color:'#fde68a',size:12,align:'center'});
+    IBP.label(c, IBP.t('WHITE DWARFS','白矮星'), X(16000), Y(-2.2), {color:'#c4b5fd',size:11.5,align:'center'});
+    // Sun marker
+    var sunX=X(TSUN), sunY=Y(0);
+    c.fillStyle='#fbbf24'; c.beginPath(); c.arc(sunX,sunY,6,0,6.3); c.fill();
+    IBP.label(c, IBP.t('Sun','太阳'), sunX+8, sunY+14, {color:'#fde68a',size:11});
+    // selected star
+    var sx=X(p.T), sy=Y(p.lgL), sr=8+Math.max(-3,Math.min(8,Math.log10(q.R)))*1.6;
+    sr=Math.max(6,Math.min(18,sr));
+    var col=starRGB(p.T);
+    c.fillStyle=col; c.globalAlpha=0.25; c.beginPath(); c.arc(sx,sy,sr*2.2,0,6.3); c.fill(); c.globalAlpha=1;
+    c.fillStyle=col; c.beginPath(); c.arc(sx,sy,sr,0,6.3); c.fill();
+    c.strokeStyle='#fff'; c.lineWidth=2; c.stroke();
+    // dashed guides
+    c.strokeStyle='rgba(251,191,36,.45)'; c.lineWidth=1.2; c.setLineDash([4,4]);
+    c.beginPath(); c.moveTo(sx,y0); c.lineTo(sx,sy); c.lineTo(x0,sy); c.stroke(); c.setLineDash([]);
+    // info box right top
+    IBP.label(c, 'T = '+p.T+' K   L = '+(p.lgL>=0?'+':'')+p.lgL.toFixed(2)+' dex', x1-6, y1-20, {color:'#e2e8f0',size:11.5,align:'right'});
+    // footer formula
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('L = 4πR²σT⁴   →   R/R☉ = √(L/L☉) · (T☉/T)²', 56, H-18);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  [TEl,LEl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});});
+  preEl.addEventListener('change',function(){var v=preEl.value.split(','); TEl.value=v[0]; LEl.value=v[1]; update(); redraw();});
+  IBP.onLang(function(){update(); redraw();});
+  update(); redraw();
+})();
+
+/* ===== LAB 2 · Stellar parallax ===== */
+(function(){
+  var cv=document.getElementById('cv2'), $=function(id){return document.getElementById(id)};
+  var pEl=$('l2p');
+  var W=820, H=420;
+  function P(){return {p:+pEl.value};}
+  function calc(){
+    var p=P(), d=1/p.p, ly=d*3.26;
+    return {p:p, d:d, ly:ly, m:d*3.09e16};
+  }
+  function update(){
+    var q=calc(), p=q.p;
+    $('l2pv').textContent=p.p.toFixed(2);
+    $('l2rd').innerHTML=q.d.toFixed(q.d>=10?1:2)+' <small>pc</small>';
+    $('l2rly').innerHTML=q.ly.toFixed(q.ly>=100?0:1)+' <small>ly</small>';
+    $('l2rm').innerHTML='3.09×10¹⁶ <small>m</small>';
+    $('b2d').textContent='d = '+q.d.toFixed(q.d>=10?1:2)+' pc';
+    $('b2ly').textContent=q.ly.toFixed(q.ly>=100?0:1)+' ly';
+    $('l2rw').textContent=p.p>=0.3?IBP.t('large','大'):(p.p>=0.08?IBP.t('moderate','中'):IBP.t('tiny','极小'));
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc(), p=q.p;
+    var sunX=150, cy=212, orbR=66;
+    // orbit
+    c.strokeStyle='rgba(148,163,184,.4)'; c.lineWidth=1.6; c.setLineDash([5,6]);
+    c.beginPath(); c.ellipse(sunX,cy,orbR,orbR*0.9,0,0,6.3); c.stroke(); c.setLineDash([]);
+    // Sun
+    var sg=c.createRadialGradient(sunX-4,cy-4,2,sunX,cy,20); sg.addColorStop(0,'#fef08a'); sg.addColorStop(1,'#f59e0b');
+    c.fillStyle=sg; c.beginPath(); c.arc(sunX,cy,15,0,6.3); c.fill();
+    IBP.label(c, IBP.t('Sun','太阳'), sunX, cy+32, {color:'#fde68a',size:11.5,align:'center'});
+    // Earth positions 6 months apart (top/bottom)
+    var e1={x:sunX+4,y:cy-orbR}, e2={x:sunX+4,y:cy+orbR};
+    function earth(pt,lab){
+      c.fillStyle='#38bdf8'; c.beginPath(); c.arc(pt.x,pt.y,8,0,6.3); c.fill();
+      c.strokeStyle='#0c4a6e'; c.lineWidth=1.6; c.stroke();
+      IBP.label(c, lab, pt.x-8, pt.y-16, {color:'#7dd3fc',size:10.5,align:'right'});
+    }
+    earth(e1,'Jan'); earth(e2,'Jul');
+    // star position mapped from distance (log from 1 to 100 pc) between x=310 and x=640
+    var dcl=Math.min(100,Math.max(1,q.d));
+    var sx=300+340*(Math.log10(dcl)/2);
+    var sy=cy;
+    // background screen at x=750
+    var bx=750;
+    // projected apparent positions
+    var shift=(bx-sx)/(sx-e1.x)*orbR; // pixels from axis at background
+    shift=Math.min(150,shift);
+    // background star field
+    var stars=[[760,70,1.4],[790,120,1.1],[770,170,1.6],[795,260,1.1],[765,320,1.3],[786,350,1.6],[744,110,1.0],[752,290,1.0]];
+    stars.forEach(function(s){ c.fillStyle='rgba(226,232,240,.55)'; c.beginPath(); c.arc(s[0],s[1],s[2],0,6.3); c.fill(); });
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1.4; c.beginPath(); c.moveTo(bx,48); c.lineTo(bx,H-72); c.stroke();
+    IBP.label(c, IBP.t('distant background','遥远背景'), bx-12, 58, {color:'#94a3b8',size:11,align:'right'});
+    // lines from Earth through star to background (two lines slightly asymmetric due to earth x offset; actually use e1/e2)
+    var yTopAtStar = sy + (e1.y-sy)*(sx-e1.x)/(sx-e1.x); // no
+    // line from e1 through star: slope
+    var m1=(sy-e1.y)/(sx-e1.x), yB1=sy+m1*(bx-sx);
+    var m2=(sy-e2.y)/(sx-e2.x), yB2=sy+m2*(bx-sx);
+    c.strokeStyle='rgba(251,191,36,.7)'; c.lineWidth=1.6;
+    c.beginPath(); c.moveTo(e1.x,e1.y); c.lineTo(sx,sy); c.lineTo(bx,yB1); c.stroke();
+    c.strokeStyle='rgba(251,113,133,.7)';
+    c.beginPath(); c.moveTo(e2.x,e2.y); c.lineTo(sx,sy); c.lineTo(bx,yB2); c.stroke();
+    // apparent star dots on background
+    c.fillStyle='#fde68a'; c.beginPath(); c.arc(bx,yB1,4,0,6.3); c.fill();
+    c.fillStyle='#fda4af'; c.beginPath(); c.arc(bx,yB2,4,0,6.3); c.fill();
+    // bracket between apparent positions
+    c.strokeStyle='rgba(226,232,240,.7)'; c.lineWidth=1.4;
+    c.beginPath(); c.moveTo(bx+18,yB1); c.lineTo(bx+18,yB2); c.moveTo(bx+12,yB1); c.lineTo(bx+24,yB1); c.moveTo(bx+12,yB2); c.lineTo(bx+24,yB2); c.stroke();
+    IBP.label(c, '2p', bx+28, (yB1+yB2)/2, {color:'#e2e8f0',size:11.5});
+    // nearby star
+    c.fillStyle='rgba(251,191,36,.25)'; c.beginPath(); c.arc(sx,sy,18,0,6.3); c.fill();
+    c.fillStyle='#fbbf24'; c.beginPath(); c.arc(sx,sy,7,0,6.3); c.fill();
+    c.strokeStyle='#fff'; c.lineWidth=1.5; c.stroke();
+    IBP.label(c, IBP.t('nearby star','近处恒星'), sx, sy-26, {color:'#fde68a',size:11.5,align:'center'});
+    // parallax angle illustration at star (p)
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('d = 1/p pc = '+q.d.toFixed(2)+' pc = '+q.ly.toFixed(1)+' ly   (1 pc = 3.26 ly = 3.09×10¹⁶ m)', 56, H-20);
+    // baseline label
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1.2; c.beginPath(); c.moveTo(e1.x-28,e1.y); c.lineTo(e1.x-28,e2.y); c.stroke();
+    IBP.label(c, '2 AU', e1.x-34, cy, {color:'#cbd5e1',size:11,align:'right'});
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  pEl.addEventListener('input',function(){update(); redraw();});
+  IBP.onLang(function(){update(); redraw();});
+  update(); redraw();
+})();
+
+/* LAB 3 · Star thermostat: hydrostatic equilibrium as negative feedback */
+(function(){
+  var cv=document.getElementById('cv3'), $=function(id){return document.getElementById(id)};
+  var dcEl=$('l3dc'), W=820, H=455;
+  var st={R:1, t:0, active:false, A:0, hist:[]};
+  function vars(R){
+    var Tc=Math.pow(R,-1);        // compression heats the core
+    var fusion=Math.pow(Tc,4);    // steep T^4 sensitivity
+    var grav=Math.pow(R,-2);
+    return {R:R, Tc:Tc, fusion:fusion, L:fusion, grav:grav};
+  }
+  function update(){
+    var q=vars(st.R);
+    $('l3dcv').textContent=(+dcEl.value).toFixed(1);
+    $('l3rT').textContent=q.Tc.toFixed(3);
+    $('l3rP').textContent=q.fusion.toFixed(2);
+    $('l3rL').textContent=q.L.toFixed(2);
+    $('l3rR').textContent=q.R.toFixed(3);
+    $('b3fr').textContent='fusion ×'+q.fusion.toFixed(2);
+    $('b3rad').textContent='R = '+q.R.toFixed(2)+' R☉';
+  }
+  function starColour(Tc){
+    // Tc 1.0 → warm yellow-white; higher → bluer; lower → orange-red
+    var x=Math.max(0,Math.min(1,(Tc-0.8)/0.45));
+    var r=255, g=Math.round(170+70*x), b=Math.round(90+150*x);
+    return 'rgb('+r+','+g+','+b+')';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=vars(st.R);
+    // star
+    var cx=210, cy=214, rad=86*q.R;
+    var glow=c.createRadialGradient(cx,cy,rad*0.4,cx,cy,rad*1.9);
+    glow.addColorStop(0,'rgba(253,224,71,'+(0.20+0.12*Math.min(2,q.fusion))+')');
+    glow.addColorStop(1,'rgba(253,224,71,0)');
+    c.fillStyle=glow; c.beginPath(); c.arc(cx,cy,rad*1.9,0,6.3); c.fill();
+    var g=c.createRadialGradient(cx-rad*0.25,cy-rad*0.25,rad*0.1,cx,cy,rad);
+    g.addColorStop(0,'#fff7ed'); g.addColorStop(.55,starColour(q.Tc)); g.addColorStop(1,'#b45309');
+    c.fillStyle=g; c.beginPath(); c.arc(cx,cy,rad,0,6.3); c.fill();
+    c.strokeStyle='rgba(255,247,237,.55)'; c.lineWidth=1.4; c.stroke();
+    // core cutaway glow
+    var cg=c.createRadialGradient(cx,cy,2,cx,cy,rad*0.45);
+    cg.addColorStop(0,'rgba(255,255,255,.85)'); cg.addColorStop(.5,'rgba(254,240,138,.45)'); cg.addColorStop(1,'rgba(254,240,138,0)');
+    c.fillStyle=cg; c.beginPath(); c.arc(cx,cy,rad*0.45,0,6.3); c.fill();
+    IBP.label(c, 'core T ×'+q.Tc.toFixed(2), cx, cy, {align:'center', color:'#1f2937', size:10.5, weight:700});
+    // pressure arrows out, gravity arrows in
+    var pLen=10+22*Math.min(2.2,q.fusion);
+    for(var k=0;k<8;k++){
+      var th=k*Math.PI/4+0.39;
+      var ux=Math.cos(th), uy=Math.sin(th);
+      IBP.arrow(c, cx+ux*(rad+5), cy+uy*(rad+5), cx+ux*(rad+5+pLen), cy+uy*(rad+5+pLen), '#fbbf24', 2.2, 7);
+      var gl=12+10/Math.max(0.7,q.R);
+      IBP.arrow(c, cx+ux*(rad+16+pLen), cy+uy*(rad+16+pLen), cx+ux*(rad+16+pLen-gl), cy+uy*(rad+16+pLen-gl), '#60a5fa', 1.8, 6);
+    }
+    IBP.label(c, IBP.t('amber: pressure out ∝ fusion rate','琥珀色：向外压力 ∝ 聚变速率'), 24, 52, {color:'#fde68a', size:10.5});
+    IBP.label(c, IBP.t('blue: gravity in ∝ 1/R²','蓝色：向内引力 ∝ 1/R²'), 24, 68, {color:'#93c5fd', size:10.5});
+    // feedback chain text
+    IBP.label(c, IBP.t('contract → T_c ↑ → fusion ↑ → pressure wins → expands → cools → fusion ↓ → settles',
+                        '收缩 → T_c ↑ → 聚变 ↑ → 压力胜出 → 膨胀 → 降温 → 聚变 ↓ → 回到平衡'), 24, 430, {color:'#94a3b8', size:10});
+
+    // ---------- right: R(t) trace ----------
+    var gx=440, gy=80, gw=344, gh=250;
+    c.strokeStyle='rgba(148,163,184,.45)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    var rmin=0.85, rmax=1.08;
+    function X(t){return gx+gw*t/18;} function Y(r){return gy+gh-(gh*(r-rmin)/(rmax-rmin));}
+    // equilibrium line
+    c.strokeStyle='rgba(148,163,184,.4)'; c.lineWidth=1; c.setLineDash([4,4]);
+    c.beginPath(); c.moveTo(gx,Y(1)); c.lineTo(gx+gw,Y(1)); c.stroke(); c.setLineDash([]);
+    IBP.label(c, 'R = 1 R☉', gx+gw-4, Y(1)-9, {align:'right', color:'#94a3b8', size:9.5});
+    c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+    c.fillText('1.08', gx-6, Y(1.08)); c.fillText('1.00', gx-6, Y(1.0)); c.fillText('0.85', gx-6, Y(0.85));
+    IBP.label(c, IBP.t('radius vs time after release / s','释放后半径–时间 / s'), gx+4, gy-16, {color:'#94a3b8', size:10.5});
+    IBP.label(c, IBP.t('1 → 0.85 R☉','1 → 0.85 R☉'), gx+gw, gy+gh+18, {align:'right', color:'#64748b', size:9.5});
+    if(st.hist.length>1){
+      c.strokeStyle='#34d399'; c.lineWidth=2;
+      c.beginPath();
+      st.hist.forEach(function(p,i){
+        var xx=X(Math.min(18,p.t)), yy=Y(p.R);
+        if(i===0) c.moveTo(xx,yy); else c.lineTo(xx,yy);
+      });
+      c.stroke();
+      var last=st.hist[st.hist.length-1];
+      c.fillStyle='#fbbf24'; c.beginPath(); c.arc(X(Math.min(18,last.t)),Y(last.R),4.5,0,6.3); c.fill();
+    }
+    // spring/thermostat icon note
+    IBP.label(c, IBP.t('a squeezes the star → feedback restores it, with overshoot','一压即偏离 → 反馈把它拉回，途中会过冲'), gx+4, gy+gh+38, {color:'#64748b', size:9.5});
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  var last=0;
+  function tick(ts){
+    if(!last) last=ts;
+    var dt=Math.min((ts-last)/1000,0.05); last=ts;
+    if(st.active){
+      st.t+=dt;
+      // damped oscillation about R=1
+      var A=st.A;
+      var u=st.t;
+      st.R=1 - A*Math.exp(-u/2.6)*Math.cos(2*Math.PI*u/3.2);
+      st.hist.push({t:u, R:st.R});
+      if(u>18){ st.active=false; st.R=1; update(); }
+      update();
+    }
+    redraw();
+    requestAnimationFrame(tick);
+  }
+  $('l3nudge').addEventListener('click',function(){
+    st.A=(+dcEl.value)/100;
+    if(st.A<0.005) st.A=0.05;
+    st.R=1-st.A; st.t=0; st.active=true; st.hist=[{t:0,R:st.R}];
+    update();
+  });
+  $('l3reset').addEventListener('click',function(){
+    st.active=false; st.R=1; st.t=0; st.hist=[]; update(); redraw();
+  });
+  dcEl.addEventListener('input',function(){ if(!st.active){ update(); } else $('l3dcv').textContent=(+dcEl.value).toFixed(1); });
+  IBP.onLang(function(){ update(); redraw(); });
+  update(); redraw(); requestAnimationFrame(tick);
+})();
+
+/* LAB 4 · Required practical: mass–luminosity relation and main-sequence lifetime */
+(function(){
+  var cv=document.getElementById('cv4'), $=function(id){return document.getElementById(id)};
+  var mEl=$('l4M'), W=820, H=455;
+  var runs=[];
+  function sim(M){
+    var L=Math.pow(M,3.5), T=5800*Math.sqrt(M), t=10*M/L;
+    return {M:M, L:L, T:T, t:t, lm:Math.log10(M), ll:Math.log10(L)};
+  }
+  function fit(){
+    if(runs.length<2) return null;
+    var sxx=0, sxy=0;
+    runs.forEach(function(o){ sxx+=o.lm*o.lm; sxy+=o.lm*o.ll; });
+    return sxx?sxy/sxx:null;
+  }
+  function sup(x){return String(x).replace(/\d/g,function(d){return '⁰¹²³⁴⁵⁶⁷⁸⁹'[+d];});}
+  function Lstr(L){
+    if(L>=10000){ var p=Math.floor(Math.log10(L)); return (L/Math.pow(10,p)).toFixed(1)+'×10'+sup(p); }
+    return L>=10?L.toFixed(0):L.toFixed(2);
+  }
+  function update(){
+    var q=sim(+mEl.value), m=fit();
+    $('l4Mv').textContent=(+mEl.value).toFixed(1);
+    $('l4rL').innerHTML=Lstr(q.L)+' <small>L☉</small>';
+    $('l4rT').innerHTML=Math.round(q.T)+' <small>K</small>';
+    $('l4rt').innerHTML=(q.t>=1?q.t.toFixed(1):q.t.toFixed(3))+' <small>Gyr</small>';
+    $('l4rsl').innerHTML=(m?m.toFixed(3):'— ');
+    $('b4L').textContent='L = '+Lstr(q.L)+' L☉';
+    $('b4t').textContent='t = '+(q.t>=1?q.t.toFixed(1):q.t.toFixed(3))+' Gyr';
+  }
+  function starColor(T){
+    var t=Math.max(0,Math.min(1,(T-3000)/25000));
+    var r=Math.round(255-90*t), g=Math.round(170+60*t), b=Math.round(90+165*t);
+    return 'rgb('+r+','+g+','+b+')';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=sim(+mEl.value), m=fit();
+    // ---------- left: star ----------
+    var cx=196, cy=218;
+    var rad=Math.max(14,Math.min(88, 26*Math.pow(q.M,0.57)));
+    var glow=c.createRadialGradient(cx,cy,rad*0.4,cx,cy,rad*2.1);
+    glow.addColorStop(0,'rgba(125,211,252,.22)'); glow.addColorStop(1,'rgba(125,211,252,0)');
+    c.fillStyle=glow; c.beginPath(); c.arc(cx,cy,rad*2.1,0,6.3); c.fill();
+    var g=c.createRadialGradient(cx-rad*0.25,cy-rad*0.25,rad*0.1,cx,cy,rad);
+    g.addColorStop(0,'#ffffff'); g.addColorStop(.5,starColor(q.T)); g.addColorStop(1,'rgba(30,58,138,.85)');
+    c.fillStyle=g; c.beginPath(); c.arc(cx,cy,rad,0,6.3); c.fill();
+    c.strokeStyle='rgba(226,232,240,.5)'; c.lineWidth=1.4; c.stroke();
+    IBP.label(c, 'M = '+(+mEl.value).toFixed(1)+' M☉', 26, 80, {color:'#e2e8f0', size:11.5});
+    IBP.label(c, 'L = '+Lstr(q.L)+' L☉', 26, 98, {color:'#fde68a', size:11.5});
+    IBP.label(c, 'T = '+Math.round(q.T)+' K', 26, 116, {color:'#7dd3fc', size:11.5});
+    IBP.label(c, IBP.t('main-sequence lifetime','主序寿命'), 26, 356, {color:'#94a3b8', size:10.5});
+    IBP.label(c, (q.t>=1?q.t.toFixed(1):q.t.toFixed(3))+' Gyr', 26, 376, {color:'#6ee7b7', size:13, weight:700});
+    // lifetime bar (log scale 0.003 → 100 Gyr)
+    var bx=26, by=394, bw=300, bh=9;
+    c.fillStyle='rgba(148,163,184,.18)'; c.beginPath(); c.roundRect(bx,by,bw,bh,4); c.fill();
+    var frac=(Math.log10(q.t)-Math.log10(0.003))/(Math.log10(100)-Math.log10(0.003));
+    var gb=c.createLinearGradient(bx,0,bx+bw,0);
+    gb.addColorStop(0,'#f87171'); gb.addColorStop(1,'#34d399');
+    c.fillStyle=gb; c.beginPath(); c.roundRect(bx,by,bw*Math.max(0.02,Math.min(1,frac)),bh,4); c.fill();
+    IBP.label(c, '0.003 Gyr', bx, by+20, {align:'left', color:'#64748b', size:9});
+    IBP.label(c, 'Sun 10 Gyr', bx+bw*0.66, by+20, {align:'center', color:'#64748b', size:9});
+    IBP.label(c, '100 Gyr', bx+bw, by+20, {align:'right', color:'#64748b', size:9});
+
+    // ---------- right: log L vs log M ----------
+    var gx=462, gy=64, gw=328, gh=292;
+    var xmin=-0.4, xmax=1.4, ymin=-1.2, ymax=4.6;
+    function X(x){return gx+gw*(x-xmin)/(xmax-xmin);} function Y(y){return gy+gh-(gh*(y-ymin)/(ymax-ymin));}
+    c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    var xt=[0.5,1,2,4,8,16];
+    xt.forEach(function(Mv){
+      var x=Math.log10(Mv);
+      c.strokeStyle='rgba(148,163,184,.12)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(X(x),gy); c.lineTo(X(x),gy+gh); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+      c.fillText(Mv+'', X(x), gy+gh+4);
+    });
+    for(var j=-1;j<=4;j++){
+      c.strokeStyle='rgba(148,163,184,.12)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(gx,Y(j)); c.lineTo(gx+gw,Y(j)); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+      c.fillText(j+'', gx-6, Y(j));
+    }
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('log₁₀ (L / L☉)', gx+4, gy-6);
+    c.textAlign='right'; c.textBaseline='top'; c.fillText('M / M☉ (log scale)', gx+gw, gy+gh+20);
+    if(m){
+      var x1=-0.4, y1=m*x1, x2=1.4, y2=m*x2;
+      // clip line to y range
+      function Yc(xv){return Math.max(ymin,Math.min(ymax,m*xv));}
+      c.strokeStyle='rgba(251,191,36,.95)'; c.lineWidth=2.2;
+      c.beginPath(); c.moveTo(X(xmin),Y(Yc(xmin))); c.lineTo(X(xmax),Y(Yc(xmax))); c.stroke();
+      c.fillStyle='#fde68a'; c.font='700 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+      c.fillText('gradient = '+m.toFixed(2)+'  ≈ 3.5', gx+10, gy+10);
+    }
+    runs.forEach(function(o){
+      c.fillStyle='#38bdf8'; c.beginPath(); c.arc(X(o.lm),Y(o.ll),4.4,0,6.3); c.fill();
+      c.strokeStyle='rgba(15,23,42,.65)'; c.lineWidth=1; c.stroke();
+    });
+    var lx=X(q.lm), ly=Y(q.ll);
+    c.strokeStyle='rgba(255,255,255,.85)'; c.lineWidth=1.3;
+    c.beginPath(); c.moveTo(lx-7,ly); c.lineTo(lx+7,ly); c.moveTo(lx,ly-7); c.lineTo(lx,ly+7); c.stroke();
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  $('l4rec').addEventListener('click',function(){
+    var q=sim(+mEl.value);
+    if(!runs.some(function(o){return Math.abs(o.M-q.M)<0.06;})) runs.push(q);
+    update(); redraw();
+  });
+  $('l4clear').addEventListener('click',function(){ runs=[]; update(); redraw(); });
+  $('l4sun').addEventListener('click',function(){ mEl.value=1; update(); redraw(); });
+  $('l4big').addEventListener('click',function(){ mEl.value=20; update(); redraw(); });
+  mEl.addEventListener('input',function(){ update(); redraw(); });
+  IBP.onLang(function(){ update(); redraw(); });
+  [0.5,1,2,5,10].forEach(function(M){ runs.push(sim(M)); });
+  update(); redraw();
+})();
+</script>
+</body>
+</html>

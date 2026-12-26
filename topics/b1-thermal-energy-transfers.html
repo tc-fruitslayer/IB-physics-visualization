@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="B">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>§B.1 Thermal energy transfers · 热能传递 | IB DP Physics · Visual Lab</title>
+<script>(function(){try{var l=localStorage.getItem('ibphys_lang_v1');if(l==='zh'||l==='en')document.documentElement.setAttribute('data-lang',l);}catch(e){}})();</script>
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/ibphys.css">
+</head>
+<body data-theme="B">
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../index.html">
+      <span class="logo">φ</span>
+      <span><span class="bname">IB DP Physics · Visual Lab</span><br><span class="bsub">Theme B · The particulate nature of matter</span></span>
+    </a>
+    <div class="crumb"><span class="sep">/</span><span>Theme B</span><span class="sep">/</span><b>§B.1</b><span class="en">Thermal energy transfers</span><span class="zh">热能传递</span></div>
+    <div class="spacer"></div>
+    <a class="backlink" href="../index.html">← <span class="en">Contents</span><span class="zh">目录</span></a>
+    <div class="langswitch" role="group" aria-label="Language">
+      <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang-btn="zh" aria-pressed="false">中文</button>
+    </div>
+  </div>
+</header>
+
+<div class="page">
+  <aside class="sidebar">
+    <div class="sidebox">
+      <div class="sidelabel"><span class="en">On this page</span><span class="zh">本页目录</span></div>
+      <a href="#concept"><span class="en">1 · Temperature &amp; internal energy</span><span class="zh">1 · 温度与内能</span></a>
+      <a href="#heatcap"><span class="en">2 · Heat capacity &amp; latent heat</span><span class="zh">2 · 比热容与潜热</span></a>
+      <a href="#transfer"><span class="en">3 · Conduction, convection, radiation</span><span class="zh">3 · 传导、对流与辐射</span></a>
+      <a href="#blackbody"><span class="en">4 · Black-body radiation</span><span class="zh">4 · 黑体辐射</span></a>
+      <a href="#lab1"><span class="en">Lab 1 · Heating curve</span><span class="zh">实验 1 · 加热曲线</span></a>
+      <a href="#lab2"><span class="en">Lab 2 · Conduction bar</span><span class="zh">实验 2 · 导热棒</span></a>
+      <a href="#lab3"><span class="en">Lab 3 · Black-body spectrum</span><span class="zh">实验 3 · 黑体辐射谱</span></a>
+      <a href="#lab4"><span class="en">Lab 4 · Calorimetry (specific heat)</span><span class="zh">实验 4 · 量热法测比热容</span></a>
+      <a href="#derive"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></a>
+      <a href="#bookex"><span class="en">Book worked examples</span><span class="zh">教材例题精解</span></a>
+      <a href="#exam"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></a>
+      <a href="#practice"><span class="en">Practice questions</span><span class="zh">仿真练习</span></a>
+      <a href="#pastpapers"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></a>
+      <div class="sidefoot">
+        <span class="en">Book §B.1 · pp. 176–214<br>4 interactive labs · 7 exam-style questions</span>
+        <span class="zh">教材 §B.1 · 第 176–214 页<br>4 个互动实验 · 7 道仿真考题</span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="maincol">
+    <section class="thero">
+      <div class="kicker"><span class="chip acc">B.1</span><span class="chip">SL + HL</span><span class="en">Heat is energy in transit</span><span class="zh">热量是转移中的能量</span></div>
+      <h1><span class="en">Thermal energy transfers</span><span class="zh">热能传递</span></h1>
+      <p class="tlead"><span class="en">Temperature tells you the average kinetic energy of particles; internal energy is the total energy inside. Heat is the energy that flows between them — by conduction, convection or radiation.</span><span class="zh">温度反映粒子的平均动能；内能是物体内部的总能量。热量则是在两者之间流动的能量——靠传导、对流或辐射。</span></p>
+      <div class="tmeta">
+        <span><i></i><span class="en">Book pp. 176–214</span><span class="zh">教材 p.176–214</span></span>
+        <span><i></i><span class="en">4 labs</span><span class="zh">4 个实验</span></span>
+        <span><i></i><span class="en">6 practice questions</span><span class="zh">6 道练习</span></span>
+        <span><i></i><span class="en">2025 syllabus</span><span class="zh">2025 新大纲</span></span>
+      </div>
+    </section>
+
+    <section class="card" id="concept">
+      <div class="k"><span class="en">01 · Temperature &amp; internal energy</span><span class="zh">01 · 温度与内能</span></div>
+      <h2><span class="en">Three words students mix up</span><span class="zh">三个最容易混淆的词</span></h2>
+      <div class="grid3">
+        <div class="mini"><h4><span class="en">Temperature</span><span class="zh">温度</span></h4>
+          <p class="en">A measure of the <em>average</em> random kinetic energy of particles. SI unit: kelvin (K).</p>
+          <p class="zh">粒子<em>平均</em>无规则动能的量度，国际单位开尔文（K）。</p></div>
+        <div class="mini"><h4><span class="en">Internal energy</span><span class="zh">内能</span></h4>
+          <p class="en">The <em>total</em> of random kinetic + potential energy of all particles in a body — depends on temperature, amount of substance and state.</p>
+          <p class="zh">物体内所有粒子无规则动能与势能的<em>总和</em>——取决于温度、物质的量以及状态。</p></div>
+        <div class="mini"><h4><span class="en">Heat</span><span class="zh">热量</span></h4>
+          <p class="en">Energy transferred from a hotter to a colder body <em>because of</em> a temperature difference. It is a process, not a store.</p>
+          <p class="zh"><em>由于</em>温度差而从高温物体流向低温物体的能量。它是过程量，不是储存量。</p></div>
+      </div>
+      <div class="eq"><span>$$T/\mathrm{K}=\theta/{^\circ\mathrm C}+273.15,\qquad \Delta T_{\mathrm K}=\Delta\theta_{^\circ\mathrm C},\qquad Q\ \text{flows: hot}\to\text{cold}$$</span><span class="tag">temperature scale</span></div>
+      <p class="en">At <strong>thermal equilibrium</strong> two bodies in contact have the same temperature — no net heat flows between them. Absolute zero, $0\ \mathrm K=-273.15^\circ\mathrm C$, is the temperature at which particle kinetic energy is a minimum (not a temperature at which motion stops completely: quantum zero-point motion remains).</p>
+      <p class="zh">处于<strong>热平衡</strong>的两个接触物体温度相同——彼此没有净热交换。绝对零度 $0\ \mathrm K=-273.15^\circ\mathrm C$ 是粒子动能达到最小的温度（并非完全停止运动：量子零点运动仍然存在）。</p>
+      <div class="warnbox"><b><span class="en">Careful with the word "heat":</span><span class="zh">小心「热」这个词：</span></b>
+        <span class="en"> A body does not "contain heat"; it contains internal energy. Saying "heat rises" is a convection shorthand, not physics language — write "warm fluid rises due to lower density."</span>
+        <span class="zh">物体不会「含有热量」；它含有内能。「热空气上升」只是对流的俗称，规范写法是「较暖的流体因密度较小而上升」。</span>
+      </div>
+    </section>
+
+    <section class="card" id="heatcap">
+      <div class="k"><span class="en">02 · Heat capacity &amp; latent heat</span><span class="zh">02 · 比热容与潜热</span></div>
+      <h2><span class="en">Energy needed to heat — or to change state</span><span class="zh">升温所需能量——以及改变状态所需能量</span></h2>
+      <p class="en"><strong>Specific heat capacity</strong> $c$ is the energy needed per kilogram to raise temperature by 1 K: $Q=mc\Delta T$. Water's $c=4180\ \mathrm{J\,kg^{-1}K^{-1}}$ is unusually large (climate, coolant, seas). <strong>Specific latent heat</strong> $L$ is the energy needed per kilogram to change state at constant temperature: $Q=mL$.</p>
+      <p class="zh"><strong>比热容</strong> $c$ 是使 1 kg 物质升温 1 K 所需的能量：$Q=mc\Delta T$。水的 $c=4180\ \mathrm{J\,kg^{-1}K^{-1}}$ 异常大（调节气候、冷却剂、海洋）。<strong>比潜热</strong> $L$ 是在恒温下使 1 kg 物质改变状态所需的能量：$Q=mL$。</p>
+      <div class="eq"><span>$$Q=mc\Delta T,\qquad Q=mL,\qquad P=\frac Et \quad(\text{constant heating rate})$$</span><span class="tag">thermal energy</span></div>
+      <table class="tbl">
+        <thead><tr><th><span class="en">Water data</span><span class="zh">水的数据</span></th><th><span class="en">Value</span><span class="zh">数值</span></th><th><span class="en">What it means</span><span class="zh">含义</span></th></tr></thead>
+        <tbody>
+          <tr><td>$c_{\text{ice}}$</td><td>2200 J kg⁻¹ K⁻¹</td><td><span class="en">ice warms fast — low $c$</span><span class="zh">冰升温快——$c$ 小</span></td></tr>
+          <tr><td>$c_{\text{water}}$</td><td>4180 J kg⁻¹ K⁻¹</td><td><span class="en">very large — water resists temperature change</span><span class="zh">非常大——水不易变温</span></td></tr>
+          <tr><td>$L_f$</td><td>3.34 × 10⁵ J kg⁻¹</td><td><span class="en">melting 1 kg ice needs ~100× the energy to heat it by 1 K</span><span class="zh">熔化 1 kg 冰所需能量约是其升温 1 K 的 100 倍</span></td></tr>
+          <tr><td>$L_v$</td><td>2.26 × 10⁶ J kg⁻¹</td><td><span class="en">boiling is ~7× melting — breaking bonds completely</span><span class="zh">汽化约为熔化的 7 倍——完全克服分子间作用力</span></td></tr>
+        </tbody>
+      </table>
+      <div class="callout"><b><span class="en">During a phase change temperature stays constant:</span><span class="zh">相变时温度保持不变：</span></b>
+        <span class="en"> The heat goes into weakening intermolecular bonds, not into speeding particles up. On a heating curve, melting and boiling are <em>horizontal plateaus</em>.</span>
+        <span class="zh">热量用来削弱分子间作用，而不是加快粒子运动。在加热曲线上，熔化与沸腾是<em>水平平台</em>。</span>
+      </div>
+    </section>
+
+    <section class="card" id="transfer">
+      <div class="k"><span class="en">03 · Conduction, convection, radiation</span><span class="zh">03 · 传导、对流与辐射</span></div>
+      <h2><span class="en">Three mechanisms, one direction (hot → cold)</span><span class="zh">三种机制，一个方向（高温 → 低温）</span></h2>
+      <div class="grid3">
+        <div class="mini"><h4><span class="en">Conduction</span><span class="zh">热传导</span></h4>
+          <p class="en">Particle collisions and free-electron diffusion pass energy without bulk motion. Rate: $\dfrac{\Delta Q}{\Delta t}=\dfrac{kA\,\Delta T}{L}$. Metals have huge $k$ (free electrons).</p>
+          <p class="zh">通过粒子碰撞与自由电子扩散传递能量，物体本身不移动。速率：$\dfrac{\Delta Q}{\Delta t}=\dfrac{kA\,\Delta T}{L}$。金属 $k$ 很大（自由电子）。</p></div>
+        <div class="mini"><h4><span class="en">Convection</span><span class="zh">对流</span></h4>
+          <p class="en">Warm fluid expands, density drops and rises; cool fluid sinks — bulk circulation carries energy. Only in fluids.</p>
+          <p class="zh">较暖流体膨胀、密度下降而上浮，冷流体下沉——整体循环输送能量，只在流体中发生。</p></div>
+        <div class="mini"><h4><span class="en">Radiation</span><span class="zh">热辐射</span></h4>
+          <p class="en">Emission of infrared EM waves from all bodies with $T&gt;0$ K; needs no medium. Emissivity $e\in[0,1]$.</p>
+          <p class="zh">所有 $T&gt;0$ K 的物体都在发出红外电磁波，不需要介质；发射率 $e\in[0,1]$。</p></div>
+      </div>
+      <div class="eq"><span>$$\text{conduction rate }P=\frac{kA\,\Delta T}{L},\qquad \text{radiation }P=e\sigma AT^4,\qquad \sigma=5.67\times10^{-8}\ \mathrm{W\,m^{-2}K^{-4}}$$</span><span class="tag">transfer laws</span></div>
+      <div class="warnbox"><b><span class="en">Why metal feels colder than wood at 20 °C:</span><span class="zh">为什么 20 °C 的金属摸起来比木头冷：</span></b>
+        <span class="en"> Both are at the same temperature, so heat does not flow "from metal". Metal's high thermal conductivity quickly drains heat from your skin — the skin's temperature falls faster — so you feel cold. Good conductors also feel hotter when hot.</span>
+        <span class="zh">两者温度相同，热量并非「来自金属」。金属导热系数大，会迅速从皮肤带走热量，使皮肤温度下降更快，所以感觉冷；导热好的物体在高温时也会感觉更烫。</span>
+      </div>
+    </section>
+
+    <section class="card" id="blackbody">
+      <div class="k"><span class="en">04 · Black-body radiation</span><span class="zh">04 · 黑体辐射</span></div>
+      <h2><span class="en">Every hot body glows — across the whole spectrum</span><span class="zh">任何热物体都发光——覆盖整个光谱</span></h2>
+      <p class="en">A <strong>black body</strong> absorbs all incident radiation and emits the maximum possible at each wavelength ($e=1$). Its spectrum depends only on temperature: volume under the curve (total power per unit area) grows as $T^4$ (Stefan–Boltzmann law), and the peak wavelength shifts to shorter wavelengths as $T$ rises (Wien's displacement law).</p>
+      <p class="zh"><strong>黑体</strong>吸收全部入射辐射，并在每个波长都发出最大可能的辐射（$e=1$）。其光谱只由温度决定：曲线下总面积（单位面积总功率）按 $T^4$ 增长（斯特藩–玻尔兹曼定律），峰值波长随 $T$ 升高向短波移动（维恩位移定律）。</p>
+      <div class="eq"><span>$$P=Ae\sigma T^4,\qquad \lambda_{\max}=\frac{2.898\times10^{-3}}{T}\ \mathrm{m},\qquad T\text{ in kelvin}$$</span><span class="tag">Stefan–Boltzmann · Wien</span></div>
+      <ul>
+        <li class="en">Room-temperature objects (~300 K) peak in the far infrared (~10 μm) — invisible; a hot stove element (~1000 K) glows dull red (~2.9 μm); the Sun (~5800 K) peaks in the visible (~500 nm).</li>
+        <li class="zh">室温物体（约 300 K）峰值在远红外（约 10 μm）——不可见；炉丝（约 1000 K）发暗红光（约 2.9 μm）；太阳（约 5800 K）峰值在可见光（约 500 nm）。</li>
+        <li class="en">DOUBLING temperature multiplies radiated power by $2^4=16$ — the $T^4$ law is the most dramatic temperature dependence in the course.</li>
+        <li class="zh">温度翻倍，辐射功率变为 $2^4=16$ 倍——$T^4$ 是本课程中最剧烈的温度依赖关系。</li>
+      </ul>
+    </section>
+
+    <!-- LAB 1 -->
+    <section class="lab" id="lab1">
+      <div class="labhead">
+        <div class="labnum">01</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Heating curve of water</span><span class="zh">互动实验 · 水的加热曲线</span></div>
+          <h3><span class="en">From ice at −20 °C to steam — find the two plateaus</span><span class="zh">从 −20 °C 的冰到水蒸气——找出两个平台</span></h3>
+          <p><span class="en">A heater supplies constant power. Choose mass and power; watch temperature plateau while latent heat is absorbed.</span><span class="zh">加热器恒定功率。选择质量与功率，看温度在吸收潜热时保持不变。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv1"></canvas>
+          <div class="overlay"><span class="badge amber" id="b1stage">solid heating</span><span class="badge green" id="b1time">t = 0 s</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$m$ / kg</label><input id="l1m" type="range" min="0.1" max="2" step="0.05" value="0.5"><span class="v" id="l1mv">0.50</span></div>
+        <div class="ctl"><label>$P$ / W</label><input id="l1p" type="range" min="100" max="3000" step="50" value="1000"><span class="v" id="l1pv">1000</span></div>
+        <button type="button" class="lbtn amber" id="l1play">▶ Heat</button>
+        <button type="button" class="lbtn ghost" id="l1reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$T$</div><div class="rv" id="l1T">−20.0 <small>°C</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Energy added</span><span class="zh">已加能量</span></div><div class="rv" id="l1Q">0.0 <small>kJ</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Time</span><span class="zh">时间</span></div><div class="rv" id="l1t">0.0 <small>s</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">Stage</span><span class="zh">阶段</span></div><div class="rv" id="l1st" style="font-size:12px">ice warming</div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Data used:</b> c(ice)=2100, c(water)=4180, c(steam)=2000 J kg⁻¹ K⁻¹; Lf=3.34×10⁵, Lv=2.26×10⁶ J kg⁻¹. Slopes on the curve are $P/(mc)$; plateau lengths are $mL/P$.</span><span class="zh"><b>使用数据：</b>c(冰)=2100、c(水)=4180、c(水蒸气)=2000 J kg⁻¹ K⁻¹；Lf=3.34×10⁵、Lv=2.26×10⁶ J kg⁻¹。斜率为 $P/(mc)$；平台宽度为 $mL/P$。</span></div>
+    </section>
+
+    <!-- LAB 2 -->
+    <section class="lab" id="lab2">
+      <div class="labhead">
+        <div class="labnum">02</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Conduction bar</span><span class="zh">互动实验 · 导热棒</span></div>
+          <h3><span class="en">Same temperature difference — material decides the heat current</span><span class="zh">温差相同——材料决定热流</span></h3>
+          <p><span class="en">Choose a material, length, cross-section and temperature difference. Heat current $P=kA\Delta T/L$.</span><span class="zh">选择材料、长度、截面积与温差。热流 $P=kA\Delta T/L$。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv2"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b2p">P = 0 W</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label><span class="en">material</span><span class="zh">材料</span></label><select id="l2mat"><option value="400">Copper 400</option><option value="235">Aluminium 235</option><option value="50">Steel 50</option><option value="1.0">Glass 1.0</option><option value="0.15">Wood 0.15</option><option value="0.026">Air 0.026</option></select></div>
+        <div class="ctl"><label>$L$ / m</label><input id="l2L" type="range" min="0.1" max="2" step="0.05" value="0.5"><span class="v" id="l2Lv">0.50</span></div>
+        <div class="ctl"><label>$A$ / cm²</label><input id="l2A" type="range" min="1" max="100" step="1" value="20"><span class="v" id="l2Av">20</span></div>
+        <div class="ctl"><label>$\Delta T$ / K</label><input id="l2dT" type="range" min="5" max="200" step="5" value="80"><span class="v" id="l2dTv">80</span></div>
+      </div>
+      <div class="readout">
+        <div class="ro accent"><div class="rl"><span class="en">Heat current $P=kA\Delta T/L$</span><span class="zh">热流 $P=kA\Delta T/L$</span></div><div class="rv" id="l2P">0.0 <small>W</small></div></div>
+        <div class="ro"><div class="rl">$k$ / W m⁻¹ K⁻¹</div><div class="rv" id="l2k">400</div></div>
+        <div class="ro"><div class="rl"><span class="en">Temperature gradient</span><span class="zh">温度梯度</span></div><div class="rv" id="l2g">160 <small>K m⁻¹</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Energy in 1 min</span><span class="zh">1 分钟传热</span></div><div class="rv" id="l2E">0 <small>J</small></div></div>
+      </div>
+    </section>
+
+    <!-- LAB 3 -->
+    <section class="lab" id="lab3">
+      <div class="labhead">
+        <div class="labnum">03</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Black-body spectrum</span><span class="zh">互动实验 · 黑体辐射谱</span></div>
+          <h3><span class="en">Raise the temperature: the peak slides left and power explodes as $T^4$</span><span class="zh">升高温度：峰值左移，总功率按 $T^4$ 暴涨</span></h3>
+          <p><span class="en">Spectra are drawn on the same normalised scale as the current temperature, so you see the true peak shifting toward the visible band.</span><span class="zh">曲线按当前温度归一化绘制，可以清楚看到峰值向可见光波段移动。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv3"></canvas>
+          <div class="overlay"><span class="badge amber" id="b3T">T = 5800 K</span><span class="badge green" id="b3lam">λmax = 500 nm</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$T$ / K</label><input id="l3T" type="range" min="300" max="6500" step="50" value="5800"><span class="v" id="l3Tv">5800</span></div>
+        <button type="button" class="lbtn" data-preset="300">300 K</button>
+        <button type="button" class="lbtn" data-preset="1000">1000 K</button>
+        <button type="button" class="lbtn" data-preset="3000">3000 K</button>
+        <button type="button" class="lbtn" data-preset="5800">5800 K</button>
+      </div>
+      <div class="readout">
+        <div class="ro accent"><div class="rl">$\lambda_{\max}=2.898\times10^{-3}/T$</div><div class="rv" id="l3lm">500 <small>nm</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Band</span><span class="zh">波段</span></div><div class="rv" id="l3band" style="font-size:12px">visible</div></div>
+        <div class="ro"><div class="rl">$P/A=\sigma T^4$</div><div class="rv" id="l3P">63.2 <small>MW m⁻²</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">vs 300 K</span><span class="zh">相对 300 K</span></div><div class="rv" id="l3ratio">1.4×10⁵</div></div>
+      </div>
+    </section>
+
+    <section class="lab" id="lab4">
+      <div class="labhead">
+        <div class="labnum">04</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Required practical: calorimetry</span><span class="zh">互动实验 · 必做实验：量热法测比热容</span></div>
+          <h3><span class="en">Drop a hot metal block into water and read the final temperature</span><span class="zh">把热金属块放入水中，读出平衡温度</span></h3>
+          <p><span class="en">The block loses $m_bc_b(T_b-T_f)$; the water gains $m_wc_w(T_f-T_w)$. Set the masses and temperatures, transfer the block, then work backwards from $T_f$ to the metal's $c$ — as in Worked example B1.11.</span><span class="zh">金属块放热 $m_bc_b(T_b-T_f)$，水吸热 $m_wc_w(T_f-T_w)$。设定质量与初温、放入金属块，再由 $T_f$ 反求金属的 $c$——即例题 B1.11 的做法。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv4"></canvas>
+          <div class="overlay"><span class="badge amber" id="b4c">c set = 420 J kg⁻¹ K⁻¹</span><span class="badge green" id="b4cm">c from T_f</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label><span class="en">Block</span><span class="zh">金属</span> / g</label><input id="l4mb" type="range" min="50" max="400" step="10" value="150"><span class="v" id="l4mbv">150</span></div>
+        <div class="ctl"><label>$T_b$ / °C</label><input id="l4tb" type="range" min="100" max="400" step="5" value="300"><span class="v" id="l4tbv">300</span></div>
+        <div class="ctl"><label><span class="en">Water</span><span class="zh">水</span> / g</label><input id="l4mw" type="range" min="100" max="600" step="10" value="300"><span class="v" id="l4mwv">300</span></div>
+        <div class="ctl"><label>$T_w$ / °C</label><input id="l4tw" type="range" min="10" max="35" step="1" value="22"><span class="v" id="l4twv">22</span></div>
+        <button type="button" class="lbtn amber" id="l4run">▶ <span class="en">Transfer block</span><span class="zh">放入金属块</span></button>
+        <button type="button" class="lbtn ghost" id="l4reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">Equilibrium $T_f$</span><span class="zh">平衡温度 $T_f$</span></div><div class="rv" id="l4tf">34.8 <small>°C</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Heat gained by water</span><span class="zh">水吸收热量</span></div><div class="rv" id="l4Q">1.6×10⁴ <small>J</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">$\Delta T$ of block</span><span class="zh">金属块温差</span></div><div class="rv" id="l4dT">265 <small>K</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">$c$ from $T_f$</span><span class="zh">由 $T_f$ 算 $c$</span></div><div class="rv" id="l4cfit">— <small>J kg⁻¹ K⁻¹</small></div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> $c_w=4180$ J kg⁻¹ K⁻¹; the metal is steel with true $c=420$. The calorimeter itself is assumed to absorb nothing (a real one needs its own heat capacity added). <b>Do it yourself:</b> run once, note $T_f$; repeat with double the water mass and check that $T_f$ falls towards room temperature.</span><span class="zh"><b>实验逻辑：</b>$c_w=4180$ J kg⁻¹ K⁻¹；金属为钢，真实 $c=420$。假设量热器本身不吸热（真实实验要把量热器的热容量计入）。<b>自己动手：</b>跑一次记下 $T_f$；把水质量加倍再跑，检查 $T_f$ 是否向室温回落。</span></div>
+    </section>
+
+    <section class="card" id="derive">
+      <div class="k"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></div>
+      <h2><span class="en">Why $Q=mc\Delta T$ and $Q=mL$ — and how conduction works</span><span class="zh">为什么 $Q=mc\Delta T$、$Q=mL$，以及热传导</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Derivation, line by line</span><span class="zh">逐步推导</span></h4><ol><li><span class="en">Specific heat capacity $c$ is the energy per kg per kelvin: rearranging $c=Q/(m\Delta T)$ gives $Q=mc\Delta T$ (no phase change).</span><span class="zh">比热容 $c$ 是每 kg 每 K 吸收的能量：由 $c=Q/(m\Delta T)$ 得 $Q=mc\Delta T$（无相变）。</span></li><li><span class="en">During melting/boiling temperature stays constant while bonds break: all energy goes into $Q=mL$ (latent heat), so $\Delta T=0$.</span><span class="zh">熔/沸腾时温度不变而键被破坏：能量全用于 $Q=mL$（潜热），故 $\Delta T=0$。</span></li><li><span class="en">Thermal conduction: in steady state the same heat current flows through each layer; $Q/\Delta t=kA\Delta T/d$, so resistance $R_{\rm th}=d/(kA)$ adds in series.</span><span class="zh">热传导：稳态时各层热流相同；$Q/\Delta t=kA\Delta T/d$，故热阻 $R_{\rm th}=d/(kA)$ 串联相加。</span></li><li><span class="en">Black-body surface: Stefan–Boltzmann $P=\varepsilon\sigma AT^4$; net loss $P_{\rm net}=\varepsilon\sigma A(T^4-T_0^4)$. Wien: $\lambda_{\max}T=b$.</span><span class="zh">黑体表面：斯特藩–玻尔兹曼 $P=\varepsilon\sigma AT^4$；净散失 $P_{\rm net}=\varepsilon\sigma A(T^4-T_0^4)$；维恩：$\lambda_{\max}T=b$。</span></li></ol></div>
+        <div class="mini"><h4><span class="en">Using the formulas &amp; avoiding slips</span><span class="zh">公式用法与易错点</span></h4><ul><li><span class="en">Use Kelvin for radiation and gas laws; a temperature <em>difference</em> in °C equals the same number in K, so $\Delta T$ may be in K or °C.</span><span class="zh">辐射与气体定律用开尔文；摄氏温差数值等于开尔文温差，故 $\Delta T$ 可用 K 或 °C。</span></li><li><span class="en">In a mixture, heat lost = heat gained (assuming no loss to surroundings): $\sum mc\Delta T=0$.</span><span class="zh">混合时放热 = 吸热（无环境损失）：$\sum mc\Delta T=0$。</span></li><li><span class="en">Latent heat of vaporisation is much larger than fusion for water; boiling needs energy at 100 °C with no temperature rise.</span><span class="zh">水汽化潜热远大于熔化潜热；100 °C 沸腾时温度不升却需大量能量。</span></li><li><span class="en">Good conductors: high $k$ and free electrons (metals); insulators/air low $k$; emit/absorb better if black/dull.</span><span class="zh">良导体：$k$ 大且自由电子多（金属）；绝缘体/空气 $k$ 小；黑而粗糙表面发射/吸收强。</span></li></ul></div>
+      </div>
+      <div class="eq"><span>$$Q=mc\Delta T,\quad Q=mL,\quad \frac{Q}{\Delta t}=\frac{kA\Delta T}{d},\quad P=\varepsilon\sigma AT^4,\quad \lambda_{\max}T=2.90\times10^{-3}\ \text{m K}$$</span><span class="tag">derivation chain</span></div>
+      <p><span class="en">Two quick checks — cover the answer, solve, then compare.</span><span class="zh">两道即时自检——先遮住答案自己算，再对照。</span></p>
+      <div class="qlist"><div class="q"><div class="qhead"><span class="qno">C1</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">How much energy is needed to turn 0.20 kg of ice at 0 °C into water at 0 °C and then heat it to 20 °C? ($L_f=3.34\times10^5$ J kg⁻¹, $c_w=4200$ J kg⁻¹ K⁻¹)</span><span class="zh">0 °C 的 0.20 kg 冰熔成 0 °C 水并加热到 20 °C 需多少能量？（$L_f=3.34\times10^5$，$c_w=4200$）</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$Q=mL_f+mc\Delta T=0.20(3.34\times10^5)+0.20(4200)(20)=6.68\times10^4+1.68\times10^4=8.36\times10^4$ J.</span><span class="zh">$Q=6.68\times10^4+1.68\times10^4=8.36\times10^4$ J。</span></p></div></details></div><div class="q"><div class="qhead"><span class="qno">C2</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A black sphere of radius 0.10 m at 600 K radiates in a vacuum at 300 K. Find the net power radiated ($\sigma=5.67\times10^{-8}$).</span><span class="zh">半径 0.10 m 的黑球在 600 K 真空中向 300 K 环境辐射，求净辐射功率（$\sigma=5.67\times10^{-8}$）。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$A=4\pi r^2=0.126$ m²; $P=A\sigma(600^4-300^4)=0.126(5.67\times10^{-8})(1.296\times10^{11}-8.1\times10^9)=868$ W.</span><span class="zh">$A=0.126$ m²；$P=868$ W。</span></p></div></details></div></div>
+    </section>
+
+        <section class="card bookex" id="bookex">
+      <div class="k"><span class="en">Allum · Worked examples</span><span class="zh">教材例题</span></div>
+      <h2><span class="en">The book's own worked examples</span><span class="zh">书中例题原解</span></h2>
+      <p><span class="en">Selected worked examples from <em>Physics for the IB Diploma</em> (Allum, 3rd ed.), kept in the book's order, data and method — temperature scales, conduction through a wall and a window, Wien's law, and calorimetry.</span><span class="zh">《Physics for the IB Diploma》（Allum，第 3 版）本节精选例题，保留原书顺序、数据与解法——温标换算、墙体与玻璃导热、维恩位移定律、量热法。</span></p>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example B1.1</span><span class="bexpage">p. 181</span></div>
+        <div class="bexq">
+          <p><span class="en"><b>a</b> The freezing point of ethanol is $-114$ °C. Convert this temperature into kelvin. <b>b</b> The melting point of aluminium is $933$ K. Convert this temperature to degrees Celsius. <b>c</b> On a cold night the temperature dropped from $+10$ °C to $-10$ °C. Calculate this change of temperature in kelvin.</span><span class="zh"><b>a</b> 乙醇凝固点 $-114$ °C，换算为开尔文。<b>b</b> 铝的熔点 $933$ K，换算为摄氏度。<b>c</b> 寒夜气温由 $+10$ °C 降至 $-10$ °C，求以开尔文表示的温差变化。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $T=-114+273=159$ K</p>
+          <p><span class="part">b</span> $\theta=933-273=660$ °C</p>
+          <p><span class="part">c</span> $(-10)-(+10)=-20$ K</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">$T/\text{K}=\theta/^\circ\text{C}+273$. A <em>change</em> of 1 °C is the same size as a change of 1 K, so a temperature interval needs no +273 — only absolute temperatures are shifted.</span><span class="zh">$T/\text{K}=\theta/^\circ\text{C}+273$。摄氏 1 °C 的<em>温差</em>与 1 K 相同，因此温差不必加 273——只有绝对温度才平移。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example B1.3</span><span class="bexpage">p. 189</span></div>
+        <div class="bexq">
+          <p><span class="en">The outside brick wall (single layer) of a house is $4.85$ m $\times$ $2.88$ m. It contains a closed glass window of dimensions $1.67$ m $\times$ $1.23$ m. On a hot afternoon the outside air temperature is $34.0$ °C, while it is $27.0$ °C inside the room. Use the equation above to calculate the flow of thermal energy through: <b>a</b> the wall of thickness $25$ cm <b>b</b> the window of thickness $4.5$ mm. Use data from Table B1.4.</span><span class="zh">某房屋单层外墙尺寸 $4.85$ m $\times$ $2.88$ m，墙上有一扇关闭的玻璃窗 $1.67$ m $\times$ $1.23$ m。炎热午后室外气温 $34.0$ °C、室内 $27.0$ °C。用导热公式计算通过以下部分的热流：<b>a</b> 厚 $25$ cm 的墙 <b>b</b> 厚 $4.5$ mm 的窗。数据取自表 B1.4。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $\dfrac{\Delta Q}{\Delta t}=kA\dfrac{\Delta T}{\Delta x}=0.72\times((4.85\times2.88)-(1.67\times1.23))\times\dfrac{7.0}{0.25}=2.4\times10^2$ W into the room.</p>
+          <p><span class="part">b</span> $\dfrac{\Delta Q}{\Delta t}=kA\dfrac{\Delta T}{\Delta x}=0.86\times(1.67\times1.23)\times\dfrac{7.0}{0.0045}=2.7\times10^3$ W into the room.</p>
+          <p><span class="en">The thermal conductivities of brick and glass are similar. Much more thermal energy flows through each cm² of the glass because it is significantly thinner.</span><span class="zh">砖与玻璃的导热系数相近，但玻璃薄得多，所以每 cm² 通过的热流大得多。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">The wall area is the gross wall <em>minus the window</em>. Keep thickness in metres and $k$ in W m⁻¹ K⁻¹; the book also warns that using air temperatures overestimates the flow because surface temperatures differ.</span><span class="zh">墙面积是毛墙面<em>减去窗面积</em>。厚度用米、$k$ 用 W m⁻¹ K⁻¹。书中还提醒：用气温代替表面温度会高估热流。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example B1.5</span><span class="bexpage">p. 196</span></div>
+        <div class="bexq">
+          <p><span class="en">Determine the temperature corresponding to a surface which emits its maximum power with a wavelength of $5.8\times10^{-7}$ m.</span><span class="zh">某表面辐射功率最大的波长为 $5.8\times10^{-7}$ m，求其温度。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p>$\lambda_{\max}T=2.9\times10^{-3}$</p>
+          <p>$5.8\times10^{-7}\times T=2.9\times10^{-3}$</p>
+          <p>$T=5.0\times10^3$ K <span class="en">This is consistent with Figure B1.26.</span><span class="zh">与图 B1.26 一致。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Wien's law $\lambda_{\max}T=2.9\times10^{-3}$ m K needs $\lambda$ in metres and $T$ in kelvin. Hotter → peak at shorter wavelength: here 580 nm (yellow) matches the Sun's surface.</span><span class="zh">维恩定律 $\lambda_{\max}T=2.9\times10^{-3}$ m K 中 $\lambda$ 用米、$T$ 用开尔文。越热峰值波长越短：580 nm（黄光）对应太阳表面。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example B1.11</span><span class="bexpage">p. 208</span></div>
+        <div class="bexq">
+          <p><span class="en">A large metal bolt of mass $26.5$ g was heated in an oven until it reached a constant temperature of $312$ °C (Figure B1.44). It was then quickly transferred into $294$ g of water initially at $22.1$ °C. The water was stirred and it reached a maximum temperature of $24.7$ °C.</span><span class="zh">质量 $26.5$ g 的金属螺栓在炉中加热到恒定温度 $312$ °C（图 B1.44），随后迅速放入初温 $22.1$ °C 的 $294$ g 水中。搅动后水温最高达到 $24.7$ °C。</span></p>
+          <p><span class="en"><b>a</b> Explain why it was necessary to stir the water. <b>b</b> Calculate how much thermal energy was transferred from the bolt to the water. (Assume no energy went to the surroundings.) <b>c</b> Determine a value for the specific heat capacity of the metal from which the bolt was made. <b>d</b> Suggest which metal the bolt was made from.</span><span class="zh"><b>a</b> 解释为何必须搅动水。<b>b</b> 求螺栓传给水的热量（假设无能量散失到环境）。<b>c</b> 求螺栓材料的比热容。<b>d</b> 推断螺栓由哪种金属制成。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> <span class="en">To make sure that all the water was at the same temperature.</span><span class="zh">确保所有水温度相同。</span></p>
+          <p><span class="part">b</span> $Q=mc\Delta T=0.294\times4180\times(24.7-22.1)=3.20\times10^3$ J</p>
+          <p><span class="part">c</span> <span class="en">Thermal energy transferred to the water = thermal energy transferred from the bolt</span><span class="zh">水吸收的热量 = 螺栓放出的热量</span></p>
+          <p>$3.20\times10^3=(mc\Delta T)_{\rm bolt}=0.0265\times c\times(312-24.7)$</p>
+          <p>$c=4.20\times10^2$ J kg⁻¹ °C⁻¹</p>
+          <p><span class="part">d</span> <span class="en">Steel (see Table B1.5).</span><span class="zh">钢（见表 B1.5）。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Energy lost by the hot metal = energy gained by the water. The bolt's $\Delta T$ uses its <em>initial</em> $312$ °C, not the oven's air temperature. In kelvin or °C the temperature <em>differences</em> are the same size.</span><span class="zh">热金属放热 = 水吸热。螺栓的 $\Delta T$ 用其初始 $312$ °C，而不是炉内气温。用 K 或 °C 表示的温差数值相同。</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="exam">
+      <div class="k"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></div>
+      <h2><span class="en">Thermal physics mark-scheme habits</span><span class="zh">热学题得分习惯</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Do</span><span class="zh">应该</span></h4>
+          <ol>
+            <li class="en">Convert °C to K before using $T^4$ or Wien's law.</li>
+            <li class="en">Draw a heating curve with plateaus labelled melting / boiling and energy on the plateau equal to $mL$.</li>
+            <li class="en">In mixtures, state "heat gained by cold = heat lost by hot" (assuming no losses to surroundings).</li>
+            <li class="en">For $T^4$ questions, compare ratios: $P_2/P_1=(T_2/T_1)^4$.</li>
+          </ol>
+          <ol class="zh">
+            <li>用 $T^4$ 或维恩定律前先把 °C 换成 K。</li>
+            <li>画加热曲线时标出熔化/沸腾平台，平台能量为 $mL$。</li>
+            <li>混合物问题写「冷物体吸热 = 热物体放热」（假设无环境损失）。</li>
+            <li>$T^4$ 题用比例：$P_2/P_1=(T_2/T_1)^4$。</li>
+          </ol></div>
+        <div class="mini"><h4><span class="en">Traps</span><span class="zh">陷阱</span></h4>
+          <ol>
+            <li class="en">"Heat capacity" $C=mc$ (J K⁻¹) vs "specific heat capacity" $c$ (J kg⁻¹ K⁻¹).</li>
+            <li class="en">Forgetting latent heat when ice melts at 0 °C even though temperature doesn't change.</li>
+            <li class="en">Using $e$ as efficiency in $P=e\sigma AT^4$ — here $e$ is emissivity.</li>
+            <li class="en">Saying "temperature is proportional to internal energy" — only for a fixed amount of ideal gas at fixed volume.</li>
+          </ol>
+          <ol class="zh">
+            <li>混淆「热容」$C=mc$（J K⁻¹）与「比热容」$c$（J kg⁻¹ K⁻¹）。</li>
+            <li>冰在 0 °C 熔化时温度不变，就漏掉潜热。</li>
+            <li>把 $P=e\sigma AT^4$ 的 $e$ 当成效率——这里是发射率。</li>
+            <li>说「温度与内能成正比」——仅对固定量、定容的理想气体成立。</li>
+          </ol></div>
+      </div>
+    </section>
+
+    <section class="card" id="practice">
+      <div class="k"><span class="en">Practice</span><span class="zh">仿真练习</span></div>
+      <h2><span class="en">Six exam-style questions with full solutions</span><span class="zh">六道仿真题（含完整解答与评分点）</span></h2>
+      <div class="qlist">
+        <div class="q">
+          <div class="qhead"><span class="qno">Q1</span><span class="qtag">MCQ · 1 mark</span><span class="qtag ao">AO1</span></div>
+          <div class="qtext">
+            <p class="en">The temperature of a star is 5800 K. In which region of the electromagnetic spectrum does its black-body radiation peak?</p>
+            <p class="zh">某恒星温度 5800 K，其黑体辐射峰值位于电磁波的哪个波段？</p>
+            <ul class="choices"><li><b>A</b> ultraviolet</li><li><b>B</b> visible</li><li><b>C</b> infrared</li><li><b>D</b> radio</li></ul>
+          </div>
+          <details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary>
+            <div class="solbody"><p><span class="ansline">Ans B</span></p>
+              <p class="en">$\lambda_{\max}=2.898\times10^{-3}/5800=5.0\times10^{-7}$ m = 500 nm — visible (blue-green).</p>
+              <p class="zh">$\lambda_{\max}=2.898\times10^{-3}/5800=5.0\times10^{-7}$ m = 500 nm，可见光。</p></div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q2</span><span class="qtag">Specific heat · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A 0.50 kg block of aluminium is heated from 20 °C to 120 °C. The specific heat capacity of aluminium is 900 J kg⁻¹ K⁻¹. (a) Calculate the energy supplied. (b) The heater has power 250 W. Determine the minimum time needed.</p>
+            <p class="zh">0.50 kg 铝块从 20 °C 加热到 120 °C，铝的比热容 900 J kg⁻¹ K⁻¹。(a) 求供给的能量；(b) 加热器功率 250 W，求最少所需时间。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $Q=mc\Delta T=0.50(900)(100)=4.5\times10^4$ J.</p>
+              <p class="en">(b) $t=Q/P=45000/250=180$ s (3.0 min), assuming no heat loss.</p>
+              <p class="zh">(a) $Q=0.50\times900\times100=4.5\times10^4$ J；(b) $t=45000/250=180$ s（3.0 min），假设无热损失。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q3</span><span class="qtag">Latent heat · 5 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">Calculate the total energy required to convert 0.20 kg of ice at 0 °C into water at 20 °C. $L_f=3.34\times10^5$ J kg⁻¹, $c_{\text{water}}=4180$ J kg⁻¹ K⁻¹.</p>
+            <p class="zh">求将 0.20 kg、0 °C 的冰变为 20 °C 的水所需总能量。$L_f=3.34\times10^5$ J kg⁻¹，$c_{\text{水}}=4180$ J kg⁻¹ K⁻¹。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">Melting: $Q_1=mL_f=0.20(3.34\times10^5)=6.68\times10^4$ J.</p>
+              <p class="en">Warming: $Q_2=mc\Delta T=0.20(4180)(20)=1.67\times10^4$ J.</p>
+              <p class="en">Total $=8.35\times10^4$ J ≈ 83.5 kJ.</p>
+              <p class="zh">熔化：$Q_1=0.20\times3.34\times10^5=6.68\times10^4$ J；升温：$Q_2=0.20\times4180\times20=1.67\times10^4$ J；总计 $8.35\times10^4$ J ≈ 83.5 kJ。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q4</span><span class="qtag">Conduction · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A steel rod of length 0.60 m and cross-sectional area 4.0 × 10⁻⁴ m² connects a hot reservoir at 300 °C to a cold reservoir at 20 °C. $k_{\text{steel}}=50$ W m⁻¹ K⁻¹. Calculate the rate of heat conduction along the rod.</p>
+            <p class="zh">长 0.60 m、截面积 4.0×10⁻⁴ m² 的钢棒连接 300 °C 高温热源与 20 °C 低温热源，$k_{\text{钢}}=50$ W m⁻¹ K⁻¹。求沿棒的热传导速率。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">$P=\dfrac{kA\Delta T}{L}=\dfrac{50(4.0\times10^{-4})(280)}{0.60}=9.33$ W.</p>
+              <p class="zh">$P=\dfrac{50\times4.0\times10^{-4}\times280}{0.60}=9.33$ W。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q5</span><span class="qtag">Radiation · 5 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A blackened metal sphere of radius 5.0 cm is at 527 °C. Emissivity = 1. (a) Convert the temperature to kelvin. (b) Calculate the rate at which it radiates energy. (c) Determine the wavelength at which its emission peaks.</p>
+            <p class="zh">半径 5.0 cm 的涂黑金属球温度为 527 °C，发射率 = 1。(a) 换算为开尔文；(b) 求辐射功率；(c) 求辐射峰值波长。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $T=527+273=800$ K.</p>
+              <p class="en">(b) $A=4\pi r^2=4\pi(0.050)^2=3.14\times10^{-2}$ m²; $P=e\sigma AT^4=1(5.67\times10^{-8})(3.14\times10^{-2})(800)^4=91.2$ W.</p>
+              <p class="en">(c) $\lambda_{\max}=2.898\times10^{-3}/800=3.62\times10^{-6}$ m = 3.62 μm (infrared).</p>
+              <p class="zh">(a) $T=800$ K；(b) $A=3.14\times10^{-2}$ m²，$P=5.67\times10^{-8}\times3.14\times10^{-2}\times800^4=91.2$ W；(c) $\lambda_{\max}=3.62\ \mu$m，红外。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q6</span><span class="qtag">Explain · 4 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext">
+            <p class="en">A student wraps a metal cup and a plastic cup, both at 5 °C, in identical insulating jackets and fills both with hot water at 90 °C. Explain which cup feels hotter to touch on the outside after 1 minute and why.</p>
+            <p class="zh">两个杯子（金属杯与塑料杯）都在 5 °C，用相同的绝热套包住，并注入 90 °C 热水。1 分钟后摸外壁，哪个杯子更烫？解释原因。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">The metal cup feels hotter. Heat is conducted through the metal wall much faster (larger thermal conductivity $k$, free electrons), so heat reaches the outer surface and then your fingers at a higher rate. The plastic has a much lower $k$, so the outer surface stays cooler for longer even though the water inside is the same temperature. This is also why metal feels colder than plastic when both are at room temperature.</p>
+              <p class="zh">金属杯更烫。金属导热系数 $k$ 大得多（自由电子），热量更快传到外壁再到手指，传热速率更高。塑料 $k$ 很小，即使内部水温相同，外壁升温也更慢。同理，室温下金属摸起来比塑料冷。</p>
+            </div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="pastpapers">
+      <div class="k"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></div>
+      <h2><span class="en">Real IB questions on thermal energy transfers</span><span class="zh">热能传递真题</span></h2>
+      <p class="en">New-syllabus questions from the 2025–2026 papers. Click a row to preview the original question-paper PDF right here (full-screen viewer, with a new-tab link inside).</p>
+      <p class="zh">取自 2025–2026 新大纲试卷，点击任意一行即在页面内全屏预览原卷 PDF（查看器右上角也可新标签打开）。</p>
+      <div class="pplist">
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q11</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">11. Thermal energy is transferred to a gas inside a container of fixed volume and initial temperature 20 °C. As a result, the pressure inside the…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_SL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A SL TZ1 · Q7</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">7. Thermal energy is transferred to a gas inside a container of fixed volume and initial temperature 20 °C. As a result, the pressure inside the…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_SL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A SL TZ3 · Q8</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">8. Two metal bars of the same dimensions and of thermal conductivities k1 and k2 are joined at M. The sides of the bars are insulated and their ends…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A HL TZ1 · Q10</span><span class="mk">1 mark</span><span class="ans">Ans D</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">10. A layer of glass separates cold air from hot air. The temperature gradient across the glass is H, and the rate of thermal energy transfer through…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A HL TZ3 · Q14</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">14. A substance changes from a liquid into a solid without a change in temperature. What is true about the internal energy of the substance and the…</span></a>
+<a class="pp" href="../papers/2026-05_P2_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P2 HL TZ3 · Q3</span><span class="mk">8 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">3. A mass of 0.25 kg of ice at –32 °C is placed in water at 0 °C. When thermal equilibrium is reached the temperature is 0 °C. The only transfers of…</span></a>
+<a class="pp" href="../papers/2026-05_P2_SL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P2 SL TZ3 · Q2</span><span class="mk">2 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">2. A mass of 0.25 kg of ice at –32 °C is placed in water at 0 °C. When thermal equilibrium is reached the temperature is 0 °C. The only transfers of…</span></a>
+      </div>
+    </section>
+
+    <nav class="pagenav" id="pagenav"><!-- PAGENAV:START -->
+<a class="pv" href="a5-relativity.html"><small>← Previous · 上一节</small><span class="en">§A.5 Relativity</span><span class="zh">§A.5 相对论</span></a>
+<a class="pv home" href="../index.html">Contents · 目录</a>
+<a class="pv next" href="b2-greenhouse-effect.html"><small>Next · 下一节 →</small><span class="en">§B.2 Greenhouse effect</span><span class="zh">§B.2 温室效应</span></a>
+<!-- PAGENAV:END --></nav>
+  </main>
+</div>
+
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../assets/ibphys.js"></script>
+<script>
+IBPInitTopic();
+
+/* ===== LAB 1 · Heating curve of water ===== */
+(function(){
+  var cv=document.getElementById('cv1'), $=function(id){return document.getElementById(id)};
+  var mEl=$('l1m'), pEl=$('l1p');
+  var W=820, H=440;
+  var st={Q:0, playing:false, raf:0, last:0};
+  var cI=2100, cW=4180, cS=2000, Lf=3.34e5, Lv=2.26e6;
+  var T0=-20, Tm=0, Tb=100, T1=120;
+  function P(){return {m:+mEl.value, P:+pEl.value};}
+  function segments(m){
+    return [
+      {q0:0, q1:m*cI*(Tm-T0), T0:T0, T1:Tm, label:IBP.t('ice warming','冰升温'), zh:'冰升温', color:'#38bdf8'},
+      {q0:m*cI*(Tm-T0), q1:m*cI*(Tm-T0)+m*Lf, T0:Tm, T1:Tm, label:IBP.t('melting (latent)','熔化（潜热）'), zh:'熔化（潜热）', color:'#34d399'},
+      {q0:m*cI*(Tm-T0)+m*Lf, q1:m*cI*(Tm-T0)+m*Lf+m*cW*(Tb-Tm), T0:Tm, T1:Tb, label:IBP.t('water warming','水升温'), zh:'水升温', color:'#38bdf8'},
+      {q0:m*cI*(Tm-T0)+m*Lf+m*cW*(Tb-Tm), q1:m*cI*(Tm-T0)+m*Lf+m*cW*(Tb-Tm)+m*Lv, T0:Tb, T1:Tb, label:IBP.t('boiling (latent)','沸腾（潜热）'), zh:'沸腾（潜热）', color:'#fbbf24'},
+      {q0:m*cI*(Tm-T0)+m*Lf+m*cW*(Tb-Tm)+m*Lv, q1:m*cI*(Tm-T0)+m*Lf+m*cW*(Tb-Tm)+m*Lv+m*cS*(T1-Tb), T0:Tb, T1:T1, label:IBP.t('steam warming','水蒸气升温'), zh:'水蒸气升温', color:'#fb7185'}
+    ];
+  }
+  function stateAt(Q, m){
+    var segs=segments(m);
+    for(var i=0;i<segs.length;i++){
+      var s=segs[i];
+      if(Q<=s.q1+1e-6){
+        var f=s.q1>s.q0?(Q-s.q0)/(s.q1-s.q0):0;
+        return {i:i, seg:s, T:s.T0+(s.T1-s.T0)*Math.max(0,Math.min(1,f)), segs:segs};
+      }
+    }
+    return {i:4, seg:segs[4], T:T1, segs:segs};
+  }
+  function update(){
+    var p=P(), m=p.m, stt=stateAt(st.Q,m), T=stt.T, t=st.Q/p.P;
+    $('l1mv').textContent=m.toFixed(2); $('l1pv').textContent=p.P;
+    $('l1T').innerHTML=(stt.i>=4&&st.Q>=stt.seg.q1?T1:T).toFixed(1)+' <small>°C</small>';
+    $('l1Q').innerHTML=(st.Q/1000).toFixed(1)+' <small>kJ</small>';
+    $('l1t').innerHTML=t.toFixed(1)+' <small>s</small>';
+    $('l1st').textContent=stt.seg.label;
+    $('b1stage').textContent=stt.seg.label;
+    $('b1time').textContent='t = '+t.toFixed(0)+' s';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var p=P(), m=p.m, segs=segments(m), qTotal=segs[4].q1, tTotal=qTotal/p.P;
+    var stt=stateAt(st.Q,m);
+    var gx0=74, gx1=780, gy0=372, gy1=48;
+    var Tmin=-30, Tmax=130;
+    var mx=function(t){return gx0+t/tTotal*(gx1-gx0);};
+    var my=function(T){return gy0-(T-Tmin)/(Tmax-Tmin)*(gy0-gy1);};
+    // grid
+    c.font='11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+    for(var T=Tmin+10; T<=Tmax; T+=20){
+      var py=my(T); c.strokeStyle='rgba(148,163,184,.10)'; c.beginPath(); c.moveTo(gx0,py); c.lineTo(gx1,py); c.stroke();
+      c.fillStyle='#8ea0bd'; c.textAlign='right'; c.textBaseline='middle'; c.fillText(T+'', gx0-8, py);
+    }
+    for(var k=0;k<=6;k++){
+      var tt=tTotal*k/6, px=mx(tt);
+      c.strokeStyle='rgba(148,163,184,.10)'; c.beginPath(); c.moveTo(px,gy1); c.lineTo(px,gy0); c.stroke();
+      c.fillStyle='#8ea0bd'; c.textAlign='center'; c.textBaseline='top'; c.fillText(tt>1000?(tt/1000).toFixed(1)+'k':tt.toFixed(0), px, gy0+7);
+    }
+    // 0 C and 100 C guide lines
+    [0,100].forEach(function(T){ c.save(); c.setLineDash([4,4]); c.strokeStyle='rgba(226,232,240,.22)'; c.beginPath(); c.moveTo(gx0,my(T)); c.lineTo(gx1,my(T)); c.stroke(); c.restore(); });
+    c.strokeStyle='rgba(226,232,240,.5)'; c.lineWidth=1.5; c.beginPath(); c.moveTo(gx0,gy1); c.lineTo(gx0,gy0); c.lineTo(gx1,gy0); c.stroke();
+    c.fillStyle='#8ea0bd'; c.textAlign='right'; c.textBaseline='bottom'; c.fillText('t / s', gx1, gy0+24);
+    c.save(); c.translate(22,(gy0+gy1)/2); c.rotate(-Math.PI/2); c.textAlign='center'; c.textBaseline='middle'; c.fillText(IBP.t('temperature T / °C','温度 T / °C'),0,0); c.restore();
+    // full curve faint + colored per segment
+    segs.forEach(function(s){
+      var t0=s.q0/p.P, t1=s.q1/p.P;
+      c.strokeStyle=s.color; c.lineWidth=3; c.beginPath(); c.moveTo(mx(t0),my(s.T0)); c.lineTo(mx(t1),my(s.T1)); c.stroke();
+      if(s.q1-s.q0>0.04*qTotal){
+        c.fillStyle='rgba(148,163,184,.75)'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='bottom';
+        c.fillText(s.label, mx((t0+t1)/2), Math.min(my(s.T0),my(s.T1))-8);
+      }
+    });
+    // current point
+    var tNow=st.Q/p.P, cx=mx(tNow), cy=my(stt.T);
+    c.save(); c.setLineDash([4,4]); c.strokeStyle='rgba(251,191,36,.55)'; c.beginPath(); c.moveTo(cx,gy0); c.lineTo(cx,cy); c.lineTo(gx0,cy); c.stroke(); c.restore();
+    c.fillStyle='rgba(251,191,36,.25)'; c.beginPath(); c.arc(cx,cy,12,0,6.3); c.fill();
+    c.fillStyle='#fde68a'; c.beginPath(); c.arc(cx,cy,6,0,6.3); c.fill();
+    // total energy note
+    c.fillStyle='#94a3b8'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+    c.fillText('Q_total = '+((qTotal/1e6).toFixed(2))+' MJ/kg × '+m.toFixed(2)+' kg = '+(qTotal/1e6).toFixed(2)+' MJ', gx0, gy1-26);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function stop(){st.playing=false; cancelAnimationFrame(st.raf); $('l1play').textContent='▶ '+IBP.t('Heat','加热');}
+  function loop(ts){
+    if(!st.playing)return;
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    var p=P(), qTotal=segments(p.m)[4].q1;
+    st.Q=Math.min(qTotal, st.Q + p.P*dt*(qTotal/(p.P*18))); // 18 s playback
+    update(); redraw();
+    if(st.Q>=qTotal){stop(); return;}
+    st.raf=requestAnimationFrame(loop);
+  }
+  $('l1play').addEventListener('click',function(){
+    if(st.playing){stop(); return;}
+    var p=P(), qTotal=segments(p.m)[4].q1;
+    if(st.Q>=qTotal) st.Q=0;
+    st.playing=true; st.last=0; $('l1play').textContent='❚❚ '+IBP.t('Pause','暂停');
+    st.raf=requestAnimationFrame(loop);
+  });
+  $('l1reset').addEventListener('click',function(){stop(); st.Q=0; update(); redraw();});
+  [mEl,pEl].forEach(function(el){el.addEventListener('input',function(){stop(); st.Q=0; update(); redraw();});});
+  IBP.onLang(function(){update(); redraw();});
+  update();
+})();
+
+/* ===== LAB 2 · Conduction bar ===== */
+(function(){
+  var cv=document.getElementById('cv2'), $=function(id){return document.getElementById(id)};
+  var matEl=$('l2mat'), LEl=$('l2L'), AEl=$('l2A'), dEl=$('l2dT');
+  var W=820, H=380;
+  var st={ph:0, raf:0, last:0};
+  var names={'400':'Copper','235':'Aluminium','50':'Steel','1.0':'Glass','0.15':'Wood','0.026':'Air'};
+  var zhnames={'400':'铜','235':'铝','50':'钢','1.0':'玻璃','0.15':'木','0.026':'空气'};
+  function P(){return {k:+matEl.value, L:+LEl.value, A:+AEl.value*1e-4, dT:+dEl.value};}
+  function update(){
+    var p=P(), rate=p.k*p.A*p.dT/p.L;
+    $('l2Lv').textContent=p.L.toFixed(2); $('l2Av').textContent=(p.A*1e4).toFixed(0); $('l2dTv').textContent=p.dT;
+    $('l2P').innerHTML=rate.toFixed(1)+' <small>W</small>';
+    $('l2k').textContent=p.k;
+    $('l2g').innerHTML=(p.dT/p.L).toFixed(0)+' <small>K m⁻¹</small>';
+    $('l2E').innerHTML=(rate*60).toFixed(0)+' <small>J</small>';
+    $('b2p').textContent='P = '+rate.toFixed(1)+' W';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var p=P(), rate=p.k*p.A*p.dT/p.L, k=p.k;
+    var bx=140, bw=540, by=132, bh=110;
+    // hot & cold reservoirs
+    c.fillStyle='rgba(251,113,133,.22)'; c.beginPath(); c.roundRect(bx-56,by-26,46,bh+52,10); c.fill();
+    c.fillStyle='#fb7185'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle'; c.fillText('HOT', bx-33, by+bh/2-10); c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.fillText(IBP.t('source','热源'), bx-33, by+bh/2+8);
+    c.fillStyle='rgba(56,189,248,.20)'; c.beginPath(); c.roundRect(bx+bw+10,by-26,46,bh+52,10); c.fill();
+    c.fillStyle='#38bdf8'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.fillText('COLD', bx+bw+33, by+bh/2-10); c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.fillText(IBP.t('sink','冷源'), bx+bw+33, by+bh/2+8);
+    // bar with temperature gradient (left hot -> right cold)
+    var gr=c.createLinearGradient(bx,0,bx+bw,0); gr.addColorStop(0,'#fb7185'); gr.addColorStop(1,'#38bdf8');
+    c.fillStyle=gr; c.beginPath(); c.roundRect(bx,by,bw,bh,8); c.fill();
+    c.strokeStyle='rgba(226,232,240,.5)'; c.lineWidth=1.5; c.beginPath(); c.roundRect(bx,by,bw,bh,8); c.stroke();
+    // heat flow particles along bar
+    var n=Math.max(3, Math.min(26, Math.round(Math.log10(rate+1)*10)));
+    c.fillStyle='rgba(255,255,255,.85)';
+    for(var i=0;i<n;i++){
+      var f=((st.ph + i/n)%1);
+      var x=bx+f*bw, y=by+bh/2+Math.sin(i*2.3)*bh*0.28;
+      c.beginPath(); c.arc(x,y,3.2,0,6.3); c.fill();
+      if(rate>0.5){ IBP.arrow(c,x+6,y,x+18,y,'rgba(255,255,255,.55)',1.8,5); }
+    }
+    // labels
+    c.fillStyle='#f1f5f9'; c.font='700 13px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText(IBP.t(names[matEl.value]||'material', zhnames[matEl.value]||'材料')+'  k = '+p.k+' W m⁻¹ K⁻¹', bx, by-14);
+    c.fillStyle='#94a3b8'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+    c.fillText('L = '+p.L.toFixed(2)+' m', bx+bw/2, by+bh+12);
+    c.fillText(IBP.t('ΔT = ','ΔT = ')+p.dT+' K', bx+bw/2, by+bh+30);
+    c.fillStyle='#fde68a'; c.textAlign='left'; c.textBaseline='top'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+    c.fillText(IBP.t('heat current P = kAΔT/L = ','热流 P = kAΔT/L = ')+rate.toFixed(2)+' W', bx-40, 42);
+    c.fillStyle='#94a3b8'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+    c.fillText(IBP.t('Dots drift from hot to cold — faster when k, A or ΔT is large, or L is small.','小点从高温移向低温——k、A、ΔT 越大或 L 越小，流动越快。'), bx-40, H-34);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(ts){
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    var p=P(), rate=p.k*p.A*p.dT/p.L;
+    st.ph=(st.ph+dt*(0.04+Math.min(0.7, Math.log10(rate+1)*0.12)))%1;
+    redraw();
+    st.raf=requestAnimationFrame(tick);
+  }
+  [matEl,LEl,AEl,dEl].forEach(function(el){el.addEventListener('input',function(){update();});el.addEventListener('change',function(){update();});});
+  IBP.onLang(function(){update();});
+  update();
+  st.raf=requestAnimationFrame(tick);
+})();
+
+/* ===== LAB 3 · Black-body spectrum ===== */
+(function(){
+  var cv=document.getElementById('cv3'), $=function(id){return document.getElementById(id)};
+  var tEl=$('l3T');
+  var W=820, H=440, SIG=5.67e-8;
+  function planck(lam, T){ // lam in m, arbitrary units
+    var h=6.626e-34, c=3.0e8, kB=1.381e-23;
+    return (2*h*c*c/Math.pow(lam,5))/(Math.exp(h*c/(lam*kB*T))-1);
+  }
+  function update(){
+    var T=+tEl.value, lm=2.898e-3/T;
+    $('l3Tv').textContent=T;
+    $('l3lm').innerHTML=(lm*1e9).toFixed(0)+' <small>nm</small>';
+    var band = lm<380e-9 ? IBP.t('ultraviolet','紫外') : (lm<750e-9 ? IBP.t('visible','可见光') : IBP.t('infrared','红外'));
+    $('l3band').textContent=band;
+    var P=SIG*Math.pow(T,4);
+    $('l3P').innerHTML=(P/1e6).toFixed(P>1e7?1:2)+' <small>MW m⁻²</small>';
+    $('l3ratio').textContent=(P/(SIG*Math.pow(300,4))).toExponential(1).replace('e+','×10');
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var T=+tEl.value, lm=2.898e-3/T;
+    var gx0=76, gx1=784, gy0=368, gy1=54;
+    var lmin=100e-9, lmax=2000e-9;
+    var mx=function(lam){return gx0+(lam-lmin)/(lmax-lmin)*(gx1-gx0);};
+    // sample current curve normalized by its peak intensity
+    var peak=0, vals=[];
+    for(var k=0;k<=240;k++){
+      var lam=lmin+(lmax-lmin)*k/240, v=planck(lam,T);
+      vals.push(v); if(v>peak) peak=v;
+    }
+    var my=function(v){return gy0-(v/peak)*(gy0-gy1-16);};
+    // visible band
+    var v0=mx(380e-9), v1=mx(750e-9);
+    var gr=c.createLinearGradient(v0,0,v1,0);
+    gr.addColorStop(0,'rgba(139,92,246,.32)'); gr.addColorStop(0.2,'rgba(56,189,248,.32)'); gr.addColorStop(0.4,'rgba(52,211,153,.32)'); gr.addColorStop(0.6,'rgba(250,204,21,.32)'); gr.addColorStop(0.8,'rgba(251,146,60,.32)'); gr.addColorStop(1,'rgba(239,68,68,.32)');
+    c.fillStyle=gr; c.fillRect(v0,gy1,v1-v0,gy0-gy1);
+    // grid x
+    c.font='11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+    for(var nm=200; nm<=2000; nm+=300){
+      var px=mx(nm*1e-9); c.strokeStyle='rgba(148,163,184,.11)'; c.beginPath(); c.moveTo(px,gy1); c.lineTo(px,gy0); c.stroke();
+      c.fillStyle='#8ea0bd'; c.textAlign='center'; c.textBaseline='top'; c.fillText(nm+'', px, gy0+7);
+    }
+    c.strokeStyle='rgba(226,232,240,.5)'; c.lineWidth=1.5; c.beginPath(); c.moveTo(gx0,gy1); c.lineTo(gx0,gy0); c.lineTo(gx1,gy0); c.stroke();
+    c.fillStyle='#8ea0bd'; c.textAlign='right'; c.textBaseline='bottom'; c.fillText('λ / nm', gx1, gy0+26);
+    c.save(); c.translate(22,(gy0+gy1)/2); c.rotate(-Math.PI/2); c.textAlign='center'; c.textBaseline='middle'; c.fillText(IBP.t('relative intensity','相对强度'),0,0); c.restore();
+    c.fillStyle='rgba(226,232,240,.55)'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+    c.fillText(IBP.t('visible','可见光'), (v0+v1)/2, gy1+6);
+    // curve fill + line
+    c.beginPath(); c.moveTo(mx(lmin),gy0);
+    for(var i=0;i<=240;i++){ var lam=lmin+(lmax-lmin)*i/240; c.lineTo(mx(lam), my(vals[i])); }
+    c.lineTo(mx(lmax),gy0); c.closePath(); c.fillStyle='rgba(251,191,36,.12)'; c.fill();
+    // gradient stroke: brighter in visible? simple amber
+    c.strokeStyle='#fbbf24'; c.lineWidth=3; c.beginPath();
+    for(var i=0;i<=240;i++){ var lam=lmin+(lmax-lmin)*i/240; var X=mx(lam), Y=my(vals[i]); if(i===0)c.moveTo(X,Y); else c.lineTo(X,Y); }
+    c.stroke();
+    // ghost curves for reference temperatures: 3000K and 5800K? show current only + Wien line
+    if(lm>=lmin && lm<=lmax){
+      var pxp=mx(lm), pyp=my(peak);
+      c.save(); c.setLineDash([4,4]); c.strokeStyle='rgba(110,231,183,.8)'; c.lineWidth=1.5; c.beginPath(); c.moveTo(pxp,gy0); c.lineTo(pxp,pyp); c.stroke(); c.restore();
+      c.fillStyle='rgba(110,231,183,.25)'; c.beginPath(); c.arc(pxp,pyp,11,0,6.3); c.fill();
+      c.fillStyle='#6ee7b7'; c.beginPath(); c.arc(pxp,pyp,5,0,6.3); c.fill();
+      c.fillStyle='#6ee7b7'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='bottom';
+      c.fillText('λmax = '+(lm*1e9).toFixed(0)+' nm', Math.min(Math.max(pxp, 96), gx1-70), pyp-16);
+    }
+    // note
+    c.fillStyle='#94a3b8'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText(IBP.t('Peak wavelength ∝ 1/T (Wien). Total area ∝ T⁴ (Stefan–Boltzmann).','峰值波长 ∝ 1/T（维恩）；曲线下总面积 ∝ T⁴（斯特藩–玻尔兹曼）。'), 62, H-24);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  tEl.addEventListener('input',function(){update(); redraw();});
+  document.querySelectorAll('[data-preset]').forEach(function(b){b.addEventListener('click',function(){tEl.value=b.getAttribute('data-preset'); update(); redraw();});});
+  IBP.onLang(function(){update(); redraw();});
+  update();
+})();
+
+/* ============================================================
+   LAB 4 · Calorimetry experiment (specific heat of a metal)
+   ============================================================ */
+(function(){
+  var cv=document.getElementById('cv4'), $=function(id){return document.getElementById(id)};
+  var mbEl=$('l4mb'), tbEl=$('l4tb'), mwEl=$('l4mw'), twEl=$('l4tw');
+  var W=820, H=460, CW=4180, CB=420;
+  var st={t:0, playing:false, raf:0, last:0, done:false, amb:22};
+  function P(){
+    var mb=+mbEl.value/1000, tb=+tbEl.value, mw=+mwEl.value/1000, tw=+twEl.value;
+    var tf=(mb*CB*tb+mw*CW*tw)/(mb*CB+mw*CW);
+    return {mb:mb, tb:tb, mw:mw, tw:tw, tf:tf, Q:mw*CW*(tf-tw)};
+  }
+  function curT(p, frac){
+    // exponential approach to tf (keeps ordering: block cools, water warms)
+    var k=1-Math.exp(-4.2*frac);
+    return {block:p.tb+(p.tf-p.tb)*k, water:p.tw+(p.tf-p.tw)*k};
+  }
+  function update(){
+    var p=P();
+    $('l4mbv').textContent=(+mbEl.value); $('l4tbv').textContent=(+tbEl.value);
+    $('l4mwv').textContent=(+mwEl.value); $('l4twv').textContent=(+twEl.value);
+    $('l4tf').innerHTML=p.tf.toFixed(1)+' <small>°C</small>';
+    $('l4Q').innerHTML=(p.Q>=1e4?(p.Q/1e4).toFixed(2)+'×10⁴':p.Q.toFixed(0))+' <small>J</small>';
+    $('l4dT').innerHTML=(p.tb-p.tf).toFixed(1)+' <small>K</small>';
+    if(st.done){
+      var kk=6, cc=p.Q/(p.mb*(p.tb-p.tf));
+      $('l4cfit').innerHTML=cc.toFixed(0)+' <small>J kg⁻¹ K⁻¹</small>';
+      $('b4cm').textContent='c = '+cc.toFixed(0)+' J kg⁻¹ K⁻¹';
+    } else { $('l4cfit').innerHTML='— <small>J kg⁻¹ K⁻¹</small>'; $('b4cm').textContent='transfer the block'; }
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var p=P(), frac=Math.min(1,st.t/2.4), T=curT(p,frac);
+    // ---- calorimeter (left)
+    var cx=132, cy=230, cw=124, ch=150;
+    // table
+    c.fillStyle='rgba(148,163,184,.16)'; c.beginPath(); c.roundRect(cx-cw/2-30,cy+ch+8,cw+60,10,4); c.fill();
+    // outer cup (insulated)
+    c.fillStyle='rgba(30,41,59,.85)'; c.beginPath(); c.roundRect(cx-cw/2-7,cy-2,cw+14,ch+14,14); c.fill();
+    c.strokeStyle='rgba(148,163,184,.45)'; c.lineWidth=1.6; c.stroke();
+    // inner water
+    var level=cy+22, wh=cy+ch-level-2;
+    var wg=c.createLinearGradient(0,level,0,level+wh);
+    wg.addColorStop(0,'rgba(56,189,248,.55)'); wg.addColorStop(1,'rgba(2,132,199,.75)');
+    c.fillStyle=wg; c.beginPath(); c.roundRect(cx-cw/2+2,level,cw-4,wh,6); c.fill();
+    // water temp shading: warm tint when hotter
+    var hot=Math.min(1,Math.max(0,(T.water-20)/30));
+    c.fillStyle='rgba(251,146,60,'+(0.30*hot).toFixed(3)+')';
+    c.beginPath(); c.roundRect(cx-cw/2+2,level,cw-4,wh,6); c.fill();
+    // water label
+    c.fillStyle='#e0f2fe'; c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle';
+    c.fillText(IBP.t('water ','水 ')+Math.round(p.mw*1000)+' g', cx, level+wh/2+10);
+    // thermometer in water
+    var tx=cx+cw/2-18, ty0=cy-22, ty1=level+wh-22;
+    c.strokeStyle='rgba(226,232,240,.75)'; c.lineWidth=5; c.lineCap='round';
+    c.beginPath(); c.moveTo(tx,ty0); c.lineTo(tx,ty1+16); c.stroke();
+    c.strokeStyle='#0b1220'; c.lineWidth=2.2; c.beginPath(); c.moveTo(tx,ty0+4); c.lineTo(tx,ty1+4); c.stroke();
+    var tt=Math.min(1,Math.max(0,(T.water-10)/50));
+    c.fillStyle='#fb7185'; c.beginPath(); c.roundRect(tx-4.6,ty1+4-48*tt,9.2,48*tt+14,4); c.fill();
+    c.fillStyle='#0b1220'; c.beginPath(); c.arc(tx,ty1+16,5.2,0,6.3); c.fill();
+    c.fillStyle='#fecdd3'; c.font='700 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='middle';
+    c.fillText(T.water.toFixed(1)+' °C', tx+14, ty0+10);
+    // ---- block (above cup, dropping in)
+    var dropY=104+(1-Math.min(1,st.t/0.55))*(cy-level-14-104);
+    var bx=cx-14, by=st.done? (level+wh-38) : (dropY-4);
+    var bw=56, bh=34;
+    var bg=c.createLinearGradient(bx-bw/2,by,bx+bw/2,by+bh);
+    bg.addColorStop(0,'#94a3b8'); bg.addColorStop(.55,'#cbd5e1'); bg.addColorStop(1,'#64748b');
+    c.fillStyle=bg; c.beginPath(); c.roundRect(bx-bw/2,by,bw,bh,6); c.fill();
+    c.strokeStyle='rgba(15,23,42,.55)'; c.lineWidth=1.2; c.stroke();
+    c.fillStyle='#0f172a'; c.font='700 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle';
+    c.fillText(Math.round(p.mb*1000)+' g', bx, by+bh/2);
+    // block temp pointer label
+    if(!st.done){
+      c.fillStyle='#fcd34d'; c.font='700 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='middle';
+      c.fillText(IBP.t('block ','金属 ')+p.tb+' °C', bx+bw/2+10, by+bh/2);
+    }
+    c.fillStyle='rgba(148,163,184,.8)'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+    c.fillText(IBP.t('stirred water · calorimeter','搅动的水 · 量热器'), cx, cy+ch+24);
+    // ---- graph T–t (right)
+    var gx=360, gy=86, gw=400, gh=260;
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    var tMin=p.tw, tMax=p.tb, span=Math.max(1,tMax-tMin);
+    function X(t){return gx+gw*t/2.6;} function Y(v){return gy+gh-(gh-14)*(v-tMin)/span;}
+    // ticks
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('T / °C', gx+6, gy-6);
+    c.textAlign='right'; c.fillText('t / s', gx+gw, gy+gh+16);
+    for(var j=0;j<=4;j++){
+      var Tj=tMin+span*j/4;
+      c.strokeStyle='rgba(148,163,184,.12)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(gx,Y(Tj)); c.lineTo(gx+gw,Y(Tj)); c.stroke();
+      c.fillStyle='#94a3b8'; c.font='600 10px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+      c.fillText(Tj.toFixed(0), gx-6, Y(Tj));
+    }
+    // curves up to frac
+    function curve(pick,color){
+      c.strokeStyle=color; c.lineWidth=2.4; c.beginPath();
+      for(var s=0;s<=frac+1e-6;s+=0.02){
+        var TT=curT(p,s)[pick];
+        if(s===0) c.moveTo(X(0),Y(TT)); else c.lineTo(X(s*2.4),Y(TT));
+      }
+      c.stroke();
+      var cur=curT(p,frac)[pick];
+      c.fillStyle=color; c.beginPath(); c.arc(X(frac*2.4),Y(cur),4.4,0,6.3); c.fill();
+    }
+    curve('water','#38bdf8'); curve('block','#fb923c');
+    // equilibrium asymptote
+    c.strokeStyle='rgba(110,231,183,.6)'; c.setLineDash([5,4]); c.lineWidth=1.4;
+    c.beginPath(); c.moveTo(gx,Y(p.tf)); c.lineTo(gx+gw,Y(p.tf)); c.stroke(); c.setLineDash([]);
+    c.fillStyle='#6ee7b7'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText(IBP.t('equilibrium ','平衡 ')+p.tf.toFixed(1)+' °C', gx+8, Y(p.tf)-3);
+    // legend
+    c.textAlign='right'; c.textBaseline='top';
+    c.fillStyle='#fb923c'; c.fillText(IBP.t('metal block','金属块'), gx+gw-6, gy+6);
+    c.fillStyle='#38bdf8'; c.fillText(IBP.t('water','水'), gx+gw-6, gy+22);
+    if(st.done){
+      c.fillStyle='#fde68a'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left';
+      c.fillText('T_f = '+p.tf.toFixed(1)+' °C → c = '+(p.Q/(p.mb*(p.tb-p.tf))).toFixed(0)+' J kg⁻¹ K⁻¹', gx+8, gy+14);
+    }
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function stop(){ st.playing=false; cancelAnimationFrame(st.raf); $('l4run').innerHTML='▶ <span class="en">Transfer block</span><span class="zh">放入金属块</span>'; }
+  function loop(ts){
+    if(!st.playing) return;
+    if(!st.last) st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts; st.t+=dt;
+    if(st.t>=2.4){ st.t=2.4; st.done=true; stop(); update(); redraw(); return; }
+    redraw(); st.raf=requestAnimationFrame(loop);
+  }
+  $('l4run').addEventListener('click',function(){
+    if(st.playing) return;
+    st.t=0; st.done=false; st.playing=true; st.last=0;
+    $('l4run').innerHTML='❚❚ <span class="en">Equilibrating…</span><span class="zh">热平衡中…</span>';
+    update(); redraw(); st.raf=requestAnimationFrame(loop);
+  });
+  $('l4reset').addEventListener('click',function(){ stop(); st.t=0; st.done=false; update(); redraw(); });
+  [mbEl,tbEl,mwEl,twEl].forEach(function(el){ el.addEventListener('input',function(){ stop(); st.t=0; st.done=false; update(); redraw(); }); });
+  IBP.onLang(function(){ update(); redraw(); });
+  update(); redraw();
+})();
+</script>
+</body>
+</html>

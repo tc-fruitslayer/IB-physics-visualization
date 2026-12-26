@@ -1,0 +1,524 @@
+{
+ "book": {
+  "title": "Physics for the IB Diploma — Third Edition (2023)",
+  "author": "John Allum",
+  "publisher": "Hodder Education",
+  "syllabus": "IB DP Physics (first teaching 2023, first assessment 2025)"
+ },
+ "pdf": "HDR IB DP Physics 2023 (fla).pdf",
+ "page_offset": 11,
+ "themes": {
+  "A": {
+   "name_en": "Space, time and motion",
+   "name_zh": "空间、时间与运动",
+   "color": "#4f46e5",
+   "tint": "#eef2ff"
+  },
+  "B": {
+   "name_en": "The particulate nature of matter",
+   "name_zh": "物质的粒子性",
+   "color": "#0d9488",
+   "tint": "#ecfdf5"
+  },
+  "C": {
+   "name_en": "Wave behaviour",
+   "name_zh": "波的行为",
+   "color": "#0284c7",
+   "tint": "#eff6ff"
+  },
+  "D": {
+   "name_en": "Fields",
+   "name_zh": "场",
+   "color": "#d97706",
+   "tint": "#fffbeb"
+  },
+  "E": {
+   "name_en": "Nuclear and quantum",
+   "name_zh": "核物理与量子",
+   "color": "#e11d48",
+   "tint": "#fff1f2"
+  }
+ },
+ "topics": [
+  {
+   "id": "A.1",
+   "theme": "A",
+   "title_en": "Kinematics",
+   "title_zh": "运动学",
+   "slug": "a1-kinematics",
+   "file": "topics/a1-kinematics.html",
+   "pages": [
+    1,
+    30
+   ],
+   "tagline_en": "Where does a moving body go, and how fast?",
+   "tagline_zh": "物体如何运动、有多快？",
+   "sims": [
+    "Motion graphs lab",
+    "Projectile range lab",
+    "Catch-up & relative motion"
+   ],
+   "level": "SL + HL"
+  },
+  {
+   "id": "A.2",
+   "theme": "A",
+   "title_en": "Forces and momentum",
+   "title_zh": "力与动量",
+   "slug": "a2-forces-and-momentum",
+   "file": "topics/a2-forces-and-momentum.html",
+   "pages": [
+    31,
+    84
+   ],
+   "tagline_en": "Why motion changes — forces, friction and collisions.",
+   "tagline_zh": "运动为何改变——力、摩擦与碰撞。",
+   "sims": [
+    "Newton's laws & friction lab",
+    "Connected masses lab",
+    "Momentum & impulse lab",
+    "Circular motion lab"
+   ],
+   "level": "SL + HL"
+  },
+  {
+   "id": "A.3",
+   "theme": "A",
+   "title_en": "Work, energy and power",
+   "title_zh": "功、能量与功率",
+   "slug": "a3-work-energy-and-power",
+   "file": "topics/a3-work-energy-and-power.html",
+   "pages": [
+    85,
+    115
+   ],
+   "tagline_en": "Energy is conserved — track it through every transformation.",
+   "tagline_zh": "能量守恒——追踪每一次转化。",
+   "sims": [
+    "Energy tracks lab",
+    "Work from force–distance graph",
+    "Power & efficiency lab"
+   ],
+   "level": "SL + HL"
+  },
+  {
+   "id": "A.4",
+   "theme": "A",
+   "title_en": "Rigid body mechanics",
+   "title_zh": "刚体力学",
+   "slug": "a4-rigid-body-mechanics",
+   "file": "topics/a4-rigid-body-mechanics.html",
+   "pages": [
+    116,
+    139
+   ],
+   "tagline_en": "Rotation, torque, moment of inertia and angular momentum.",
+   "tagline_zh": "转动、力矩、转动惯量与角动量。",
+   "sims": [
+    "Torque balance lab",
+    "Moment of inertia & rolling race",
+    "Angular momentum skater"
+   ],
+   "level": "HL only"
+  },
+  {
+   "id": "A.5",
+   "theme": "A",
+   "title_en": "Relativity",
+   "title_zh": "相对论",
+   "slug": "a5-relativity",
+   "file": "topics/a5-relativity.html",
+   "pages": [
+    140,
+    175
+   ],
+   "tagline_en": "Space and time are relative — light is the referee.",
+   "tagline_zh": "时空是相对的——以光速为裁判。",
+   "sims": [
+    "Time dilation & length contraction",
+    "Light clock",
+    "Spacetime diagram lab"
+   ],
+   "level": "HL only"
+  },
+  {
+   "id": "B.1",
+   "theme": "B",
+   "title_en": "Thermal energy transfers",
+   "title_zh": "热能传递",
+   "slug": "b1-thermal-energy-transfers",
+   "file": "topics/b1-thermal-energy-transfers.html",
+   "pages": [
+    176,
+    214
+   ],
+   "tagline_en": "Temperature, internal energy, heat capacity and the ways energy flows.",
+   "tagline_zh": "温度、内能、比热容与能量传递方式。",
+   "sims": [
+    "Heating curve lab",
+    "Thermal conduction lab",
+    "Blackbody spectrum lab"
+   ],
+   "level": "SL + HL"
+  },
+  {
+   "id": "B.2",
+   "theme": "B",
+   "title_en": "Greenhouse effect",
+   "title_zh": "温室效应",
+   "slug": "b2-greenhouse-effect",
+   "file": "topics/b2-greenhouse-effect.html",
+   "pages": [
+    215,
+    233
+   ],
+   "tagline_en": "A planet's energy balance and the physics of a warming world.",
+   "tagline_zh": "行星的能量平衡与变暖的物理。",
+   "sims": [
+    "Energy-balance model lab",
+    "Greenhouse layer slider"
+   ],
+   "level": "SL + HL"
+  },
+  {
+   "id": "B.3",
+   "theme": "B",
+   "title_en": "Gas laws",
+   "title_zh": "气体定律",
+   "slug": "b3-gas-laws",
+   "file": "topics/b3-gas-laws.html",
+   "pages": [
+    234,
+    256
+   ],
+   "tagline_en": "Pressure, volume and temperature of an ideal gas.",
+   "tagline_zh": "理想气体的压强、体积与温度。",
+   "sims": [
+    "Gas piston lab",
+    "Maxwell–Boltzmann lab",
+    "Gas law explorer"
+   ],
+   "level": "SL + HL"
+  },
+  {
+   "id": "B.4",
+   "theme": "B",
+   "title_en": "Thermodynamics",
+   "title_zh": "热力学",
+   "slug": "b4-thermodynamics",
+   "file": "topics/b4-thermodynamics.html",
+   "pages": [
+    257,
+    280
+   ],
+   "tagline_en": "The first law, PV diagrams, cycles and entropy.",
+   "tagline_zh": "第一定律、PV 图、循环与熵。",
+   "sims": [
+    "PV cycle lab",
+    "First law process explorer",
+    "Carnot engine lab"
+   ],
+   "level": "HL only"
+  },
+  {
+   "id": "B.5",
+   "theme": "B",
+   "title_en": "Current and circuits",
+   "title_zh": "电流与电路",
+   "slug": "b5-current-and-circuits",
+   "file": "topics/b5-current-and-circuits.html",
+   "pages": [
+    281,
+    312
+   ],
+   "tagline_en": "Electric current, resistance and DC circuits.",
+   "tagline_zh": "电流、电阻与直流电路。",
+   "sims": [
+    "Series & parallel lab",
+    "I–V characteristics lab",
+    "Potential divider lab",
+    "Internal resistance lab"
+   ],
+   "level": "SL + HL"
+  },
+  {
+   "id": "C.1",
+   "theme": "C",
+   "title_en": "Simple harmonic motion",
+   "title_zh": "简谐运动",
+   "slug": "c1-simple-harmonic-motion",
+   "file": "topics/c1-simple-harmonic-motion.html",
+   "pages": [
+    313,
+    334
+   ],
+   "tagline_en": "Oscillations, restoring forces, period and energy.",
+   "tagline_zh": "振动、回复力、周期与能量。",
+   "sims": [
+    "Mass–spring SHM lab",
+    "Pendulum & damping lab",
+    "SHM graphs lab"
+   ],
+   "level": "SL + HL"
+  },
+  {
+   "id": "C.2",
+   "theme": "C",
+   "title_en": "Wave model",
+   "title_zh": "波模型",
+   "slug": "c2-wave-model",
+   "file": "topics/c2-wave-model.html",
+   "pages": [
+    335,
+    349
+   ],
+   "tagline_en": "Waves carry energy without carrying matter.",
+   "tagline_zh": "波传递能量而不传递物质。",
+   "sims": [
+    "Transverse wave lab",
+    "Longitudinal wave lab",
+    "Wave equation explorer"
+   ],
+   "level": "SL + HL"
+  },
+  {
+   "id": "C.3",
+   "theme": "C",
+   "title_en": "Wave phenomena",
+   "title_zh": "波的现象",
+   "slug": "c3-wave-phenomena",
+   "file": "topics/c3-wave-phenomena.html",
+   "pages": [
+    350,
+    382
+   ],
+   "tagline_en": "Reflection, refraction, diffraction, interference and polarisation.",
+   "tagline_zh": "反射、折射、衍射、干涉与偏振。",
+   "sims": [
+    "Refraction & TIR lab",
+    "Double-slit lab",
+    "Single-slit & grating lab",
+    "Polarisation lab"
+   ],
+   "level": "SL + HL"
+  },
+  {
+   "id": "C.4",
+   "theme": "C",
+   "title_en": "Standing waves and resonance",
+   "title_zh": "驻波与共振",
+   "slug": "c4-standing-waves-and-resonance",
+   "file": "topics/c4-standing-waves-and-resonance.html",
+   "pages": [
+    383,
+    399
+   ],
+   "tagline_en": "Waves that stand still — strings, pipes and resonance.",
+   "tagline_zh": "驻留的波——弦、管与共振。",
+   "sims": [
+    "String harmonics lab",
+    "Open & closed pipes lab",
+    "Resonance curve lab"
+   ],
+   "level": "SL + HL"
+  },
+  {
+   "id": "C.5",
+   "theme": "C",
+   "title_en": "Doppler effect",
+   "title_zh": "多普勒效应",
+   "slug": "c5-doppler-effect",
+   "file": "topics/c5-doppler-effect.html",
+   "pages": [
+    400,
+    410
+   ],
+   "tagline_en": "Frequency shifts from relative motion — sound and light.",
+   "tagline_zh": "相对运动引起的频率移动——声与光。",
+   "sims": [
+    "Doppler wavefront lab",
+    "Redshift explorer"
+   ],
+   "level": "SL + HL"
+  },
+  {
+   "id": "D.1",
+   "theme": "D",
+   "title_en": "Gravitational fields",
+   "title_zh": "引力场",
+   "slug": "d1-gravitational-fields",
+   "file": "topics/d1-gravitational-fields.html",
+   "pages": [
+    411,
+    441
+   ],
+   "tagline_en": "Mass bends space around it — fields, orbits and escape.",
+   "tagline_zh": "质量使周围的场弯曲——场、轨道与逃逸。",
+   "sims": [
+    "Orbit lab",
+    "Field & potential explorer",
+    "Escape velocity lab"
+   ],
+   "level": "SL + HL"
+  },
+  {
+   "id": "D.2",
+   "theme": "D",
+   "title_en": "Electric and magnetic fields",
+   "title_zh": "电场与磁场",
+   "slug": "d2-electric-and-magnetic-fields",
+   "file": "topics/d2-electric-and-magnetic-fields.html",
+   "pages": [
+    442,
+    470
+   ],
+   "tagline_en": "Charges and currents create fields that push and turn.",
+   "tagline_zh": "电荷与电流产生施力与偏转的场。",
+   "sims": [
+    "Electric field lines lab",
+    "Coulomb force explorer",
+    "Magnetic field explorer"
+   ],
+   "level": "SL + HL"
+  },
+  {
+   "id": "D.3",
+   "theme": "D",
+   "title_en": "Motion in electromagnetic fields",
+   "title_zh": "电磁场中的运动",
+   "slug": "d3-motion-in-electromagnetic-fields",
+   "file": "topics/d3-motion-in-electromagnetic-fields.html",
+   "pages": [
+    471,
+    486
+   ],
+   "tagline_en": "Steer electrons with E and B fields — microscopes, accelerators, mass spectrometers.",
+   "tagline_zh": "用电磁场驾驭带电粒子——显微镜、加速器与质谱仪。",
+   "sims": [
+    "Charged particle in E field",
+    "Charged particle in B field",
+    "Velocity selector"
+   ],
+   "level": "SL + HL"
+  },
+  {
+   "id": "D.4",
+   "theme": "D",
+   "title_en": "Induction",
+   "title_zh": "电磁感应",
+   "slug": "d4-induction",
+   "file": "topics/d4-induction.html",
+   "pages": [
+    487,
+    506
+   ],
+   "tagline_en": "A changing flux pushes charge — Faraday and Lenz.",
+   "tagline_zh": "变化的磁通推动电荷——法拉第与楞次。",
+   "sims": [
+    "Magnet & coil lab",
+    "AC generator lab",
+    "Transformer lab"
+   ],
+   "level": "HL only"
+  },
+  {
+   "id": "E.1",
+   "theme": "E",
+   "title_en": "Structure of the atom",
+   "title_zh": "原子结构",
+   "slug": "e1-structure-of-the-atom",
+   "file": "topics/e1-structure-of-the-atom.html",
+   "pages": [
+    507,
+    527
+   ],
+   "tagline_en": "From Rutherford's nucleus to Bohr's quantised orbits.",
+   "tagline_zh": "从卢瑟福原子核到玻尔量子化轨道。",
+   "sims": [
+    "Rutherford scattering lab",
+    "Bohr energy levels & spectra",
+    "Hydrogen spectrum explorer"
+   ],
+   "level": "SL + HL"
+  },
+  {
+   "id": "E.2",
+   "theme": "E",
+   "title_en": "Quantum physics",
+   "title_zh": "量子物理",
+   "slug": "e2-quantum-physics",
+   "file": "topics/e2-quantum-physics.html",
+   "pages": [
+    528,
+    540
+   ],
+   "tagline_en": "Photons, wave–particle duality and the uncertainty principle.",
+   "tagline_zh": "光子、波粒二象性与不确定性原理。",
+   "sims": [
+    "Photoelectric effect lab",
+    "de Broglie & uncertainty lab",
+    "Particle in a box"
+   ],
+   "level": "HL only"
+  },
+  {
+   "id": "E.3",
+   "theme": "E",
+   "title_en": "Radioactive decay",
+   "title_zh": "放射性衰变",
+   "slug": "e3-radioactive-decay",
+   "file": "topics/e3-radioactive-decay.html",
+   "pages": [
+    541,
+    574
+   ],
+   "tagline_en": "Random decay, half-life, decay chains and nuclear energy.",
+   "tagline_zh": "随机衰变、半衰期、衰变链与核能。",
+   "sims": [
+    "Radioactive decay lab",
+    "Half-life dice simulation",
+    "Radiation penetration lab"
+   ],
+   "level": "SL + HL"
+  },
+  {
+   "id": "E.4",
+   "theme": "E",
+   "title_en": "Fission",
+   "title_zh": "核裂变",
+   "slug": "e4-fission",
+   "file": "topics/e4-fission.html",
+   "pages": [
+    575,
+    584
+   ],
+   "tagline_en": "Splitting nuclei — chain reactions and nuclear power.",
+   "tagline_zh": "原子核分裂——链式反应与核能。",
+   "sims": [
+    "Chain reaction lab",
+    "Binding energy per nucleon curve"
+   ],
+   "level": "SL + HL"
+  },
+  {
+   "id": "E.5",
+   "theme": "E",
+   "title_en": "Fusion and stars",
+   "title_zh": "核聚变与恒星",
+   "slug": "e5-fusion-and-stars",
+   "file": "topics/e5-fusion-and-stars.html",
+   "pages": [
+    585,
+    601
+   ],
+   "tagline_en": "Stars are fusion engines — and the origin of the elements.",
+   "tagline_zh": "恒星是聚变引擎——也是元素的摇篮。",
+   "sims": [
+    "Stellar structure lab",
+    "Main-sequence & HR diagram",
+    "Fusion energy lab"
+   ],
+   "level": "SL + HL"
+  }
+ ]
+}

@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="B">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>§B.2 Greenhouse effect · 温室效应 | IB DP Physics · Visual Lab</title>
+<script>(function(){try{var l=localStorage.getItem('ibphys_lang_v1');if(l==='zh'||l==='en')document.documentElement.setAttribute('data-lang',l);}catch(e){}})();</script>
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/ibphys.css">
+</head>
+<body data-theme="B">
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../index.html">
+      <span class="logo">φ</span>
+      <span><span class="bname">IB DP Physics · Visual Lab</span><br><span class="bsub">Theme B · The particulate nature of matter</span></span>
+    </a>
+    <div class="crumb"><span class="sep">/</span><span>Theme B</span><span class="sep">/</span><b>§B.2</b><span class="en">Greenhouse effect</span><span class="zh">温室效应</span></div>
+    <div class="spacer"></div>
+    <a class="backlink" href="../index.html">← <span class="en">Contents</span><span class="zh">目录</span></a>
+    <div class="langswitch" role="group" aria-label="Language">
+      <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang-btn="zh" aria-pressed="false">中文</button>
+    </div>
+  </div>
+</header>
+
+<div class="page">
+  <aside class="sidebar">
+    <div class="sidebox">
+      <div class="sidelabel"><span class="en">On this page</span><span class="zh">本页目录</span></div>
+      <a href="#budget"><span class="en">1 · A planet's energy budget</span><span class="zh">1 · 行星能量收支</span></a>
+      <a href="#stars"><span class="en">2 · Luminosity &amp; brightness</span><span class="zh">2 · 光度与视亮度</span></a>
+      <a href="#greenhouse"><span class="en">3 · The greenhouse mechanism</span><span class="zh">3 · 温室效应机制</span></a>
+      <a href="#lab1"><span class="en">Lab 1 · Energy-balance model</span><span class="zh">实验 1 · 能量平衡模型</span></a>
+      <a href="#lab2"><span class="en">Lab 2 · Inverse-square light lab</span><span class="zh">实验 2 · 光强的平方反比</span></a>
+      <a href="#lab3"><span class="en">Lab 3 · Black vs silver can</span><span class="zh">实验 3 · 黑罐与银罐</span></a>
+      <a href="#lab4"><span class="en">Lab 4 · Stefan–Boltzmann lamp</span><span class="zh">实验 4 · 斯特藩–玻尔兹曼灯</span></a>
+      <a href="#derive"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></a>
+      <a href="#bookex"><span class="en">Book worked examples</span><span class="zh">教材例题精解</span></a>
+      <a href="#exam"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></a>
+      <a href="#practice"><span class="en">Practice questions</span><span class="zh">仿真练习</span></a>
+      <a href="#pastpapers"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></a>
+      <div class="sidefoot">
+        <span class="en">Book §B.2 · pp. 215–233<br>2 interactive labs · 6 exam-style questions</span>
+        <span class="zh">教材 §B.2 · 第 215–233 页<br>2 个互动实验 · 6 道仿真考题</span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="maincol">
+    <section class="thero">
+      <div class="kicker"><span class="chip acc">B.2</span><span class="chip">SL + HL</span><span class="en">A balance of radiation</span><span class="zh">辐射的收支平衡</span></div>
+      <h1><span class="en">Greenhouse effect</span><span class="zh">温室效应</span></h1>
+      <p class="tlead"><span class="en">Earth radiates away exactly as much power as it absorbs from the Sun. Change the atmosphere's ability to trap infrared, and the surface temperature must rise.</span><span class="zh">地球向外辐射的功率恰好等于它从太阳吸收的功率。一旦大气「锁住」红外辐射的能力改变，地表温度就必须升高。</span></p>
+      <div class="tmeta">
+        <span><i></i><span class="en">Book pp. 215–233</span><span class="zh">教材 p.215–233</span></span>
+        <span><i></i><span class="en">4 labs</span><span class="zh">4 个实验</span></span>
+        <span><i></i><span class="en">6 practice questions</span><span class="zh">6 道练习</span></span>
+        <span><i></i><span class="en">2025 syllabus</span><span class="zh">2025 新大纲</span></span>
+      </div>
+    </section>
+
+    <section class="card" id="budget">
+      <div class="k"><span class="en">01 · Energy budget</span><span class="zh">01 · 能量收支</span></div>
+      <h2><span class="en">What temperature would Earth have without any atmosphere?</span><span class="zh">没有大气时地球会是多少度？</span></h2>
+      <p class="en">The Sun's radiation arrives with the <strong>solar constant</strong> $S\approx1361\ \mathrm{W\,m^{-2}}$ at Earth's distance. Earth intercepts it over the cross-section $\pi R^2$ but radiates from its whole surface $4\pi R^2$, so the average incident intensity is $S/4$. A fraction $\alpha$ (the albedo, about 0.30) is reflected; the rest is absorbed.</p>
+      <p class="zh">太阳辐射在地球处以<strong>太阳常数</strong> $S\approx1361\ \mathrm{W\,m^{-2}}$ 到达。地球以截面 $\pi R^2$ 接收，却以整个表面 $4\pi R^2$ 辐射，所以平均入射强度是 $S/4$。其中比例 $\alpha$（反照率，约 0.30）被反射，其余被吸收。</p>
+      <div class="eq"><span>$$P_{\text{abs}}=(1-\alpha)S\,\pi R^2,\qquad P_{\text{rad}}=4\pi R^2\,\sigma T_{\text{eff}}^4,\qquad T_{\text{eff}}=\left[\frac{(1-\alpha)S}{4\sigma}\right]^{1/4}$$</span><span class="tag">equilibrium</span></div>
+      <p class="en">Setting absorbed = emitted gives $T_{\text{eff}}\approx255\ \mathrm K\ (-18^\circ\mathrm C)$ — far below Earth's actual mean surface temperature of $288\ \mathrm K\ (+15^\circ\mathrm C)$. The $33\ \mathrm K$ difference is the natural greenhouse effect.</p>
+      <p class="zh">吸热 = 放热给出 $T_{\text{eff}}\approx255\ \mathrm K\ (-18^\circ\mathrm C)$——远低于地球实际平均地表温度 $288\ \mathrm K\ (+15^\circ\mathrm C)$。这 $33\ \mathrm K$ 之差就是天然温室效应。</p>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Where $\pi R^2$ and $4\pi R^2$ come from</span><span class="zh">$\pi R^2$ 与 $4\pi R^2$ 的来历</span></h4>
+          <p class="en">Earth blocks sunlight on a disc of area $\pi R^2$ (shadow), but emits infrared from its entire spherical surface $4\pi R^2$ — a factor of 4.</p>
+          <p class="zh">地球在阳光方向挡住的是一个截面积 $\pi R^2$ 的圆盘，但红外辐射从整个球面 $4\pi R^2$ 发出——相差 4 倍。</p></div>
+        <div class="mini"><h4><span class="en">Single-layer greenhouse model</span><span class="zh">单层温室模型</span></h4>
+          <p class="en">If one opaque atmospheric layer absorbs all upward IR and re-radiates half up and half down, the surface must emit twice the TOA power: $\sigma T_s^4=2\,\sigma T_a^4$, giving $T_s=2^{1/4}T_{\text{eff}}\approx303\ \mathrm K$.</p>
+          <p class="zh">若一层完全不透红外的大气吸收所有上行红外并上下各放射一半，地表需发出两倍于 TOA 的功率：$\sigma T_s^4=2\sigma T_a^4$，得 $T_s=2^{1/4}T_{\text{eff}}\approx303\ \mathrm K$。</p></div>
+      </div>
+      <div class="callout"><b><span class="en">Model, not reality:</span><span class="zh">模型 ≠ 现实：</span></b>
+        <span class="en"> The single opaque layer overestimates warming ($303$ K vs $288$ K) because real greenhouse gases absorb only in parts of the infrared spectrum and the atmosphere also carries heat by convection and evaporation. IB asks you to use the model qualitatively and quantitatively — and to know its limits.</span>
+        <span class="zh">单层全吸收模型高估了增温（303 K vs 288 K），因为真实温室气体只吸收部分红外波段，大气还通过对流与蒸发传热。IB 要求既会定性又会计量使用该模型，也知道它的局限。</span>
+      </div>
+    </section>
+
+    <section class="card" id="stars">
+      <div class="k"><span class="en">02 · Luminosity &amp; apparent brightness</span><span class="zh">02 · 光度与视亮度</span></div>
+      <h2><span class="en">A star's power output and the inverse-square law</span><span class="zh">恒星的功率输出与平方反比定律</span></h2>
+      <p class="en"><strong>Luminosity</strong> $L$ is the total power a star radiates in all directions: $L=4\pi R^2\sigma T^4$ (for emissivity 1). <strong>Apparent brightness</strong> $b$ is the power per unit area arriving at distance $d$: $b=\dfrac{L}{4\pi d^2}$. Doubling the distance quarters the brightness.</p>
+      <p class="zh"><strong>光度</strong> $L$ 是恒星向所有方向辐射的总功率：$L=4\pi R^2\sigma T^4$（发射率取 1）。<strong>视亮度</strong> $b$ 是距离 $d$ 处每单位面积接收到的功率：$b=\dfrac{L}{4\pi d^2}$。距离翻倍，视亮度变为四分之一。</p>
+      <div class="eq"><span>$$L=4\pi R^2\sigma T^4,\qquad b=\frac{L}{4\pi d^2},\qquad b_{\oplus}=\frac{L_\odot}{4\pi(1\ \mathrm{AU})^2}=S$$</span><span class="tag">stars</span></div>
+      <p class="small"><span class="en">The solar constant is just the Sun's apparent brightness at 1 AU. Apparent brightness is what a detector (or your eye) measures; luminosity is an intrinsic property of the star.</span><span class="zh">太阳常数就是太阳在 1 AU 处的视亮度。视亮度是探测器（或眼睛）测到的量；光度是恒星本身的属性。</span></p>
+    </section>
+
+    <section class="card" id="greenhouse">
+      <div class="k"><span class="en">03 · The greenhouse mechanism</span><span class="zh">03 · 温室效应机制</span></div>
+      <h2><span class="en">Shortwave in, longwave trapped</span><span class="zh">短波进得来，长波出不去</span></h2>
+      <p class="en">The Sun (5800 K) radiates mainly in the visible and near-infrared; Earth (288 K) radiates in the far infrared (~10 μm). Greenhouse gases — mainly H₂O vapour, CO₂, CH₄ and N₂O — are largely transparent to incoming shortwave radiation but absorb specific bands of outgoing longwave radiation and re-emit them in all directions, including back toward the surface.</p>
+      <p class="zh">太阳（5800 K）主要在可见光与近红外辐射；地球（288 K）主要在远红外（约 10 μm）辐射。温室气体——主要是水汽、CO₂、CH₄ 与 N₂O——对入射短波几乎透明，却吸收出射长波的特定波段，并向各个方向（包括返回地表）重新辐射。</p>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Natural greenhouse effect</span><span class="zh">天然温室效应</span></h4>
+          <p class="en">Keeps Earth about 33 K warmer than its black-body temperature — without it, liquid water and life as we know it would not exist.</p>
+          <p class="zh">使地球比黑体温度高约 33 K——没有它就没有液态水和我们所知的生命。</p></div>
+        <div class="mini"><h4><span class="en">Enhanced greenhouse effect</span><span class="zh">增强的温室效应</span></h4>
+          <p class="en">Burning fossil fuels and deforestation raise CO₂ and CH₄ concentrations, increasing absorption of outgoing IR and driving a net energy imbalance: more incoming than outgoing → global warming.</p>
+          <p class="zh">燃烧化石燃料与毁林提高 CO₂ 和 CH₄ 浓度，增加对出射红外的吸收，造成净能量失衡：入射大于出射 → 全球变暖。</p></div>
+      </div>
+      <div class="warnbox"><b><span class="en">Don't say:</span><span class="zh">别说：</span></b>
+        <span class="en"> ① "Greenhouse gases trap heat like a blanket by stopping convection" — the key process is selective absorption and re-emission of infrared radiation. ② "The ozone hole causes global warming" — ozone depletion and the greenhouse effect are different problems (CFCs are both ozone-depleting and potent greenhouse gases, but the mechanisms differ). ③ "More CO₂ means more solar radiation absorbed" — CO₂ absorbs mainly outgoing IR, not incoming visible sunlight.</span>
+        <span class="zh">① 「温室气体像被子一样挡住对流」——核心是选择性吸收并重新发出红外辐射。② 「臭氧空洞导致全球变暖」——臭氧损耗与温室效应是两个问题（CFCs 既破坏臭氧也是强温室气体，但机制不同）。③ 「CO₂ 多了所以吸收更多太阳辐射」——CO₂ 主要吸收出射红外，而非入射可见光。</span>
+      </div>
+    </section>
+
+    <!-- LAB 1 -->
+    <section class="lab" id="lab1">
+      <div class="labhead">
+        <div class="labnum">01</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Energy-balance model</span><span class="zh">互动实验 · 能量平衡模型</span></div>
+          <h3><span class="en">Add greenhouse layers — watch the surface thermometer climb</span><span class="zh">加上温室层——看地表温度计升高</span></h3>
+          <p><span class="en">Each opaque layer re-radiates half the IR up and half down. Zero layers = black-body Earth (255 K); one layer ≈ 303 K; more layers = hotter still.</span><span class="zh">每层不透明大气吸收红外后上下各放射一半。0 层 = 黑体地球（255 K）；1 层 ≈ 303 K；层数越多越热。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv1"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b1ts">T_s = 303 K</span><span class="badge green" id="b1te">T_eff = 255 K</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$S$ / W m⁻²</label><input id="l1S" type="range" min="800" max="1800" step="10" value="1361"><span class="v" id="l1Sv">1361</span></div>
+        <div class="ctl"><label>$\alpha$</label><input id="l1a" type="range" min="0" max="0.7" step="0.01" value="0.30"><span class="v" id="l1av">0.30</span></div>
+        <div class="ctl"><label><span class="en">greenhouse layers $n$</span><span class="zh">温室层数 $n$</span></label><input id="l1n" type="range" min="0" max="3" step="1" value="1"><span class="v" id="l1nv">1</span></div>
+        <button type="button" class="lbtn" id="l1earth">Earth defaults</button>
+        <button type="button" class="lbtn" id="l1venus">Venus-ish (α=0.75, S=2600)</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">Absorbed (avg)</span><span class="zh">平均吸收</span></div><div class="rv" id="l1abs">238 <small>W m⁻²</small></div></div>
+        <div class="ro"><div class="rl">$T_{\text{eff}}$ <span class="en">(no greenhouse)</span><span class="zh">（无温室）</span></div><div class="rv" id="l1te">255 <small>K</small></div></div>
+        <div class="ro accent"><div class="rl">$T_s$ <span class="en">(with n layers)</span><span class="zh">（n 层）</span></div><div class="rv" id="l1ts">303 <small>K</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">vs Earth 288 K</span><span class="zh">与地球 288 K 之差</span></div><div class="rv" id="l1diff">+15 <small>K</small></div></div>
+      </div>
+    </section>
+
+    <!-- LAB 2 -->
+    <section class="lab" id="lab2">
+      <div class="labhead">
+        <div class="labnum">02</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Luminosity &amp; inverse-square</span><span class="zh">互动实验 · 光度与平方反比</span></div>
+          <h3><span class="en">Move a 1 m² detector away — count the photons it catches</span><span class="zh">把 1 m² 的探测器移远——数它接收到的光子</span></h3>
+          <p><span class="en">Star luminosity $L$ spread over a sphere of radius $d$: $b=L/(4\pi d^2)$. The detector glows brighter when closer and when the star is more luminous.</span><span class="zh">恒星光度 $L$ 均匀分布在半径 $d$ 的球面上：$b=L/(4\pi d^2)$。越近、光度越大，探测器越亮。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv2"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b2b">b = 1361 W m⁻²</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$L$ / $L_\odot$</label><input id="l2L" type="range" min="0.05" max="20" step="0.05" value="1"><span class="v" id="l2Lv">1.00</span></div>
+        <div class="ctl"><label>$d$ / AU</label><input id="l2d" type="range" min="0.2" max="4" step="0.05" value="1"><span class="v" id="l2dv">1.00</span></div>
+        <button type="button" class="lbtn" id="l2sun">Sun at 1 AU</button>
+        <button type="button" class="lbtn" id="l2far">Sun at 4 AU</button>
+        <button type="button" class="lbtn" id="l2big">10 L⊙ at 1 AU</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$L$</div><div class="rv" id="l2lw">3.87×10²⁶ <small>W</small></div></div>
+        <div class="ro"><div class="rl">$d$</div><div class="rv" id="l2dm">1.50×10¹¹ <small>m</small></div></div>
+        <div class="ro accent"><div class="rl">$b=L/(4\pi d^2)$</div><div class="rv" id="l2br">1361 <small>W m⁻²</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">vs solar constant</span><span class="zh">相对太阳常数</span></div><div class="rv" id="l2ratio">1.00×</div></div>
+      </div>
+    </section>
+
+    <section class="lab" id="lab3">
+      <div class="labhead">
+        <div class="labnum">03</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Required practical: black vs silver can</span><span class="zh">互动实验 · 必做实验：黑罐与银罐的吸热对比</span></div>
+          <h3><span class="en">Shine a lamp on two identical cans — record $\Delta T$, fit the initial slopes, find the emissivity ratio</span><span class="zh">用同一盏灯照两个相同的罐子——记录 $\Delta T$，拟合初始斜率，求出发射率之比</span></h3>
+          <p><span class="en">Two cans hold equal masses of water: one matt black ($\varepsilon=0.90$), one polished silver ($\varepsilon=0.15$). The same lamp irradiates both, so the rate of temperature rise is proportional to the surface's absorptivity — which, by Kirchhoff's law, equals its emissivity. Plot $\Delta T$ against $t$ for both cans; the ratio of the fitted slopes equals $\varepsilon_{\text{black}}/\varepsilon_{\text{silver}}$.</span><span class="zh">两个相同的罐子装等质量的水：一个哑光黑（$\varepsilon=0.90$），一个抛光银（$\varepsilon=0.15$）。同一盏灯照射，两者升温速率正比于表面的吸收率——由基尔霍夫定律，吸收率等于发射率。作两罐的 $\Delta T$–$t$ 图；拟合斜率之比即 $\varepsilon_{\text{黑}}/\varepsilon_{\text{银}}$。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv3"></canvas>
+          <div class="overlay"><span class="badge rose" id="b3tb">T_black = 20.0 °C</span><span class="badge green" id="b3ts">T_silver = 20.0 °C</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label><span class="en">Lamp power $P$</span><span class="zh">灯功率 $P$</span> / W</label><input id="l3P" type="range" min="20" max="100" step="5" value="60"><span class="v" id="l3Pv">60</span></div>
+        <div class="ctl"><label>$t$ / s</label><input id="l3t" type="range" min="0" max="600" step="10" value="300"><span class="v" id="l3tv">300</span></div>
+        <button type="button" class="lbtn amber" id="l3run">▶ <span class="en">Run</span><span class="zh">运行</span></button>
+        <button type="button" class="lbtn" id="l3rec">● <span class="en">Record $(t,\Delta T)$</span><span class="zh">记录 $(t,\Delta T)$</span></button>
+        <button type="button" class="lbtn ghost" id="l3clear">Clear</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">Black can rise $\Delta T_b$</span><span class="zh">黑罐升温 $\Delta T_b$</span></div><div class="rv" id="l3rDb">34.1 <small>K</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Silver can rise $\Delta T_s$</span><span class="zh">银罐升温 $\Delta T_s$</span></div><div class="rv" id="l3rDs">5.69 <small>K</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Ratio $\Delta T_b/\Delta T_s$</span><span class="zh">升温比 $\Delta T_b/\Delta T_s$</span></div><div class="rv" id="l3rRat">5.99</div></div>
+        <div class="ro accent"><div class="rl"><span class="en">Slope ratio $m_b/m_s$</span><span class="zh">斜率比 $m_b/m_s$</span></div><div class="rv" id="l3rFit">— </div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> equal masses of water (same heat capacity) and identical cans mean the only difference is the surface: $mc\,\Delta T/\Delta t\propto \varepsilon P$. Kirchhoff's law says a good absorber is a good emitter, so the black can absorbs far faster. <b>Do it yourself:</b> at $P=60$ W record $\Delta T$ every 60–150 s up to 600 s, then fit the early straight-line part through the origin for each can; the slope ratio should come out $\approx0.90/0.15=6.0$. (Real cans also lose heat by radiation and convection, so the curve bends over at late times.)</span><span class="zh"><b>实验逻辑：</b>等质量的水（比热容相同）配相同罐子，唯一差别是表面：$mc\,\Delta T/\Delta t\propto \varepsilon P$。基尔霍夫定律指出良吸收体也是良发射体，所以黑罐吸热快得多。<b>自己动手：</b>$P=60$ W 时每 60–150 s 记一次 $\Delta T$，到 600 s；对两罐分别用早期直线段过原点拟合，斜率比应约为 $0.90/0.15=6.0$。（真实罐子还有辐射与对流散热，曲线后段会弯。）</span></div>
+    </section>
+
+    <section class="lab" id="lab4">
+      <div class="labhead">
+        <div class="labnum">04</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Experiment: Stefan–Boltzmann lamp</span><span class="zh">互动实验 · 实验：斯特藩–玻尔兹曼灯</span></div>
+          <h3><span class="en">Heat a filament, record radiated power, plot $P$ against $T^4$</span><span class="zh">加热灯丝、记录辐射功率，画 $P$–$T^4$ 图</span></h3>
+          <p><span class="en">For a grey surface $P=\varepsilon\sigma AT^4$. Record $P$ at several filament temperatures; the straight line through the origin has gradient $\varepsilon\sigma A$, so emissivity $\varepsilon=$ gradient $/(\sigma A)$.</span><span class="zh">灰体表面 $P=\varepsilon\sigma AT^4$。在几个灯丝温度下记录 $P$：过原点直线的斜率 $\varepsilon\sigma A$，故发射率 $\varepsilon=$ 斜率 $/(\sigma A)$。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv4"></canvas>
+          <div class="overlay"><span class="badge amber" id="b4ep">ε set = 0.35</span><span class="badge green" id="b4em">ε from slope</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$T$ / K</label><input id="l4T" type="range" min="800" max="2800" step="20" value="2000"><span class="v" id="l4Tv">2000</span></div>
+        <button type="button" class="lbtn amber" id="l4rec">● <span class="en">Record point</span><span class="zh">记录数据点</span></button>
+        <button type="button" class="lbtn ghost" id="l4clear">Clear</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">Power $P=\varepsilon\sigma AT^4$</span><span class="zh">功率 $P=\varepsilon\sigma AT^4$</span></div><div class="rv" id="l4P">24.8 <small>W</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">$T^4$</span><span class="zh">$T^4$</span></div><div class="rv" id="l4T4">1.60×10¹³ <small>K⁴</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Intensity $P/A$</span><span class="zh">辐射度 $P/A$</span></div><div class="rv" id="l4I">2.1 <small>kW m⁻²</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">$\varepsilon$ from slope</span><span class="zh">斜率求 $\varepsilon$</span></div><div class="rv" id="l4ef">— </div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> $A=1.2\times10^{-4}$ m², $\sigma=5.67\times10^{-8}$; the filament's true emissivity is 0.35 (grey, not black). Points lie on a straight line through the origin against $T^4$ — evidence for the fourth-power law. <b>Do it yourself:</b> record five temperatures from 1200 K to 2600 K, then check the gradient gives $\varepsilon\approx0.35$.</span><span class="zh"><b>实验逻辑：</b>$A=1.2\times10^{-4}$ m²、$\sigma=5.67\times10^{-8}$；灯丝真实发射率 0.35（灰体，非黑体）。各点对 $T^4$ 落在过原点的直线上——这是四次方律的证据。<b>自己动手：</b>在 1200–2600 K 间记五组，检验斜率给出 $\varepsilon\approx0.35$。</span></div>
+    </section>
+
+    <section class="card" id="derive">
+      <div class="k"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></div>
+      <h2><span class="en">Earth's energy balance → effective temperature and the greenhouse layer</span><span class="zh">地球能量平衡 → 有效温度与温室层</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Derivation, line by line</span><span class="zh">逐步推导</span></h4><ol><li><span class="en">Earth intercepts sunlight on its cross-section $\pi R^2$: absorbed power $=(1-\alpha)S\pi R^2$ where $\alpha$ is albedo.</span><span class="zh">地球以截面 $\pi R^2$ 拦截阳光：吸收功率 $=(1-\alpha)S\pi R^2$，$\alpha$ 为反照率。</span></li><li><span class="en">It radiates from its whole surface $4\pi R^2$ as a black body: emitted $=4\pi R^2\sigma T_e^4$.</span><span class="zh">它以整个表面 $4\pi R^2$ 作黑体辐射：发射 $=4\pi R^2\sigma T_e^4$。</span></li><li><span class="en">Set absorbed = emitted and cancel $\pi R^2$: $T_e=\left[\dfrac{(1-\alpha)S}{4\sigma}\right]^{1/4}$ (effective temperature without atmosphere).</span><span class="zh">令吸收 = 发射并约去 $\pi R^2$：$T_e=\left[\dfrac{(1-\alpha)S}{4\sigma}\right]^{1/4}$（无大气有效温度）。</span></li><li><span class="en">Greenhouse gases absorb outgoing IR and re-radiate it in all directions, some back down; the surface must be warmer to radiate the same power out through the top of the atmosphere.</span><span class="zh">温室气体吸收向外的红外并各向重新辐射，部分返回地面；地表必须更热才能让同样功率从大气顶射出。</span></li></ol></div>
+        <div class="mini"><h4><span class="en">Using the formulas &amp; avoiding slips</span><span class="zh">公式用法与易错点</span></h4><ul><li><span class="en">Use $S=1361$ W m⁻² and $\alpha\approx0.30$: $T_e\approx255$ K (−18 °C); with greenhouse, surface ≈288 K.</span><span class="zh">用 $S=1361$ W m⁻²、$\alpha\approx0.30$：$T_e\approx255$ K（−18 °C）；有温室效应时地表约 288 K。</span></li><li><span class="en">Cross-section $\pi R^2$ (incoming beam) vs surface area $4\pi R^2$ (outgoing) gives the factor 4 — the most common slip.</span><span class="zh">入射截面 $\pi R^2$ 与出射表面积 $4\pi R^2$ 给出因子 4——最常漏掉的地方。</span></li><li><span class="en">Higher albedo (ice/snow) → lower $T_e$; more greenhouse gases (CO₂, CH₄, H₂O) → warmer surface; both $\sigma$ and $T$ are in SI.</span><span class="zh">反照率增大（冰雪）→ $T_e$ 降低；温室气体（CO₂、CH₄、H₂O）增多 → 地表升温；$\sigma$、$T$ 用 SI。</span></li><li><span class="en">Wien's law links spectrum peak to $T$: hotter object peaks at shorter wavelength; the Sun (visible) vs Earth (IR).</span><span class="zh">维恩定律联系谱峰与 $T$：越热峰值波长越短；太阳（可见光）vs 地球（红外）。</span></li></ul></div>
+      </div>
+      <div class="eq"><span>$$(1-\alpha)S\pi R^2=4\pi R^2\sigma T_e^4\ \Rightarrow\ T_e=\left[\frac{(1-\alpha)S}{4\sigma}\right]^{1/4}$$</span><span class="tag">derivation chain</span></div>
+      <p><span class="en">Two quick checks — cover the answer, solve, then compare.</span><span class="zh">两道即时自检——先遮住答案自己算，再对照。</span></p>
+      <div class="qlist"><div class="q"><div class="qhead"><span class="qno">C1</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">The Moon has albedo 0.12 and no atmosphere. Estimate its effective surface temperature using $S=1361$ W m⁻².</span><span class="zh">月球反照率 0.12、无大气，用 $S=1361$ W m⁻² 估算有效表面温度。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$T=[0.88(1361)/(4\sigma)]^{1/4}=[299.5/2.268\times10^{-7}]^{1/4}=(1.32\times10^9)^{1/4}=270$ K.</span><span class="zh">$T=[1.20\times10^3/(4\sigma)]^{1/4}=270$ K。</span></p></div></details></div><div class="q"><div class="qhead"><span class="qno">C2</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">If Earth's albedo increased from 0.30 to 0.35 with all else unchanged, would $T_e$ rise or fall? By roughly what factor?</span><span class="zh">若反照率由 0.30 增至 0.35、其他不变，$T_e$ 升还是降？约变为原来的多少倍？</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">Fall: $T_e\propto(1-\alpha)^{1/4}$; ratio $(0.65/0.70)^{1/4}=0.981$ → about 2% lower (~5 K).</span><span class="zh">降低：$T_e\propto(1-\alpha)^{1/4}$，比值 0.981，约降低 2%（约 5 K）。</span></p></div></details></div></div>
+    </section>
+
+        <section class="card bookex" id="bookex">
+      <div class="k"><span class="en">Allum · Worked examples</span><span class="zh">教材例题</span></div>
+      <h2><span class="en">The book's own worked examples</span><span class="zh">书中例题原解</span></h2>
+      <p><span class="en">All three worked examples from <em>Physics for the IB Diploma</em> (Allum, 3rd ed.) for this subtopic, kept in the book's order, data and method — albedo, emissivity, and Earth's energy balance.</span><span class="zh">《Physics for the IB Diploma》（Allum，第 3 版）本节全部三道例题，保留原书顺序、数据与解法——反照率、发射率、地球能量平衡。</span></p>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example B2.1</span><span class="bexpage">p. 219</span></div>
+        <div class="bexq">
+          <p><span class="en">Radiation of intensity $610$ W m⁻² was incident perpendicularly on the surface of a lake at midday. <b>a</b> If the water had an albedo of $0.18$ at that time, calculate how much energy was absorbed every second by each square metre. <b>b</b> Describe how your answer would change much later in the day.</span><span class="zh">正午，强度 $610$ W m⁻² 的辐射垂直入射湖面。<b>a</b> 若此时水的反照率为 $0.18$，求每平方米每秒吸收的能量。<b>b</b> 说明当日稍晚时答案如何变化。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $610\times(1.0-0.18)=500$ W ($110$ W was reflected)</p>
+          <p><span class="part">b</span> <span class="en">Later in the day the radiation will be incident at a greater angle to the perpendicular. The albedo will increase and more radiation is reflected. The incident intensity will also decrease because the radiation passes through a greater length of the atmosphere. The answer to <b>a</b> will decrease.</span><span class="zh">稍晚时辐射入射角偏离法线更大，反照率增大，更多辐射被反射；辐射穿过更长的大气路径，入射强度也减小。因此 <b>a</b> 的答案减小。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Absorbed = incident $\times(1-\text{albedo})$. Albedo is a ratio (no unit) and depends on the angle of incidence as well as the surface.</span><span class="zh">吸收 = 入射 $\times(1-\text{反照率})$。反照率是无量纲比值，且随入射角与表面而变化。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example B2.2</span><span class="bexpage">p. 220</span></div>
+        <div class="bexq">
+          <p><span class="en">Determine the average emissivity of a planet if it has an average surface temperature of $-63$ °C, a surface area of $1.4\times10^{14}$ m² and it emits thermal energy at a rate of $1.3\times10^{16}$ W.</span><span class="zh">某行星平均表面温度 $-63$ °C、表面积 $1.4\times10^{14}$ m²、热辐射功率 $1.3\times10^{16}$ W。求其平均发射率。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p>$\text{emissivity}=\dfrac{\text{power radiated per unit area}}{\sigma T^4}=\dfrac{(1.3\times10^{16}/1.4\times10^{14})}{5.67\times10^{-8}\times(273-63)^4}=0.84$</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Convert °C to kelvin <em>before</em> raising to the fourth power: $-63$ °C $=210$ K. Emissivity is the ratio of emitted power per area to that of a black body at the same $T$, so it lies between 0 and 1.</span><span class="zh">先换算为开尔文再取四次方：$-63$ °C $=210$ K。发射率是单位面积辐射功率与同温黑体之比，取值 0–1。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example B2.3</span><span class="bexpage">p. 221</span></div>
+        <div class="bexq">
+          <p><span class="en">Calculate a value for the average emissivity of the Moon. Assume that it has an average albedo of $0.12$, and an average surface temperature of $274$ K (but it should be noted that the Moon's surface temperature is <em>very</em> variable and an average is not really accurately defined).</span><span class="zh">估算月球的平均发射率。设平均反照率 $0.12$、平均表面温度 $274$ K（注意月球表面温度<em>变化极大</em>，平均值并无严格定义）。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="en">solar constant $\times$ cross-sectional area of Moon $\times(1-\text{albedo})$</span><span class="zh">太阳常数 $\times$ 月球截面面积 $\times(1-\text{反照率})$</span></p>
+          <p>$=$ emissivity $\times\ \sigma\times$ surface area of Moon $\times\ T^4$</p>
+          <p>$1.36\times10^3\times\pi r^2\times(1-0.12)=\text{emissivity}\times(5.67\times10^{-8})\times4\times\pi r^2\times274^4$</p>
+          <p>Mean emissivity $=0.94$</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">The $\pi r^2$ (intercepted beam) and $4\pi r^2$ (radiating surface) cancel — that is where the factor 4 comes from. Solar constant $1.36\times10^3$ W m⁻², $\sigma=5.67\times10^{-8}$.</span><span class="zh">$\pi r^2$（截获光束）与 $4\pi r^2$（辐射表面）约掉——因子 4 由此而来。太阳常数 $1.36\times10^3$ W m⁻²，$\sigma=5.67\times10^{-8}$。</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="exam">
+      <div class="k"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></div>
+      <h2><span class="en">Greenhouse &amp; stellar-brightness mark-scheme habits</span><span class="zh">温室与恒星亮度题得分习惯</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Do</span><span class="zh">应该</span></h4>
+          <ol>
+            <li class="en">Quote "$S\pi R^2$ absorbed vs $4\pi R^2\sigma T^4$ emitted" and cancel the $4\pi R^2$.</li>
+            <li class="en">Use kelvin in every $T^4$ expression.</li>
+            <li class="en">For greenhouses explain: atmosphere transparent to shortwave visible, absorbs longwave IR, re-emits partly back to surface.</li>
+            <li class="en">For brightness questions state $b=L/(4\pi d^2)$ and that $b$ is measured, $L$ is intrinsic.</li>
+          </ol>
+          <ol class="zh">
+            <li>写清「吸收 $S\pi R^2$、辐射 $4\pi R^2\sigma T^4$」并约去 $4\pi R^2$。</li>
+            <li>所有 $T^4$ 公式中温度用开尔文。</li>
+            <li>温室效应必答：大气对可见短波透明、吸收红外长波、部分重新射回地表。</li>
+            <li>亮度题写明 $b=L/(4\pi d^2)$，$b$ 是测量量，$L$ 是固有量。</li>
+          </ol></div>
+        <div class="mini"><h4><span class="en">Traps</span><span class="zh">陷阱</span></h4>
+          <ol>
+            <li class="en">Forgetting the factor 4 ($S/4$) — the most common lost mark.</li>
+            <li class="en">Using Earth's whole surface $\pi R^2$? No: absorbed uses $\pi R^2$, emitted uses $4\pi R^2$.</li>
+            <li class="en">Using $\alpha$ instead of $(1-\alpha)$.</li>
+            <li class="en">Writing "greenhouse gases block all radiation" — they transmit visible.</li>
+            <li class="en">Confusing albedo (fraction reflected) with emissivity (efficiency of emission).</li>
+          </ol>
+          <ol class="zh">
+            <li>漏掉因子 4（$S/4$）——最常见失分。</li>
+            <li>吸收用 $\pi R^2$，辐射用 $4\pi R^2$，别搞反。</li>
+            <li>用 $\alpha$ 而不是 $(1-\alpha)$。</li>
+            <li>写「温室气体阻挡所有辐射」——它们对可见光透明。</li>
+            <li>混淆反照率（反射比例）与发射率（发射效率）。</li>
+          </ol></div>
+      </div>
+      <div class="eq"><span>$$T_{\text{eff}}=\left[\frac{(1-\alpha)S}{4\sigma}\right]^{1/4},\qquad T_s=(n+1)^{1/4}T_{\text{eff}},\qquad b=\frac{L}{4\pi d^2},\qquad L=4\pi R^2\sigma T^4$$</span><span class="tag">formula bank</span></div>
+    </section>
+
+    <section class="card" id="practice">
+      <div class="k"><span class="en">Practice</span><span class="zh">仿真练习</span></div>
+      <h2><span class="en">Six exam-style questions with full solutions</span><span class="zh">六道仿真题（含完整解答与评分点）</span></h2>
+      <div class="qlist">
+        <div class="q">
+          <div class="qhead"><span class="qno">Q1</span><span class="qtag">MCQ · 1 mark</span><span class="qtag ao">AO1</span></div>
+          <div class="qtext">
+            <p class="en">What is the primary reason greenhouse gases increase the average surface temperature of Earth?</p>
+            <p class="zh">温室气体使地球平均地表温度升高的主要原因是？</p>
+            <ul class="choices">
+              <li><b>A</b> They absorb more incoming visible radiation from the Sun.</li>
+              <li><b>B</b> They absorb outgoing infrared radiation and re-emit some toward the surface.</li>
+              <li><b>C</b> They reduce convection currents in the atmosphere.</li>
+              <li><b>D</b> They increase Earth's albedo.</li>
+            </ul>
+          </div>
+          <details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary>
+            <div class="solbody"><p><span class="ansline">Ans B</span></p>
+              <p class="en">Greenhouse gases are largely transparent to incoming visible light but absorb outgoing infrared radiation and re-radiate it in all directions, part of it back to the surface.</p>
+              <p class="zh">温室气体对入射可见光基本透明，但吸收出射红外辐射并向各方向重新辐射，其中一部分返回地表。</p></div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q2</span><span class="qtag">Energy balance · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A planet of radius $6.4\times10^6$ m with albedo 0.30 orbits a star with solar constant 1361 W m⁻². (a) Write the equilibrium condition for its surface temperature (no greenhouse effect). (b) Calculate the equilibrium temperature.</p>
+            <p class="zh">半径 $6.4\times10^6$ m、反照率 0.30 的行星绕某恒星运行，太阳常数 1361 W m⁻²。(a) 写出无温室效应时表面温度的平衡方程；(b) 求平衡温度。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $(1-\alpha)S\pi R^2=4\pi R^2\sigma T^4$.</p>
+              <p class="en">(b) $T=\left[\dfrac{0.70(1361)}{4(5.67\times10^{-8})}\right]^{1/4}=\left[4.20\times10^9\right]^{1/4}=255$ K.</p>
+              <p class="zh">(a) $(1-\alpha)S\pi R^2=4\pi R^2\sigma T^4$；(b) $T=255$ K。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q3</span><span class="qtag">Greenhouse layer · 5 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">In a simple model the atmosphere is a single opaque layer that absorbs all infrared from the surface and radiates $\sigma T_a^4$ both upward and downward. The Earth's surface absorbs an average 238 W m⁻². (a) Determine $T_a$. (b) Show that the surface temperature is about 303 K. (c) Explain one reason this model overestimates Earth's real surface temperature.</p>
+            <p class="zh">简化模型中大气是一层完全不透红外的大气：吸收地表全部红外，并向上、向下各辐射 $\sigma T_a^4$。地表平均吸收 238 W m⁻²。(a) 求 $T_a$；(b) 证明地表温度约 303 K；(c) 解释该模型为何高估地球真实地表温度。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) At top of atmosphere the only outgoing flux is $\sigma T_a^4$: $\sigma T_a^4=238$ → $T_a=(238/5.67\times10^{-8})^{1/4}=255$ K.</p>
+              <p class="en">(b) Surface balance: $\sigma T_s^4=238+\sigma T_a^4=476$ W m⁻² → $T_s=(476/5.67\times10^{-8})^{1/4}=303$ K.</p>
+              <p class="en">(c) The real atmosphere is not fully opaque to IR; it absorbs only certain bands, and convection/evaporation also carry energy upward, so the surface must be less hot than the full-opaque model predicts. (Also emissivity &lt; 1.)</p>
+              <p class="zh">(a) 大气顶只有 $\sigma T_a^4$ 射出：$T_a=255$ K。(b) 地表：$\sigma T_s^4=238+238=476$ W m⁻² → $T_s=303$ K。(c) 真实大气并非完全吸收红外，只在部分波段吸收，且对流、蒸发也向上输送能量，所以地表不会像完全 opaque 模型那么热（且发射率 &lt; 1）。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q4</span><span class="qtag">Inverse square · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">The luminosity of a star is $2.4\times10^{27}$ W. (a) Calculate its apparent brightness at a distance of $1.8\times10^{17}$ m. (b) The star's surface temperature is 4200 K. Calculate its radius.</p>
+            <p class="zh">某恒星光度 $2.4\times10^{27}$ W。(a) 求距离 $1.8\times10^{17}$ m 处的视亮度；(b) 该恒星的表面温度为 4200 K，求其半径。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $b=L/(4\pi d^2)=2.4\times10^{27}/(4\pi(1.8\times10^{17})^2)=5.89\times10^{-9}$ W m⁻².</p>
+              <p class="en">(b) $L=4\pi R^2\sigma T^4$ → $R=\sqrt{L/(4\pi\sigma T^4)}=\sqrt{2.4\times10^{27}/(4\pi\times5.67\times10^{-8}\times4200^4)}=8.9\times10^8$ m (≈ 1.3 R_sun).</p>
+              <p class="zh">(a) $b=5.89\times10^{-9}$ W m⁻²；(b) $R=8.9\times10^8$ m（约 1.3 个太阳半径）。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q5</span><span class="qtag">Explain · 4 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext">
+            <p class="en">Explain why the average intensity of solar radiation absorbed by Earth's surface is about $S/4$, not $S$.</p>
+            <p class="zh">解释为什么地球表面平均吸收的太阳辐射强度约为 $S/4$，而不是 $S$。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">Earth intercepts sunlight over an area equal to its cross-sectional disc $\pi R^2$, which receives the solar constant $S$. That absorbed power $(1-\alpha)S\pi R^2$ is redistributed over the whole spherical surface $4\pi R^2$, so the average per unit surface area is $(1-\alpha)S/4$. The factor 4 is geometry: disc vs sphere.</p>
+              <p class="zh">地球拦截阳光的面积是其截面圆 $\pi R^2$，接收太阳常数 $S$。吸收的功率 $(1-\alpha)S\pi R^2$ 分布在整个球面 $4\pi R^2$ 上，所以单位表面积平均为 $(1-\alpha)S/4$。因子 4 来自几何：圆盘 vs 球面。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q6</span><span class="qtag">Explain · 4 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext">
+            <p class="en">A star has twice the surface temperature of the Sun but the same luminosity. Determine the ratio of its radius to the Sun's radius.</p>
+            <p class="zh">某恒星表面温度是太阳的两倍，但光度与太阳相同。求其半径与太阳半径之比。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">$L=4\pi R^2\sigma T^4$ equal for both → $R^2 T^4=R_\odot^2T_\odot^4$ → $R/R_\odot=(T_\odot/T)^2=(1/2)^2=1/4$. The hotter star must be 4× smaller in radius.</p>
+              <p class="zh">光度相同：$R^2T^4=R_\odot^2T_\odot^4$ → $R/R_\odot=(T_\odot/T)^2=(1/2)^2=1/4$，半径是太阳的 1/4。</p>
+            </div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="pastpapers">
+      <div class="k"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></div>
+      <h2><span class="en">Real IB questions on the greenhouse effect</span><span class="zh">温室效应真题</span></h2>
+      <p class="en">New-syllabus questions from the 2025–2026 papers. Click a row to preview the original question-paper PDF right here (full-screen viewer, with a new-tab link inside).</p>
+      <p class="zh">取自 2025–2026 新大纲试卷，点击任意一行即在页面内全屏预览原卷 PDF（查看器右上角也可新标签打开）。</p>
+      <div class="pplist">
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ3 · Q10</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">10. A black body of surface area A and surface temperature T radiates total power P1. Another body of surface area A 4 , temperature 2T and…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_SL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A SL TZ3 · Q7</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">7. A black body of surface area A and surface temperature T radiates total power P1. Another body of surface area A 4 , temperature 2T and emissivity…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A HL TZ1 · Q11</span><span class="mk">1 mark</span><span class="ans">Ans B</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">11. The diagram shows the incident, radiated and reflected intensities of the solar radiation for two regions X and Y on the surface of Earth. X and…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_SL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A SL TZ1 · Q8</span><span class="mk">1 mark</span><span class="ans">Ans B</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">8. The diagram shows the incident, radiated and reflected intensities of the solar radiation for two regions X and Y on the surface of Earth. X and Y…</span></a>
+<a class="pp" href="../papers/2025-05_P1A_HL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2025-05</span><span class="code">P1A HL TZ2 · Q10</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">10. The albedo of the atmosphere above a small region on the Earth’s surface is 0.25. The solar constant is S. What is the incoming intensity of…</span></a>
+<a class="pp" href="../papers/2025-05_P2_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-05</span><span class="code">P2 HL TZ1 · Q8</span><span class="mk">20 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">8. (a) [1] The diagram shows a simplified energy-balance model for the Earth surface–atmosphere system. incoming solar radiation outgoing radiation…</span></a>
+      </div>
+    </section>
+
+    <nav class="pagenav" id="pagenav"><!-- PAGENAV:START -->
+<a class="pv" href="b1-thermal-energy-transfers.html"><small>← Previous · 上一节</small><span class="en">§B.1 Thermal energy transfers</span><span class="zh">§B.1 热能传递</span></a>
+<a class="pv home" href="../index.html">Contents · 目录</a>
+<a class="pv next" href="b3-gas-laws.html"><small>Next · 下一节 →</small><span class="en">§B.3 Gas laws</span><span class="zh">§B.3 气体定律</span></a>
+<!-- PAGENAV:END --></nav>
+  </main>
+</div>
+
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../assets/ibphys.js"></script>
+<script>
+IBPInitTopic();
+
+/* ===== LAB 1 · Energy-balance model ===== */
+(function(){
+  var cv=document.getElementById('cv1'), $=function(id){return document.getElementById(id)};
+  var sEl=$('l1S'), aEl=$('l1a'), nEl=$('l1n');
+  var W=820, H=430, SIG=5.67e-8;
+  function P(){return {S:+sEl.value, a:+aEl.value, n:+nEl.value};}
+  function update(){
+    var p=P(), abs=(1-p.a)*p.S/4, Te=Math.pow(abs/SIG,0.25), Ts=Te*Math.pow(p.n+1,0.25);
+    $('l1Sv').textContent=p.S; $('l1av').textContent=p.a.toFixed(2); $('l1nv').textContent=p.n;
+    $('l1abs').innerHTML=abs.toFixed(0)+' <small>W m⁻²</small>';
+    $('l1te').innerHTML=Te.toFixed(0)+' <small>K</small>';
+    $('l1ts').innerHTML=Ts.toFixed(0)+' <small>K</small>';
+    var d=Ts-288;
+    $('l1diff').innerHTML=(d>=0?'+':'')+d.toFixed(0)+' <small>K</small>';
+    $('b1ts').textContent='T_s = '+Ts.toFixed(0)+' K';
+    $('b1te').textContent='T_eff = '+Te.toFixed(0)+' K';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var p=P(), abs=(1-p.a)*p.S/4, Te=Math.pow(abs/SIG,0.25), Ts=Te*Math.pow(p.n+1,0.25);
+    // stars
+    var stars=[[60,40],[220,28],[560,36],[700,64],[760,150],[80,300],[640,390],[280,400],[40,180],[480,60]];
+    stars.forEach(function(s,i){ c.fillStyle='rgba(226,232,240,'+(0.25+0.35*((i*7)%5)/4)+')'; c.beginPath(); c.arc(s[0],s[1],1.4+(i%3)*0.8,0,6.3); c.fill(); });
+    // Sun
+    var sx=78, sy=112, sr=34;
+    var sg=c.createRadialGradient(sx,sy,4,sx,sy,sr*2.4); sg.addColorStop(0,'rgba(253,224,71,.95)'); sg.addColorStop(.25,'rgba(251,191,36,.75)'); sg.addColorStop(1,'rgba(251,191,36,0)');
+    c.fillStyle=sg; c.beginPath(); c.arc(sx,sy,sr*2.4,0,6.3); c.fill();
+    c.fillStyle='#fde047'; c.beginPath(); c.arc(sx,sy,sr,0,6.3); c.fill();
+    IBP.label(c,IBP.t('Sun','太阳'), sx, sy+sr+16, {color:'#fde68a',size:12,align:'center'});
+    IBP.label(c,IBP.t('S = ','S = ')+p.S+' W m⁻²', sx+sr+16, sy-sr-4, {color:'#94a3b8',size:11.5});
+    // planet
+    var cx=470, cy=236, pr=86;
+    // atmosphere layers rings (draw outer first)
+    for(var i=p.n;i>=1;i--){
+      var rr=pr+i*26;
+      c.strokeStyle='rgba(251,191,36,'+(0.45-i*0.07)+')'; c.fillStyle='rgba(251,191,36,'+(0.085)+')';
+      c.beginPath(); c.arc(cx,cy,rr,0,6.3); c.fill(); c.stroke();
+      // layer label
+      c.fillStyle='rgba(253,230,138,.85)'; c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle';
+      c.fillText(IBP.t('layer ','层 ')+i, cx, cy-rr-11);
+    }
+    // planet body
+    var pg=c.createRadialGradient(cx-30,cy-34,10,cx,cy,pr); pg.addColorStop(0,'#38bdf8'); pg.addColorStop(.55,'#0e7490'); pg.addColorStop(1,'#083344');
+    c.fillStyle=pg; c.beginPath(); c.arc(cx,cy,pr,0,6.3); c.fill();
+    // continents hints
+    c.fillStyle='rgba(52,211,153,.55)'; c.beginPath(); c.ellipse(cx-26,cy-12,26,15,-0.4,0,6.3); c.fill(); c.beginPath(); c.ellipse(cx+24,cy+22,22,12,0.5,0,6.3); c.fill();
+    IBP.label(c,IBP.t('Earth-like planet','类地行星'), cx, cy+pr+16, {color:'#7dd3fc',size:11.5,align:'center'});
+    // incoming solar arrows (width ∝ S)
+    var inW=Math.max(2, Math.min(7, p.S/260));
+    for(var k=-1;k<=1;k++){
+      IBP.arrow(c, sx+52, sy+20+k*20, cx-pr-30-k*16, cy-46+k*30, '#fde047', inW*0.7, 8);
+    }
+    IBP.label(c,IBP.t('incoming S','入射 S'), 196, 92, {color:'#fde68a',size:11.5});
+    // reflected arrow
+    if(p.a>0.01){
+      IBP.arrow(c, cx-pr-30, cy-58, 250, 60, '#93c5fd', Math.max(1.5,p.a*6), 7);
+      IBP.label(c,IBP.t('reflected α = ','反射 α = ')+p.a.toFixed(2), 244, 48, {color:'#93c5fd',size:11.5});
+    }
+    // IR outgoing from planet (top) & surface
+    var irW=Math.max(2, Math.min(7, abs/45));
+    IBP.arrow(c, cx+10, cy-pr-8-p.n*26, cx+10, 72, '#fb7185', irW, 8);
+    IBP.label(c,IBP.t('outgoing IR = absorbed','出射红外 = 吸收'), cx+18, 88, {color:'#fda4af',size:11.5});
+    // thermometer
+    var tx=712, ty0=128, ty1=372;
+    c.fillStyle='rgba(255,255,255,.06)'; c.strokeStyle='rgba(148,163,184,.35)'; c.beginPath(); c.roundRect(tx-12,ty0,24,ty1-ty0,12); c.fill(); c.stroke();
+    var frac=Math.max(0,Math.min(1,(Ts-200)/(360-200)));
+    var fh=(ty1-14-ty0)*frac;
+    var tg=c.createLinearGradient(0,ty1,0,ty0); tg.addColorStop(0,'#38bdf8'); tg.addColorStop(.5,'#fbbf24'); tg.addColorStop(1,'#fb7185');
+    c.fillStyle=tg; c.beginPath(); c.roundRect(tx-6,ty1-8-fh,12,fh,6); c.fill();
+    c.fillStyle='#fde68a'; c.beginPath(); c.arc(tx,ty1+4,16,0,6.3); c.fill();
+    IBP.label(c, Ts.toFixed(0)+' K', tx, ty0-18, {color:'#fff',size:14,align:'center',weight:700});
+    IBP.label(c,IBP.t('surface','地表'), tx, ty1+34, {color:'#94a3b8',size:11,align:'center'});
+    // bottom formula
+    IBP.label(c, 'T_eff = [(1−α)S / 4σ]^(1/4) = '+Te.toFixed(0)+' K   ·   T_s = (n+1)^(1/4) T_eff = '+Ts.toFixed(0)+' K', 44, H-26, {color:'#cbd5e1',size:12.5,weight:600});
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  [sEl,aEl,nEl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});});
+  $('l1earth').addEventListener('click',function(){sEl.value=1361; aEl.value=0.30; nEl.value=1; update(); redraw();});
+  $('l1venus').addEventListener('click',function(){sEl.value=1800; aEl.value=0.75; nEl.value=2; update(); redraw();});
+  IBP.onLang(function(){update(); redraw();});
+  update();
+})();
+
+/* ===== LAB 2 · Luminosity & inverse-square ===== */
+(function(){
+  var cv=document.getElementById('cv2'), $=function(id){return document.getElementById(id)};
+  var LEl=$('l2L'), dEl=$('l2d');
+  var W=820, H=410, LS=3.828e26, AU=1.496e11;
+  var dots=[];
+  function P(){return {L:+LEl.value, d:+dEl.value};}
+  function update(){
+    var p=P(), L=p.L*LS, d=p.d*AU, b=L/(4*Math.PI*d*d);
+    $('l2Lv').textContent=p.L.toFixed(2); $('l2dv').textContent=p.d.toFixed(2);
+    $('l2lw').innerHTML=(p.L*3.828).toFixed(2)+'×10²⁶ <small>W</small>';
+    $('l2dm').innerHTML=(d/1e11).toFixed(2)+'×10¹¹ <small>m</small>';
+    $('l2br').innerHTML=(b>=100?b.toFixed(0):b.toFixed(b<1?2:1))+' <small>W m⁻²</small>';
+    $('l2ratio').textContent=(b/1361).toFixed(2)+'×';
+    $('b2b').textContent='b = '+b.toFixed(b>=100?0:1)+' W m⁻²';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var p=P(), L=p.L*LS, d=p.d*AU, b=L/(4*Math.PI*d*d), rel=b/1361;
+    // star glow left
+    var sx=96, sy=208, sr=Math.min(78, 30+Math.log10(p.L*100)/2.2*26);
+    var g=c.createRadialGradient(sx,sy,3,sx,sy,sr*2.2);
+    var hue = p.L>5 ? '#f87171' : (p.L<0.4 ? '#fbbf24' : '#fde047');
+    g.addColorStop(0, hue); g.addColorStop(.22, hue); g.addColorStop(1,'rgba(251,146,60,0)');
+    c.fillStyle=g; c.beginPath(); c.arc(sx,sy,sr*2.2,0,6.3); c.fill();
+    c.fillStyle=hue; c.beginPath(); c.arc(sx,sy,sr,0,6.3); c.fill();
+    IBP.label(c, p.L.toFixed(2)+' L☉', sx, sy+sr+20, {color:'#fde68a',size:12.5,align:'center',weight:700});
+    // expanding flux lines (rays)
+    var px=560; // detector x from distance mapping: d 0.2..4 -> px 380..720
+    var pxd=380+(p.d-0.2)/(4-0.2)*340;
+    var py=208;
+    // draw 1m^2 detector (square) with glow proportional to brightness
+    var size=86;
+    // cone from star to detector square
+    c.fillStyle='rgba(251,191,36,.055)'; c.beginPath(); c.moveTo(sx,sy); c.lineTo(pxd, py-size/2); c.lineTo(pxd, py+size/2); c.closePath(); c.fill();
+    // distance marker line
+    c.strokeStyle='rgba(226,232,240,.35)'; c.setLineDash([4,4]); c.lineWidth=1.4; c.beginPath(); c.moveTo(sx,sy); c.lineTo(pxd,py); c.stroke(); c.setLineDash([]);
+    IBP.label(c,'d = '+p.d.toFixed(2)+' AU', (sx+pxd)/2, py+16, {color:'#cbd5e1',size:11.5,align:'center'});
+    // detector square
+    var glow=Math.min(1, Math.pow(rel,0.35));
+    c.fillStyle='rgba(56,189,248,'+(0.08+0.32*glow)+')'; c.strokeStyle='#38bdf8'; c.lineWidth=2.2;
+    c.beginPath(); c.roundRect(pxd-size/2, py-size/2, size, size, 8); c.fill(); c.stroke();
+    // photon dots hitting detector; count proportional to brightness
+    var nDots=Math.max(3, Math.min(70, Math.round(Math.log10(b+0.01)*14+40*glow)));
+    for(var i=0;i<nDots;i++){
+      var hx=((i*37+13)%100)/100, hy=((i*53+7)%100)/100;
+      c.fillStyle='rgba(253,224,71,'+(0.35+0.55*glow)+')'; c.beginPath(); c.arc(pxd-size/2+8+hx*(size-16), py-size/2+8+hy*(size-16), 1.8, 0, 6.3); c.fill();
+    }
+    IBP.label(c,'1 m²', pxd, py+size/2+16, {color:'#7dd3fc',size:11.5,align:'center'});
+    // brightness bar bottom
+    var bx=64, bw=540, by=364;
+    c.fillStyle='rgba(148,163,184,.16)'; c.beginPath(); c.roundRect(bx,by,bw,12,6); c.fill();
+    var frac=Math.min(1, Math.pow(rel,0.45));
+    c.fillStyle='#fbbf24'; c.beginPath(); c.roundRect(bx,by,Math.max(3,bw*frac),12,6); c.fill();
+    IBP.label(c,'b = L / 4πd²  =  '+(b>=100?b.toFixed(0):b.toFixed(2))+' W m⁻²', bx, by-12, {color:'#fde68a',size:12,weight:600});
+    IBP.label(c, (rel).toFixed(2)+' × '+IBP.t('solar constant','太阳常数'), bx+bw+14, by+6, {color:'#94a3b8',size:11.5});
+    IBP.label(c, IBP.t('Close the slider: distance doubles → brightness quarters (inverse-square).','把滑块拖远：距离翻倍 → 视亮度变 1/4（平方反比）。'), 62, H-22, {color:'#94a3b8',size:11.5});
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  [LEl,dEl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});});
+  $('l2sun').addEventListener('click',function(){LEl.value=1; dEl.value=1; update(); redraw();});
+  $('l2far').addEventListener('click',function(){LEl.value=1; dEl.value=4; update(); redraw();});
+  $('l2big').addEventListener('click',function(){LEl.value=10; dEl.value=1; update(); redraw();});
+  IBP.onLang(function(){update(); redraw();});
+  update();
+})();
+
+/* ============================================================
+   LAB 4 · Stefan–Boltzmann lamp experiment
+   ============================================================ */
+(function(){
+  var cv=document.getElementById('cv4'), $=function(id){return document.getElementById(id)};
+  var tEl=$('l4T'), W=820, H=455;
+  var SIG=5.67e-8, A=1.2e-4, EPS=0.35;
+  var runs=[];
+  function sim(T){ var P=EPS*SIG*A*Math.pow(T,4); return {T:T, P:P, T4:Math.pow(T,4), I:P/A}; }
+  function fit(){
+    if(runs.length<2) return null;
+    var sxx=0,sxy=0;
+    runs.forEach(function(o){ sxx+=o.T4*o.T4; sxy+=o.T4*o.P; });
+    return sxx?sxy/sxx:null;
+  }
+  function update(){
+    var q=sim(+tEl.value), sl=fit();
+    $('l4Tv').textContent=(+tEl.value);
+    $('l4P').innerHTML=(q.P>=100?q.P.toFixed(0):q.P.toFixed(q.P<10?2:1))+' <small>W</small>';
+    $('l4T4').innerHTML=q.T4.toExponential(2).replace('e+','×10')+' <small>K⁴</small>';
+    $('l4I').innerHTML=(q.I/1000).toFixed(1)+' <small>kW m⁻²</small>';
+    if(sl){ var e=sl/(SIG*A); $('l4ef').innerHTML=e.toFixed(3)+' '; $('b4em').textContent='ε = '+e.toFixed(3); }
+    else { $('l4ef').innerHTML='— '; $('b4em').textContent='record points'; }
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=sim(+tEl.value), sl=fit();
+    // ---- glowing filament (left)
+    var fx=170, fy=200, fw=190, fh=16;
+    // holder
+    c.fillStyle='rgba(148,163,184,.25)'; c.beginPath(); c.roundRect(fx-fw/2-18,fy-40,fw+36,88,14); c.fill();
+    c.strokeStyle='rgba(148,163,184,.4)'; c.lineWidth=1.5; c.stroke();
+    // glow color from T
+    function bb(T){
+      var t=(T-800)/2000; // 0..1
+      var r=Math.min(255,90+220*Math.pow(t,0.55));
+      var g=Math.min(255,10+225*Math.pow(Math.max(0,t-0.15)/0.85,1.5));
+      var b=Math.min(255,0+210*Math.pow(Math.max(0,t-0.45)/0.55,1.9));
+      return [r,g,b];
+    }
+    var col=bb(q.T), lum=0.25+0.75*Math.min(1,Math.pow(q.T/2800,2));
+    // halo
+    var hg=c.createRadialGradient(fx,fy,4,fx,fy,150);
+    hg.addColorStop(0,'rgba('+col.map(Math.round).join(',')+','+(0.55*lum).toFixed(2)+')');
+    hg.addColorStop(1,'rgba('+col.map(Math.round).join(',')+',0)');
+    c.fillStyle=hg; c.beginPath(); c.arc(fx,fy,150,0,6.3); c.fill();
+    // coil
+    c.strokeStyle='rgba(15,23,42,.9)'; c.lineWidth=9; c.beginPath();
+    for(var i=0;i<=28;i++){
+      var px=fx-fw/2+fw*i/28, py=fy+((i%2)?-1:1)*fh/2*0.55;
+      if(i===0) c.moveTo(px,py); else c.lineTo(px,py);
+    }
+    c.stroke();
+    c.strokeStyle='rgb('+col.map(Math.round).join(',')+')'; c.lineWidth=4.5; c.stroke();
+    // leads
+    c.strokeStyle='rgba(148,163,184,.65)'; c.lineWidth=2.5;
+    c.beginPath(); c.moveTo(fx-fw/2-18,fy-12); c.lineTo(fx-fw/2-80,fy-12); c.moveTo(fx-fw/2-18,fy+12); c.lineTo(fx-fw/2-80,fy+12); c.stroke();
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+    c.fillText(IBP.t('filament · A = ','灯丝 · A = ')+'1.2×10⁻⁴ m²', fx, fy+56);
+    // temperature readout badge on canvas
+    c.fillStyle='rgb('+col.map(Math.round).join(',')+')'; c.font='700 15px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+    c.fillText(q.T+' K', fx, 76);
+    c.fillStyle='#e2e8f0'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+    c.fillText('P = '+q.P.toFixed(1)+' W   ·   P/A = '+(q.I/1000).toFixed(1)+' kW m⁻²', fx, fy+74);
+    // ---- graph P vs T^4 (right)
+    var gx=400, gy=78, gw=365, gh=275;
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    var xMax=6.4e13, Pmax=160;
+    function X(v){return gx+gw*v/xMax;} function Y(v){return gy+gh-(gh-10)*v/Pmax;}
+    for(var j=1;j<=4;j++){
+      var yy=Y(j*Pmax/4); c.strokeStyle='rgba(148,163,184,.12)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(gx,yy); c.lineTo(gx+gw,yy); c.stroke();
+      var xx=X(j*xMax/4); c.beginPath(); c.moveTo(xx,gy); c.lineTo(xx,gy+gh); c.stroke();
+    }
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('P / W', gx+6, gy-6);
+    c.textAlign='center'; c.fillText('T⁴ / K⁴', gx+gw/2, gy+gh+36);
+    for(var k=1;k<=4;k++){
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+      c.fillText((k*xMax/4/1e13).toFixed(0)+'×10¹³', X(k*xMax/4), gy+gh+4);
+      c.textAlign='right'; c.textBaseline='middle'; c.fillText(String(k*40), gx-5, Y(k*Pmax/4));
+    }
+    if(sl){
+      var e=sl/(SIG*A);
+      c.strokeStyle='rgba(251,191,36,.95)'; c.lineWidth=2.2;
+      c.beginPath(); c.moveTo(X(0),Y(0)); c.lineTo(X(xMax),Y(sl*xMax)); c.stroke();
+      c.fillStyle='#fde68a'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+      c.fillText('slope = εσA → ε = '+e.toFixed(3), gx+12, gy+10);
+    }
+    runs.forEach(function(o){
+      c.fillStyle='#38bdf8'; c.beginPath(); c.arc(X(o.T4),Y(o.P),4.4,0,6.3); c.fill();
+      c.strokeStyle='rgba(15,23,42,.6)'; c.lineWidth=1; c.stroke();
+    });
+    // live marker
+    var lx=X(q.T4), ly=Y(q.P);
+    c.strokeStyle='rgba(255,255,255,.8)'; c.lineWidth=1.3;
+    c.beginPath(); c.moveTo(lx-7,ly); c.lineTo(lx+7,ly); c.moveTo(lx,ly-7); c.lineTo(lx,ly+7); c.stroke();
+    if(q.P>Pmax){
+      c.fillStyle='#fda4af'; c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='bottom';
+      c.fillText(IBP.t('off scale — reduce T','超出坐标——降低 T'), gx+gw, gy+gh-4);
+    }
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  $('l4rec').addEventListener('click',function(){
+    var q=sim(+tEl.value);
+    if(!runs.some(function(o){return Math.abs(o.T-q.T)<1;})) runs.push(q);
+    update(); redraw();
+  });
+  $('l4clear').addEventListener('click',function(){ runs=[]; update(); redraw(); });
+  tEl.addEventListener('input',function(){ update(); redraw(); });
+  IBP.onLang(function(){ update(); redraw(); });
+  [1200,1600,2000,2400].forEach(function(T){ runs.push(sim(T)); });
+  update(); redraw();
+})();
+
+/* LAB 3 · Required practical: matt black vs polished silver can (absorption ↔ emissivity) */
+(function(){
+  var cv=document.getElementById('cv3'), $=function(id){return document.getElementById(id)};
+  var PEl=$('l3P'), tEl=$('l3t'), W=820, H=455;
+  var EB=0.90, ES=0.15, TAU=300, T0=20;
+  var runs=[];
+  function sim(P, t){
+    var Tb=T0 + EB*P*(1-Math.exp(-t/TAU));
+    var Ts=T0 + ES*P*(1-Math.exp(-t/TAU));
+    return {P:P, t:t, Tb:Tb, Ts:Ts, db:Tb-T0, ds:Ts-T0};
+  }
+  function fit(){
+    if(runs.length<2) return null;
+    var sxx=0, sxb=0, sxs=0;
+    runs.forEach(function(o){ sxx+=o.t*o.t; sxb+=o.t*o.db; sxs+=o.t*o.ds; });
+    if(!sxx) return null;
+    return {mb:sxb/sxx, ms:sxs/sxx};
+  }
+  function update(){
+    var q=sim(+PEl.value, +tEl.value), f=fit();
+    $('l3Pv').textContent=(+PEl.value);
+    $('l3tv').textContent=(+tEl.value);
+    $('l3rDb').innerHTML=q.db.toFixed(1)+' <small>K</small>';
+    $('l3rDs').innerHTML=q.ds.toFixed(2)+' <small>K</small>';
+    $('l3rRat').textContent=(q.ds>0.01?(q.db/q.ds).toFixed(2):'—');
+    if(f){ $('l3rFit').innerHTML=(f.mb/(f.ms||1e-9)).toFixed(2); }
+    else $('l3rFit').innerHTML='— ';
+    $('b3tb').textContent='T_black = '+q.Tb.toFixed(1)+' °C';
+    $('b3ts').textContent='T_silver = '+q.Ts.toFixed(1)+' °C';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=sim(+PEl.value, +tEl.value), f=fit();
+    // ---------- apparatus (left) ----------
+    // lamp
+    var lx=58, ly=196;
+    var g=c.createRadialGradient(lx,ly,4,lx,ly,46);
+    g.addColorStop(0,'rgba(254,240,138,.95)'); g.addColorStop(.45,'rgba(251,146,60,.55)'); g.addColorStop(1,'rgba(251,146,60,0)');
+    c.fillStyle=g; c.beginPath(); c.arc(lx,ly,46,0,6.3); c.fill();
+    c.fillStyle='#334155'; c.beginPath(); c.arc(lx,ly,19,0,6.3); c.fill();
+    c.fillStyle='#fde68a'; c.beginPath(); c.arc(lx+4,ly,11,0,6.3); c.fill();
+    c.strokeStyle='rgba(148,163,184,.7)'; c.lineWidth=3; c.beginPath(); c.moveTo(lx-22,ly+14); c.lineTo(lx-22,ly+70); c.stroke();
+    IBP.label(c, IBP.t('lamp '+PEl.value+' W','灯 '+PEl.value+' W'), lx, ly+92, {align:'center', color:'#fde68a', size:11.5});
+    // rays from lamp to both cans
+    var pulse=0.5+0.5*Math.sin(st.phase*3);
+    var canX=[176,300], canY=238;
+    canX.forEach(function(x){
+      for(var k=0;k<4;k++){
+        c.strokeStyle='rgba(253,224,71,'+(0.25+0.25*pulse)+')'; c.lineWidth=1.4;
+        c.beginPath(); c.moveTo(lx+18,ly-6+k*4); c.lineTo(x-10, canY-52+k*10); c.stroke();
+      }
+    });
+    // cans + thermometers
+    function can(x, e, colA, colB, temp, name, epsTxt){
+      // body
+      var grad=c.createLinearGradient(x-38,0,x+38,0);
+      if(e>0.5){ grad.addColorStop(0,'#111827'); grad.addColorStop(.5,'#1f2937'); grad.addColorStop(1,'#0b1220'); }
+      else { grad.addColorStop(0,'#94a3b8'); grad.addColorStop(.35,'#f1f5f9'); grad.addColorStop(.65,'#cbd5e1'); grad.addColorStop(1,'#64748b'); }
+      c.fillStyle=grad;
+      c.beginPath(); c.roundRect(x-38, canY-60, 76, 122, 8); c.fill();
+      c.strokeStyle='rgba(226,232,240,.35)'; c.lineWidth=1.2; c.stroke();
+      // water line band
+      c.fillStyle='rgba(56,189,248,.25)';
+      c.beginPath(); c.roundRect(x-33, canY-52+46, 66, 68, 5); c.fill();
+      // label
+      IBP.label(c, name, x, canY+80, {align:'center', color:'#e2e8f0', size:11.5});
+      IBP.label(c, epsTxt, x, canY+96, {align:'center', color:'#94a3b8', size:10.5});
+      // thermometer
+      var tx=x+50, ty0=canY-58, ty1=canY+52;
+      c.fillStyle='rgba(226,232,240,.85)'; c.beginPath(); c.roundRect(tx-5,ty0,10,ty1-ty0+12,5); c.fill();
+      c.fillStyle='#ef4444';
+      var frac=Math.min(1,Math.max(0,(temp-10)/90));
+      var colH=frac*(ty1-ty0);
+      c.beginPath(); c.roundRect(tx-2.6, ty1-colH, 5.2, colH, 2.6); c.fill();
+      c.beginPath(); c.arc(tx, ty1+8, 6.5, 0, 6.3); c.fill();
+      // emission glow from can
+      var eg=c.createRadialGradient(x, canY-4, 10, x, canY-4, 70);
+      var gl=0.10+0.45*e*(0.4+0.6*frac);
+      eg.addColorStop(0,'rgba(251,113,133,'+(gl*0.5)+')'); eg.addColorStop(1,'rgba(251,113,133,0)');
+      c.fillStyle=eg; c.beginPath(); c.arc(x, canY-4, 70, 0, 6.3); c.fill();
+    }
+    can(canX[0], EB, 0,0, q.Tb, IBP.t('matt black','哑光黑'), 'ε = 0.90');
+    can(canX[1], ES, 0,0, q.Ts, IBP.t('polished silver','抛光银'), 'ε = 0.15');
+
+    // ---------- graph ΔT vs t (right) ----------
+    var gx=462, gy=66, gw=338, gh=292;
+    var ymax=Math.max(20, Math.ceil(1.12*Math.max(sim(+PEl.value,600).db, f?f.mb*600:0)/10)*10);
+    function X(t){return gx+gw*t/600;} function Y(v){return gy+gh-gh*v/ymax;}
+    c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    for(var j=1;j<=4;j++){
+      c.strokeStyle='rgba(148,163,184,.13)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(gx,Y(j*ymax/4)); c.lineTo(gx+gw,Y(j*ymax/4)); c.stroke();
+      c.beginPath(); c.moveTo(X(j*150),gy); c.lineTo(X(j*150),gy+gh); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+      c.fillText((j*ymax/4).toFixed(0), gx-6, Y(j*ymax/4));
+      c.textAlign='center'; c.textBaseline='top';
+      c.fillText(j*150+'', X(j*150), gy+gh+4);
+    }
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('ΔT / K', gx+4, gy-6);
+    c.textAlign='right'; c.textBaseline='top'; c.fillText('t / s', gx+gw, gy+gh+20);
+    // model curves (thin)
+    function curve(e, col){
+      c.strokeStyle=col; c.lineWidth=1.3; c.globalAlpha=.45; c.beginPath();
+      for(var t=0;t<=600;t+=10){ var v=e*(+PEl.value)*(1-Math.exp(-t/TAU)); if(t===0) c.moveTo(X(0),Y(0)); else c.lineTo(X(t),Y(v)); }
+      c.stroke(); c.globalAlpha=1;
+    }
+    curve(EB,'#fb7185'); curve(ES,'#34d399');
+    // fitted lines through origin
+    if(f){
+      c.setLineDash([6,4]); c.lineWidth=1.8;
+      c.strokeStyle='rgba(251,113,133,.95)'; c.beginPath(); c.moveTo(X(0),Y(0)); c.lineTo(X(600),Y(f.mb*600)); c.stroke();
+      c.strokeStyle='rgba(52,211,153,.95)'; c.beginPath(); c.moveTo(X(0),Y(0)); c.lineTo(X(600),Y(f.ms*600)); c.stroke();
+      c.setLineDash([]);
+      c.fillStyle='#fecdd3'; c.font='700 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+      c.fillText('m_b = '+f.mb.toExponential(2)+' K s⁻¹', gx+10, gy+8);
+      c.fillStyle='#a7f3d0';
+      c.fillText('m_s = '+f.ms.toExponential(2)+' K s⁻¹', gx+10, gy+24);
+      c.fillStyle='#fde68a';
+      c.fillText(IBP.t('slope ratio = ','斜率比 = ')+(f.mb/(f.ms||1e-9)).toFixed(2), gx+10, gy+42);
+    }
+    // data points
+    runs.forEach(function(o){
+      c.fillStyle='#fb7185'; c.beginPath(); c.arc(X(o.t),Y(o.db),4.3,0,6.3); c.fill();
+      c.strokeStyle='rgba(15,23,42,.65)'; c.lineWidth=1; c.stroke();
+      c.fillStyle='#34d399'; c.beginPath(); c.arc(X(o.t),Y(o.ds),4.3,0,6.3); c.fill();
+      c.strokeStyle='rgba(15,23,42,.65)'; c.lineWidth=1; c.stroke();
+    });
+    // live marker
+    c.strokeStyle='rgba(255,255,255,.75)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(X(q.t), gy); c.lineTo(X(q.t), gy+gh); c.stroke();
+  }
+  var st={phase:0, last:0, run:false, raf:0};
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(ts){
+    if(!st.last) st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    st.phase+=dt;
+    if(st.run){
+      var t=+tEl.value + dt*40;
+      if(t>=600){ t=600; st.run=false; $('l3run').innerHTML='▶ <span class="en">Run</span><span class="zh">运行</span>'; }
+      tEl.value = Math.round(t/10)*10;
+      update();
+    }
+    redraw();
+    st.raf=requestAnimationFrame(tick);
+  }
+  $('l3run').addEventListener('click',function(){
+    if(st.run){ st.run=false; $('l3run').innerHTML='▶ <span class="en">Run</span><span class="zh">运行</span>'; }
+    else { if(+tEl.value>=600) tEl.value=0; st.run=true; $('l3run').innerHTML='❚❚ <span class="en">Pause</span><span class="zh">暂停</span>'; }
+    update();
+  });
+  $('l3rec').addEventListener('click',function(){
+    var q=sim(+PEl.value, +tEl.value);
+    if(q.t<10) return;
+    if(!runs.some(function(o){return Math.abs(o.t-q.t)<1;})) runs.push(q);
+    update(); redraw();
+  });
+  $('l3clear').addEventListener('click',function(){ runs=[]; update(); redraw(); });
+  PEl.addEventListener('input',function(){ update(); redraw(); });
+  tEl.addEventListener('input',function(){ update(); redraw(); });
+  IBP.onLang(function(){ update(); redraw(); });
+  [60,150,300,450].forEach(function(t){ runs.push(sim(60,t)); });
+  update(); redraw(); st.raf=requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

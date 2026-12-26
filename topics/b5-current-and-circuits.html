@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="B">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>§B.5 Current and circuits · 电流与电路 | IB DP Physics · Visual Lab</title>
+<script>(function(){try{var l=localStorage.getItem('ibphys_lang_v1');if(l==='zh'||l==='en')document.documentElement.setAttribute('data-lang',l);}catch(e){}})();</script>
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/ibphys.css">
+</head>
+<body data-theme="B">
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../index.html">
+      <span class="logo">φ</span>
+      <span><span class="bname">IB DP Physics · Visual Lab</span><br><span class="bsub">Theme B · The particulate nature of matter</span></span>
+    </a>
+    <div class="crumb"><span class="sep">/</span><span>Theme B</span><span class="sep">/</span><b>§B.5</b><span class="en">Current and circuits</span><span class="zh">电流与电路</span></div>
+    <div class="spacer"></div>
+    <a class="backlink" href="../index.html">← <span class="en">Contents</span><span class="zh">目录</span></a>
+    <div class="langswitch" role="group" aria-label="Language">
+      <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang-btn="zh" aria-pressed="false">中文</button>
+    </div>
+  </div>
+</header>
+
+<div class="page">
+  <aside class="sidebar">
+    <div class="sidebox">
+      <div class="sidelabel"><span class="en">On this page</span><span class="zh">本页目录</span></div>
+      <a href="#charge"><span class="en">1 · Charge, current, voltage</span><span class="zh">1 · 电荷、电流、电压</span></a>
+      <a href="#resistance"><span class="en">2 · Resistance &amp; resistivity</span><span class="zh">2 · 电阻与电阻率</span></a>
+      <a href="#circuits"><span class="en">3 · Series &amp; parallel</span><span class="zh">3 · 串联与并联</span></a>
+      <a href="#power"><span class="en">4 · Electrical power &amp; EMF</span><span class="zh">4 · 电功率与电动势</span></a>
+      <a href="#lab1"><span class="en">Lab 1 · Series / parallel circuit</span><span class="zh">实验 1 · 串并联电路</span></a>
+      <a href="#lab2"><span class="en">Lab 2 · I–V characteristics</span><span class="zh">实验 2 · I–V 特性曲线</span></a>
+      <a href="#lab3"><span class="en">Lab 3 · Potential divider &amp; sensors</span><span class="zh">实验 3 · 分压器与传感器</span></a>
+      <a href="#lab4"><span class="en">Lab 4 · Internal resistance of a cell</span><span class="zh">实验 4 · 电池内阻</span></a>
+      <a href="#derive"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></a>
+      <a href="#bookex"><span class="en">Book worked examples</span><span class="zh">教材例题精解</span></a>
+      <a href="#exam"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></a>
+      <a href="#practice"><span class="en">Practice questions</span><span class="zh">仿真练习</span></a>
+      <a href="#pastpapers"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></a>
+      <div class="sidefoot">
+        <span class="en">Book §B.5 · pp. 281–312<br>4 interactive labs · 7 exam-style questions</span>
+        <span class="zh">教材 §B.5 · 第 281–312 页<br>4 个互动实验 · 7 道仿真考题</span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="maincol">
+    <section class="thero">
+      <div class="kicker"><span class="chip acc">B.5</span><span class="chip">SL + HL</span><span class="en">Circuits are highways for charge</span><span class="zh">电路是电荷的高速公路</span></div>
+      <h1><span class="en">Current and circuits</span><span class="zh">电流与电路</span></h1>
+      <p class="tlead"><span class="en">Charge, energy and power flow through wires in predictable ways. Master Ohm's law, Kirchhoff's rules and power — then every circuit question is just bookkeeping.</span><span class="zh">电荷、能量与功率在导线中有规律地流动。掌握欧姆定律、基尔霍夫两条规则与电功率——所有电路题都只是记账。</span></p>
+      <div class="tmeta">
+        <span><i></i><span class="en">Book pp. 281–312</span><span class="zh">教材 p.281–312</span></span>
+        <span><i></i><span class="en">4 labs</span><span class="zh">4 个实验</span></span>
+        <span><i></i><span class="en">6 practice questions</span><span class="zh">6 道练习</span></span>
+        <span><i></i><span class="en">2025 syllabus</span><span class="zh">2025 新大纲</span></span>
+      </div>
+    </section>
+
+    <section class="card" id="charge">
+      <div class="k"><span class="en">01 · Charge, current, voltage</span><span class="zh">01 · 电荷、电流、电压</span></div>
+      <h2><span class="en">Three quantities that define a circuit</span><span class="zh">定义电路的三个量</span></h2>
+      <p class="en"><strong>Electric current</strong> is the rate of flow of charge: $I=Q/t$, measured in amperes (1 A = 1 C s⁻¹). <strong>Conventional current</strong> points from + to − outside the cell; electrons (negative) drift the opposite way, very slowly (~10⁻⁴ m s⁻¹) while the electric field propagates near light speed. The elementary charge is $e=1.60\times10^{-19}$ C; charge is conserved and comes in integer multiples of $e$.</p>
+      <p class="zh"><strong>电流</strong>是电荷流动的速率：$I=Q/t$，单位安培（1 A = 1 C s⁻¹）。<strong>常规电流</strong>在电源外部从正极流向负极；电子（带负电）反向漂移，速率很慢（约 10⁻⁴ m s⁻¹），而电场以接近光速传播。元电荷 $e=1.60\times10^{-19}$ C；电荷守恒且只能取 $e$ 的整数倍。</p>
+      <div class="eq"><span>$$I=\frac{Q}{t},\qquad Q=Ne,\qquad V=\frac{W}{Q},\qquad \varepsilon=\frac{E}{Q}\ \text{(emf)}$$</span><span class="tag">definitions</span></div>
+      <p class="en"><strong>Potential difference</strong> (voltage) is the energy transferred per unit charge: $V=W/Q$, unit volt (1 V = 1 J C⁻¹). A cell's <strong>emf</strong> is the energy supplied per unit charge; the terminal pd is what the external circuit actually receives.</p>
+      <p class="zh"><strong>电势差</strong>（电压）是单位电荷转移的能量：$V=W/Q$，单位伏特（1 V = 1 J C⁻¹）。电源的<strong>电动势</strong>是每单位电荷获得的能量；端电压才是外电路实际得到的电压。</p>
+    </section>
+
+    <section class="card" id="resistance">
+      <div class="k"><span class="en">02 · Resistance &amp; resistivity</span><span class="zh">02 · 电阻与电阻率</span></div>
+      <h2><span class="en">Why a longer, thinner wire resists more</span><span class="zh">为什么越长越细的导线电阻越大</span></h2>
+      <p class="en">Resistance $R=V/I$ (ohm, Ω) measures how much a component opposes current. For a uniform conductor at constant temperature, $R=\rho L/A$, where $\rho$ is the resistivity (Ω m) — a property of the material.</p>
+      <p class="zh">电阻 $R=V/I$（欧姆，Ω）衡量元件阻碍电流的程度。恒温下均匀导体的 $R=\rho L/A$，$\rho$ 为电阻率（Ω m），是材料的属性。</p>
+      <div class="eq"><span>$$R=\frac{V}{I},\qquad R=\frac{\rho L}{A},\qquad P=VI=I^2R=\frac{V^2}{R},\qquad E=Pt$$</span><span class="tag">Ohm's law · power</span></div>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Ohmic vs non-ohmic</span><span class="zh">欧姆与非线性</span></h4>
+          <p class="en">An ohmic conductor has constant $R$: its $I$–$V$ graph is a straight line through the origin. A filament lamp's graph curves over (resistance rises as it heats); a diode conducts only above ~0.6 V in one direction.</p>
+          <p class="zh">欧姆导体 $R$ 恒定：$I$–$V$ 图是过原点直线。灯丝图线弯曲（升温使电阻变大）；二极管只有正向约 0.6 V 以上才导通。</p></div>
+        <div class="mini"><h4><span class="en">Temperature effects</span><span class="zh">温度效应</span></h4>
+          <p class="en">Metals: resistance increases with temperature (lattice vibrations scatter electrons). NTC thermistors: resistance <em>decreases</em> sharply with temperature — useful as sensors. At very low $T$ some materials become superconductors with $R=0$.</p>
+          <p class="zh">金属：电阻随温度升高而增大（晶格振动散射电子）。NTC 热敏电阻：电阻随温度升高而<em>显著减小</em>——可作传感器。极低温下某些材料成为超导体，$R=0$。</p></div>
+      </div>
+      <div class="warnbox"><b><span class="en">The slope trap:</span><span class="zh">斜率陷阱：</span></b>
+        <span class="en"> On an $I$–$V$ graph the slope is conductance ($1/R$), not resistance; on a $V$–$I$ graph the slope is $R$. For a curved characteristic, $R$ at a point is $V/I$ of that point — not the tangent.</span>
+        <span class="zh">$I$–$V$ 图斜率是电导（$1/R$）而不是电阻；$V$–$I$ 图斜率才是 $R$。非线性曲线上某点的电阻是那一点的 $V/I$，不是切线斜率。</span>
+      </div>
+    </section>
+
+    <section class="card" id="circuits">
+      <div class="k"><span class="en">03 · Series &amp; parallel</span><span class="zh">03 · 串联与并联</span></div>
+      <h2><span class="en">Two rules for currents, two rules for voltages</span><span class="zh">电流两条、电压两条</span></h2>
+      <table class="tbl">
+        <thead><tr><th></th><th><span class="en">Current</span><span class="zh">电流</span></th><th><span class="en">Voltage</span><span class="zh">电压</span></th><th><span class="en">Resistance</span><span class="zh">等效电阻</span></th></tr></thead>
+        <tbody>
+          <tr><td><b><span class="en">Series</span><span class="zh">串联</span></b></td><td><span class="en">same everywhere</span><span class="zh">处处相等</span></td><td><span class="en">divides: $V=V_1+V_2$</span><span class="zh">分压：$V=V_1+V_2$</span></td><td>$R_{\text{eq}}=R_1+R_2+\cdots$</td></tr>
+          <tr><td><b><span class="en">Parallel</span><span class="zh">并联</span></b></td><td><span class="en">divides: $I=I_1+I_2$</span><span class="zh">分流：$I=I_1+I_2$</span></td><td><span class="en">same across each branch</span><span class="zh">各支路相等</span></td><td>$\dfrac{1}{R_{\text{eq}}}=\dfrac{1}{R_1}+\dfrac{1}{R_2}+\cdots$</td></tr>
+        </tbody>
+      </table>
+      <p class="en"><strong>Kirchhoff's rules</strong> (HL-ready formulation): junction rule — charge entering a junction = charge leaving it; loop rule — around any closed loop the sum of potential differences is zero (the emf supplied equals the pds dropped). These are just conservation of charge and conservation of energy.</p>
+      <p class="zh"><strong>基尔霍夫规则</strong>：节点规则——流入节点的电荷等于流出节点的电荷；回路规则——沿任意闭合回路电势差代数和为零（电源提供的电动势等于各元件分得的电压）。本质就是电荷守恒与能量守恒。</p>
+      <div class="eq"><span>$$\text{potential divider: }\ V_{\text{out}}=V_{\text{in}}\frac{R_2}{R_1+R_2},\qquad \text{parallel pair: }R_{\text{eq}}=\frac{R_1R_2}{R_1+R_2}$$</span><span class="tag">useful results</span></div>
+      <p class="en">A parallel combination of two resistors is always <em>smaller</em> than either resistor; adding a parallel branch reduces the total resistance and increases the total current drawn from the supply.</p>
+      <p class="zh">两个电阻并联的等效电阻总是<em>小于</em>任一个电阻；增加并联支路会减小总电阻、增大电源输出的总电流。</p>
+    </section>
+
+    <section class="card" id="power">
+      <div class="k"><span class="en">04 · Electrical power &amp; EMF</span><span class="zh">04 · 电功率与电动势</span></div>
+      <h2><span class="en">Energy, power and internal resistance</span><span class="zh">能量、功率与内阻</span></h2>
+      <p class="en">Electrical power is $P=VI$. Using Ohm's law gives $P=I^2R=V^2/R$ for a resistor. Energy is $E=Pt$; electricity bills use the kilowatt-hour (1 kWh = 3.6 × 10⁶ J).</p>
+      <p class="zh">电功率 $P=VI$；用欧姆定律得纯电阻的 $P=I^2R=V^2/R$。能量 $E=Pt$；电费单位是千瓦时（1 kWh = 3.6×10⁶ J）。</p>
+      <div class="eq"><span>$$P=VI,\qquad P=I^2R=\frac{V^2}{R},\qquad E=Pt,\qquad \varepsilon=I(R+r),\qquad V_{\text{terminal}}=\varepsilon-Ir$$</span><span class="tag">power · internal resistance</span></div>
+      <div class="callout"><b><span class="en">Bulbs in series:</span><span class="zh">串联灯泡：</span></b>
+        <span class="en"> The bulb with the larger resistance takes the larger voltage share and glows brighter, even though both carry the same current (and $P=I^2R$). In parallel both share the same voltage, so the lower-resistance bulb draws more current and shines brighter.</span>
+        <span class="zh">串联时电阻较大的灯泡分得电压更多、更亮（两者电流相同，$P=I^2R$）。并联时电压相同，电阻较小的灯泡电流更大、更亮。</span>
+      </div>
+      <p class="en">A real cell has internal resistance $r$; some of its emf is "lost" inside the cell. When the external resistance decreases, current rises and the terminal voltage drops ($V=\varepsilon-Ir$). When the external circuit is open ($I=0$), the terminal pd equals the emf.</p>
+      <p class="zh">真实电源有内阻 $r$，部分电动势消耗在电源内部。外电阻减小时电流增大，端电压下降（$V=\varepsilon-Ir$）。断路（$I=0$）时端电压等于电动势。</p>
+    </section>
+
+    <!-- LAB 1 -->
+    <section class="lab" id="lab1">
+      <div class="labhead">
+        <div class="labnum">01</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Series / parallel circuit</span><span class="zh">互动实验 · 串并联电路</span></div>
+          <h3><span class="en">Switch between series and parallel — watch the ammeter and bulbs change</span><span class="zh">在串联与并联之间切换——看电流表与灯泡的变化</span></h3>
+          <p><span class="en">Two resistors $R_1, R_2$ across a battery $V$. Brightness of each "bulb" ∝ its power $I^2R$.</span><span class="zh">两个电阻 $R_1,R_2$ 接在电源 $V$ 上。每个「灯泡」亮度 ∝ 其功率 $I^2R$。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv1"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b1mode">series</span><span class="badge green" id="b1i">I = 0.20 A</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label><span class="en">connection</span><span class="zh">连接方式</span></label><div style="display:flex;gap:6px"><button type="button" class="lbtn on" id="l1ser">Series</button><button type="button" class="lbtn" id="l1par">Parallel</button></div></div>
+        <div class="ctl"><label>$V$ / V</label><input id="l1V" type="range" min="1" max="24" step="0.5" value="12"><span class="v" id="l1Vv">12.0</span></div>
+        <div class="ctl"><label>$R_1$ / Ω</label><input id="l1R1" type="range" min="2" max="100" step="1" value="30"><span class="v" id="l1R1v">30</span></div>
+        <div class="ctl"><label>$R_2$ / Ω</label><input id="l1R2" type="range" min="2" max="100" step="1" value="60"><span class="v" id="l1R2v">60</span></div>
+      </div>
+      <div class="readout">
+        <div class="ro accent"><div class="rl">$R_{\text{eq}}$</div><div class="rv" id="l1req">— <small>Ω</small></div></div>
+        <div class="ro"><div class="rl">$I_{\text{total}}$</div><div class="rv" id="l1it">— <small>A</small></div></div>
+        <div class="ro"><div class="rl">$V_1$ / $I_1$</div><div class="rv" id="l1a">— <small></small></div></div>
+        <div class="ro"><div class="rl">$V_2$ / $I_2$</div><div class="rv" id="l1b">— <small></small></div></div>
+        <div class="ro"><div class="rl">$P_{\text{total}}$</div><div class="rv" id="l1pt">— <small>W</small></div></div>
+        <div class="ro"><div class="rl">$P_1$ / $P_2$</div><div class="rv" id="l1p">— <small></small></div></div>
+      </div>
+    </section>
+
+    <!-- LAB 2 -->
+    <section class="lab" id="lab2">
+      <div class="labhead">
+        <div class="labnum">02</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · I–V characteristics</span><span class="zh">互动实验 · I–V 特性曲线</span></div>
+          <h3><span class="en">Resistor, filament lamp and diode on the same axes</span><span class="zh">电阻、灯丝与二极管画在同一坐标系</span></h3>
+          <p><span class="en">Pick a component and slide the voltage. For the lamp, resistance = $V/I$ grows as it heats — the curve bends over.</span><span class="zh">选择元件、拖动电压。灯泡升温使电阻 $V/I$ 增大——曲线向下弯曲。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv2"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b2c">component</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label><span class="en">component</span><span class="zh">元件</span></label><select id="l2comp"><option value="res">Ohmic resistor R=10 Ω</option><option value="lamp">Filament lamp</option><option value="diode">Diode</option></select></div>
+        <div class="ctl"><label>$V$ / V</label><input id="l2V" type="range" min="-3" max="3" step="0.05" value="1.5"><span class="v" id="l2Vv">1.50</span></div>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$V$</div><div class="rv" id="l2vr">1.50 <small>V</small></div></div>
+        <div class="ro accent"><div class="rl">$I$</div><div class="rv" id="l2ir">150 <small>mA</small></div></div>
+        <div class="ro"><div class="rl">$R=V/I$</div><div class="rv" id="l2rr">10.0 <small>Ω</small></div></div>
+        <div class="ro"><div class="rl">$P=VI$</div><div class="rv" id="l2pr">0.23 <small>W</small></div></div>
+      </div>
+    </section>
+
+    <!-- LAB 3 -->
+    <section class="lab" id="lab3">
+      <div class="labhead">
+        <div class="labnum">03</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Potential divider &amp; sensors</span><span class="zh">互动实验 · 分压器与传感器</span></div>
+          <h3><span class="en">Turn temperature or light into a voltage</span><span class="zh">把温度或光强变成电压</span></h3>
+          <p><span class="en">$V_{\text{out}}=V_{\text{in}}\dfrac{R_{\text{sensor}}}{R_1+R_{\text{sensor}}}$. NTC thermistor resistance falls as it warms; LDR resistance falls as light rises.</span><span class="zh">$V_{\text{out}}=V_{\text{in}}\dfrac{R_{\text{sensor}}}{R_1+R_{\text{sensor}}}$。NTC 热敏电阻升温电阻减小；LDR 光照增强电阻减小。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv3"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b3v">V_out = 0.0 V</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label><span class="en">sensor</span><span class="zh">传感器</span></label><select id="l3s"><option value="therm">NTC thermistor</option><option value="ldr">LDR</option><option value="fixed">Fixed resistor</option></select></div>
+        <div class="ctl"><label>$R_1$ / kΩ</label><input id="l3R1" type="range" min="1" max="50" step="1" value="10"><span class="v" id="l3R1v">10</span></div>
+        <div class="ctl"><label>$T$ / °C</label><input id="l3T" type="range" min="0" max="80" step="1" value="25"><span class="v" id="l3Tv">25</span></div>
+        <div class="ctl"><label><span class="en">light</span><span class="zh">光照</span> / lux</label><input id="l3L" type="range" min="1" max="1000" step="1" value="100"><span class="v" id="l3Lv">100</span></div>
+        <div class="ctl"><label>$V_{\text{in}}$ / V</label><input id="l3Vin" type="range" min="3" max="24" step="1" value="12"><span class="v" id="l3Vinv">12</span></div>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$R_{\text{sensor}}$</div><div class="rv" id="l3rs">— <small>kΩ</small></div></div>
+        <div class="ro accent"><div class="rl">$V_{\text{out}}$</div><div class="rv" id="l3vo">— <small>V</small></div></div>
+        <div class="ro"><div class="rl">$I$</div><div class="rv" id="l3i">— <small>mA</small></div></div>
+        <div class="ro"><div class="rl">$P_{\text{sensor}}$</div><div class="rv" id="l3p">— <small>mW</small></div></div>
+      </div>
+    </section>
+
+    <section class="lab" id="lab4">
+      <div class="labhead">
+        <div class="labnum">04</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Required practical: internal resistance of a cell</span><span class="zh">互动实验 · 必做实验：测电池内阻</span></div>
+          <h3><span class="en">Change the load, record $(I,V)$, plot $V$–$I$: intercept $\varepsilon$, slope $-r$</span><span class="zh">改变负载、记录 $(I,V)$，作 $V$–$I$ 图：截距 $\varepsilon$，斜率 $-r$</span></h3>
+          <p><span class="en">A real cell gives $V=\varepsilon-Ir$. With a voltmeter across the terminals and an ammeter in series, vary the load resistor, record each pair and fit a straight line — exactly the experiment behind Worked example B5.6.</span><span class="zh">真实电池 $V=\varepsilon-Ir$。电压表并接端电压、电流表串联，改变负载电阻，记录每组 $(I,V)$ 并拟合直线——就是例题 B5.6 背后的实验。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv4"></canvas>
+          <div class="overlay"><span class="badge amber" id="b4eset">ε = 1.50 V, r = 0.80 Ω</span><span class="badge green" id="b4efit">fit: ε, r</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$R$ / Ω</label><input id="l4R" type="range" min="1" max="20" step="0.5" value="4"><span class="v" id="l4Rv">4.0</span></div>
+        <button type="button" class="lbtn amber" id="l4rec">● <span class="en">Record $(I,V)$</span><span class="zh">记录 $(I,V)$</span></button>
+        <button type="button" class="lbtn ghost" id="l4clear">Clear</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">Current $I=\varepsilon/(R+r)$</span><span class="zh">电流 $I=\varepsilon/(R+r)$</span></div><div class="rv" id="l4I">0.313 <small>A</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Terminal p.d. $V=IR$</span><span class="zh">端电压 $V=IR$</span></div><div class="rv" id="l4V">1.25 <small>V</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Lost volts $Ir$</span><span class="zh">内阻损失 $Ir$</span></div><div class="rv" id="l4lost">0.25 <small>V</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">Fit: $\varepsilon$, $r$</span><span class="zh">拟合：$\varepsilon$、$r$</span></div><div class="rv" id="l4fit">— </div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> true $\varepsilon=1.50$ V, $r=0.80\ \Omega$ (the book's cell). Each load gives $I=\varepsilon/(R+r)$ and $V=\varepsilon-Ir$. Plot $V$ against $I$: the intercept on the $V$-axis is $\varepsilon$ and the gradient is $-r$. <b>Do it yourself:</b> record loads of 1, 2, 4, 8, 12 Ω; the line should extrapolate back to 1.50 V and fall 0.80 V per amp.</span><span class="zh"><b>实验逻辑：</b>真实 $\varepsilon=1.50$ V、$r=0.80\ \Omega$（书中电池）。每个负载给出 $I=\varepsilon/(R+r)$、$V=\varepsilon-Ir$。作 $V$–$I$ 图：纵轴截距为 $\varepsilon$，斜率为 $-r$。<b>自己动手：</b>记录 1、2、4、8、12 Ω；直线应外推到 1.50 V，且每安培下降 0.80 V。</span></div>
+    </section>
+
+    <section class="card" id="derive">
+      <div class="k"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></div>
+      <h2><span class="en">From $R=\rho L/A$ to power and internal resistance</span><span class="zh">从 $R=\rho L/A$ 到功率与内阻</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Derivation, line by line</span><span class="zh">逐步推导</span></h4><ol><li><span class="en">Current $I=\Delta Q/\Delta t$; for a wire of length $L$, cross-section $A$ and carrier density $n$: $I=nAvq$ (drift speed $v$).</span><span class="zh">电流 $I=\Delta Q/\Delta t$；导线长 $L$、截面积 $A$、载流子密度 $n$：$I=nAvq$。</span></li><li><span class="en">Resistance increases with length and decreases with area: $R=\rho L/A$; resistivity $\rho$ is a material property (Ω m).</span><span class="zh">电阻随长度增大、随面积减小：$R=\rho L/A$；电阻率 $\rho$ 是材料属性（Ω m）。</span></li><li><span class="en">Ohm's law $V=IR$ for an ohmic conductor at constant temperature; $P=IV$ and substituting $V=IR$ gives $P=I^2R=V^2/R$.</span><span class="zh">欧姆导体在恒温下 $V=IR$；$P=IV$，代入 $V=IR$ 得 $P=I^2R=V^2/R$。</span></li><li><span class="en">Real cell: $\varepsilon=I(R+r)$ → terminal p.d. $V=\varepsilon-Ir$; maximum power transfer to load when $R=r$.</span><span class="zh">真实电池：$\varepsilon=I(R+r)$ → 端电压 $V=\varepsilon-Ir$；$R=r$ 时输出功率最大。</span></li></ol></div>
+        <div class="mini"><h4><span class="en">Using the formulas &amp; avoiding slips</span><span class="zh">公式用法与易错点</span></h4><ul><li><span class="en">Series: same $I$, voltages add, $R_{\rm eq}=\sum R$; parallel: same $V$, currents add, $1/R_{\rm eq}=\sum1/R$.</span><span class="zh">串联：$I$ 同、电压相加，$R_{\rm eq}=\sum R$；并联：$V$ 同、电流相加，$1/R_{\rm eq}=\sum1/R$。</span></li><li><span class="en">Ammeter in series (negligible $R$), voltmeter in parallel (very large $R$); ideal meters don't affect the circuit.</span><span class="zh">电流表串联（电阻极小），电压表并联（电阻极大）；理想电表不影响电路。</span></li><li><span class="en">Potential divider: $V_{\rm out}=V_{\rm in}\dfrac{R_2}{R_1+R_2}$; a sensor (thermistor/LDR) changes one $R$ with temperature/light.</span><span class="zh">分压器：$V_{\rm out}=V_{\rm in}\dfrac{R_2}{R_1+R_2}$；传感器（热敏/光敏）随温度/光照改变一个 $R$。</span></li><li><span class="en">Energy $E=P t$; 1 kW h $=3.6\times10^6$ J. Filament lamp is non-ohmic: its $R$ rises with temperature (I–V curves bend).</span><span class="zh">电能 $E=Pt$；1 kW h $=3.6\times10^6$ J。白炽灯非欧姆：电阻随温度升高（I–V 曲线弯曲）。</span></li></ul></div>
+      </div>
+      <div class="eq"><span>$$I=\frac{\Delta Q}{\Delta t},\quad R=\frac{\rho L}{A},\quad V=IR,\quad P=IV=I^2R=\frac{V^2}{R},\quad V=\varepsilon-Ir,\quad \frac{1}{R_p}=\sum\frac1{R_i}$$</span><span class="tag">derivation chain</span></div>
+      <p><span class="en">Two quick checks — cover the answer, solve, then compare.</span><span class="zh">两道即时自检——先遮住答案自己算，再对照。</span></p>
+      <div class="qlist"><div class="q"><div class="qhead"><span class="qno">C1</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A 20 m length of copper wire has cross-sectional area $1.0\times10^{-6}$ m² and resistivity $1.7\times10^{-8}$ Ω m. Find its resistance.</span><span class="zh">20 m 长铜导线截面积 $1.0\times10^{-6}$ m²、电阻率 $1.7\times10^{-8}$ Ω m，求电阻。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$R=\rho L/A=(1.7\times10^{-8})(20)/(1.0\times10^{-6})=0.34$ Ω.</span><span class="zh">$R=0.34$ Ω。</span></p></div></details></div><div class="q"><div class="qhead"><span class="qno">C2</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A battery of emf 9.0 V and internal resistance 0.50 Ω is connected to a 4.0 Ω resistor. Find the current, terminal voltage and power dissipated in the resistor.</span><span class="zh">电动势 9.0 V、内阻 0.50 Ω 的电池接 4.0 Ω 电阻。求电流、端电压与电阻功率。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$I=\varepsilon/(R+r)=9.0/4.5=2.0$ A; $V=IR=8.0$ V (also $9.0-2.0(0.50)$); $P=I^2R=16$ W.</span><span class="zh">$I=2.0$ A；$V=8.0$ V；$P=16$ W。</span></p></div></details></div></div>
+    </section>
+
+        <section class="card bookex" id="bookex">
+      <div class="k"><span class="en">Allum · Worked examples</span><span class="zh">教材例题</span></div>
+      <h2><span class="en">The book's own worked examples</span><span class="zh">书中例题原解</span></h2>
+      <p><span class="en">Selected worked examples from <em>Physics for the IB Diploma</em> (Allum, 3rd ed.), kept in the book's order, data and method — internal resistance, a potentiometer divider, and a mains electric iron.</span><span class="zh">《Physics for the IB Diploma》（Allum，第 3 版）本节精选例题，保留原书顺序、数据与解法——内阻、电位器分压、市电熨斗。</span></p>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example B5.6</span><span class="bexpage">p. 302</span></div>
+        <div class="bexq">
+          <p><span class="en">A battery with an emf of $1.5$ V and internal resistance $0.82\ \Omega$ is connected in a circuit with a $5.6\ \Omega$ fixed resistor. <b>a</b> Calculate the current in the circuit. <b>b</b> If a (ideal) voltmeter is connected across the terminals of the battery when the current is flowing, what reading will it show?</span><span class="zh">电动势 $1.5$ V、内阻 $0.82\ \Omega$ 的电池与 $5.6\ \Omega$ 定值电阻串联。<b>a</b> 求电路中电流。<b>b</b> 通电时在电池两端接（理想）电压表，读数多少？</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $I=\dfrac{\varepsilon}{R+r}=\dfrac{1.5}{(5.6+0.80)}=0.23$ A</p>
+          <p><span class="part">b</span> $V=IR=0.23\times5.6=1.3$ V</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">The ideal voltmeter reads the terminal p.d. $V=\varepsilon-Ir=IR$, not the emf. <em>Book note:</em> the question prints $0.82\ \Omega$ but its solution substitutes $0.80$; both round to $0.23$ A, and we keep the book's printed working. In this site's convention $r$ is taken as $0.80\ \Omega$.</span><span class="zh">理想电压表读的是端电压 $V=\varepsilon-Ir=IR$，不是电动势。<em>原书注：</em>题干印 $0.82\ \Omega$，解答代入 $0.80$；两者都舍入为 $0.23$ A，此处保留原书印出的算式。本站约定取 $r=0.80\ \Omega$。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example B5.8</span><span class="bexpage">p. 306</span></div>
+        <div class="bexq">
+          <p><span class="en">Consider Figure B5.39, using components of the same value as in the last worked example: supply voltage is a constant $12$ V, the component being investigated has a resistance of $24\ \Omega$ and the variable resistor (potentiometer) can vary from $0$ to $48\ \Omega$. Determine the p.d. across the component when the sliding contact on the potentiometer is: <b>a</b> at the top <b>b</b> at the bottom <b>c</b> at the mid-point.</span><span class="zh">图 B5.39 中：电源恒为 $12$ V，被测元件电阻 $24\ \Omega$，可变电阻（电位器）范围 $0$–$48\ \Omega$。求滑动触点位于：<b>a</b> 最上端 <b>b</b> 最下端 <b>c</b> 中点时，被测元件两端的电压。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> <span class="en">Connected across the full supply p.d.: $12$ V</span><span class="zh">直接接在电源两端：$12$ V</span></p>
+          <p><span class="part">b</span> <span class="en">Not connected across the supply p.d.: $0$ V</span><span class="zh">未接到电源：$0$ V</span></p>
+          <p><span class="part">c</span> <span class="en">Half of the potentiometer ($24\ \Omega$) is in parallel with the $24\ \Omega$ component, so together they have a resistance of $12\ \Omega$. This means that the other half of the potentiometer ($24\ \Omega$) is in series with $12\ \Omega$. There will be $(24/36)\times12=8$ V across the top half of the potentiometer and only $4$ V across the bottom half, and the component.</span><span class="zh">电位器上半段 $24\ \Omega$ 与被测 $24\ \Omega$ 并联，合阻 $12\ \Omega$；它与下半段 $24\ \Omega$ 串联。上半段分得 $(24/36)\times12=8$ V，下半段与元件只分得 $4$ V。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">At the mid-point the load is <em>not</em> simply half the supply: the potentiometer is loaded by the $24\ \Omega$ component. Redraw as "top half in series with (bottom half ∥ load)", find the total resistance, then use the divider ratio.</span><span class="zh">中点时负载并非简单分得一半电压：电位器被 $24\ \Omega$ 元件加载。重画成「上半段串联（下半段 ∥ 负载）」，求总电阻，再用分压比。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example B5.10</span><span class="bexpage">p. 310</span></div>
+        <div class="bexq">
+          <p><span class="en">An electric iron is labelled $230$ V, $1100$ W. <b>a</b> Explain exactly what the label means. <b>b</b> Calculate the resistance of the heating coil of the iron. <b>c</b> Explain with a calculation what would happen if the iron was used in a country where the mains voltage was $110$ V.</span><span class="zh">电熨斗铭牌标 $230$ V、$1100$ W。<b>a</b> 准确解释铭牌含义。<b>b</b> 求发热丝电阻。<b>c</b> 通过计算说明若用于市电 $110$ V 的国家会怎样。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> <span class="en">The label means that the iron is designed to be used with $230$ V and, when correctly connected, it will transfer energy at a rate of $1100$ joules every second.</span><span class="zh">铭牌表示该熨斗设计在 $230$ V 下使用，正确连接时每秒转移 $1100$ J 能量。</span></p>
+          <p><span class="part">b</span> $P=\dfrac{V^2}{R}$ → $1100=\dfrac{230^2}{R}$ → $R=48.1\ \Omega$</p>
+          <p><span class="part">c</span> $P=\dfrac{V^2}{R}=\dfrac{110^2}{48.1}=251$ W</p>
+          <p><span class="en">The iron would transfer energy at $0.25$ times the intended rate and would not get hot enough to work properly. If an iron designed to work with $110$ V was connected to $230$ V it would begin to transfer energy at about four times the rate it was designed for; it would overheat and be permanently damaged.</span><span class="zh">熨斗的功率只有设计值的 $0.25$ 倍，热不到正常工作温度。若把 $110$ V 的熨斗接到 $230$ V，功率约为设计值四倍，会过热并永久损坏。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">The resistance of the coil is fixed. Use $P=V^2/R$ when $V$ changes: halving $V$ quarters the power. Rate of energy transfer = power in joules per second (W).</span><span class="zh">发热丝电阻不变。电压改变时用 $P=V^2/R$：电压减半，功率变四分之一。能量转移速率 = 功率（每秒焦耳，W）。</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="exam">
+      <div class="k"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></div>
+      <h2><span class="en">Circuit mark-scheme habits</span><span class="zh">电路题得分习惯</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Do</span><span class="zh">应该</span></h4>
+          <ol>
+            <li class="en">Reduce networks step by step: parallel pair → single resistor → series sum.</li>
+            <li class="en">Check answers: $R_{\text{parallel}}&lt;$ smallest branch; power sums match.</li>
+            <li class="en">For sensors identify which resistance rises/falls first, then use the divider ratio.</li>
+            <li class="en">Internal resistance questions: terminal pd $V=\varepsilon-Ir$; power wasted inside $I^2r$.</li>
+          </ol>
+          <ol class="zh">
+            <li>网络逐步化简：先并联合成，再串联相加。</li>
+            <li>检查：并联等效电阻小于最小支路；各功率之和一致。</li>
+            <li>传感器题先判断哪个电阻升/降，再用分压比。</li>
+            <li>内阻题：端电压 $V=\varepsilon-Ir$；内部耗散功率 $I^2r$。</li>
+          </ol></div>
+        <div class="mini"><h4><span class="en">Traps</span><span class="zh">陷阱</span></h4>
+          <ol>
+            <li class="en">Adding parallel resistances directly ($R_1+R_2$) — wrong.</li>
+            <li class="en">Assuming current is "used up" around a series circuit — it is the same everywhere.</li>
+            <li class="en">Using $P=V^2/R$ with the wrong voltage (use the voltage across that particular resistor).</li>
+            <li class="en">Mixing mA and A, kΩ and Ω, or minutes and seconds.</li>
+            <li class="en">Saying the ammeter has no effect in ideal questions while forgetting to state "negligible resistance".</li>
+          </ol>
+          <ol class="zh">
+            <li>并联直接相加 $R_1+R_2$——错。</li>
+            <li>以为串联中电流会「被用掉」——处处相同。</li>
+            <li>用 $P=V^2/R$ 时用错电压（应是该电阻两端电压）。</li>
+            <li>mA 与 A、kΩ 与 Ω、分钟与秒混用。</li>
+            <li>理想电表题忘了声明「电流表电阻可忽略」。</li>
+          </ol></div>
+      </div>
+      <div class="eq"><span>$$I=\frac Qt,\quad V=\frac WQ,\quad R=\frac VI,\quad R=\frac{\rho L}{A},\quad P=VI=I^2R=\frac{V^2}{R},\quad \varepsilon=I(R+r)$$</span><span class="tag">formula bank</span></div>
+    </section>
+
+    <section class="card" id="practice">
+      <div class="k"><span class="en">Practice</span><span class="zh">仿真练习</span></div>
+      <h2><span class="en">Six exam-style questions with full solutions</span><span class="zh">六道仿真题（含完整解答与评分点）</span></h2>
+      <div class="qlist">
+        <div class="q">
+          <div class="qhead"><span class="qno">Q1</span><span class="qtag">MCQ · 1 mark</span><span class="qtag ao">AO1</span></div>
+          <div class="qtext">
+            <p class="en">A current of 2.5 A flows through a wire for 4.0 minutes. How much charge passes a point in the wire?</p>
+            <p class="zh">2.5 A 电流通过导线 4.0 分钟，通过某截面的电荷量是多少？</p>
+            <ul class="choices"><li><b>A</b> 10 C</li><li><b>B</b> 60 C</li><li><b>C</b> 600 C</li><li><b>D</b> 6.0 × 10²¹ C</li></ul>
+          </div>
+          <details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary>
+            <div class="solbody"><p><span class="ansline">Ans C</span></p>
+              <p class="en">$Q=It=2.5\times(4.0\times60)=600$ C.</p>
+              <p class="zh">$Q=It=2.5\times240=600$ C。</p></div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q2</span><span class="qtag">Resistivity · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A copper wire has length 2.5 m, diameter 0.40 mm and resistivity 1.7 × 10⁻⁸ Ω m. (a) Calculate its resistance. (b) Determine the current when a 6.0 V supply is connected across it.</p>
+            <p class="zh">铜导线长 2.5 m、直径 0.40 mm、电阻率 1.7×10⁻⁸ Ω m。(a) 求电阻；(b) 接 6.0 V 电源时电流多大？</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $A=\pi r^2=\pi(0.20\times10^{-3})^2=1.26\times10^{-7}$ m²; $R=\rho L/A=1.7\times10^{-8}(2.5)/(1.26\times10^{-7})=0.34$ Ω.</p>
+              <p class="en">(b) $I=V/R=6.0/0.34=17.7$ A (≈ 18 A).</p>
+              <p class="zh">(a) $A=1.26\times10^{-7}$ m²，$R=0.34$ Ω；(b) $I=6.0/0.34=17.7$ A。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q3</span><span class="qtag">Series &amp; parallel · 5 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A 12 V battery of negligible internal resistance is connected to a 20 Ω resistor in parallel with a 30 Ω resistor. (a) Calculate the equivalent resistance. (b) Find the total current. (c) Find the current in each resistor.</p>
+            <p class="zh">12 V 电源（内阻可忽略）并联接入 20 Ω 与 30 Ω 电阻。(a) 求等效电阻；(b) 求总电流；(c) 求各电阻电流。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $R_{\text{eq}}=(20\times30)/(50)=12$ Ω.</p>
+              <p class="en">(b) $I=12/12=1.0$ A.</p>
+              <p class="en">(c) Both have 12 V across them: $I_{20}=12/20=0.60$ A; $I_{30}=12/30=0.40$ A; sum = 1.0 A ✓.</p>
+              <p class="zh">(a) $R_{\text{eq}}=600/50=12$ Ω；(b) $I=1.0$ A；(c) $I_{20}=0.60$ A，$I_{30}=0.40$ A，合计 1.0 A ✓。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q4</span><span class="qtag">Potential divider · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A 12 V supply is connected across a 10 kΩ fixed resistor in series with an NTC thermistor. At 25 °C the thermistor resistance is 20 kΩ. The output voltage is measured across the thermistor. (a) Calculate the output voltage at 25 °C. (b) Describe and explain what happens to the output voltage when the temperature rises.</p>
+            <p class="zh">12 V 电源接 10 kΩ 固定电阻与 NTC 热敏电阻串联，输出电压取自热敏电阻两端。25 °C 时热敏电阻为 20 kΩ。(a) 求 25 °C 时输出电压；(b) 描述并解释温度升高时输出电压如何变化。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $V_{\text{out}}=12\left(\dfrac{20}{10+20}\right)=8.0$ V.</p>
+              <p class="en">(b) NTC thermistor resistance decreases as temperature rises, so its share of the supply voltage $R_{\text{th}}/(R_1+R_{\text{th}})$ falls → $V_{\text{out}}$ decreases.</p>
+              <p class="zh">(a) $V_{\text{out}}=12\times\dfrac{20}{10+20}=8.0$ V。</p>
+              <p class="zh">(b) 温度升高 NTC 电阻减小，所占分压比例 $R_{\text{th}}/(R_1+R_{\text{th}})$ 下降 → $V_{\text{out}}$ 减小。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q5</span><span class="qtag">Power &amp; energy · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A 2000 W electric kettle is used for 6.0 minutes each day. (a) Calculate the energy used in kWh per day. (b) If electricity costs $0.90 per kWh, find the cost of using it for 30 days.</p>
+            <p class="zh">2000 W 电水壶每天使用 6.0 分钟。(a) 求每天耗电（kWh）；(b) 若电费 0.90 元/kWh，求 30 天电费。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $t=6.0/60=0.10$ h; $E=Pt=2.0\ \mathrm{kW}\times0.10\ \mathrm h=0.20$ kWh.</p>
+              <p class="en">(b) 30 days: $30\times0.20=6.0$ kWh → cost $=6.0\times0.90$ = \$5.40.</p>
+              <p class="zh">(a) $E=2.0\times0.10=0.20$ kWh；(b) 30 天 6.0 kWh，费用 $6.0\times0.90=5.40$ 元。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q6</span><span class="qtag">I–V graph · 4 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext">
+            <p class="en">The $I$–$V$ graph for a filament lamp bends towards the voltage axis at high voltages. Explain, in terms of the particles in the wire, why the resistance increases.</p>
+            <p class="zh">灯丝灯泡的 $I$–$V$ 曲线在高压时向电压轴弯曲。从导线内粒子的角度解释为什么电阻增大。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">As the voltage (and current) increases, the filament heats up. The metal ions in the lattice vibrate with larger amplitude, so they scatter the drifting conduction electrons more frequently. This makes it harder for electrons to flow, so the resistance $R=V/I$ increases and the slope $I/V$ decreases at higher voltages.</p>
+              <p class="zh">电压（电流）增大使灯丝温度升高。晶格中金属离子振动幅度增大，对定向漂移的传导电子散射更频繁，电子更难通过，因此电阻 $R=V/I$ 增大、高压下斜率 $I/V$ 减小。</p>
+            </div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="pastpapers">
+      <div class="k"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></div>
+      <h2><span class="en">Real IB questions on current &amp; circuits</span><span class="zh">电流与电路真题</span></h2>
+      <p class="en">New-syllabus questions from the 2025–2026 papers. Click a row to preview the original question-paper PDF right here (full-screen viewer, with a new-tab link inside).</p>
+      <p class="zh">取自 2025–2026 新大纲试卷，点击任意一行即在页面内全屏预览原卷 PDF（查看器右上角也可新标签打开）。</p>
+      <div class="pplist">
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q16</span><span class="mk">1 mark</span><span class="ans">Ans B</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">16. A current-carrying wire has two sections with different radii. section X section Y The radius of the wire in section X is twice that in section…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q17</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">17. A potential difference across a wire of length L dissipates 1000 W. A second wire of the same material and diameter has length L 2 . What is the…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_SL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A SL TZ1 · Q10</span><span class="mk">1 mark</span><span class="ans">Ans B</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">10. A current-carrying wire has two sections with different radii. section X section Y The radius of the wire in section X is twice that in section…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_SL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A SL TZ1 · Q11</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">11. A potential difference across a wire of length L dissipates 1000 W. A second wire of the same material and diameter has length L 2 . What is the…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_SL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A SL TZ2 · Q12</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">12. Three identical lightbulbs are connected to a cell as shown. The cell has a negligible internal resistance. The ammeter and voltmeter read I0 and…</span></a>
+<a class="pp" href="../papers/2026-05_P2_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P2 HL TZ3 · Q1</span><span class="mk">7 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">1. A battery of emf 12 V and negligible internal resistance is connected to two resistors and a thermistor as shown. emf = 12 V R2 = 240 Ω R1 = 180 Ω…</span></a>
+<a class="pp" href="../papers/2026-05_P2_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P2 HL TZ1 · Q2</span><span class="mk">6 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">2. A light-dependent resistor (LDR) and a fixed 50 kΩ resistor are connected to a cell of emf 9.0 V, as shown. LDR A 9.0 V 50 kΩ V The ammeter and…</span></a>
+      </div>
+    </section>
+
+    <nav class="pagenav" id="pagenav"><!-- PAGENAV:START -->
+<a class="pv" href="b4-thermodynamics.html"><small>← Previous · 上一节</small><span class="en">§B.4 Thermodynamics</span><span class="zh">§B.4 热力学</span></a>
+<a class="pv home" href="../index.html">Contents · 目录</a>
+<a class="pv next" href="c1-simple-harmonic-motion.html"><small>Next · 下一节 →</small><span class="en">§C.1 Simple harmonic motion</span><span class="zh">§C.1 简谐运动</span></a>
+<!-- PAGENAV:END --></nav>
+  </main>
+</div>
+
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../assets/ibphys.js"></script>
+<script>
+IBPInitTopic();
+
+/* ===== LAB 1 · Series / parallel circuit ===== */
+(function(){
+  var cv=document.getElementById('cv1'), $=function(id){return document.getElementById(id)};
+  var vEl=$('l1V'), r1El=$('l1R1'), r2El=$('l1R2');
+  var W=820, H=420, mode='series';
+  var ph=0, raf=0, last=0;
+  function P(){return {V:+vEl.value, R1:+r1El.value, R2:+r2El.value};}
+  function calc(){
+    var p=P(), R1=p.R1, R2=p.R2, Req, I, V1, V2, I1, I2;
+    if(mode==='series'){ Req=R1+R2; I=p.V/Req; I1=I; I2=I; V1=I*R1; V2=I*R2; }
+    else { Req=R1*R2/(R1+R2); I=p.V/Req; V1=p.V; V2=p.V; I1=V1/R1; I2=V2/R2; }
+    return {p:p, Req:Req, I:I, V1:V1, V2:V2, I1:I1, I2:I2, P1:V1*I1, P2:V2*I2, Pt:p.V*I};
+  }
+  function update(){
+    var q=calc(), p=q.p;
+    $('l1Vv').textContent=p.V.toFixed(1); $('l1R1v').textContent=p.R1; $('l1R2v').textContent=p.R2;
+    $('l1req').innerHTML=q.Req.toFixed(1)+' <small>Ω</small>';
+    $('l1it').innerHTML=q.I.toFixed(2)+' <small>A</small>';
+    $('l1a').innerHTML=q.V1.toFixed(1)+' V / '+q.I1.toFixed(2)+' A';
+    $('l1b').innerHTML=q.V2.toFixed(1)+' V / '+q.I2.toFixed(2)+' A';
+    $('l1pt').innerHTML=q.Pt.toFixed(1)+' <small>W</small>';
+    $('l1p').innerHTML=q.P1.toFixed(1)+' W / '+q.P2.toFixed(1)+' W';
+    $('b1mode').textContent = mode==='series' ? IBP.t('series','串联') : IBP.t('parallel','并联');
+    $('b1i').textContent='I = '+q.I.toFixed(2)+' A';
+    $('l1ser').classList.toggle('on', mode==='series');
+    $('l1par').classList.toggle('on', mode==='parallel');
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc(), p=q.p;
+    function wire(x1,y1,x2,y2){ c.strokeStyle='rgba(226,232,240,.55)'; c.lineWidth=2.6; c.lineCap='round'; c.beginPath(); c.moveTo(x1,y1); c.lineTo(x2,y2); c.stroke(); }
+    function resistor(x,y,w,h,label,R,power,vertical){
+      var bright=Math.min(1, power/12);
+      c.fillStyle='#0b1326'; c.strokeStyle='rgba(226,232,240,.8)'; c.lineWidth=2.2;
+      c.beginPath(); c.roundRect(x,y,w,h,8); c.fill(); c.stroke();
+      c.fillStyle='rgba(251,191,36,'+(0.16+0.62*bright)+')'; c.beginPath(); c.roundRect(x+3,y+3,w-6,h-6,6); c.fill();
+      c.fillStyle='#0b1326'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle';
+      c.fillText(label,x+w/2,y+(vertical? h/2 : h/2-7));
+      if(!vertical){ c.fillStyle='#1f1300'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.fillText(R+' Ω',x+w/2,y+h/2+8); }
+      else { c.fillStyle='#1f1300'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.fillText(R+' Ω',x+w/2,y+h/2+13); }
+    }
+    // battery symbol left
+    var bx=110, by=210;
+    wire(170,120,bx,120); wire(bx,120,bx,170); wire(bx,250,bx,300); wire(bx,300,170,300);
+    // battery plates
+    c.fillStyle='#f8fafc'; c.fillRect(bx-5,170,10,36); c.fillStyle='#94a3b8'; c.fillRect(bx-13,178,26,18);
+    IBP.label(c, p.V.toFixed(1)+' V', bx-20, 210, {color:'#fde68a',size:12,align:'right',weight:700});
+    if(mode==='series'){
+      wire(170,120,300,120); resistor(300,98,110,44,'R₁',p.R1,q.P1,false); wire(410,120,620,120);
+      resistor(620,98,110,44,'R₂',p.R2,q.P2,false); wire(730,120,730,300); wire(170,300,730,300);
+      // loop arrow of current
+      var dots=8, sp=(ph%1);
+      for(var i=0;i<dots;i++){
+        var f=((i/dots+sp)%1);
+        var pos=pathSeries(f); drawDot(c,pos[0],pos[1],'#38bdf8');
+      }
+    } else {
+      // parallel: top wire splits at x=320, branches y=120 (R1) and y=240 (R2), join at x=640
+      wire(170,120,320,120); wire(320,120,320,300); wire(170,300,730,300); wire(730,240,730,120); wire(730,120,660,120);
+      // branch 1 top y=120: from 320 -> R1 -> 640
+      wire(320,120,380,120); resistor(380,98,110,44,'R₁',p.R1,q.P1,false); wire(490,120,640,120);
+      // branch 2 y=240
+      wire(320,240,380,240); resistor(380,218,110,44,'R₂',p.R2,q.P2,false); wire(490,240,640,240);
+      wire(640,120,640,240); wire(640,120,730,120);
+      // dots on branches
+      for(var i=0;i<8;i++){
+        var f=((i/8+ph)%1);
+        var pos=pathParallel(f, q.I1/Math.max(q.I,q.I1,q.I2), q.I2/Math.max(q.I,q.I1,q.I2));
+        drawDot(c,pos[0],pos[1],'#38bdf8');
+      }
+    }
+    function pathSeries(f){
+      // perimeter: (170,300)->(170,120)->(730,120)->(730,300)->(170,300); approximate length segments
+      var pts=[[170,300],[170,120],[730,120],[730,300],[170,300]], lens=[], tot=0;
+      for(var i=0;i<4;i++){var L=Math.hypot(pts[i+1][0]-pts[i][0],pts[i+1][1]-pts[i][1]); lens.push(L); tot+=L;}
+      var s=f*tot;
+      for(var i=0;i<4;i++){ if(s<=lens[i]) return [pts[i][0]+(pts[i+1][0]-pts[i][0])*s/lens[i], pts[i][1]+(pts[i+1][1]-pts[i][1])*s/lens[i]]; s-=lens[i]; }
+      return pts[4];
+    }
+    function pathParallel(f,w1,w2){
+      var tot=w1+w2;
+      if(f*tot <= w1){
+        var g=f*tot/w1;
+        // branch 1 loop: battery -> top branch through R1 -> down at 730 to 300 -> back
+        var pts=[[170,120],[640,120],[640,240],[320,240],[320,120],[170,120]];
+        return along(pts,g);
+      } else {
+        var g=(f*tot-w1)/w2;
+        var pts=[[170,120],[320,120],[320,240],[640,240],[640,120],[730,120],[730,300],[170,300]];
+        return along(pts,g);
+      }
+    }
+    function along(pts,f){
+      var lens=[],tot=0; for(var i=0;i<pts.length-1;i++){var L=Math.hypot(pts[i+1][0]-pts[i][0],pts[i+1][1]-pts[i][1]); lens.push(L);tot+=L;}
+      var s=f*tot;
+      for(var i=0;i<lens.length;i++){ if(s<=lens[i]) return [pts[i][0]+(pts[i+1][0]-pts[i][0])*s/lens[i], pts[i][1]+(pts[i+1][1]-pts[i][1])*s/lens[i]]; s-=lens[i]; }
+      return pts[pts.length-1];
+    }
+    function drawDot(c,x,y,col){ c.fillStyle=col; c.beginPath(); c.arc(x,y,4.2,0,6.3); c.fill(); c.globalAlpha=0.25; c.beginPath(); c.arc(x,y,9,0,6.3); c.fill(); c.globalAlpha=1; }
+    // total current arrow near battery
+    IBP.arrow(c, 190, 300, 250, 300, '#38bdf8', 2.4, 8);
+    IBP.label(c,'I = '+q.I.toFixed(2)+' A', 258, 314, {color:'#7dd3fc',size:11.5});
+    // small readout bottom
+    IBP.label(c, IBP.t('brightness ∝ power I²R','亮度 ∝ 功率 I²R'), 720, 392-40, {color:'#94a3b8',size:11,align:'right'});
+    IBP.label(c, (mode==='series'?IBP.t('Series: same current, voltages add','串联：电流相同，电压相加'):IBP.t('Parallel: same voltage, currents add','并联：电压相同，电流相加')), 160, 46, {color:'#cbd5e1',size:12.5,weight:600});
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(ts){
+    if(!last)last=ts;
+    var dt=Math.min((ts-last)/1000,0.05); last=ts;
+    var q=calc(); ph=(ph+dt*(0.12+q.I*0.22))%1;
+    redraw(); raf=requestAnimationFrame(tick);
+  }
+  $('l1ser').addEventListener('click',function(){mode='series'; update(); redraw();});
+  $('l1par').addEventListener('click',function(){mode='parallel'; update(); redraw();});
+  [vEl,r1El,r2El].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});});
+  IBP.onLang(function(){update(); redraw();});
+  update();
+  raf=requestAnimationFrame(tick);
+})();
+
+/* ===== LAB 2 · I-V characteristics ===== */
+(function(){
+  var cv=document.getElementById('cv2'), $=function(id){return document.getElementById(id)};
+  var compEl=$('l2comp'), vEl=$('l2V');
+  var W=820, H=430;
+  function comp(){return compEl.value;}
+  function I_of(V, type){
+    if(type==='res') return V/10;
+    if(type==='lamp'){ var s=Math.sign(V); return s*0.42*Math.pow(Math.abs(V),0.62); }
+    // diode: tiny reverse, exponential forward
+    if(V<=0) return -1e-6;
+    return 1e-3*(Math.exp(V/0.055)-1)*0.02; // scale to ~0.5A at 0.9V? compute: exp(0.9/0.055)=1.2e7 *2e-5=240A too big
+  }
+  function Idiode(V){
+    if(V<=0) return -1e-6;
+    if(V<=0.40) return 0.0000002;
+    return (V-0.40)/10; // forward: knee at ~0.4 V, then limited by 10 Ω series resistance
+  }
+  function curI(V,type){ return type==='diode'? Idiode(V) : I_of(V,type); }
+  function update(){
+    var type=comp(), V=+vEl.value, I=curI(V,type);
+    $('l2Vv').textContent=V.toFixed(2);
+    $('l2vr').innerHTML=V.toFixed(2)+' <small>V</small>';
+    $('l2ir').innerHTML=(Math.abs(I)<0.001&&I!==0? (I*1e6).toFixed(1)+' <small>µA</small>' : (I*1000).toFixed(1)+' <small>mA</small>');
+    var R=Math.abs(I)>1e-9?V/I:NaN;
+    $('l2rr').innerHTML=(isFinite(R)&&Math.abs(V)>0.01? (Math.abs(R)>1e4? (R/1000).toFixed(1)+' <small>kΩ</small>' : R.toFixed(1)+' <small>Ω</small>') : '—');
+    $('l2pr').innerHTML=(V*I).toFixed(3)+' <small>W</small>';
+    $('b2c').textContent = type==='res'?IBP.t('ohmic resistor','欧姆电阻'):(type==='lamp'?IBP.t('filament lamp','灯丝灯泡'):IBP.t('diode','二极管'));
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var type=comp(), V0=+vEl.value, I0=curI(V0,type);
+    var gx0=80, gx1=760, gy0=220, gy1=54;
+    var Vmax=3.0, Imax = type==='lamp'?1.2 : (type==='diode'?1.1 : 1.2);
+    var mx=function(V){return gx0+(V+Vmax)/(2*Vmax)*(gx1-gx0);};
+    var my=function(I){return gy0-(I/(-Imax)*0+1)*0;}; // placeholder
+    my=function(I){return gy0-I/Imax*(gy0-gy1);};
+    // axes grid
+    c.font='11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+    for(var k=-3;k<=3;k++){
+      var px=mx(k);
+      c.strokeStyle=(k===0)?'rgba(226,232,240,.5)':'rgba(148,163,184,.10)'; c.lineWidth=(k===0)?1.5:1;
+      c.beginPath(); c.moveTo(px,gy1); c.lineTo(px,gy0+ (k===0?0:20)); c.stroke();
+      c.fillStyle='#8ea0bd'; c.textAlign='center'; c.textBaseline='top'; c.fillText(k+'', px, gy0+8+ (k===0?18:0));
+    }
+    for(var k=0;k<=5;k++){
+      var yy=gy0-(gy0-gy1)*k/5;
+      c.strokeStyle='rgba(148,163,184,.10)'; c.beginPath(); c.moveTo(gx0,yy); c.lineTo(gx1,yy); c.stroke();
+      c.fillStyle='#8ea0bd'; c.textAlign='right'; c.textBaseline='middle'; c.fillText((Imax*k/5).toFixed(2), gx0-8, yy);
+    }
+    c.fillStyle='#8ea0bd'; c.textAlign='right'; c.textBaseline='bottom'; c.fillText('V / V', gx1, gy0+52);
+    c.save(); c.translate(22,(gy0+gy1)/2); c.rotate(-Math.PI/2); c.textAlign='center'; c.textBaseline='middle'; c.fillText('I / A',0,0); c.restore();
+    // draw curve
+    function curve(col,lw){
+      c.strokeStyle=col; c.lineWidth=lw; c.beginPath();
+      var started=false;
+      for(var i=0;i<=360;i++){
+        var V=-Vmax+2*Vmax*i/360;
+        var I=curI(V,type);
+        if(I>Imax*1.02){ I=Imax*1.02; }
+        var X=mx(V), Y=my(I);
+        if(Y<gy1-2) { if(started) break; else continue; }
+        if(!started){c.moveTo(X,Y);started=true;} else c.lineTo(X,Y);
+      }
+      c.stroke();
+    }
+    curve('rgba(251,191,36,.35)',2.2);
+    curve('#fbbf24',2.8);
+    // current marker
+    var X=mx(V0), Y=my(Math.max(-Imax*0.15, Math.min(Imax*1.02, I0)));
+    c.save(); c.setLineDash([4,4]); c.strokeStyle='rgba(251,191,36,.5)'; c.beginPath(); c.moveTo(X,gy0); c.lineTo(X,Y); c.moveTo(X,Y); c.lineTo(gx0,Y); c.stroke(); c.restore();
+    c.fillStyle='rgba(251,191,36,.25)'; c.beginPath(); c.arc(X,Y,13,0,6.3); c.fill();
+    c.fillStyle='#fde68a'; c.beginPath(); c.arc(X,Y,6,0,6.3); c.fill();
+    // legend labels
+    var note = type==='res' ? IBP.t('Straight line through origin → constant R = 10 Ω','过原点直线 → R = 10 Ω 恒定')
+      : type==='lamp' ? IBP.t('Curves over: as filament heats, R = V/I increases','曲线弯曲：灯丝升温，R = V/I 增大')
+      : IBP.t('Conducts forward above ~0.5 V; blocks reverse → non-ohmic','正向约 0.5 V 以上导通；反向阻断 → 非线性');
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText(note, 62, H-26);
+    // quadrant note near origin
+    IBP.label(c, '+V →', mx(2.2), gy0-22, {color:'#64748b',size:11});
+    IBP.label(c, '−V', mx(-1.2), gy0-22, {color:'#64748b',size:11});
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  [compEl,vEl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});el.addEventListener('change',function(){update(); redraw();});});
+  IBP.onLang(function(){update(); redraw();});
+  update();
+})();
+
+/* ===== LAB 3 · Potential divider & sensors ===== */
+(function(){
+  var cv=document.getElementById('cv3'), $=function(id){return document.getElementById(id)};
+  var sEl=$('l3s'), r1El=$('l3R1'), tEl=$('l3T'), lEl=$('l3L'), vinEl=$('l3Vin');
+  var W=820, H=410;
+  function sensorR(){
+    var s=sEl.value, T=+tEl.value, L=+lEl.value;
+    if(s==='therm'){
+      // NTC: R(kΩ)=10*exp(3950*(1/(T+273.15)-1/298.15))
+      return 10*Math.exp(3950*(1/(T+273.15)-1/298.15));
+    }
+    if(s==='ldr') return 1000/Math.pow(L,0.8); // at 100 lux -> 25 kΩ? 1000/100^0.8=25.1
+    return 10;
+  }
+  function update(){
+    var R1=+r1El.value, Rs=sensorR(), Vin=+vinEl.value;
+    var Vout=Vin*Rs/(R1+Rs), I=Vin/((R1+Rs)*1e3), Ps=Vout*I;
+    $('l3R1v').textContent=R1; $('l3Tv').textContent=(+tEl.value); $('l3Lv').textContent=lEl.value; $('l3Vinv').textContent=Vin;
+    $('l3rs').innerHTML=(Rs>100?Rs.toFixed(0):Rs.toFixed(1))+' <small>kΩ</small>';
+    $('l3vo').innerHTML=Vout.toFixed(2)+' <small>V</small>';
+    $('l3i').innerHTML=(I*1000).toFixed(2)+' <small>mA</small>';
+    $('l3p').innerHTML=(Ps*1000).toFixed(2)+' <small>mW</small>';
+    $('b3v').textContent='V_out = '+Vout.toFixed(2)+' V';
+    var isTherm=sEl.value==='therm', isLdr=sEl.value==='ldr';
+    tEl.disabled=!isTherm; lEl.disabled=!isLdr;
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var R1=+r1El.value, Rs=sensorR(), Vin=+vinEl.value, Vout=Vin*Rs/(R1+Rs);
+    var sx=380, topY=86, botY=300, midY=(topY+botY)/2;
+    // outer wires
+    c.strokeStyle='rgba(226,232,240,.55)'; c.lineWidth=2.6; c.beginPath();
+    c.moveTo(120,topY); c.lineTo(sx+60,topY); c.lineTo(sx+60,midY-30); c.stroke();
+    c.beginPath(); c.moveTo(sx+60,midY+30); c.lineTo(sx+60,botY); c.lineTo(120,botY); c.lineTo(120,topY); c.stroke();
+    // battery on left
+    c.fillStyle='#f8fafc'; c.fillRect(113,midY-14,14,28); c.fillStyle='#94a3b8'; c.fillRect(122,midY-7,10,14);
+    IBP.label(c,'V_in = '+Vin+' V', 132, midY+34, {color:'#fde68a',size:12,weight:700});
+    // R1 box (top)
+    c.fillStyle='#0b1326'; c.strokeStyle='rgba(226,232,240,.8)'; c.lineWidth=2.2; c.beginPath(); c.roundRect(sx-30,topY-22,60,44,8); c.fill(); c.stroke();
+    c.fillStyle='#fde68a'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle'; c.fillText('R₁', sx, topY-6); c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.fillText(R1+' kΩ', sx, topY+9);
+    // sensor symbol (thermistor/LDR/fixed) at bottom between wires
+    c.fillStyle='#0b1326'; c.strokeStyle='rgba(226,232,240,.8)'; c.beginPath(); c.roundRect(sx-34,botY-26,68,52,8); c.fill(); c.stroke();
+    c.fillStyle='#7dd3fc'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle';
+    var type=sEl.value;
+    if(type==='therm'){
+      c.fillText(IBP.t('NTC','NTC'), sx, botY-6);
+      c.strokeStyle='#7dd3fc'; c.lineWidth=2; c.beginPath(); c.moveTo(sx-18,botY+12); c.lineTo(sx-8,botY+12); c.lineTo(sx-2,botY+4); c.lineTo(sx+6,botY+18); c.lineTo(sx+12,botY+8); c.lineTo(sx+18,botY+12); c.stroke();
+    } else if(type==='ldr'){
+      c.fillText('LDR', sx, botY-8);
+      c.strokeStyle='#7dd3fc'; c.lineWidth=1.8; c.beginPath(); c.arc(sx,botY+10,10,0,6.3); c.stroke();
+      IBP.arrow(c,sx-22,botY+2,sx-14,botY+8,'#7dd3fc',1.6,5); IBP.arrow(c,sx-22,botY+12,sx-14,botY+18,'#7dd3fc',1.6,5);
+    } else { c.fillStyle='#fde68a'; c.fillText('R₂', sx, botY); }
+    // sensor value below
+    IBP.label(c, (TypeName(type))+' = '+(Rs>100?Rs.toFixed(0):Rs.toFixed(1))+' kΩ', sx, botY+48, {color:'#cbd5e1',size:12,align:'center'});
+    // output terminals at mid right
+    c.fillStyle='#34d399'; c.beginPath(); c.arc(sx+60,midY-30,6,0,6.3); c.fill(); c.beginPath(); c.arc(sx+60,midY+30,6,0,6.3); c.fill();
+    c.strokeStyle='#34d399'; c.lineWidth=2.6; c.beginPath(); c.moveTo(sx+60,midY-30); c.lineTo(660,midY-30); c.lineTo(660,midY+30); c.lineTo(sx+60,midY+30); c.stroke();
+    IBP.label(c,'V_out', 610, midY-44, {color:'#6ee7b7',size:12,align:'center'});
+    // voltmeter circle
+    c.fillStyle='#0b1326'; c.strokeStyle='#34d399'; c.lineWidth=2.2; c.beginPath(); c.arc(660,midY,34,0,6.3); c.fill(); c.stroke();
+    c.fillStyle='#f8fafc'; c.font='700 14px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle'; c.fillText(Vout.toFixed(1)+' V', 660, midY);
+    // divider formula
+    IBP.label(c,'V_out = V_in · R_s / (R₁ + R_s) = '+Vin+' × '+Rs.toFixed(1)+' / ('+R1+' + '+Rs.toFixed(1)+') = '+Vout.toFixed(2)+' V', 120, 56, {color:'#cbd5e1',size:12,weight:600});
+    // mini bar showing division
+    var bx=120, bw=460, by=362;
+    c.fillStyle='rgba(148,163,184,.18)'; c.beginPath(); c.roundRect(bx,by,bw,14,6); c.fill();
+    var frac=R1/(R1+Rs);
+    c.fillStyle='rgba(148,163,184,.6)'; c.beginPath(); c.roundRect(bx,by,bw*frac,14,6); c.fill();
+    c.fillStyle='#34d399'; c.beginPath(); c.roundRect(bx+bw*frac,by,bw*(1-frac),14,6); c.fill();
+    IBP.label(c,'R₁ '+R1+' kΩ', bx, by-10, {color:'#cbd5e1',size:11});
+    IBP.label(c,(type==='fixed'?'R₂':IBP.t('sensor','传感器'))+' '+Rs.toFixed(1)+' kΩ', bx+bw, by-10, {color:'#6ee7b7',size:11,align:'right'});
+  }
+  function TypeName(t){ return t==='therm'?IBP.t('Thermistor','热敏电阻'):(t==='ldr'?'LDR':IBP.t('Fixed R₂','固定电阻 R₂')); }
+  var redraw=IBP.stage(cv,W,H,draw);
+  [sEl,r1El,tEl,lEl,vinEl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});el.addEventListener('change',function(){update(); redraw();});});
+  IBP.onLang(function(){update(); redraw();});
+  update();
+})();
+
+/* ============================================================
+   LAB 4 · Internal resistance of a cell (required practical)
+   ============================================================ */
+(function(){
+  var cv=document.getElementById('cv4'), $=function(id){return document.getElementById(id)};
+  var REl=$('l4R'), W=820, H=455;
+  var EMF=1.50, RINT=0.80;
+  var runs=[];
+  function sim(R){ var I=EMF/(R+RINT), V=I*R; return {R:R, I:I, V:V, lost:I*RINT}; }
+  function fit(){
+    if(runs.length<2) return null;
+    var n=runs.length, sx=0, sy=0, sxx=0, sxy=0;
+    runs.forEach(function(o){ sx+=o.I; sy+=o.V; sxx+=o.I*o.I; sxy+=o.I*o.V; });
+    var den=n*sxx-sx*sx; if(!den) return null;
+    var m=(n*sxy-sx*sy)/den, b=(sy-m*sx)/n;
+    return {m:m, b:b, r:-m};
+  }
+  function update(){
+    var q=sim(+REl.value), f=fit();
+    $('l4Rv').textContent=(+REl.value).toFixed(1);
+    $('l4I').innerHTML=q.I.toFixed(3)+' <small>A</small>';
+    $('l4V').innerHTML=q.V.toFixed(2)+' <small>V</small>';
+    $('l4lost').innerHTML=q.lost.toFixed(2)+' <small>V</small>';
+    if(f){
+      $('l4fit').innerHTML='ε = '+f.b.toFixed(2)+' V, r = '+f.r.toFixed(2)+' Ω';
+      $('b4efit').textContent='ε = '+f.b.toFixed(2)+' V · r = '+f.r.toFixed(2)+' Ω';
+    } else { $('l4fit').innerHTML='— '; $('b4efit').textContent='record points'; }
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=sim(+REl.value), f=fit();
+    // ---- circuit (left)
+    var xL=70, xR=300, yT=150, yB=300, yV=88;
+    c.strokeStyle='rgba(148,163,184,.65)'; c.lineWidth=2.2; c.lineCap='round';
+    c.beginPath();
+    // outer loop with gaps for meters/components
+    c.moveTo(xL,yT); c.lineTo(xL,yB);
+    c.moveTo(xL,yT); c.lineTo(xR,yT);
+    c.moveTo(xR,yT); c.lineTo(xR,128);          // to ammeter top
+    c.moveTo(xR,164); c.lineTo(xR,198);         // ammeter to R
+    c.moveTo(xR,260); c.lineTo(xR,yB);          // R to bottom
+    c.moveTo(xR,yB); c.lineTo(198,yB);          // bottom to r box
+    c.moveTo(172,yB); c.lineTo(136,yB);         // r box to cell
+    c.moveTo(118,yB); c.lineTo(xL,yB);          // cell to corner
+    // voltmeter branch across the terminals (left of cell, right of r)
+    c.moveTo(100,yB); c.lineTo(100,yV); c.lineTo(138,yV);
+    c.moveTo(172,yV); c.lineTo(212,yV); c.lineTo(212,yB);
+    c.stroke();
+    // nodes
+    [[100,yB],[212,yB]].forEach(function(n){ c.fillStyle='#94a3b8'; c.beginPath(); c.arc(n[0],n[1],3.2,0,6.3); c.fill(); });
+    // battery symbol on bottom wire
+    c.strokeStyle='#fbbf24'; c.lineWidth=3;
+    c.beginPath(); c.moveTo(120,yB-18); c.lineTo(120,yB+18); c.stroke();
+    c.lineWidth=5; c.beginPath(); c.moveTo(134,yB-10); c.lineTo(134,yB+10); c.stroke();
+    c.fillStyle='#fde68a'; c.font='700 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+    c.fillText('ε = 1.50 V', 128, yB+22);
+    // internal resistance box
+    c.strokeStyle='#fbbf24'; c.fillStyle='#0a1224'; c.lineWidth=1.6;
+    c.beginPath(); c.roundRect(172,yB-11,26,22,3); c.fill(); c.stroke();
+    c.fillStyle='#fde68a'; c.font='700 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle';
+    c.fillText('r', 185, yB);
+    c.fillStyle='#94a3b8'; c.font='600 10px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='bottom';
+    c.fillText(IBP.t('internal r','内阻 r'), 185, yB-18);
+    // ammeter on right wire
+    c.fillStyle='#0f172a'; c.beginPath(); c.arc(xR,146,18,0,6.3); c.fill();
+    c.strokeStyle='#94a3b8'; c.lineWidth=2; c.stroke();
+    c.fillStyle='#e2e8f0'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle';
+    c.fillText('A', xR, 146);
+    c.fillStyle='#7dd3fc'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left';
+    c.fillText(q.I.toFixed(2)+' A', xR+24, 146);
+    // load resistor
+    c.fillStyle='#0a1224'; c.fillRect(xR-14,196,28,66);
+    c.strokeStyle='#38bdf8'; c.lineWidth=2; c.beginPath(); c.roundRect(xR-14,198,28,62,4); c.fill(); c.stroke();
+    c.fillStyle='#7dd3fc'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='middle';
+    c.fillText('R = '+(+REl.value).toFixed(1)+' Ω', xR+22, 229);
+    // voltmeter circle
+    c.fillStyle='#0f172a'; c.beginPath(); c.arc(155,yV,17,0,6.3); c.fill();
+    c.strokeStyle='#94a3b8'; c.lineWidth=2; c.stroke();
+    c.fillStyle='#e2e8f0'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle';
+    c.fillText('V', 155, yV);
+    c.fillStyle='#fde68a'; c.font='700 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left';
+    c.fillText(q.V.toFixed(2)+' V', 228, yV);
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+    c.fillText(IBP.t('voltmeter across the cell terminals','电压表并接电池两端'), 190, yB+46);
+    // ---- V–I graph (right)
+    var gx=430, gy=72, gw=340, gh=290;
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    var Imax=1.6, Vmin=0.9, Vmax=1.7;
+    function X(I){return gx+gw*I/Imax;} function Y(V){return gy+gh-(gh-10)*(V-Vmin)/(Vmax-Vmin);}
+    for(var j=0;j<=4;j++){
+      var yy=Y(Vmin+j*(Vmax-Vmin)/4); c.strokeStyle='rgba(148,163,184,.12)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(gx,yy); c.lineTo(gx+gw,yy); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+      c.fillText((Vmin+j*(Vmax-Vmin)/4).toFixed(2), gx-5, yy);
+    }
+    for(var k=0;k<=4;k++){
+      var xx=X(k*Imax/4); c.strokeStyle='rgba(148,163,184,.12)';
+      c.beginPath(); c.moveTo(xx,gy); c.lineTo(xx,gy+gh); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+      c.fillText((k*Imax/4).toFixed(1), xx, gy+gh+4);
+    }
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('V / V', gx+6, gy-6);
+    c.textAlign='right'; c.textBaseline='top'; c.fillText('I / A', gx+gw, gy+gh+20);
+    if(f){
+      var I0=Math.max(0,(EMF-f.b)/(-f.m)||0);
+      var ImaxEff=Math.min(Imax, (f.b-Vmin)/f.r);
+      c.strokeStyle='rgba(251,191,36,.95)'; c.lineWidth=2.2;
+      c.beginPath(); c.moveTo(X(0),Y(f.b)); c.lineTo(X(ImaxEff),Y(f.b-f.r*ImaxEff)); c.stroke();
+      c.fillStyle='#fde68a'; c.beginPath(); c.arc(X(0),Y(f.b),4.6,0,6.3); c.fill();
+      c.font='700 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+      c.fillText('V = ε − Ir  →  ε = '+f.b.toFixed(2)+' V, r = '+f.r.toFixed(2)+' Ω', gx+10, gy+gh-10);
+    }
+    runs.forEach(function(o){
+      c.fillStyle='#38bdf8'; c.beginPath(); c.arc(X(o.I),Y(o.V),4.4,0,6.3); c.fill();
+      c.strokeStyle='rgba(15,23,42,.6)'; c.lineWidth=1; c.stroke();
+    });
+    var lx=X(q.I), ly=Y(q.V);
+    c.strokeStyle='rgba(255,255,255,.8)'; c.lineWidth=1.3;
+    c.beginPath(); c.moveTo(lx-7,ly); c.lineTo(lx+7,ly); c.moveTo(lx,ly-7); c.lineTo(lx,ly+7); c.stroke();
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  $('l4rec').addEventListener('click',function(){
+    var q=sim(+REl.value);
+    if(!runs.some(function(o){return o.R===q.R;})) runs.push(q);
+    update(); redraw();
+  });
+  $('l4clear').addEventListener('click',function(){ runs=[]; update(); redraw(); });
+  REl.addEventListener('input',function(){ update(); redraw(); });
+  IBP.onLang(function(){ update(); redraw(); });
+  [1,2,4,8].forEach(function(R){ runs.push(sim(R)); });
+  update(); redraw();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="D">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>§D.4 Induction · 电磁感应 | IB DP Physics · Visual Lab</title>
+<script>(function(){try{var l=localStorage.getItem('ibphys_lang_v1');if(l==='zh'||l==='en')document.documentElement.setAttribute('data-lang',l);}catch(e){}})();</script>
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/ibphys.css">
+</head>
+<body data-theme="D">
+<header class="topbar"><div class="inner">
+  <a class="brand" href="../index.html"><span class="logo">φ</span><span><span class="bname">IB DP Physics · Visual Lab</span><br><span class="bsub">Theme D · Fields</span></span></a>
+  <div class="crumb"><span class="sep">/</span><span>Theme D</span><span class="sep">/</span><b>§D.4</b><span class="en">Induction</span><span class="zh">电磁感应</span></div>
+  <div class="spacer"></div><a class="backlink" href="../index.html">← <span class="en">Contents</span><span class="zh">目录</span></a>
+  <div class="langswitch" role="group" aria-label="Language"><button type="button" data-lang-btn="en" aria-pressed="true">EN</button><button type="button" data-lang-btn="zh" aria-pressed="false">中文</button></div>
+</div></header>
+<div class="page">
+  <aside class="sidebar"><div class="sidebox">
+    <div class="sidelabel"><span class="en">On this page</span><span class="zh">本页目录</span></div>
+    <a href="#flux"><span class="en">1 · Magnetic flux &amp; Faraday</span><span class="zh">1 · 磁通量与法拉第定律</span></a>
+    <a href="#lenz"><span class="en">2 · Lenz's law</span><span class="zh">2 · 楞次定律</span></a>
+    <a href="#generator"><span class="en">3 · AC generator &amp; rms</span><span class="zh">3 · 交流发电机与有效值</span></a>
+    <a href="#transformers"><span class="en">4 · Transformers &amp; transmission</span><span class="zh">4 · 变压器与输电</span></a>
+    <a href="#lab1"><span class="en">Lab 1 · Rod on rails</span><span class="zh">实验 1 · 导轨上的金属棒</span></a>
+    <a href="#lab2"><span class="en">Lab 2 · AC generator</span><span class="zh">实验 2 · 交流发电机</span></a>
+    <a href="#lab3"><span class="en">Lab 3 · Transformer</span><span class="zh">实验 3 · 变压器</span></a>
+    <a href="#lab4"><span class="en">Lab 4 · Falling magnet & coil</span><span class="zh">实验 4 · 磁铁穿线圈</span></a>
+    <a href="#derive"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></a>
+      <a href="#bookex"><span class="en">Book worked examples</span><span class="zh">教材例题精解</span></a>
+      <a href="#exam"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></a>
+    <a href="#practice"><span class="en">Practice questions</span><span class="zh">仿真练习</span></a>
+    <a href="#pastpapers"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></a>
+    <div class="sidefoot"><span class="en">Book §D.4 · pp. 487–506<br>4 interactive labs · 7 exam-style questions</span><span class="zh">教材 §D.4 · 第 487–506 页<br>4 个互动实验 · 7 道仿真考题</span></div>
+  </div></aside>
+
+  <main class="maincol">
+    <section class="thero">
+      <div class="kicker"><span class="chip acc">D.4</span><span class="chip">HL only</span><span class="en">Change the flux, get a voltage</span><span class="zh">改变磁通，就有电压</span></div>
+      <h1><span class="en">Induction</span><span class="zh">电磁感应</span></h1>
+      <p class="tlead"><span class="en">Move a magnet near a coil, or slide a rod across a magnetic field, and a voltage appears — no battery needed. Faraday's law quantifies it, Lenz's law fixes its direction, and this single idea powers generators and the entire electricity grid.</span><span class="zh">把磁铁靠近线圈，或让金属棒横切磁场，就会出现电压——不需要电池。法拉第定律给出大小，楞次定律确定方向；这一个思想驱动着发电机与整个电网。</span></p>
+      <div class="tmeta"><span><i></i><span class="en">Book pp. 487–506</span><span class="zh">教材 p.487–506</span></span><span><i></i><span class="en">4 labs</span><span class="zh">4 个实验</span></span><span><i></i><span class="en">6 practice questions</span><span class="zh">6 道练习</span></span><span><i></i><span class="en">2025 syllabus</span><span class="zh">2025 新大纲</span></span></div>
+    </section>
+
+    <section class="card" id="flux">
+      <div class="k"><span class="en">01 · Magnetic flux &amp; Faraday's law</span><span class="zh">01 · 磁通量与法拉第定律</span></div>
+      <h2><span class="en">Count the field lines threading a loop</span><span class="zh">数穿过线圈的磁感线条数</span></h2>
+      <p class="en"><strong>Magnetic flux</strong> $\Phi$ measures the magnetic field lines passing through an area: $\Phi=BA\cos\theta$, where $\theta$ is the angle between the field and the <em>normal</em> to the loop. Unit: weber (Wb), 1 Wb = 1 T m².</p>
+      <p class="zh"><strong>磁通量</strong> $\Phi$ 表示穿过某个面积的磁感线条数：$\Phi=BA\cos\theta$，$\theta$ 为磁场与线圈<em>法线</em>的夹角。单位：韦伯（Wb），1 Wb = 1 T m²。</p>
+      <div class="eq"><span>$$\Phi=BA\cos\theta,\qquad \varepsilon=-N\frac{\Delta\Phi}{\Delta t},\qquad \varepsilon=B L v\quad(\text{rod }\perp B,\ v\perp L,\ v\perp B)$$</span><span class="tag">Faraday's law</span></div>
+      <ul>
+        <li class="en">An emf is induced only when the <strong>flux linkage</strong> $N\Phi$ <em>changes</em>: change $B$, change area $A$, or rotate the coil (change $\theta$). A stationary coil in a steady field has $\Delta\Phi/\Delta t=0$, so <strong>no emf</strong> (even if $\Phi$ is huge).</li>
+        <li class="zh">只有<strong>磁链</strong> $N\Phi$ <em>变化</em>时才产生感应电动势：改变 $B$、改变面积 $A$ 或转动线圈（改变 $\theta$）。稳恒磁场中静止线圈 $\Delta\Phi/\Delta t=0$，<strong>没有电动势</strong>（即使 $\Phi$ 很大）。</li>
+        <li class="en">$N$ turns link the flux $N$ times, so total emf is $N$ times that of one turn. $\varepsilon$ in volts when $\Phi$ in Wb and $t$ in s.</li>
+        <li class="zh">$N$ 匝线圈每匝都穿过同样磁通，总电动势是一匝的 $N$ 倍。$\Phi$ 用 Wb、$t$ 用 s 时 $\varepsilon$ 为伏特。</li>
+        <li class="en"><strong>Motional emf:</strong> a rod of length $L$ moving with speed $v$ perpendicular to $B$ sweeps area $Lv\,\Delta t$ per $\Delta t$, changing flux by $BLv\Delta t$ → $\varepsilon=B L v$. If velocity makes angle $\theta$ with B, the perpendicular component $v\sin\theta$ gives $\varepsilon=BLv\sin\theta$.</li>
+        <li class="zh"><strong>动生电动势：</strong>长 $L$ 的金属棒以 $v$ 垂直于 $B$ 运动，$\Delta t$ 内扫过面积 $Lv\Delta t$，磁通变化 $BLv\Delta t$ → $\varepsilon=BLv$。若速度与 B 成 $\theta$，垂直分量 $v\sin\theta$ 给出 $\varepsilon=BLv\sin\theta$。</li>
+        <li class="en">The induced emf drives an induced current in a closed circuit; the rod feels $F=BIL$ opposing its motion.</li>
+        <li class="zh">感应电动势在闭合回路中产生感应电流；金属棒受到 $F=BIL$ 阻碍其运动。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="lenz">
+      <div class="k"><span class="en">02 · Lenz's law</span><span class="zh">02 · 楞次定律</span></div>
+      <h2><span class="en">The minus sign — nature opposes the change</span><span class="zh">负号——自然反抗变化</span></h2>
+      <p class="en">The direction of an induced emf (and current) is such that it <strong>opposes the change in magnetic flux that produced it</strong>. This is the meaning of the minus sign in Faraday's law <em>for one turn</em>: the induced current makes its own field opposing the flux change.</p>
+      <p class="zh">感应电动势（及感应电流）的方向总是<strong>阻碍产生它的磁通量变化</strong>。这就是法拉第定律中负号的含义：感应电流产生的磁场反抗原磁通的变化。</p>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Magnet moving toward a coil</span><span class="zh">磁铁靠近线圈</span></h4>
+        <p class="en">Flux through the coil increases. The coil's induced current makes the coil end facing the magnet act as a <strong>north pole</strong>, repelling the magnet and opposing the approach. Moving the magnet away reverses both the flux change and the induced current — the coil then attracts the magnet.</p>
+        <p class="zh">穿过线圈的磁通增加。感应电流使线圈朝向磁铁的一端成为 <strong>N 极</strong>，排斥磁铁、阻碍靠近。磁铁远离则磁通变化反向、感应电流反向——线圈吸引磁铁。</p></div>
+        <div class="mini"><h4><span class="en">Rotating coil / magnet</span><span class="zh">转动线圈 / 磁铁</span></h4>
+        <p class="en">When a coil rotates in a uniform field at constant rate, its flux varies sinusoidally, so the induced emf is sinusoidal: $\varepsilon=\varepsilon_0\sin\omega t$. The output alternates direction every half rotation — an <strong>AC generator</strong>.</p>
+        <p class="zh">线圈在匀强磁场中匀速转动，磁通按正弦变化，感应电动势也按正弦：$\varepsilon=\varepsilon_0\sin\omega t$。每半圈方向反向——<strong>交流发电机</strong>。</p></div>
+      </div>
+      <div class="warnbox"><b><span class="en">Why a minus sign in energy terms</span><span class="zh">从能量角度看负号</span></b>
+        <span class="en"> The induced current's magnetic force opposes the motion that created it, so an external agent must do work to keep the change going. Electrical energy from induction is <strong>not free</strong> — it comes from the mechanical work done against this opposing force (energy conservation).</span>
+        <span class="zh">感应电流所受磁力阻碍引起它的运动，必须有外力克服这个阻碍做功，才有电能输出。感应电能<strong>不是免费的</strong>——来自克服这个阻碍做的机械功（能量守恒）。</span>
+      </div>
+    </section>
+
+    <section class="card" id="generator">
+      <div class="k"><span class="en">03 · AC generator &amp; rms values</span><span class="zh">03 · 交流发电机与有效值</span></div>
+      <h2><span class="en">Rotate a coil: sinusoid with peak $NBA\omega$</span><span class="zh">转动线圈：峰值 $NBA\omega$ 的正弦</span></h2>
+      <p class="en">A coil of $N$ turns, area $A$, rotates with angular frequency $\omega$ in a uniform field $B$. The flux linkage $\Phi_{\text{link}}=NBA\cos\omega t$; differentiating gives:</p>
+      <p class="zh">面积 $A$、$N$ 匝线圈在匀强磁场 $B$ 中以角频率 $\omega$ 转动。磁链 $\Phi_{\text{link}}=NBA\cos\omega t$，求导得：</p>
+      <div class="eq"><span>$$\varepsilon=\varepsilon_0\sin\omega t,\qquad \varepsilon_0=NBA\omega,\qquad \omega=2\pi f,\qquad I_{\text{rms}}=\frac{I_0}{\sqrt2},\quad V_{\text{rms}}=\frac{V_0}{\sqrt2}$$</span><span class="tag">AC generator</span></div>
+      <ul>
+        <li class="en"><strong>Peak</strong> values $\varepsilon_0, I_0, V_0$ occur when the coil's plane is parallel to the field (flux zero, change fastest). Emf is zero when the coil is perpendicular to the field (flux maximum, change momentarily zero).</li>
+        <li class="zh">线圈平面平行于磁场（磁通为零、变化最快）时达到<strong>峰值</strong> $\varepsilon_0$；垂直于磁场（磁通最大、变化率为零）时电动势为零。</li>
+        <li class="en">Emf is proportional to frequency $f$: doubling rotation speed doubles both peak and frequency; rms values also double. In an ideal generator mechanical power in = electrical power out.</li>
+        <li class="zh">电动势与频率 $f$ 成正比：转速加倍则峰值与频率都加倍，有效值也加倍。理想发电机中输入机械功率 = 输出电功率。</li>
+        <li class="en"><strong>rms</strong> ("root mean square") is the equivalent DC value that supplies the same average power in a resistor: $P=I_{\text{rms}}V_{\text{rms}}=I_{\text{rms}}^2R=V_{\text{rms}}^2/R$. Mains "230 V" is rms (peak ≈325 V).</li>
+        <li class="zh"><strong>有效值</strong>（root mean square）是能在电阻中产生相同平均功率的等效直流值：$P=I_{\text{rms}}V_{\text{rms}}=I_{\text{rms}}^2R=V_{\text{rms}}^2/R$。市电「230 V」是有效值（峰值约 325 V）。</li>
+        <li class="en">Slip rings give AC output; a commutator reverses connections every half-turn to give DC (pulsating).</li>
+        <li class="zh">滑环输出交流；换向器每半圈换接一次，输出直流（脉动）。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="transformers">
+      <div class="k"><span class="en">04 · Transformers &amp; power transmission</span><span class="zh">04 · 变压器与输电</span></div>
+      <h2><span class="en">Turns ratio sets voltage; power is conserved</span><span class="zh">匝数比定电压；功率守恒</span></h2>
+      <p class="en">A transformer consists of two coils on a laminated soft-iron core. An alternating current in the primary creates a changing flux in the core, which links the secondary and induces an alternating emf there. For an ideal transformer (no flux leakage, no energy loss):</p>
+      <p class="zh">变压器由叠片软铁芯上的两个线圈组成。初级线圈中的交流电在铁芯中产生变化磁通，穿过次级并感应交流电动势。理想变压器（无漏磁、无损耗）：</p>
+      <div class="eq"><span>$$\frac{V_s}{V_p}=\frac{N_s}{N_p},\qquad V_pI_p=V_sI_s\quad(\text{ideal}),\qquad \eta=\frac{V_sI_s}{V_pI_p}\times100\%$$</span><span class="tag">transformer</span></div>
+      <ul>
+        <li class="en">Step-up ($N_s&gt;N_p$): voltage up, current down. Step-down ($N_s&lt;N_p$): voltage down, current up. A transformer works only with <strong>alternating</strong> current — steady DC gives no changing flux.</li>
+        <li class="zh">升压（$N_s&gt;N_p$）：电压升、电流降；降压（$N_s&lt;N_p$）：电压降、电流升。变压器只对<strong>交流</strong>工作——恒定直流不产生变化磁通。</li>
+        <li class="en">Real transformers lose energy through resistance heating in wires (copper loss), eddy currents in the core (reduced by laminations), hysteresis and flux leakage. Efficiency = useful power out / power in.</li>
+        <li class="zh">实际变压器损耗：导线电阻发热（铜损）、铁芯涡流（用叠片减小）、磁滞与漏磁。效率 = 有用输出功率 / 输入功率。</li>
+        <li class="en"><strong>Why high-voltage transmission?</strong> For a given power $P=VI$, stepping $V$ up by 10× makes $I$ 10× smaller, so cable heating $P_{\text{loss}}=I^2R$ falls by 100×. High voltage therefore cuts transmission loss dramatically; transformers at substations step it back down for homes.</li>
+        <li class="zh"><strong>为何高压输电？</strong>给定功率 $P=VI$，电压升高 10 倍则电流降为 1/10，线路发热 $P_{\text{loss}}=I^2R$ 降为 1/100。高压大幅降低输电损耗；变电站再用变压器降压入户。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="comic">
+      <div class="k"><span class="en">05 · Concept comic</span><span class="zh">05 · 概念漫画</span></div>
+      <h2><span class="en">Flux changes, current follows</span><span class="zh">磁通一变，电流就跟</span></h2>
+      <div class="comic"><div class="cgrid">
+        <div class="panel"><span class="num">1</span><svg viewBox="0 0 200 156" role="img" aria-label="Magnet into coil">
+          <rect width="200" height="156" fill="#fff7ed"/>
+          <g transform="rotate(-12 62 78)"><rect x="34" y="62" width="52" height="32" rx="5" fill="#3b82f6" stroke="#1e3a8a" stroke-width="2.2"/><rect x="86" y="62" width="22" height="32" rx="4" fill="#ef4444" stroke="#7f1d1d" stroke-width="2.2"/><text x="92" y="84" font-size="14" font-weight="700" fill="#fff">N</text></g>
+          <ellipse cx="142" cy="78" rx="16" ry="38" fill="none" stroke="#b45309" stroke-width="4"/>
+          <ellipse cx="150" cy="78" rx="16" ry="38" fill="none" stroke="#d97706" stroke-width="3"/>
+          <path d="M70 108 q30 18 62 2" fill="none" stroke="#f59e0b" stroke-width="2" marker-end="url(#a4)"/>
+          <text x="128" y="30" class="lab" fill="#92400e">v →</text>
+          <text x="16" y="148" class="lab" fill="#334155">1 · Move magnet in: flux changes.</text>
+        </svg></div>
+        <div class="panel"><span class="num">2</span><svg viewBox="0 0 200 156" role="img" aria-label="Lenz opposition">
+          <rect width="200" height="156" fill="#eff6ff"/>
+          <rect x="50" y="42" width="44" height="72" rx="6" fill="#ef4444" stroke="#7f1d1d" stroke-width="2.4"/><text x="72" y="86" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">N</text>
+          <path d="M112 78 q22 -18 40 0" fill="none" stroke="#f59e0b" stroke-width="2.4"/><path d="M140 70 l12 8 -12 8" fill="#f59e0b"/>
+          <ellipse cx="164" cy="78" rx="12" ry="30" fill="none" stroke="#d97706" stroke-width="4"/>
+          <path d="M30 78 h-16 M36 70 l-10 8 10 8" fill="none" stroke="#1d4ed8" stroke-width="2.4"/>
+          <text x="14" y="28" class="lab" fill="#1e3a8a">induced N repels</text>
+          <text x="16" y="148" class="lab" fill="#334155">2 · Lenz: oppose the change.</text>
+        </svg></div>
+        <div class="panel"><span class="num">3</span><svg viewBox="0 0 200 156" role="img" aria-label="Rotating coil generator">
+          <rect width="200" height="156" fill="#f0fdf4"/>
+          <g stroke="#94a3b8" stroke-width="1.4"><path d="M30 38 H170 M30 50 H170 M30 106 H170 M30 118 H170"/></g>
+          <g fill="#64748b"><path d="M40 50 l-5 -8 h10 z M80 50 l-5 -8 h10 z M120 50 l-5 -8 h10 z M160 50 l-5 -8 h10 z"/></g>
+          <g transform="rotate(24 100 78)"><rect x="62" y="60" width="76" height="38" rx="6" fill="#fde68a" stroke="#92400e" stroke-width="2.4"/><path d="M76 60 V98 M100 60 V98 M124 60 V98" stroke="#b45309" stroke-width="1.8"/></g>
+          <path d="M100 78 m-46 0 a46 46 0 0 1 30 -43" fill="none" stroke="#16a34a" stroke-width="2.4" marker-end="url(#a4)"/>
+          <text x="14" y="26" class="lab" fill="#166534">ε = NBAω sin ωt</text>
+          <text x="16" y="148" class="lab" fill="#334155">3 · Spin a coil → AC sinusoid.</text>
+        </svg></div>
+        <div class="panel"><span class="num">4</span><svg viewBox="0 0 200 156" role="img" aria-label="Transformer">
+          <rect width="200" height="156" fill="#faf5ff"/>
+          <rect x="54" y="44" width="24" height="72" rx="5" fill="#fbbf24" stroke="#92400e" stroke-width="2.2"/>
+          <rect x="122" y="44" width="24" height="72" rx="5" fill="#fbbf24" stroke="#92400e" stroke-width="2.2"/>
+          <rect x="70" y="50" width="60" height="12" rx="3" fill="#9ca3af" stroke="#374151" stroke-width="1.8"/>
+          <rect x="70" y="98" width="60" height="12" rx="3" fill="#9ca3af" stroke="#374151" stroke-width="1.8"/>
+          <path d="M66 38 C40 38 40 122 66 122" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+          <path d="M134 38 C160 38 160 122 134 122" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+          <text x="16" y="30" class="lab" fill="#7c2d12">Vp Ip</text><text x="138" y="30" class="lab" fill="#1e3a8a">Vs Is</text>
+          <text x="16" y="148" class="lab" fill="#334155">4 · Vs/Vp = Ns/Np.</text>
+        </svg></div>
+      </div>
+      <div class="cbar"><span class="ctitle"><span class="en"> Faraday + Lenz = generator</span><span class="zh">法拉第 + 楞次 = 发电机</span></span><span class="ccap"><span class="en">Flux change makes emf; the minus sign means the induced current always fights the change, so energy is conserved. Spin a coil and the flux changes sinusoidally, giving AC — then transformers trade voltage for current.</span><span class="zh">磁通变化产生电动势；负号表示感应电流总在反抗变化，因此能量守恒。转动线圈使磁通正弦变化，得到交流——变压器再用电压换电流。</span></span></div>
+      </div>
+    </section>
+
+    <section class="lab" id="lab1">
+      <div class="labhead"><div class="labnum">01</div><div class="labt">
+        <div class="labk"><span class="en">Interactive Lab · Rod on rails</span><span class="zh">互动实验 · 导轨上的金属棒</span></div>
+        <h3><span class="en">Slide the rod across a field — emf $=BLv$, current follows, and a force resists you</span><span class="zh">让棒横切磁场——电动势 $=BLv$，产生电流，还有阻力阻碍你</span></h3>
+        <p><span class="en">A rod of length $L$ moves on rails in a uniform field $B$ into the page (×). The changing area changes flux, giving $\varepsilon=BLv$ and induced current $I=\varepsilon/R$. The ammeter gets more current for larger $B$, $v$ or $L$.</span><span class="zh">长 $L$ 的金属棒在垂直向里的匀强磁场 B 中沿导轨运动。面积变化使磁通变化，$\varepsilon=BLv$，感应电流 $I=\varepsilon/R$。$B$、$v$、$L$ 越大，电流越大。</span></p>
+      </div></div>
+      <div class="stagewrap"><div class="stage"><canvas id="cv1"></canvas>
+        <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b1e">ε = 0.60 V</span><span class="badge green" id="b1I">I = 0.30 A</span></div>
+      </div></div>
+      <div class="controls">
+        <div class="ctl"><label>$B$ / T</label><input id="l1B" type="range" min="0.1" max="1.0" step="0.05" value="0.30"><span class="v" id="l1Bv">0.30</span></div>
+        <div class="ctl"><label>$v$ / m s⁻¹</label><input id="l1v" type="range" min="0" max="10" step="0.5" value="4.0"><span class="v" id="l1vv">4.0</span></div>
+        <div class="ctl"><label>$L$ / m</label><input id="l1L" type="range" min="0.1" max="1.0" step="0.05" value="0.50"><span class="v" id="l1Lv">0.50</span></div>
+        <div class="ctl"><label>$R$ / Ω</label><input id="l1R" type="range" min="0.5" max="10" step="0.5" value="2.0"><span class="v" id="l1Rv">2.0</span></div>
+        <button type="button" class="lbtn amber" id="l1play">❚❚ Pause</button>
+        <button type="button" class="lbtn ghost" id="l1rev">Reverse</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$\varepsilon=BLv$</div><div class="rv" id="l1re">0.60 <small>V</small></div></div>
+        <div class="ro"><div class="rl">$I=\varepsilon/R$</div><div class="rv" id="l1rI">0.30 <small>A</small></div></div>
+        <div class="ro"><div class="rl">$P=I^2R$</div><div class="rv" id="l1rP">0.18 <small>W</small></div></div>
+        <div class="ro accent"><div class="rl">$F_{\text{opp}}=BIL$</div><div class="rv" id="l1rF">0.045 <small>N</small></div></div>
+      </div>
+      <div class="labnote"><span class="en">The sign of the emf swaps when the rod reverses (or the field flips). The opposing force makes you do exactly $P=Fv$ of mechanical work to keep the rod moving at constant speed.</span><span class="zh">棒反向（或磁场反向）时电动势符号改变。阻力使你恰以 $P=Fv$ 的机械功率维持棒匀速运动。</span></div>
+    </section>
+
+    <section class="lab" id="lab2">
+      <div class="labhead"><div class="labnum">02</div><div class="labt">
+        <div class="labk"><span class="en">Interactive Lab · AC generator</span><span class="zh">互动实验 · 交流发电机</span></div>
+        <h3><span class="en">Tune $B$, $N$, $A$ and $\omega$ — watch the coil turn and trace the sinusoidal emf live</span><span class="zh">调 $B$、$N$、$A$、$\omega$——看线圈转动并实时绘出正弦电动势</span></h3>
+        <p><span class="en">$\varepsilon=\varepsilon_0\sin\omega t$ with $\varepsilon_0=NBA\omega$. The trace shows one and a half cycles of output; the marker shows the emf at the coil's current angle. $V_{\text{rms}}=\varepsilon_0/\sqrt2$.</span><span class="zh">$\varepsilon=\varepsilon_0\sin\omega t$，$\varepsilon_0=NBA\omega$。曲线显示 1.5 个周期；标记显示线圈当前角度对应的电动势。$V_{\text{rms}}=\varepsilon_0/\sqrt2$。</span></p>
+      </div></div>
+      <div class="stagewrap"><div class="stage"><canvas id="cv2"></canvas>
+        <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b2pk">ε₀ = 113 V</span><span class="badge green" id="b2rms">V_rms = 80.0 V</span></div>
+      </div></div>
+      <div class="controls">
+        <div class="ctl"><label>$B$ / T</label><input id="l2B" type="range" min="0.1" max="1.0" step="0.05" value="0.30"><span class="v" id="l2Bv">0.30</span></div>
+        <div class="ctl"><label>$N$ <span class="en">turns</span><span class="zh">匝</span></label><input id="l2N" type="range" min="50" max="500" step="10" value="200"><span class="v" id="l2Nv">200</span></div>
+        <div class="ctl"><label>$A$ / m²</label><input id="l2A" type="range" min="0.005" max="0.050" step="0.005" value="0.020"><span class="v" id="l2Av">0.020</span></div>
+        <div class="ctl"><label>$f$ / Hz</label><input id="l2f" type="range" min="5" max="60" step="1" value="15"><span class="v" id="l2fv">15</span></div>
+        <button type="button" class="lbtn amber" id="l2play">❚❚ Pause</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$\omega=2\pi f$</div><div class="rv" id="l2rw">94.2 <small>rad s⁻¹</small></div></div>
+        <div class="ro"><div class="rl">$\varepsilon_0=NBA\omega$</div><div class="rv" id="l2rpk">113 <small>V</small></div></div>
+        <div class="ro"><div class="rl">$V_{\text{rms}}=\varepsilon_0/\sqrt2$</div><div class="rv" id="l2rrms">80.0 <small>V</small></div></div>
+        <div class="ro accent"><div class="rl">$\varepsilon$ <span class="en">now</span><span class="zh">当前</span></div><div class="rv" id="l2rnow">0 <small>V</small></div></div>
+      </div>
+      <div class="labnote"><span class="en">Notice: doubling $f$ doubles $\omega$, so both the peak and the oscillation rate double. When the coil is vertical (plane ⊥ field) flux is max but emf is zero; when horizontal, emf peaks.</span><span class="zh">注意：$f$ 加倍则 $\omega$ 加倍，峰值与振荡速率都加倍。线圈竖直（⊥磁场）时磁通最大但电动势为零；水平时电动势最大。</span></div>
+    </section>
+
+    <section class="lab" id="lab3">
+      <div class="labhead"><div class="labnum">03</div><div class="labt">
+        <div class="labk"><span class="en">Interactive Lab · Transformer</span><span class="zh">互动实验 · 变压器</span></div>
+        <h3><span class="en">Change the turns ratio — trade voltage for current while power stays fixed</span><span class="zh">改变匝数比——在功率不变下用电压换电流</span></h3>
+        <p><span class="en">Ideal transformer: $V_s/V_p=N_s/N_p$ and $V_pI_p=V_sI_s$. Set the primary rms voltage and both turn numbers; the secondary lamp brightness tracks the output power. A non-ideal coupling slider adds loss.</span><span class="zh">理想变压器：$V_s/V_p=N_s/N_p$，$V_pI_p=V_sI_s$。设初级有效电压与两侧匝数；次级灯泡亮度随输出功率变化。耦合效率滑块可加入损耗。</span></p>
+      </div></div>
+      <div class="stagewrap"><div class="stage"><canvas id="cv3"></canvas>
+        <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b3v">V_s = 46 V</span><span class="badge green" id="b3i">I_s = 2.00 A</span></div>
+      </div></div>
+      <div class="controls">
+        <div class="ctl"><label>$V_p$ / V <span class="en">(rms)</span><span class="zh">（有效）</span></label><input id="l3Vp" type="range" min="100" max="250" step="5" value="230"><span class="v" id="l3Vpv">230</span></div>
+        <div class="ctl"><label>$N_p$</label><input id="l3Np" type="range" min="100" max="2000" step="50" value="1000"><span class="v" id="l3Npv">1000</span></div>
+        <div class="ctl"><label>$N_s$</label><input id="l3Ns" type="range" min="50" max="2000" step="50" value="200"><span class="v" id="l3Nsv">200</span></div>
+        <div class="ctl"><label>$R_L$ / Ω</label><input id="l3R" type="range" min="5" max="100" step="5" value="23"><span class="v" id="l3Rv">23</span></div>
+        <div class="ctl"><label>$\eta$ / %</label><input id="l3eta" type="range" min="60" max="100" step="1" value="100"><span class="v" id="l3etav">100</span></div>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$V_s=V_pN_s/N_p$</div><div class="rv" id="l3rVs">46.0 <small>V</small></div></div>
+        <div class="ro"><div class="rl">$I_s=V_s/R_L$</div><div class="rv" id="l3rIs">2.00 <small>A</small></div></div>
+        <div class="ro"><div class="rl">$I_p=P_{\text{out}}/(\eta V_p)$</div><div class="rv" id="l3rIp">0.40 <small>A</small></div></div>
+        <div class="ro accent"><div class="rl">$P_{\text{out}}=V_sI_s$</div><div class="rv" id="l3rP">92.0 <small>W</small></div></div>
+      </div>
+      <div class="labnote"><span class="en">Step-down: $V_s&lt;V_p$, $I_s&gt;I_p$; step-up does the reverse. For fixed load $R_L$, raising $N_s/N_p$ raises $V_s$ but the primary current drops to keep $P_{\text{out}}$ consistent (with $\eta=100\%$).</span><span class="zh">降压：$V_s&lt;V_p$、$I_s&gt;I_p$；升压反之。固定负载 $R_L$ 时，增大 $N_s/N_p$ 提高 $V_s$，但初级电流下降以保持输出功率一致（$\eta=100\%$）。</span></div>
+    </section>
+
+    <section class="lab" id="lab4">
+      <div class="labhead">
+        <div class="labnum">04</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Required practical: magnet falling through a coil</span><span class="zh">互动实验 · 必做实验：磁铁穿过线圈的感应电动势</span></div>
+          <h3><span class="en">Drop a magnet through a coil — record the peak emf against the speed, fit $\varepsilon_{\text{peak}}\propto v$</span><span class="zh">让磁铁穿过线圈——记录峰值电动势与速度，拟合 $\varepsilon_{\text{peak}}\propto v$</span></h3>
+          <p><span class="en">Released from height $h$, the magnet reaches the coil at $v=\sqrt{2gh}$. Faraday's law gives $\varepsilon=-N\,\Delta\Phi/\Delta t$: faster magnet → larger rate of change of flux → taller, narrower pulse (the total flux change is the same). Record $(v,\varepsilon_{\text{peak}})$ for several heights and fit a straight line through the origin: the gradient is proportional to $N$.</span><span class="zh">从高度 $h$ 释放的磁铁到达线圈时速度 $v=\sqrt{2gh}$。法拉第定律 $\varepsilon=-N\,\Delta\Phi/\Delta t$：磁铁越快 → 磁通变化率越大 → 脉冲更高更窄（总磁通变化不变）。在几个高度记录 $(v,\varepsilon_{\text{peak}})$，用过原点直线拟合：斜率正比于匝数 $N$。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv4"></canvas>
+          <div class="overlay"><span class="badge amber" id="b4ep">ε_peak = 0.565 V</span><span class="badge green" id="b4sl">slope = 0.329 V s m⁻¹</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label><span class="en">Turns $N$</span><span class="zh">匝数 $N$</span></label><input id="l4N" type="range" min="100" max="600" step="20" value="400"><span class="v" id="l4Nv">400</span></div>
+        <div class="ctl"><label><span class="en">Release height $h$</span><span class="zh">释放高度 $h$</span> / cm</label><input id="l4h" type="range" min="5" max="45" step="1" value="15"><span class="v" id="l4hv">15</span></div>
+        <button type="button" class="lbtn amber" id="l4run">▶ <span class="en">Drop</span><span class="zh">释放</span></button>
+        <button type="button" class="lbtn" id="l4rec">● <span class="en">Record $(v,\varepsilon)$</span><span class="zh">记录 $(v,\varepsilon)$</span></button>
+        <button type="button" class="lbtn ghost" id="l4clear">Clear</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">Speed at coil $v=\sqrt{2gh}$</span><span class="zh">到达线圈的速度 $v=\sqrt{2gh}$</span></div><div class="rv" id="l4rv">1.72 <small>m s⁻¹</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Peak emf $\varepsilon_{\text{peak}}$</span><span class="zh">峰值电动势 $\varepsilon_{\text{peak}}$</span></div><div class="rv" id="l4re">0.565 <small>V</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Flux linkage swing $2NAB$</span><span class="zh">磁链摆幅 $2NAB$</span></div><div class="rv" id="l4rF">19.2 <small>mWb</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">Fitted gradient $\varepsilon/v$</span><span class="zh">拟合斜率 $\varepsilon/v$</span></div><div class="rv" id="l4rsl">—</div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> coil area $A=3.0$ cm², magnet $B=0.08$ T across a transit width $w=2.5$ cm; the transit gives $\varepsilon_{\text{peak}}\approx0.858\,NABv/w$. With $N=400$ the gradient should be $0.329$ V per m s⁻¹. <b>Do it yourself:</b> at $N=400$ drop from $h=5,10,20,40$ cm, record each $(v,\varepsilon_{\text{peak}})$, then plot $\varepsilon_{\text{peak}}$ against $v$: the points fall on a straight line through the origin — evidence that $\varepsilon\propto\Delta\Phi/\Delta t$. Repeat for another $N$ (clear first) and compare gradients.</span><span class="zh"><b>实验逻辑：</b>线圈面积 $A=3.0$ cm²、磁铁在宽度 $w=2.5$ cm 内提供 $B=0.08$ T；穿过时 $\varepsilon_{\text{peak}}\approx0.858\,NABv/w$。$N=400$ 时斜率应为 $0.329$ V /(m s⁻¹)。<b>自己动手：</b>$N=400$ 下从 $h=5、10、20、40$ cm 释放，记录各组 $(v,\varepsilon_{\text{peak}})$，作 $\varepsilon_{\text{peak}}$–$v$ 图：各点落在过原点的直线上——证明 $\varepsilon\propto\Delta\Phi/\Delta t$。换一个 $N$（先 Clear）比较斜率。</span></div>
+    </section>
+
+    <section class="card" id="derive">
+      <div class="k"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></div>
+      <h2><span class="en">Flux, Faraday's minus sign, AC peak/rms and the turns ratio</span><span class="zh">磁通、法拉第负号、交流峰值/有效值与匝数比</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Derivation, line by line</span><span class="zh">逐步推导</span></h4><ol><li><span class="en">Flux through one turn: $Φ=BA\cosθ$; for $N$ turns the flux linkage is $NΦ$.</span><span class="zh">单匝磁通 $Φ=BA\cosθ$；$N$ 匝磁链 $NΦ$。</span></li><li><span class="en">Faraday: $ε=-N\dfrac{\Delta Φ}{\Delta t}$ (minus = Lenz: induced emf opposes the flux change).</span><span class="zh">法拉第：$ε=-N\dfrac{\Delta Φ}{\Delta t}$（负号 = 楞次：感应电动势阻碍磁通变化）。</span></li><li><span class="en">Motional emf: a rod $L$ moving at $v$⊥$B$ sweeps area $Lv\Delta t$, so $\Delta Φ=BLv\Delta t$ → $ε=BLv$.</span><span class="zh">动生电动势：长 $L$ 的棒以 $v$⊥$B$ 扫过面积 $Lv\Delta t$，$\Delta Φ=BLv\Delta t$ → $ε=BLv$。</span></li><li><span class="en">Generator coil rotating at $ω$: $Φ=NBA\cosωt$ → $ε=NBAω\sinωt$, peak $ε_0=NBAω$; since $P∝V²$ and $\langle\sin²\rangle=\tfrac12$, $V_{\rm rms}=V_0/√2$.</span><span class="zh">线圈以 $ω$ 转动：$Φ=NBA\cosωt$ → $ε=NBAω\sinωt$，峰值 $ε_0=NBAω$；由 $P∝V²$、$\langle\sin²\rangle=\tfrac12$ 得 $V_{\rm rms}=V_0/√2$。</span></li></ol></div>
+        <div class="mini"><h4><span class="en">Using the formulas &amp; avoiding slips</span><span class="zh">公式用法与易错点</span></h4><ul><li><span class="en">An emf exists only while flux <em>changes</em>; static magnet near a stationary coil gives $ΔΦ=0$ → $ε=0$.</span><span class="zh">只有磁通<em>变化</em>才有电动势；静止磁铁与静止线圈 $ΔΦ=0$ → $ε=0$。</span></li><li><span class="en">Keep $N$ in Faraday's law; a 200-turn coil gets 200× the single-turn emf.</span><span class="zh">法拉第定律别漏 $N$；200 匝是单匝的 200 倍。</span></li><li><span class="en">Transformers need AC (changing flux); ideal $V_s/V_p=N_s/N_p$, $V_pI_p=V_sI_s$ — step-up raises $V$ but lowers $I$.</span><span class="zh">变压器需交流（变化磁通）；理想 $V_s/V_p=N_s/N_p$，$V_pI_p=V_sI_s$——升压升高 $V$ 但降低 $I$。</span></li><li><span class="en">For a graph of $Φ$–$t$: emf = − gradient; maximum slope gives maximum $|ε|$, zero slope gives zero emf.</span><span class="zh">$Φ$–$t$ 图：电动势 = −斜率；斜率最大时 $|ε|$ 最大，水平时为零。</span></li></ul></div>
+      </div>
+      <div class="eq"><span>$$\Phi=BA\cos\theta,\quad \varepsilon=-N\frac{\Delta\Phi}{\Delta t},\quad \varepsilon=BLv,\quad \varepsilon=NBA\omega\sin\omega t,\quad V_{\rm rms}=\frac{V_0}{\sqrt2},\quad \frac{V_s}{V_p}=\frac{N_s}{N_p},\quad V_pI_p=V_sI_s$$</span><span class="tag">derivation chain</span></div>
+      <p><span class="en">Two quick checks — cover the answer, solve, then compare.</span><span class="zh">两道即时自检——先遮住答案自己算，再对照。</span></p>
+      <div class="qlist"><div class="q"><div class="qhead"><span class="qno">C1</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A 150-turn coil of area 0.012 m² lies perpendicular to a field that increases uniformly from 0.10 T to 0.50 T in 0.20 s. Find the average induced emf.</span><span class="zh">150 匝、面积 0.012 m² 的线圈垂直于磁场，磁场在 0.20 s 内由 0.10 T 均匀增至 0.50 T。求平均感应电动势。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$\DeltaΦ=A\Delta B=0.012(0.40)=4.8\times10^{-3}$ Wb; $ε=N\DeltaΦ/\Delta t=150(4.8\times10^{-3})/0.20=3.6$ V.</span><span class="zh">$ΔΦ=4.8\times10^{-3}$ Wb；$ε=3.6$ V。</span></p></div></details></div><div class="q"><div class="qhead"><span class="qno">C2</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A generator has 200 turns, area 0.030 m², $B=0.25$ T, rotating at 50 Hz. Find $ω$, peak emf and rms emf.</span><span class="zh">发电机 200 匝、面积 0.030 m²，$B=0.25$ T，50 Hz。求 $ω$、峰值与有效值。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$ω=2π(50)=314$ rad s⁻¹; $ε_0=NBAω=200(0.25)(0.030)(314)=471$ V; $V_{\rm rms}=471/√2=333$ V.</span><span class="zh">$ω=314$ rad s⁻¹；$ε_0=471$ V；$V_{\rm rms}=333$ V。</span></p></div></details></div></div>
+    </section>
+
+    <section class="card bookex" id="bookex">
+      <div class="k"><span class="en">Allum · Worked examples</span><span class="zh">教材例题</span></div>
+      <h2><span class="en">The book's own worked examples</span><span class="zh">书中例题原解</span></h2>
+      <p><span class="en">All five HL worked examples from <em>Physics for the IB Diploma</em> (Allum, 3rd ed.), kept in the book's order, data and method — motional emf across a moving conductor, qualitative graph changes, flux and flux linkage of a tilted loop, a rod on rails, and a coil entering and flipping in a field.</span><span class="zh">《Physics for the IB Diploma》（Allum，第 3 版）本节全部 5 道 HL 例题，保留原书顺序、数据与解法——运动导体上的动生电动势、图像变化的定性判断、倾斜线圈的磁通与磁链、导轨上的金属棒、线圈进入磁场与翻转。</span></p>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example D4.1</span><span class="bexpage">p. 490</span></div>
+        <div class="bexq">
+          <p><span class="en">Calculate the induced emf produced across a $23.0$ cm long conductor moving at $98.0$ cm s⁻¹ perpendicularly across a magnetic field of strength $120$ μT.</span><span class="zh">一根长 $23.0$ cm 的导体以 $98.0$ cm s⁻¹ 垂直于 $120$ μT 的磁场运动，求导体两端产生的感应电动势。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p>$\varepsilon=BvL=(120\times10^{-6})\times0.98\times0.23=2.7\times10^{-5}$ V</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">For a straight conductor moving perpendicular to a uniform field, $\varepsilon=BvL$ (the book's equation $\varepsilon=NBvL$ with $N=1$). Convert cm → m and μT → T first; only the component of velocity perpendicular to $B$ contributes.</span><span class="zh">直导体垂直于匀强磁场运动时 $\varepsilon=BvL$（书中 $\varepsilon=NBvL$ 取 $N=1$）。先换算 cm → m、μT → T；只有垂直于 $B$ 的速度分量起作用。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example D4.2</span><span class="bexpage">p. 492</span></div>
+        <div class="bexq">
+          <p><span class="en">Consider Figure D4.10. Describe how the graph would change if the: <b>a</b> polarity of the magnet was reversed <b>b</b> magnet was dropped from a greater height?</span><span class="zh">参看图 D4.10。说明下列情况下图像如何变化：<b>a</b> 磁铁极性反转；<b>b</b> 磁铁从更高的高度落下。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> <span class="en">The graph would be inverted.</span><span class="zh">图像上下反转（电动势符号相反）。</span></p>
+          <p><span class="part">b</span> <span class="en">The peaks would be higher and their durations reduced.</span><span class="zh">峰值更高，持续时间更短。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Reversing the magnet reverses the flux change, so Lenz's law flips the sign of $\varepsilon$. Dropping from a greater height raises $v=\sqrt{2gh}$, so the rate of change of flux $N\,\Delta\Phi/\Delta t$ is larger (taller peak) but the magnet crosses the coil faster (shorter duration); the area under the curve, the total flux change, stays the same.</span><span class="zh">磁铁极性反转使磁通变化反向，由楞次定律电动势变号。落点更高则 $v=\sqrt{2gh}$ 更大，磁通变化率 $N\,\Delta\Phi/\Delta t$ 更大（峰值更高），但穿过线圈更快（持续时间更短）；曲线下面积（总磁通变化）不变。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example D4.3</span><span class="bexpage">p. 497</span></div>
+        <div class="bexq">
+          <p><span class="en"><b>a</b> Calculate the magnetic flux in a square loop of wire of sides $6.2$ cm when it is placed at $45^\circ$ to a magnetic flux density of $4.3\times10^{-4}$ T. <b>b</b> Calculate how many turns would be needed on a coil of the same dimensions to create a flux linkage of $8.4\times10^{-4}$ Wb. <b>c</b> Determine the magnetic flux linkage in the coil if only half of it was in the magnetic field.</span><span class="zh"><b>a</b> 边长 $6.2$ cm 的正方形线圈与 $4.3\times10^{-4}$ T 的磁场成 $45^\circ$ 放置，求穿过它的磁通。 <b>b</b> 同样尺寸的线圈需要多少匝才能产生 $8.4\times10^{-4}$ Wb 的磁链？ <b>c</b> 若线圈只有一半处在磁场中，求线圈的磁链。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $\Phi=BA\cos\theta=(4.3\times10^{-4})\times(6.2\times10^{-2})^2\times\cos45^\circ=1.2\times10^{-6}$ Wb</p>
+          <p><span class="en">(1.16879… × 10⁻⁶ seen on the calculator display)</span><span class="zh">（计算器显示 1.16879…×10⁻⁶）</span></p>
+          <p><span class="part">b</span> $N\Phi=8.4\times10^{-4}$</p>
+          <p>$N=\dfrac{8.4\times10^{-4}}{1.16879\times10^{-6}}=7.2\times10^2$</p>
+          <p><span class="part">c</span> <span class="en">The magnetic flux linkage would be reduced to half ($4.2\times10^{-4}$ Wb) because the area used in the calculation is the area of the coil in the magnetic field, not the total area of the coil.</span><span class="zh">磁链减为一半（$4.2\times10^{-4}$ Wb），因为计算所用的面积是线圈位于磁场中的那部分面积，而不是线圈总面积。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">$\Phi=BA\cos\theta$ uses the area <em>inside the field</em>; flux linkage is $N\Phi$. Keep the unrounded $\Phi$ from part <b>a</b> for the division in <b>b</b> — rounding to $1.2\times10^{-6}$ would give $700$ turns instead of $720$.</span><span class="zh">$\Phi=BA\cos\theta$ 中的面积只算<em>磁场内</em>的部分；磁链为 $N\Phi$。<b>b</b> 的除法要用 <b>a</b> 中未取整的 $\Phi$——若用 $1.2\times10^{-6}$ 会得 $700$ 匝而非 $720$。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example D4.4</span><span class="bexpage">p. 498</span></div>
+        <div class="bexq">
+          <p><span class="en">Two parallel and horizontal conducting rails, which are $44$ cm apart, are placed in a uniform magnetic flux density of $8.7\times10^{-4}$ T which is acting vertically downwards, as shown in Figure D4.23. The rod moves to the right with a speed of $48$ cm s⁻¹. <b>a</b> Determine the value of the emf induced across the loop. <b>b</b> State the rate of change of magnetic flux. <b>c</b> Determine how much extra magnetic flux passes through the circuit when the rod moves $25$ cm.</span><span class="zh">两条相距 $44$ cm 的水平平行导轨处于竖直向下、$8.7\times10^{-4}$ T 的匀强磁场中（图 D4.23）。金属棒以 $48$ cm s⁻¹ 向右运动。<b>a</b> 求回路中的感应电动势。<b>b</b> 写出磁通变化率。<b>c</b> 棒移动 $25$ cm 时，有多少额外磁通穿过回路？</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $\varepsilon=BvL=(8.7\times10^{-4})\times0.48\times0.44=1.8\times10^{-4}$ V</p>
+          <p><span class="en">(1.83744 × 10⁻⁴ V seen on the calculator display)</span><span class="zh">（计算器显示 1.83744×10⁻⁴ V）</span></p>
+          <p><span class="part">b</span> $1.8\times10^{-4}$ Wb s⁻¹</p>
+          <p><span class="part">c</span> <span class="en">Increase in area $=0.25\times0.44=0.11$ m²</span><span class="zh">面积增加 $=0.25\times0.44=0.11$ m²</span></p>
+          <p><span class="en">increase in magnetic flux = increase in area × magnetic flux density</span><span class="zh">磁通增加 = 面积增加 × 磁感应强度</span></p>
+          <p>$=0.11\times(8.7\times10^{-4})=9.6\times10^{-5}$ Wb</p>
+          <p><span class="en">Alternatively: increase in magnetic flux = rate of change of magnetic flux × time</span><span class="zh">另法：磁通增加 = 磁通变化率 × 时间</span></p>
+          <p>$=(1.83744\times10^{-4})\times\left(\dfrac{0.25}{0.48}\right)=9.6\times10^{-5}$ Wb</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">For a single loop Faraday's law gives $\varepsilon=\Delta\Phi/\Delta t$, so the rate of flux change is numerically equal to the emf: $1.8\times10^{-4}$ Wb s⁻¹. Part <b>c</b> can be answered either from the extra area $Lv\Delta t$ or from emf × time — both give the same $9.6\times10^{-5}$ Wb.</span><span class="zh">单匝回路中法拉第定律 $\varepsilon=\Delta\Phi/\Delta t$，故磁通变化率在数值上等于电动势：$1.8\times10^{-4}$ Wb s⁻¹。<b>c</b> 可由增加的面积 $Lv\Delta t$ 求，也可用电动势 × 时间求——都得 $9.6\times10^{-5}$ Wb。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example D4.5</span><span class="bexpage">p. 499</span></div>
+        <div class="bexq">
+          <p><span class="en">Consider Figure D4.24. <b>a</b> Determine the average magnitude of the induced emf when a coil of $40$ turns and area $5.0$ cm² is moved from completely outside to completely inside a uniform magnetic field of strength $0.34$ T in $0.56$ s. <b>b</b> The coil is then turned upside-down (rotated $180^\circ$) in the same magnetic field, in a time of $0.29$ s. Calculate the magnitude of the induced emf.</span><span class="zh">参看图 D4.24。<b>a</b> 一个 $40$ 匝、面积 $5.0$ cm² 的线圈在 $0.56$ s 内从完全在 $0.34$ T 匀强磁场外移到完全在内，求平均感应电动势的大小。<b>b</b> 线圈随后在同一磁场中 $0.29$ s 内上下翻转（转 $180^\circ$），求感应电动势的大小。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $\varepsilon=N\dfrac{\Delta\Phi}{\Delta t}=NA\times\dfrac{\Delta B}{\Delta t}$</p>
+          <p>$=40\times(5.0\times10^{-4})\times\left(\dfrac{0.34}{0.56}\right)$</p>
+          <p>$=1.2\times10^{-2}$ V</p>
+          <p><span class="part">b</span> <span class="en">The field changes from $0.34$ T in one direction through the coil to $0.34$ T in the opposite direction. Which is an overall change of $0.68$ T.</span><span class="zh">穿过线圈的磁场从一个方向的 $0.34$ T 变为反向的 $0.34$ T，总变化量为 $0.68$ T。</span></p>
+          <p>$\varepsilon=N\dfrac{\Delta\Phi}{\Delta t}=NA\times\dfrac{\Delta B}{\Delta t}$</p>
+          <p>$=40\times(5.0\times10^{-4})\times\left(\dfrac{0.68}{0.29}\right)$</p>
+          <p>$=4.7\times10^{-2}$ V</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">A $180^\circ$ flip reverses the flux through the coil, so $\Delta B=0.68$ T $=2B$, not $0.34$ T — that is why the emf is about four times larger (double the flux change in about half the time). Convert cm² → m² ($5.0$ cm² $=5.0\times10^{-4}$ m²).</span><span class="zh">翻转 $180^\circ$ 使穿过线圈的磁通反向，故 $\Delta B=0.68$ T $=2B$ 而非 $0.34$ T——所以电动势约为 4 倍（磁通变化加倍、时间减半）。cm² → m²（$5.0$ cm² $=5.0\times10^{-4}$ m²）。</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="exam">
+      <div class="k"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></div>
+      <h2><span class="en">Induction mark-scheme habits</span><span class="zh">电磁感应题得分习惯</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Do</span><span class="zh">应该</span></h4><ol>
+          <li class="en">Use $\Phi=BA\cos\theta$ with $\theta$ from the normal; for a coil perpendicular to $B$, $\Phi=BA$.</li>
+          <li class="en">For Faraday problems, compute flux linkage $N\Phi$ at each time, then $\varepsilon=-N\Delta\Phi/\Delta t$ over the interval.</li>
+          <li class="en">State Lenz's law as "opposes the change in flux" and support with energy conservation.</li>
+          <li class="en">Use rms values in power equations; convert peak with $/\sqrt2$.</li>
+          <li class="en">Use ideal transformer ratios; if efficiency given, adjust power.</li>
+        </ol>
+        <ol class="zh"><li>用 $\Phi=BA\cos\theta$，$\theta$ 从法线量起；线圈垂直 B 时 $\Phi=BA$。</li><li>法拉第题先算各时刻磁链 $N\Phi$，再 $\varepsilon=-N\Delta\Phi/\Delta t$。</li><li>楞次定律写「阻碍磁通变化」，并援引能量守恒。</li><li>功率计算用有效值；峰值除以 $\sqrt2$ 换算。</li><li>理想变压器用匝数比；给效率时按功率修正。</li></ol></div>
+        <div class="mini"><h4><span class="en">Traps</span><span class="zh">陷阱</span></h4><ol>
+          <li class="en">Calculating emf for a stationary coil in a constant field (ΔΦ=0 → ε=0).</li>
+          <li class="en">Forgetting $N$ turns in $\varepsilon=N\Delta\Phi/\Delta t$.</li>
+          <li class="en">Using degrees in $\sin\omega t$; $\omega$ must be in rad s⁻¹.</li>
+          <li class="en">Mixing rms and peak (average power uses rms).</li>
+          <li class="en">Saying a transformer works with DC (it needs changing flux).</li>
+          <li class="en">Using $V_s/V_p=N_p/N_s$ (upside down).</li>
+        </ol>
+        <ol class="zh"><li>稳恒磁场中静止线圈算电动势（ΔΦ=0 → ε=0）。</li><li>$\varepsilon=N\Delta\Phi/\Delta t$ 漏了匝数 $N$。</li><li>$\sin\omega t$ 用度；$\omega$ 必须是 rad s⁻¹。</li><li>有效值与峰值混用（平均功率用有效值）。</li><li>说变压器能用于直流（需变化磁通）。</li><li>$V_s/V_p$ 写成 $N_p/N_s$（倒置）。</li></ol></div>
+      </div>
+      <div class="eq"><span>$$\Phi=BA\cos\theta,\quad \varepsilon=-N\frac{\Delta\Phi}{\Delta t},\quad \varepsilon=BLv,\quad \varepsilon=\varepsilon_0\sin\omega t,\quad \varepsilon_0=NBA\omega,\quad V_{\text{rms}}=\frac{V_0}{\sqrt2},\quad \frac{V_s}{V_p}=\frac{N_s}{N_p},\quad V_pI_p=V_sI_s$$</span><span class="tag">formula bank</span></div>
+    </section>
+
+    <section class="card" id="practice">
+      <div class="k"><span class="en">Practice</span><span class="zh">仿真练习</span></div>
+      <h2><span class="en">Six exam-style questions with full solutions</span><span class="zh">六道仿真题（含完整解答与评分点）</span></h2>
+      <div class="qlist">
+        <div class="q"><div class="qhead"><span class="qno">Q1</span><span class="qtag">MCQ · 1 mark</span><span class="qtag ao">AO1</span></div>
+          <div class="qtext"><p class="en">A metal rod of length 0.50 m moves at 4.0 m s⁻¹ at right angles to a uniform magnetic field of 0.30 T. What is the induced emf?</p><p class="zh">长 0.50 m 的金属棒以 4.0 m s⁻¹ 垂直于 0.30 T 匀强磁场运动，感应电动势是多少？</p>
+          <ul class="choices"><li><b>A</b> 0.30 V</li><li><b>B</b> 0.60 V</li><li><b>C</b> 1.2 V</li><li><b>D</b> 6.0 V</li></ul></div>
+          <details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans B</span></p><p class="en">$\varepsilon=BLv=(0.30)(0.50)(4.0)=0.60$ V.</p><p class="zh">$\varepsilon=0.30\times0.50\times4.0=0.60$ V。</p></div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q2</span><span class="qtag">Faraday · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">A coil of 200 turns has area 0.015 m² and lies perpendicular to a uniform magnetic field. The field increases uniformly from 0.20 T to 0.80 T in 0.10 s. (a) Calculate the change in magnetic flux through one turn. (b) Calculate the average induced emf.</p><p class="zh">200 匝线圈面积 0.015 m²，垂直于匀强磁场。磁场在 0.10 s 内由 0.20 T 均匀增至 0.80 T。(a) 求单匝磁通变化；(b) 求平均感应电动势。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $\Delta\Phi=A\Delta B=0.015(0.80-0.20)=9.0\times10^{-3}$ Wb [2].</p>
+            <p class="en">(b) $\varepsilon=N\Delta\Phi/\Delta t=200(9.0\times10^{-3})/0.10=18$ V [2].</p>
+            <p class="zh">(a) $\Delta\Phi=9.0\times10^{-3}$ Wb；(b) $\varepsilon=18$ V。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q3</span><span class="qtag">AC generator · 5 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">A generator coil has 300 turns and area 0.020 m². It rotates at 50 revolutions per second in a uniform magnetic field of 0.40 T. (a) Calculate the angular frequency. (b) Calculate the peak and rms emf. (c) State the frequency of the output.</p><p class="zh">发电机线圈 300 匝、面积 0.020 m²，在 0.40 T 匀强磁场中以 50 转/秒转动。(a) 求角频率；(b) 求电动势峰值与有效值；(c) 输出频率是多少？</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $\omega=2\pi f=2\pi(50)=314$ rad s⁻¹ [1].</p>
+            <p class="en">(b) $\varepsilon_0=NBA\omega=300(0.40)(0.020)(314)=754$ V; $V_{\text{rms}}=754/\sqrt2=533$ V [2–3].</p>
+            <p class="en">(c) 50 Hz (one cycle per revolution) [1].</p>
+            <p class="zh">(a) $\omega=314$ rad s⁻¹；(b) $\varepsilon_0=754$ V，$V_{\text{rms}}=533$ V；(c) 50 Hz。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q4</span><span class="qtag">Transformer · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">An ideal transformer has 1000 turns on the primary and 200 turns on the secondary. The primary is connected to a 230 V rms supply and the secondary delivers a current of 2.0 A. Calculate (a) the secondary voltage, (b) the primary current, (c) the power delivered.</p><p class="zh">理想变压器初级 1000 匝、次级 200 匝，初级接 230 V 有效值电源，次级输出 2.0 A 电流。求 (a) 次级电压；(b) 初级电流；(c) 输出功率。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $V_s=V_pN_s/N_p=230(200/1000)=46$ V [1–2].</p>
+            <p class="en">(b) $V_pI_p=V_sI_s$ → $I_p=46(2.0)/230=0.40$ A [1].</p>
+            <p class="en">(c) $P=V_sI_s=46(2.0)=92$ W [1].</p>
+            <p class="zh">(a) $V_s=46$ V；(b) $I_p=0.40$ A；(c) $P=92$ W。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q5</span><span class="qtag">Lenz · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">A bar magnet is pushed with its north pole first toward a coil connected to a sensitive ammeter. (a) State the polarity of the coil face nearest the magnet. (b) Explain your answer with Lenz's law. (c) Describe what the ammeter reads if the magnet is pulled away instead.</p><p class="zh">条形磁铁 N 极朝前插入与灵敏电流计相连的线圈。(a) 判断线圈靠近磁铁一端的极性；(b) 用楞次定律解释；(c) 若改为拉出磁铁，电流计如何？</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) North pole [1].</p>
+            <p class="en">(b) Approaching N pole increases flux through the coil; the induced current must oppose the increase by creating a field that repels the magnet, so the near face becomes N (induced current anticlockwise viewed from the magnet) [1–2].</p>
+            <p class="en">(c) Pulling away decreases flux; induced current reverses to attract the magnet (near face becomes S), so the ammeter deflects the opposite way [1].</p>
+            <p class="zh">(a) N 极；(b) N 极靠近使磁通增加，感应电流产生阻碍增加的磁场（排斥磁铁），故靠近端为 N 极（从磁铁看感应电流逆时针）；(c) 拉出时磁通减少，感应电流反向吸引磁铁（近端为 S），电流计反向偏转。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q6</span><span class="qtag">Explain · 4 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext"><p class="en">Explain why electrical power is transmitted across the country at very high voltage, and why transformers cannot be used with a steady direct current.</p><p class="zh">解释为什么全国输电采用很高电压，以及为什么变压器不能用于恒定直流。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">For the same power $P=VI$, raising $V$ reduces $I$ proportionally; the heating loss in the cables is $P_{\text{loss}}=I^2R$, so raising voltage 10× cuts loss 100× (for the same resistance) — much less energy wasted and thinner cables possible [2–3].</p>
+            <p class="en">A transformer relies on a changing magnetic flux to induce emf in the secondary ($\varepsilon=-N\Delta\Phi/\Delta t$). Steady DC gives constant flux and $\Delta\Phi/\Delta t=0$, so no secondary emf [1–2].</p>
+            <p class="zh">相同功率 $P=VI$ 下，电压 $V$ 升高使电流 $I$ 成反比减小；导线发热 $P_{\text{loss}}=I^2R$，电压升 10 倍则损耗降为 1/100，大幅减少浪费且可用更细导线。变压器靠变化磁通在次级感应电动势；恒定直流磁通不变，$\Delta\Phi/\Delta t=0$，无次级电动势。</p>
+          </div></details></div>
+      </div>
+    </section>
+
+    <section class="card" id="pastpapers">
+      <div class="k"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></div>
+      <h2><span class="en">Real IB questions on electromagnetic induction</span><span class="zh">电磁感应真题</span></h2>
+      <p class="en">New-syllabus questions from the 2025–2026 papers. Click a row to preview the original question-paper PDF right here (full-screen viewer, with a new-tab link inside).</p>
+      <p class="zh">取自 2025–2026 新大纲试卷，点击任意一行即在页面内全屏预览原卷 PDF（查看器右上角也可新标签打开）。</p>
+      <div class="pplist"><a class="pp" href="../papers/2026-05_P1A_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ3 · Q30</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">30. A constant emf is induced in a conducting rod moving at right angles to a uniform magnetic field. The rod is moving to the right and the magnetic…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ2 · Q31</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">31. A ring with a radius of 5 cm rotates about a horizontal axis in a uniform magnetic field of 0.5 T. What is the angle of rotation measured from…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A HL TZ1 · Q30</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">30. A conducting ring is perpendicular to a uniform magnetic field directed out of the page. The magnitude of the magnetic field strength increases.…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A HL TZ1 · Q31</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">31. The graph shows how the magnetic flux linked through a conducting coil varies with time. The coil has only one turn. magnetic flux / Wb 4 0 0 1 2…</span></a>
+<a class="pp" href="../papers/2025-05_P1A_HL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2025-05</span><span class="code">P1A HL TZ2 · Q26</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">26. A circuit is created with a cell, two parallel conducting wires and a moveable metal rod of length L. When a uniform magnetic field B is directed…</span></a>
+<a class="pp" href="../papers/2025-11_P2_SL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P2 SL TZ1 · Q4</span><span class="mk">9 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">4. A metal conducting wire is in a region of uniform magnetic field B = 1.2 T directed into the page. There is current in the wire and the piece of…</span></a></div>
+      <p class="pastnote"><span class="en">Tip: on a $\Phi$–$t$ graph, emf is the negative gradient; a steeper slope means a larger emf. Zero slope (flat) means zero emf.</span><span class="zh">提示：$\Phi$–$t$ 图上电动势是斜率的负值；越陡电动势越大，水平段电动势为零。</span></p>
+    </section>
+
+    <nav class="pagenav" id="pagenav"><!-- PAGENAV:START -->
+<a class="pv" href="d3-motion-in-electromagnetic-fields.html"><small>← Previous · 上一节</small><span class="en">§D.3 Motion in electromagnetic fields</span><span class="zh">§D.3 电磁场中的运动</span></a>
+<a class="pv home" href="../index.html">Contents · 目录</a>
+<a class="pv next" href="e1-structure-of-the-atom.html"><small>Next · 下一节 →</small><span class="en">§E.1 Structure of the atom</span><span class="zh">§E.1 原子结构</span></a>
+<!-- PAGENAV:END --></nav>
+  </main>
+</div>
+
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../assets/ibphys.js"></script>
+<script>
+IBPInitTopic();
+
+/* ===== LAB 1 · Rod on rails ===== */
+(function(){
+  var cv=document.getElementById('cv1'), $=function(id){return document.getElementById(id)};
+  var BEl=$('l1B'), vEl=$('l1v'), LEl=$('l1L'), REl=$('l1R'), playBtn=$('l1play'), revBtn=$('l1rev');
+  var W=820, H=420;
+  var st={x:260, dir:1, playing:true, last:0};
+  function P(){return {B:+BEl.value, v:+vEl.value*(+revBtn.dataset.rev?1:1), L:+LEl.value, R:+REl.value};}
+  function calc(){
+    var p=P(), signedV=p.v*(st.dir);
+    var emf=p.B*p.L*signedV, I=emf/p.R, Pw=I*I*p.R, F=p.B*Math.abs(I)*p.L;
+    return {p:p, emf:emf, I:I, Pw:Pw, F:F};
+  }
+  function update(){
+    var q=calc(), p=q.p;
+    $('l1Bv').textContent=p.B.toFixed(2); $('l1vv').textContent=(p.v*(st.dir)).toFixed(1); $('l1Lv').textContent=p.L.toFixed(2); $('l1Rv').textContent=p.R.toFixed(1);
+    $('l1re').innerHTML=Math.abs(q.emf).toFixed(2)+' <small>V</small>';
+    $('l1rI').innerHTML=Math.abs(q.I).toFixed(2)+' <small>A</small>';
+    $('l1rP').innerHTML=q.Pw.toFixed(2)+' <small>W</small>';
+    $('l1rF').innerHTML=q.F.toFixed(3)+' <small>N</small>';
+    $('b1e').textContent='ε = '+Math.abs(q.emf).toFixed(2)+' V';
+    $('b1I').textContent='I = '+Math.abs(q.I).toFixed(2)+' A';
+    playBtn.textContent=st.playing?'❚❚ '+IBP.t('Pause','暂停'):'▶ '+IBP.t('Play','播放');
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc(), p=q.p;
+    var yTop=150, yBot=290, xRailL=170, xRailR=680;
+    // rails
+    c.strokeStyle='rgba(148,163,184,.8)'; c.lineWidth=4; c.lineCap='round';
+    c.beginPath(); c.moveTo(xRailL,yTop); c.lineTo(xRailR,yTop); c.moveTo(xRailL,yBot); c.lineTo(xRailR,yBot); c.stroke(); c.lineCap='butt';
+    // resistor on left
+    c.strokeStyle='#fbbf24'; c.lineWidth=3;
+    c.beginPath(); c.moveTo(xRailL,yTop); c.lineTo(xRailL,198); c.lineTo(xRailL-18,204); c.lineTo(xRailL+18,216); c.lineTo(xRailL-12,226); c.lineTo(xRailL,232); c.lineTo(xRailL,yBot); c.stroke();
+    IBP.label(c, 'R = '+p.R.toFixed(1)+' Ω', xRailL-28, 218, {color:'#fde68a',size:12,align:'right'});
+    // field into page
+    c.fillStyle='rgba(96,165,250,.32)'; c.font='700 13px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle';
+    for(var ix=210;ix<=xRailR-20;ix+=52) for(var iy=yTop+30;iy<=yBot-22;iy+=44) c.fillText('×', ix, iy);
+    // rod
+    var rx=Math.min(xRailR-20, Math.max(xRailL+30, st.x));
+    var grad=c.createLinearGradient(rx-6,0,rx+6,0); grad.addColorStop(0,'#fde68a'); grad.addColorStop(0.5,'#f59e0b'); grad.addColorStop(1,'#b45309');
+    c.strokeStyle=grad; c.lineWidth=9; c.lineCap='round'; c.beginPath(); c.moveTo(rx,yTop-10); c.lineTo(rx,yBot+10); c.stroke(); c.lineCap='butt';
+    // rod motion arrow
+    if(p.v>0.01){
+      var d=st.dir;
+      IBP.arrow(c, rx, yTop-36, rx+d*56, yTop-36, '#6ee7b7', 2.6, 9);
+      IBP.label(c, 'v = '+(p.v*d).toFixed(1)+' m s⁻¹', rx+d*64, yTop-38, {color:'#6ee7b7',size:12,align:d>0?'left':'right'});
+    }
+    // opposing force arrow
+    if(Math.abs(q.I)>0.001){
+      var fd=-st.dir;
+      IBP.arrow(c, rx, yBot+34, rx+fd*50, yBot+34, '#fb7185', 2.6, 9);
+      IBP.label(c, 'F = BIL', rx+fd*58, yBot+36, {color:'#fda4af',size:12,align:fd>0?'left':'right'});
+    }
+    // current direction arrows on rails
+    if(Math.abs(q.I)>0.001){
+      var curRight = q.emf<0 ? true : false; // just display direction consistent with sign: rod moving right => flux up? show arrows
+      var dirRail = (st.dir>0) ? -1 : 1;
+      IBP.arrow(c, 450, yTop+(dirRail<0?-9:9), 450+dirRail*40, yTop+(dirRail<0?-9:9), '#38bdf8', 2.2, 8);
+      IBP.label(c, 'I', 450, yTop-20, {color:'#7dd3fc',size:12,align:'center'});
+    }
+    // shaded swept area behind rod
+    c.fillStyle='rgba(56,189,248,.06)'; c.fillRect(xRailL, yTop+2, rx-xRailL, yBot-yTop-4);
+    // length bracket
+    c.strokeStyle='rgba(148,163,184,.6)'; c.lineWidth=1.4;
+    c.beginPath(); c.moveTo(xRailR-24,yTop); c.lineTo(xRailR-24,yBot); c.stroke();
+    IBP.label(c, 'L = '+p.L.toFixed(2)+' m', xRailR+10, (yTop+yBot)/2, {color:'#cbd5e1',size:12,align:'left'});
+    // labels
+    IBP.label(c, 'B = '+p.B.toFixed(2)+' T  '+IBP.t('into page (×)','垂直向里（×）'), 56, 44, {color:'#cbd5e1',size:12});
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('ε = BLv = ('+p.B.toFixed(2)+')('+p.L.toFixed(2)+')('+Math.abs(p.v*(st.dir)).toFixed(1)+') = '+Math.abs(q.emf).toFixed(2)+' V', 56, H-22);
+    // ammeter circle
+    c.fillStyle='rgba(15,23,42,.7)'; c.strokeStyle='#94a3b8'; c.lineWidth=2; c.beginPath(); c.arc(xRailL-64,218,23,0,6.3); c.fill(); c.stroke();
+    IBP.label(c, 'A', xRailL-64, 218, {color:'#e2e8f0',size:14,align:'center'});
+    // needle
+    var ang=-Math.PI/2 + Math.max(-0.8,Math.min(0.8,q.emf*0.9));
+    c.strokeStyle='#f87171'; c.lineWidth=2; c.beginPath(); c.moveTo(xRailL-64,218); c.lineTo(xRailL-64+16*Math.cos(ang),218+16*Math.sin(ang)); c.stroke();
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function loop(ts){
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    if(st.playing){
+      var p=P();
+      st.x += st.dir*p.v*22*dt;
+      if(st.x>620){ st.x=620; }
+      if(st.x<210){ st.x=210; }
+      if(st.x>=620 && st.dir>0){ st.dir=-1; }
+      if(st.x<=210 && st.dir<0){ st.dir=1; }
+      update(); redraw();
+    }
+    requestAnimationFrame(loop);
+  }
+  [BEl,vEl,LEl,REl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});});
+  playBtn.addEventListener('click',function(){st.playing=!st.playing; st.last=0; update();});
+  revBtn.addEventListener('click',function(){ st.dir=-st.dir; update(); redraw(); });
+  IBP.onLang(function(){update(); redraw();});
+  update(); requestAnimationFrame(loop);
+})();
+
+/* ===== LAB 2 · AC generator ===== */
+(function(){
+  var cv=document.getElementById('cv2'), $=function(id){return document.getElementById(id)};
+  var BEl=$('l2B'), NEl=$('l2N'), AEl=$('l2A'), fEl=$('l2f'), playBtn=$('l2play');
+  var W=820, H=420;
+  var st={t:0, playing:true, last:0};
+  function P(){return {B:+BEl.value, N:+NEl.value, A:+AEl.value, f:+fEl.value};}
+  function calc(){
+    var p=P(), w=2*Math.PI*p.f, e0=p.N*p.B*p.A*w;
+    return {p:p, w:w, e0:e0, rms:e0/Math.SQRT2};
+  }
+  function update(){
+    var q=calc(), p=q.p;
+    $('l2Bv').textContent=p.B.toFixed(2); $('l2Nv').textContent=p.N; $('l2Av').textContent=p.A.toFixed(3); $('l2fv').textContent=p.f;
+    $('l2rw').innerHTML=q.w.toFixed(1)+' <small>rad s⁻¹</small>';
+    $('l2rpk').innerHTML=q.e0.toFixed(0)+' <small>V</small>';
+    $('l2rrms').innerHTML=q.rms.toFixed(1)+' <small>V</small>';
+    $('b2pk').textContent='ε₀ = '+q.e0.toFixed(0)+' V';
+    $('b2rms').textContent='V_rms = '+q.rms.toFixed(1)+' V';
+    playBtn.textContent=st.playing?'❚❚ '+IBP.t('Pause','暂停'):'▶ '+IBP.t('Play','播放');
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc(), p=q.p;
+    // trace panel right
+    var gx0=390, gx1=780, gy0=180, gyMid=262, gyAmp=62;
+    c.fillStyle='rgba(15,23,42,.45)'; c.beginPath(); c.roundRect(gx0-14, gy0-26, gx1-gx0+30, gyAmp*2+60, 12); c.fill();
+    c.strokeStyle='rgba(148,163,184,.35)'; c.lineWidth=1.3;
+    c.beginPath(); c.moveTo(gx0,gyMid); c.lineTo(gx1,gyMid); c.moveTo(gx0,gy0-8); c.lineTo(gx0,gyMid+gyAmp+12); c.stroke();
+    IBP.label(c, 'ε / V', gx0-4, gy0-36, {color:'#cbd5e1',size:11.5});
+    // waveform: theta from 0 to 3π over time window; animate phase phase0 = omega t but slow visual
+    var phase=st.t*1.6; // visual rad/s
+    // 1.5 cycles across trace
+    var cycles=1.5;
+    c.strokeStyle='#38bdf8'; c.lineWidth=2.8; c.beginPath();
+    for(var i=0;i<=240;i++){
+      var u=i/240, th=u*cycles*2*Math.PI - phase;
+      var xx=gx0+u*(gx1-gx0), yy=gyMid - (q.e0?Math.sin(th):0)*gyAmp*0.92;
+      if(i===0) c.moveTo(xx,yy); else c.lineTo(xx,yy);
+    }
+    c.stroke();
+    // marker at right edge current emf
+    var nowE=q.e0*Math.sin(-phase);
+    var mx=gx1, my=gyMid - (q.e0?Math.sin(-phase):0)*gyAmp*0.92;
+    c.fillStyle='#fbbf24'; c.beginPath(); c.arc(mx,my,6,0,6.3); c.fill();
+    IBP.label(c, nowE.toFixed(0)+' V', mx-8, my-16, {color:'#fde68a',size:11.5,align:'right'});
+    $('l2rnow').innerHTML=nowE.toFixed(0)+' <small>V</small>';
+    // generator sketch left: magnet N/S and rotating coil
+    var cx=200, cy=208, B0=150, topY=cy-62, botY=cy+62;
+    // poles
+    var gN=c.createLinearGradient(52,0,88,0); gN.addColorStop(0,'#60a5fa'); gN.addColorStop(1,'#1d4ed8');
+    c.fillStyle=gN; c.beginPath(); c.roundRect(64,cy-54,32,108,6); c.fill();
+    var gS=c.createLinearGradient(312,0,348,0); gS.addColorStop(0,'#dc2626'); gS.addColorStop(1,'#b91c1c');
+    c.fillStyle=gS; c.beginPath(); c.roundRect(304,cy-54,32,108,6); c.fill();
+    c.fillStyle='#fff'; c.font='700 15px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle';
+    c.fillText('N',80,cy); c.fillText('S',320,cy);
+    // field arrows
+    for(var y=cy-34;y<=cy+34;y+=34){
+      if(Math.abs(y-cy)<12) continue;
+      IBP.arrow(c, 104, y, 296, y, 'rgba(148,163,184,.35)', 1.4, 7);
+    }
+    // coil (rotating ellipse width depends on cos(angle))
+    var th=phase; // rotation angle
+    var cosT=Math.cos(th);
+    var coilW=52*Math.max(0.18,Math.abs(cosT));
+    c.strokeStyle='#fbbf24'; c.lineWidth=4; c.beginPath(); c.ellipse(cx,cy,coilW,58,0,0,6.3); c.stroke();
+    c.strokeStyle='rgba(251,191,36,.35)'; c.beginPath(); c.ellipse(cx,cy,52,58,0,0,6.3); c.stroke();
+    // axis
+    c.strokeStyle='rgba(226,232,240,.55)'; c.lineWidth=1.6; c.beginPath(); c.moveTo(cx-72,cy); c.lineTo(cx+72,cy); c.stroke();
+    // rotation arrow
+    c.strokeStyle='#6ee7b7'; c.lineWidth=2; c.beginPath(); c.arc(cx,cy,74,-0.9,0.5); c.stroke();
+    IBP.arrow(c, cx+74*Math.cos(0.42), cy+74*Math.sin(0.42), cx+74*Math.cos(0.55), cy+74*Math.sin(0.55), '#6ee7b7', 2, 8);
+    IBP.label(c, 'ω', cx+64, cy-46, {color:'#6ee7b7',size:12});
+    // flux lines / labels
+    IBP.label(c, IBP.t('coil plane seen edge-on at peak emf','线圈平面平行磁场时电动势最大'), 62, 56, {color:'#cbd5e1',size:11.5});
+    IBP.label(c, 'ε = NBAω sin ωt', 64, 352, {color:'#fde68a',size:13,weight:700});
+    // footer
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('ε₀ = NBAω = '+q.e0.toFixed(0)+' V   ω = 2πf = '+q.w.toFixed(1)+' rad s⁻¹   V_rms = ε₀/√2 = '+q.rms.toFixed(1)+' V', 56, H-20);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(ts){
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    if(st.playing){ st.t+=dt; redraw(); }
+    requestAnimationFrame(tick);
+  }
+  [BEl,NEl,AEl,fEl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});});
+  playBtn.addEventListener('click',function(){st.playing=!st.playing; st.last=0; update();});
+  IBP.onLang(function(){update(); redraw();});
+  update(); requestAnimationFrame(tick);
+})();
+
+/* ===== LAB 3 · Transformer ===== */
+(function(){
+  var cv=document.getElementById('cv3'), $=function(id){return document.getElementById(id)};
+  var VpEl=$('l3Vp'), NpEl=$('l3Np'), NsEl=$('l3Ns'), REl=$('l3R'), etaEl=$('l3eta');
+  var W=820, H=420;
+  function P(){return {Vp:+VpEl.value, Np:+NpEl.value, Ns:+NsEl.value, R:+REl.value, eta:+etaEl.value/100};}
+  function calc(){
+    var p=P(), Vs=p.Vp*p.Ns/p.Np, Is=Vs/p.R, Ps=Vs*Is, Pin=Ps/p.eta, Ip=Pin/p.Vp;
+    return {p:p, Vs:Vs, Is:Is, Ps:Ps, Ip:Ip, Pin:Pin, Ploss:Math.max(0,Pin-Ps)};
+  }
+  function update(){
+    var q=calc(), p=q.p;
+    $('l3Vpv').textContent=p.Vp; $('l3Npv').textContent=p.Np; $('l3Nsv').textContent=p.Ns; $('l3Rv').textContent=p.R; $('l3etav').textContent=(p.eta*100).toFixed(0);
+    $('l3rVs').innerHTML=q.Vs.toFixed(1)+' <small>V</small>';
+    $('l3rIs').innerHTML=q.Is.toFixed(2)+' <small>A</small>';
+    $('l3rIp').innerHTML=q.Ip.toFixed(2)+' <small>A</small>';
+    $('l3rP').innerHTML=q.Ps.toFixed(1)+' <small>W</small>';
+    $('b3v').textContent='V_s = '+q.Vs.toFixed(1)+' V';
+    $('b3i').textContent='I_s = '+q.Is.toFixed(2)+' A';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc(), p=q.p, cy=210;
+    // laminated core (rectangular loop)
+    c.fillStyle='rgba(148,163,184,.32)'; c.strokeStyle='rgba(203,213,225,.65)'; c.lineWidth=2;
+    c.beginPath(); c.roundRect(300,102,220,216,16); c.fill(); c.stroke();
+    c.fillStyle='rgba(2,6,23,.92)'; c.beginPath(); c.roundRect(334,136,152,148,10); c.fill(); c.stroke();
+    // core laminate lines
+    c.strokeStyle='rgba(100,116,139,.35)'; c.lineWidth=1;
+    for(var y=114;y<310;y+=9){ c.beginPath(); c.moveTo(306,y); c.lineTo(334,y); c.moveTo(486,y); c.lineTo(514,y); c.stroke(); }
+    // flux arrows in core
+    var puls=0.6+0.4*Math.sin(performance.now()/500);
+    c.strokeStyle='rgba(56,189,248,'+(0.35+0.35*puls).toFixed(2)+')'; c.lineWidth=2;
+    IBP.arrow(c, 410,110, 470,110, 'rgba(56,189,248,.6)', 2, 8);
+    IBP.arrow(c, 500,160, 500,260, 'rgba(56,189,248,.6)', 2, 8);
+    IBP.arrow(c, 410,310, 350,310, 'rgba(56,189,248,.6)', 2, 8);
+    IBP.arrow(c, 322,260, 322,160, 'rgba(56,189,248,.6)', 2, 8);
+    IBP.label(c, 'Φ', 410, 286, {color:'#7dd3fc',size:13,align:'center'});
+    // primary coil left
+    var ampP=Math.min(46, 18+p.Np/45);
+    for(var i=0;i<13;i++){
+      var yy=120+i*15;
+      c.strokeStyle='#fb7185'; c.lineWidth=3.2; c.beginPath(); c.arc(262, yy+6, 20, -Math.PI/2, Math.PI/2, false); c.stroke();
+    }
+    // secondary coil right
+    for(var i=0;i<13;i++){
+      var yy=120+i*15;
+      c.strokeStyle='#60a5fa'; c.lineWidth=3.2; c.beginPath(); c.arc(558, yy+6, 20, Math.PI/2, -Math.PI/2, true); c.stroke();
+    }
+    // AC symbol primary & lamp secondary
+    IBP.label(c, '~', 188, 122, {color:'#fda4af',size:24,align:'center'});
+    IBP.label(c, 'Vp = '+p.Vp+' V', 180, 98, {color:'#fda4af',size:12,align:'center'});
+    IBP.label(c, 'Np = '+p.Np, 210, 340, {color:'#fda4af',size:12,align:'center'});
+    IBP.label(c, 'Ns = '+p.Ns, 580, 340, {color:'#93c5fd',size:12,align:'center'});
+    IBP.label(c, 'Vs = '+q.Vs.toFixed(1)+' V', 630, 98, {color:'#93c5fd',size:12,align:'center'});
+    // lamp bulb brightness proportional to Ps (max around 2000W? clamp)
+    var bright=Math.max(0.08,Math.min(1,q.Ps/700));
+    var lampX=676, lampY=210;
+    c.strokeStyle='rgba(226,232,240,.55)'; c.lineWidth=1.8;
+    c.beginPath(); c.moveTo(596,318); c.lineTo(lampX,318); c.lineTo(lampX,244); c.moveTo(596,102); c.lineTo(lampX,102); c.lineTo(lampX,176); c.stroke();
+    var lg=c.createRadialGradient(lampX-6,lampY-8,3,lampX,lampY,34);
+    lg.addColorStop(0,'rgba(254,249,195,'+(0.35+0.65*bright).toFixed(2)+')');
+    lg.addColorStop(0.5,'rgba(251,191,36,'+(0.2+0.65*bright).toFixed(2)+')');
+    lg.addColorStop(1,'rgba(251,146,60,0)');
+    c.fillStyle=lg; c.beginPath(); c.arc(lampX,lampY,42*bright+10,0,6.3); c.fill();
+    c.fillStyle='rgba(254,243,199,'+(0.25+0.75*bright).toFixed(2)+')'; c.strokeStyle='#fbbf24'; c.lineWidth=2;
+    c.beginPath(); c.arc(lampX,lampY,22,0,6.3); c.fill(); c.stroke();
+    c.strokeStyle='#78350f'; c.lineWidth=2; c.beginPath(); c.moveTo(lampX-9,lampY+10); c.lineTo(lampX-4,lampY-4); c.lineTo(lampX,lampY+4); c.lineTo(lampX+4,lampY-4); c.lineTo(lampX+9,lampY+10); c.stroke();
+    IBP.label(c, 'R_L = '+p.R+' Ω', lampX, lampY+54, {color:'#fde68a',size:11.5,align:'center'});
+    IBP.label(c, 'η = '+(p.eta*100).toFixed(0)+'%', lampX, lampY-46, {color:'#6ee7b7',size:12,align:'center'});
+    // turns ratio display
+    IBP.label(c, IBP.t('turns ratio Ns/Np = ','匝数比 Ns/Np = ')+(p.Ns/p.Np).toFixed(3), 410, 72, {color:'#cbd5e1',size:12,align:'center'});
+    // footer
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('Vs/Vp = Ns/Np = '+(p.Ns/p.Np).toFixed(3)+'   Vs = '+q.Vs.toFixed(1)+' V   Is = '+q.Is.toFixed(2)+' A   Ip = '+q.Ip.toFixed(2)+' A   Pout = '+q.Ps.toFixed(1)+' W', 56, H-20);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(){
+    if(!document.hidden) redraw();
+    requestAnimationFrame(tick);
+  }
+  [VpEl,NpEl,NsEl,REl,etaEl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});});
+  IBP.onLang(function(){update(); redraw();});
+  update(); requestAnimationFrame(tick);
+})();
+
+/* LAB 4 · Required practical: magnet falling through a coil — peak emf vs speed */
+(function(){
+  var cv=document.getElementById('cv4'), $=function(id){return document.getElementById(id)};
+  var NEl=$('l4N'), hEl=$('l4h'), W=820, H=455;
+  var G=9.81, A=3.0e-4, B=0.08, WID=0.025, K=0.8578;
+  var runs=[];
+  function sim(N, h){
+    var hh=h/100, v=Math.sqrt(2*G*hh);
+    var ep=K*N*A*B*v/WID;
+    var flux=2*N*A*B;
+    return {N:N, h:h, hh:hh, v:v, ep:ep, flux:flux};
+  }
+  function fit(){
+    if(runs.length<2) return null;
+    var sxx=0, sxy=0;
+    runs.forEach(function(o){ sxx+=o.v*o.v; sxy+=o.v*o.ep; });
+    return sxx?sxy/sxx:null;
+  }
+  function update(){
+    var q=sim(+NEl.value, +hEl.value), m=fit();
+    $('l4Nv').textContent=(+NEl.value);
+    $('l4hv').textContent=(+hEl.value);
+    $('l4rv').innerHTML=q.v.toFixed(2)+' <small>m s⁻¹</small>';
+    $('l4re').innerHTML=q.ep.toFixed(3)+' <small>V</small>';
+    $('l4rF').innerHTML=(q.flux*1000).toFixed(1)+' <small>mWb</small>';
+    $('l4rsl').innerHTML=(m?m.toFixed(3)+' <small>V s m⁻¹</small>':'— ');
+    $('b4ep').textContent='ε_peak = '+q.ep.toFixed(3)+' V';
+    $('b4sl').textContent=m?('slope = '+m.toFixed(3)+' V s m⁻¹'):'record drops';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=sim(+NEl.value, +hEl.value), m=fit();
+    // ---------- left: tube, coil, magnet, meter ----------
+    var tx=150, topY=56, botY=424, coilY=300;
+    // tube
+    c.strokeStyle='rgba(148,163,184,.35)'; c.lineWidth=1.4;
+    c.strokeRect(tx-17, topY, 34, botY-topY);
+    c.fillStyle='rgba(148,163,184,.06)'; c.fillRect(tx-17, topY, 34, botY-topY);
+    // coil: stacked ellipses
+    var coilW=96;
+    for(var i=0;i<5;i++){
+      var yy=coilY-18+i*9;
+      c.strokeStyle='rgba(251,146,60,'+(0.55+0.1*i)+')'; c.lineWidth=2;
+      c.beginPath(); c.ellipse(tx, yy, coilW/2, 12, 0, 0, 6.3); c.stroke();
+    }
+    IBP.label(c, 'N = '+q.N+' '+IBP.t('turns','匝'), tx-coilW/2-4, coilY+2, {align:'right', color:'#fdba74', size:11.5});
+    IBP.label(c, 'A = 3.0 cm²', tx-coilW/2-4, coilY+18, {align:'right', color:'#94a3b8', size:10});
+    // release height marker
+    var y0=coilY-16-q.h*4.0; // magnet bottom start
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1; c.setLineDash([3,4]);
+    c.beginPath(); c.moveTo(tx+26, y0); c.lineTo(tx+70, y0); c.stroke();
+    c.beginPath(); c.moveTo(tx+48, y0); c.lineTo(tx+48, coilY-16); c.stroke();
+    c.setLineDash([]);
+    IBP.arrow(c, tx+48, y0, tx+48, coilY-16, 'rgba(148,163,184,.75)', 1.2, 6);
+    IBP.label(c, 'h = '+q.h+' cm', tx+76, y0+22, {color:'#cbd5e1', size:11});
+    // magnet position (animation or idle at release point)
+    var magH=34, magY;
+    if(st.drop){
+      var p=Math.min(1, st.t/st.dur);
+      var yStart=y0-magH, yEnd=botY-6;
+      magY=yStart+(yEnd-yStart)*p*p; // accelerating look
+    } else {
+      magY=y0-magH;
+    }
+    var magW=18;
+    c.fillStyle='#ef4444'; c.fillRect(tx-magW/2, magY, magW, magH/2);
+    c.fillStyle='#3b82f6'; c.fillRect(tx-magW/2, magY+magH/2, magW, magH/2);
+    c.strokeStyle='rgba(255,255,255,.35)'; c.lineWidth=1; c.strokeRect(tx-magW/2, magY, magW, magH);
+    IBP.label(c, 'N', tx, magY+magH/4+1, {align:'center', color:'#fff', size:10, weight:700});
+    IBP.label(c, 'S', tx, magY+3*magH/4, {align:'center', color:'#fff', size:10, weight:700});
+    // instantaneous emf pulse
+    var xc=(magY+magH/2)-coilY; // negative when above coil; canvas y down so above → negative
+    var a=WID*4.0/1.0; // visual width mapping px
+    var xr=xc/(WID*400); // px relative to w in metres scale: 1 m = 400 px
+    var aR=WID/1.414*400;
+    var epsInst=0;
+    if(st.drop){ epsInst=q.ep*(xr/aR)*Math.exp(0.5*(1-(xr/aR)*(xr/aR))); }
+    // coil glow
+    if(Math.abs(epsInst)>0.01){
+      var gl=Math.min(1,Math.abs(epsInst)/Math.max(0.2,q.ep));
+      var g=c.createRadialGradient(tx,coilY,6,tx,coilY,78);
+      g.addColorStop(0,'rgba(251,191,36,'+(0.35*gl)+')'); g.addColorStop(1,'rgba(251,191,36,0)');
+      c.fillStyle=g; c.beginPath(); c.arc(tx,coilY,78,0,6.3); c.fill();
+    }
+    // wires to voltmeter
+    var mx=300, my=126, mw=104, mh=86;
+    c.strokeStyle='rgba(148,163,184,.6)'; c.lineWidth=1.6;
+    c.beginPath(); c.moveTo(tx+coilW/2-6, coilY-10); c.lineTo(mx-4, coilY-10); c.lineTo(mx-4, my+mh); c.stroke();
+    c.beginPath(); c.moveTo(tx+coilW/2-6, coilY+20); c.lineTo(mx+mw/2, coilY+20); c.lineTo(mx+mw/2, my+mh); c.stroke();
+    // meter box
+    c.fillStyle='#0f172a'; c.strokeStyle='rgba(148,163,184,.45)'; c.lineWidth=1.4;
+    c.beginPath(); c.roundRect(mx, my, mw, mh, 8); c.fill(); c.stroke();
+    IBP.label(c, 'V', mx+14, my+14, {color:'#93c5fd', size:11, weight:700});
+    // dial arc
+    var cx=mx+mw/2, cy=my+mh-16, R=44;
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1.4;
+    c.beginPath(); c.arc(cx,cy,R,-Math.PI*1.32,-Math.PI*0.68); c.stroke();
+    for(var k=-3;k<=3;k++){
+      var ang=-Math.PI/2 + k*0.22;
+      c.beginPath(); c.moveTo(cx+Math.cos(ang)*(R-5), cy+Math.sin(ang)*(R-5));
+      c.lineTo(cx+Math.cos(ang)*R, cy+Math.sin(ang)*R);
+      c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=1; c.stroke();
+    }
+    var frac=Math.max(-1,Math.min(1,epsInst/1.1));
+    var na=-Math.PI/2 + frac*0.78;
+    c.strokeStyle='#f87171'; c.lineWidth=2; c.beginPath(); c.moveTo(cx,cy); c.lineTo(cx+Math.cos(na)*(R-4), cy+Math.sin(na)*(R-4)); c.stroke();
+    c.fillStyle='#f8fafc'; c.beginPath(); c.arc(cx,cy,3,0,6.3); c.fill();
+    IBP.label(c, (epsInst>=0?'+':'−')+Math.abs(epsInst).toFixed(2)+' V', cx, my+34, {align:'center', color:'#fde68a', size:12, weight:700});
+    IBP.label(c, IBP.t('centre-zero voltmeter','中心零位电压表'), cx, my+mh+14, {align:'center', color:'#94a3b8', size:10});
+
+    // ---------- right: graph ε_peak vs v ----------
+    var gx=470, gy=66, gw=318, gh=292;
+    var vmax=3.2, emax=1.1;
+    function X(v){return gx+gw*v/vmax;} function Y(e){return gy+gh-gh*e/emax;}
+    c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    for(var j=1;j<=4;j++){
+      c.strokeStyle='rgba(148,163,184,.13)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(gx,Y(j*emax/4)); c.lineTo(gx+gw,Y(j*emax/4)); c.stroke();
+      c.beginPath(); c.moveTo(X(j*vmax/4),gy); c.lineTo(X(j*vmax/4),gy+gh); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+      c.fillText((j*emax/4).toFixed(2), gx-6, Y(j*emax/4));
+      c.textAlign='center'; c.textBaseline='top';
+      c.fillText((j*vmax/4).toFixed(1), X(j*vmax/4), gy+gh+4);
+    }
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('ε_peak / V', gx+4, gy-6);
+    c.textAlign='right'; c.textBaseline='top'; c.fillText('v / m s⁻¹', gx+gw, gy+gh+20);
+    if(m){
+      var xe=Math.min(vmax, emax/m);
+      c.strokeStyle='rgba(251,191,36,.95)'; c.lineWidth=2.2;
+      c.beginPath(); c.moveTo(X(0),Y(0)); c.lineTo(X(xe),Y(m*xe)); c.stroke();
+      c.fillStyle='#fde68a'; c.font='700 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+      c.fillText('gradient = '+m.toFixed(3)+' V s m⁻¹', gx+10, gy+10);
+      c.fillStyle='#94a3b8'; c.font='600 10px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+      c.fillText(IBP.t('expected 0.858 NAB/w = '+(K*(+NEl.value)*A*B/WID).toFixed(3),'理论 0.858 NAB/w = '+(K*(+NEl.value)*A*B/WID).toFixed(3)), gx+10, gy+26);
+    }
+    runs.forEach(function(o){
+      c.fillStyle='#38bdf8'; c.beginPath(); c.arc(X(o.v),Y(o.ep),4.4,0,6.3); c.fill();
+      c.strokeStyle='rgba(15,23,42,.65)'; c.lineWidth=1; c.stroke();
+    });
+    var lx=X(q.v), ly=Y(q.ep);
+    c.strokeStyle='rgba(255,255,255,.8)'; c.lineWidth=1.3;
+    c.beginPath(); c.moveTo(lx-7,ly); c.lineTo(lx+7,ly); c.moveTo(lx,ly-7); c.lineTo(lx,ly+7); c.stroke();
+  }
+  var st={drop:false, t:0, dur:1.0, raf:0, last:0};
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(ts){
+    if(!st.last) st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    if(st.drop){
+      st.t+=dt;
+      if(st.t>=st.dur){ st.drop=false; st.t=0;
+        $('l4run').innerHTML='▶ <span class="en">Drop</span><span class="zh">释放</span>'; }
+    }
+    redraw();
+    st.raf=requestAnimationFrame(tick);
+  }
+  $('l4run').addEventListener('click',function(){
+    st.drop=true; st.t=0;
+    $('l4run').innerHTML='● <span class="en">Falling…</span><span class="zh">下落中…</span>';
+  });
+  $('l4rec').addEventListener('click',function(){
+    var q=sim(+NEl.value, +hEl.value);
+    if(!runs.some(function(o){return Math.abs(o.h-q.h)<0.01;})) runs.push(q);
+    update(); redraw();
+  });
+  $('l4clear').addEventListener('click',function(){ runs=[]; update(); redraw(); });
+  NEl.addEventListener('input',function(){ runs=[]; update(); redraw(); });
+  hEl.addEventListener('input',function(){ update(); redraw(); });
+  IBP.onLang(function(){ update(); redraw(); });
+  [5,10,20,40].forEach(function(h){ runs.push(sim(400,h)); });
+  update(); redraw(); st.raf=requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

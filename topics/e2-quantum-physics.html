@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="E">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>§E.2 Quantum physics · 量子物理 | IB DP Physics · Visual Lab</title>
+<script>(function(){try{var l=localStorage.getItem('ibphys_lang_v1');if(l==='zh'||l==='en')document.documentElement.setAttribute('data-lang',l);}catch(e){}})();</script>
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/ibphys.css">
+</head>
+<body data-theme="E">
+<header class="topbar"><div class="inner">
+  <a class="brand" href="../index.html"><span class="logo">φ</span><span><span class="bname">IB DP Physics · Visual Lab</span><br><span class="bsub">Theme E · Nuclear and quantum</span></span></a>
+  <div class="crumb"><span class="sep">/</span><span>Theme E</span><span class="sep">/</span><b>§E.2</b><span class="en">Quantum physics</span><span class="zh">量子物理</span></div>
+  <div class="spacer"></div><a class="backlink" href="../index.html">← <span class="en">Contents</span><span class="zh">目录</span></a>
+  <div class="langswitch" role="group" aria-label="Language"><button type="button" data-lang-btn="en" aria-pressed="true">EN</button><button type="button" data-lang-btn="zh" aria-pressed="false">中文</button></div>
+</div></header>
+<div class="page">
+  <aside class="sidebar"><div class="sidebox">
+    <div class="sidelabel"><span class="en">On this page</span><span class="zh">本页目录</span></div>
+    <a href="#photoelectric"><span class="en">1 · Photoelectric effect</span><span class="zh">1 · 光电效应</span></a>
+    <a href="#debroglie"><span class="en">2 · Matter waves</span><span class="zh">2 · 物质波</span></a>
+    <a href="#compton"><span class="en">3 · Compton scattering</span><span class="zh">3 · 康普顿散射</span></a>
+    <a href="#lab1"><span class="en">Lab 1 · Photoelectric effect</span><span class="zh">实验 1 · 光电效应</span></a>
+    <a href="#lab2"><span class="en">Lab 2 · Electron diffraction</span><span class="zh">实验 2 · 电子衍射</span></a>
+    <a href="#lab3"><span class="en">Lab 3 · Stopping voltage vs f</span><span class="zh">实验 3 · 遏止电压–频率</span></a>
+    <a href="#lab4"><span class="en">Lab 4 · Compton scattering</span><span class="zh">实验 4 · 康普顿散射</span></a>
+    <a href="#derive"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></a>
+      <a href="#bookex"><span class="en">Book worked examples</span><span class="zh">教材例题精解</span></a>
+      <a href="#exam"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></a>
+    <a href="#practice"><span class="en">Practice questions</span><span class="zh">仿真练习</span></a>
+    <a href="#pastpapers"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></a>
+    <div class="sidefoot"><span class="en">Book §E.2 · pp. 528–540<br>4 interactive labs · 7 exam-style questions</span><span class="zh">教材 §E.2 · 第 528–540 页<br>4 个互动实验 · 7 道仿真考题</span></div>
+  </div></aside>
+
+  <main class="maincol">
+    <section class="thero">
+      <div class="kicker"><span class="chip acc">E.2</span><span class="chip">HL only</span><span class="en">Light behaves as particles — and matter as waves</span><span class="zh">光像粒子——物质也像波</span></div>
+      <h1><span class="en">Quantum physics</span><span class="zh">量子物理</span></h1>
+      <p class="tlead"><span class="en">The photoelectric effect shows light delivers energy in indivisible packets (photons) whose energy is $hf$. De Broglie flips the idea: every particle has a wavelength $h/p$, confirmed when electrons diffract from crystals. Wave–particle duality is the rule for everything.</span><span class="zh">光电效应显示光以不可分割的能量包（光子）传递能量，每个光子能量 $hf$。德布罗意反过来：每个粒子都有波长 $h/p$，并在电子被晶体衍射时得到证实。波粒二象性是万物的法则。</span></p>
+      <div class="tmeta"><span><i></i><span class="en">Book pp. 528–540</span><span class="zh">教材 p.528–540</span></span><span><i></i><span class="en">4 labs</span><span class="zh">4 个实验</span></span><span><i></i><span class="en">6 practice questions</span><span class="zh">6 道练习</span></span><span><i></i><span class="en">2025 syllabus</span><span class="zh">2025 新大纲</span></span></div>
+    </section>
+
+    <section class="card" id="photoelectric">
+      <div class="k"><span class="en">01 · Photoelectric effect</span><span class="zh">01 · 光电效应</span></div>
+      <h2><span class="en">One photon in, one electron out — if the energy is enough</span><span class="zh">一个光子进，一个电子出——能量必须够</span></h2>
+      <p class="en">When light of frequency $f$ shines on a metal surface, electrons can be emitted. Einstein's explanation: each photon carries energy $E=hf$, and a single photon is absorbed by a single electron. The electron needs at least the <strong>work function</strong> $\Phi$ to escape the metal surface; the rest becomes kinetic energy.</p>
+      <p class="zh">频率 $f$ 的光照金属表面可打出电子。爱因斯坦解释：每个光子能量 $E=hf$，一个光子被一个电子一次吸收。电子至少需要<strong>逸出功</strong> $\Phi$ 才能脱离金属表面，余下成为动能。</p>
+      <div class="eq"><span>$$hf=\Phi+E_{k,\max},\qquad E_{k,\max}=hf-\Phi,\qquad \Phi=hf_0=\frac{hc}{\lambda_0},\qquad eV_s=E_{k,\max}$$</span><span class="tag">photoelectric equation</span></div>
+      <ul>
+        <li class="en"><strong>Threshold frequency</strong> $f_0=\Phi/h$: below it <em>no electrons are emitted, however intense the light</em>. $\lambda_0=c/f_0$ is the maximum (threshold) wavelength.</li>
+        <li class="zh"><strong>截止频率</strong> $f_0=\Phi/h$：低于它时<em>无论光多强都没有电子逸出</em>。$\lambda_0=c/f_0$ 为最大（阈）波长。</li>
+        <li class="en"><strong>Stopping voltage</strong> $V_s$: the reverse p.d. just sufficient to stop the most energetic photoelectrons; $eV_s=E_{k,\max}$. $E_{k,\max}$ is independent of intensity.</li>
+        <li class="zh"><strong>遏止电压</strong> $V_s$：恰好使最大动能光电子减速到零的反向电势差；$eV_s=E_{k,\max}$。$E_{k,\max}$ 与光强无关。</li>
+        <li class="en"><strong>Intensity</strong> = photons per second, so increasing intensity increases the <em>number</em> of photoelectrons (saturation current) but not their maximum energy. Emission is <strong>instantaneous</strong> (&lt;10⁻⁹ s) once $f&gt;f_0$.</li>
+        <li class="zh"><strong>光强</strong> = 每秒光子数，所以增大光强提高光电子<em>数目</em>（饱和电流），不提高最大动能。只要 $f&gt;f_0$，发射是<strong>瞬时</strong>的（&lt;10⁻⁹ s）。</li>
+      </ul>
+      <div class="warnbox"><b><span class="en">Why the wave model fails</span><span class="zh">为什么波动模型失败</span></b>
+        <span class="en"> A wave delivers energy continuously; given enough time even weak red light should accumulate enough energy to free electrons, and higher intensity should raise $E_{k,\max}$. Neither happens — the energy arrives in indivisible packets, and a low-energy photon can never make up the deficit by having more photons. This is evidence for the <strong>particle nature of light</strong>.</span>
+        <span class="zh">波连续传递能量：即使弱红光，只要时间够长也应积累足够能量打出电子；增强光强也应提高 $E_{k,\max}$。两者都没有发生——能量以不可分割的包到达，能量不足的光子再多也凑不够差额。这是光<strong>粒子性</strong>的证据。</span>
+      </div>
+    </section>
+
+    <section class="card" id="debroglie">
+      <div class="k"><span class="en">02 · De Broglie matter waves</span><span class="zh">02 · 德布罗意物质波</span></div>
+      <h2><span class="en">Every particle has $\lambda=h/p$</span><span class="zh">每个粒子都有 $\lambda=h/p$</span></h2>
+      <p class="en">De Broglie proposed that the wave–particle duality applies to matter too: a particle of momentum $p=mv$ has an associated wavelength</p>
+      <p class="zh">德布罗意提出波粒二象性也适用于物质：动量为 $p=mv$ 的粒子具有波长</p>
+      <div class="eq"><span>$$\lambda=\frac{h}{p}=\frac{h}{mv},\qquad p=\frac{h}{\lambda},\qquad E=hf=\frac{hc}{\lambda}\ (\text{photon})$$</span><span class="tag">de Broglie wavelength</span></div>
+      <ul>
+        <li class="en">For a charge accelerated from rest through $V$: $qV=\tfrac12mv^2$ → $v=\sqrt{2qV/m}$ and $\lambda=\dfrac{h}{\sqrt{2mqV}}$. For an electron: $\lambda\approx\dfrac{1.23}{\sqrt{V/\text{V}}}$ nm.</li>
+        <li class="zh">电荷从静止经 $V$ 加速：$qV=\tfrac12mv^2$ → $v=\sqrt{2qV/m}$，$\lambda=\dfrac{h}{\sqrt{2mqV}}$。电子：$\lambda\approx\dfrac{1.23}{\sqrt{V/\text{V}}}$ nm。</li>
+        <li class="en"><strong>Electron diffraction</strong> (e.g. through thin graphite foil or a crystal): a beam of electrons produces concentric rings / diffraction patterns, exactly like X-rays of the same wavelength. This is direct evidence that electrons are waves.</li>
+        <li class="zh"><strong>电子衍射</strong>（穿过薄石墨或晶体）：电子束产生同心圆环/衍射图样，就像同波长的 X 射线。这是电子具有波动性的直接证据。</li>
+        <li class="en">Macroscopic objects have absurdly tiny $\lambda$ (a 1 g pellet at 1 m s⁻¹: $6.6\times10^{-31}$ m) — undetectable, which is why everyday matter seems particle-like. Electrons (10⁻¹⁰ m) and neutrons diffracting from crystals show $\lambda$ comparable to atomic spacing.</li>
+        <li class="zh">宏观物体 $\lambda$ 小得荒谬（1 g 小球 1 m s⁻¹：$6.6\times10^{-31}$ m）——无法探测，所以日常物质看似粒子。电子（10⁻¹⁰ m）与中子被晶体衍射时 $\lambda$ 与原子间距相当。</li>
+        <li class="en"><strong>Electron microscopes</strong> use these short de Broglie wavelengths to resolve details far finer than visible light (λ~500 nm) — high resolution and magnification.</li>
+        <li class="zh"><strong>电子显微镜</strong>利用这些很短的德布罗意波长分辨远细于可见光（λ~500 nm）的细节——高分辨、高放大。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="compton">
+      <div class="k"><span class="en">03 · Compton scattering &amp; wave–particle duality</span><span class="zh">03 · 康普顿散射与波粒二象性</span></div>
+      <h2><span class="en">X-ray photons bounce off electrons like billiard balls</span><span class="zh">X 射线光子像台球一样撞击电子</span></h2>
+      <p class="en">High-frequency (X-ray) photons scattered from electrons lose energy to the recoiling electron, so the scattered photon has a <strong>longer wavelength</strong>. Treating the collision as elastic billiard-ball scattering between a photon of energy $hc/\lambda$ and momentum $h/\lambda$ and a stationary electron gives the Compton shift:</p>
+      <p class="zh">高频（X 射线）光子被电子散射时把能量交给反冲电子，散射光子<strong>波长变长</strong>。把碰撞视为能量 $hc/\lambda$、动量 $h/\lambda$ 的光子与静止电子的弹性小球碰撞，得康普顿偏移：</p>
+      <div class="eq"><span>$$\Delta\lambda=\lambda'-\lambda=\frac{h}{m_ec}(1-\cos\theta),\qquad \frac{h}{m_ec}=2.43\times10^{-12}\ \text{m}$$</span><span class="tag">Compton shift</span></div>
+      <ul>
+        <li class="en">$\theta$ is the photon's scattering angle. $\theta=0$: no shift; $\theta=90^\circ$: $\Delta\lambda=2.43$ pm; $\theta=180^\circ$: maximum $\Delta\lambda=4.86$ pm (photon bounces straight back).</li>
+        <li class="zh">$\theta$ 为光子散射角。$\theta=0$：无偏移；$\theta=90^\circ$：$\Delta\lambda=2.43$ pm；$\theta=180^\circ$：最大 $\Delta\lambda=4.86$ pm（光子原路反弹）。</li>
+        <li class="en">The shift is a fixed length set by the electron mass, and is significant only for short-wavelength X-rays; for visible light ($\lambda\approx500$ nm) it is negligible. The recoiling electron gains kinetic energy equal to the photon's energy loss.</li>
+        <li class="zh">偏移量是由电子质量决定的固定长度，只对短波 X 射线显著；可见光（$\lambda\approx500$ nm）下可忽略。反冲电子获得的动能等于光子损失的能量。</li>
+        <li class="en"><strong>Wave–particle duality:</strong> light shows interference/diffraction (waves) and photoelectric/Compton effects (particles); electrons show diffraction (waves) and are deflected as particles in fields. Both models are needed; which one applies depends on the experiment.</li>
+        <li class="zh"><strong>波粒二象性：</strong>光既有干涉/衍射（波）又有光电/康普顿效应（粒子）；电子既能衍射（波）又能在场中像粒子一样偏转。两种模型都需要，用哪种取决于实验。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="comic">
+      <div class="k"><span class="en">04 · Concept comic</span><span class="zh">04 · 概念漫画</span></div>
+      <h2><span class="en">Photons and matter waves</span><span class="zh">光子与物质波</span></h2>
+      <div class="comic"><div class="cgrid">
+        <div class="panel"><span class="num">1</span><svg viewBox="0 0 200 156" role="img" aria-label="Photon ejects electron">
+          <rect width="200" height="156" fill="#fff7ed"/>
+          <rect x="118" y="36" width="46" height="90" rx="6" fill="#94a3b8" stroke="#334155" stroke-width="2.2"/>
+          <path d="M20 78 q10 -12 20 0 q10 12 20 0 q10 -12 20 0 q10 12 20 0" fill="none" stroke="#eab308" stroke-width="3"/>
+          <path d="M100 78 h18" stroke="#eab308" stroke-width="3"/><path d="M122 78 l-8 -5 v10 z" fill="#eab308"/>
+          <circle cx="96" cy="58" r="5" fill="#38bdf8" stroke="#1e3a8a" stroke-width="1.8"/>
+          <path d="M88 54 l-20 -16" stroke="#2563eb" stroke-width="2.2"/><circle cx="66" cy="36" r="4" fill="#38bdf8"/>
+          <text x="16" y="24" class="lab" fill="#92400e">hf = φ + Ek(max)</text>
+          <text x="16" y="148" class="lab" fill="#334155">1 · One photon, one electron.</text>
+        </svg></div>
+        <div class="panel"><span class="num">2</span><svg viewBox="0 0 200 156" role="img" aria-label="No emission below threshold">
+          <rect width="200" height="156" fill="#eff6ff"/>
+          <rect x="124" y="40" width="40" height="82" rx="5" fill="#94a3b8" stroke="#334155" stroke-width="2.2"/>
+          <path d="M18 72 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0" fill="none" stroke="#ef4444" stroke-width="2.6"/>
+          <path d="M112 72 h10 M112 88 h10" stroke="#ef4444" stroke-width="2.2"/>
+          <circle cx="146" cy="54" r="4" fill="#38bdf8"/><circle cx="154" cy="96" r="4" fill="#38bdf8"/><circle cx="138" cy="108" r="4" fill="#38bdf8"/>
+          <text x="16" y="24" class="lab" fill="#1e3a8a">f &lt; f₀ → none!</text>
+          <text x="16" y="148" class="lab" fill="#334155">2 · Intensity can't help if f &lt; f₀.</text>
+        </svg></div>
+        <div class="panel"><span class="num">3</span><svg viewBox="0 0 200 156" role="img" aria-label="Electron diffraction rings">
+          <rect width="200" height="156" fill="#f0fdf4"/>
+          <rect x="10" y="66" width="36" height="24" rx="4" fill="#fbbf24" stroke="#78350f" stroke-width="2"/>
+          <path d="M46 78 H100" stroke="#16a34a" stroke-width="2" stroke-dasharray="4 3"/>
+          <rect x="98" y="50" width="8" height="56" fill="#64748b"/>
+          <g fill="none" stroke="#34d399" stroke-width="2"><circle cx="156" cy="78" r="10"/><circle cx="156" cy="78" r="20"/><circle cx="156" cy="78" r="31"/></g>
+          <circle cx="156" cy="78" r="4" fill="#bbf7d0"/>
+          <text x="14" y="24" class="lab" fill="#166534">λ = h / p</text>
+          <text x="16" y="148" class="lab" fill="#334155">3 · Electrons make diffraction rings.</text>
+        </svg></div>
+        <div class="panel"><span class="num">4</span><svg viewBox="0 0 200 156" role="img" aria-label="Compton billiard collision">
+          <rect width="200" height="156" fill="#faf5ff"/>
+          <path d="M18 62 H74" stroke="#eab308" stroke-width="3.4"/><path d="M80 62 l-9 -5 v10 z" fill="#eab308"/>
+          <path d="M74 62 L120 40" stroke="#eab308" stroke-width="3" stroke-dasharray="2 0"/><path d="M126 36 l-11 2 5 8 z" fill="#eab308"/>
+          <circle cx="86" cy="62" r="7" fill="#60a5fa" stroke="#1e3a8a" stroke-width="2"/>
+          <path d="M92 70 L138 110" stroke="#60a5fa" stroke-width="2.6"/><path d="M142 114 l-11 -3 1 -8 z" fill="#60a5fa"/>
+          <text x="14" y="24" class="lab" fill="#5b21b6">Δλ = (h/mc)(1−cosθ)</text>
+          <text x="16" y="148" class="lab" fill="#334155">4 · Photon loses energy → longer λ.</text>
+        </svg></div>
+      </div>
+      <div class="cbar"><span class="ctitle"><span class="en">Light as particles, electrons as waves</span><span class="zh">光看似粒子，电子看似波</span></span><span class="ccap"><span class="en">A photon of energy hf knocks out an electron only if hf exceeds the work function. Every particle has λ=h/p, so electrons diffract from crystals. In Compton scattering a photon behaves like a billiard ball and leaves with longer wavelength.</span><span class="zh">能量 hf 的光子只有在 hf 超过逸出功时才能打出电子。每个粒子都有 λ=h/p，所以电子会被晶体衍射。康普顿散射中光子像台球，离开时波长变长。</span></span></div>
+      </div>
+    </section>
+
+    <section class="lab" id="lab1">
+      <div class="labhead"><div class="labnum">01</div><div class="labt">
+        <div class="labk"><span class="en">Interactive Lab · Photoelectric effect</span><span class="zh">互动实验 · 光电效应</span></div>
+        <h3><span class="en">Change frequency, intensity and metal — emission turns on only above $f_0$</span><span class="zh">改变频率、光强与金属——只有超过 $f_0$ 才打出电子</span></h3>
+        <p><span class="en">$hf=\Phi+E_{k,\max}$ with $E_{k,\max}=eV_s$. Below the threshold frequency no electrons appear, however large the intensity. Above threshold, intensity only increases the number of electrons (current), not their energy.</span><span class="zh">$hf=\Phi+E_{k,\max}$，$E_{k,\max}=eV_s$。低于截止频率时无论光多强都没有电子。超过阈值后，光强只增加电子数（电流），不增加其能量。</span></p>
+      </div></div>
+      <div class="stagewrap"><div class="stage"><canvas id="cv1"></canvas>
+        <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b1E">Ek,max = 1.20 eV</span><span class="badge green" id="b1ok">emitting</span></div>
+      </div></div>
+      <div class="controls">
+        <div class="ctl"><label><span class="en">metal</span><span class="zh">金属</span></label><select id="l1m"><option value="2.30">Potassium (2.30 eV)</option><option value="2.28">Sodium (2.28 eV)</option><option value="4.30">Zinc (4.30 eV)</option><option value="4.70">Copper (4.70 eV)</option></select></div>
+        <div class="ctl"><label>$f$ / $10^{14}$ Hz</label><input id="l1f" type="range" min="4.0" max="16.0" step="0.1" value="9.0"><span class="v" id="l1fv">9.0</span></div>
+        <div class="ctl"><label><span class="en">intensity</span><span class="zh">光强</span></label><input id="l1I" type="range" min="0" max="100" step="5" value="60"><span class="v" id="l1Iv">60%</span></div>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$\Phi$ / eV</div><div class="rv" id="l1rphi">2.30</div></div>
+        <div class="ro"><div class="rl">$f_0=\Phi/h$</div><div class="rv" id="l1rf0">5.56×10¹⁴ <small>Hz</small></div></div>
+        <div class="ro"><div class="rl">$E_{k,\max}=hf-\Phi$</div><div class="rv" id="l1rek">1.42 <small>eV</small></div></div>
+        <div class="ro accent"><div class="rl">$V_s=E_{k,\max}/e$</div><div class="rv" id="l1rVs">1.42 <small>V</small></div></div>
+      </div>
+      <div class="labnote"><span class="en">Try: set Potassium and f = 5.0×10¹⁴ Hz → nothing. Raise to 9.0×10¹⁴ Hz → electrons. Now drag intensity 10% → 100%: count of electrons rises, but $E_{k,\max}$ and $V_s$ stay at 1.42 eV / 1.42 V.</span><span class="zh">试试：钾、$f=5.0\times10^{14}$ Hz → 无电子；升到 $9.0\times10^{14}$ Hz → 有电子。再把光强从 10% 拖到 100%：电子数增加，但 $E_{k,\max}$ 与 $V_s$ 保持 1.42 eV / 1.42 V。</span></div>
+    </section>
+
+    <section class="lab" id="lab2">
+      <div class="labhead"><div class="labnum">02</div><div class="labt">
+        <div class="labk"><span class="en">Interactive Lab · Electron diffraction</span><span class="zh">互动实验 · 电子衍射</span></div>
+        <h3><span class="en">Accelerate electrons through voltage $V$ — shorter de Broglie wavelength shrinks the rings</span><span class="zh">让电子经电压 $V$ 加速——德布罗意波长变短，衍射环缩小</span></h3>
+        <p><span class="en">$\lambda=h/\sqrt{2mqV}$ for a charge accelerated from rest through $V$. Electrons pass through a thin graphite foil and form concentric rings on a fluorescent screen. Higher $V$ → larger momentum → smaller $\lambda$ → smaller ring radii.</span><span class="zh">电荷经 $V$ 加速：$\lambda=h/\sqrt{2mqV}$。电子穿过薄石墨箔在荧光屏上形成同心圆环。$V$ 越高 → 动量越大 → $\lambda$ 越小 → 环半径越小。</span></p>
+      </div></div>
+      <div class="stagewrap"><div class="stage"><canvas id="cv2"></canvas>
+        <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b2lam">λ = 38.8 pm</span><span class="badge green" id="b2v">v = 1.88×10⁷ m s⁻¹</span></div>
+      </div></div>
+      <div class="controls">
+        <div class="ctl"><label><span class="en">particle</span><span class="zh">粒子</span></label><select id="l2p"><option value="e">Electron e⁻</option><option value="p">Proton p⁺</option><option value="a">Alpha α</option></select></div>
+        <div class="ctl"><label>$V$ / V</label><input id="l2V" type="range" min="50" max="5000" step="50" value="1000"><span class="v" id="l2Vv">1000</span></div>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$\lambda=h/\sqrt{2mqV}$</div><div class="rv" id="l2rlam">38.8 <small>pm</small></div></div>
+        <div class="ro"><div class="rl">$p=h/\lambda$</div><div class="rv" id="l2rp">1.71×10⁻²³ <small>kg m s⁻¹</small></div></div>
+        <div class="ro"><div class="rl">$v=\sqrt{2qV/m}$</div><div class="rv" id="l2rv">1.88×10⁷ <small>m s⁻¹</small></div></div>
+        <div class="ro accent"><div class="rl">$\lambda$ <span class="en">relative to 1000 V</span><span class="zh">相对 1000 V</span></div><div class="rv" id="l2rrel">1.00 ×</div></div>
+      </div>
+      <div class="labnote"><span class="en">Electron at 100 V: λ = 123 pm — comparable to atomic spacing in graphite (~213 pm), which is why the foil diffracts electrons at all. For a proton, λ is ~43× smaller at the same $V$.</span><span class="zh">100 V 电子 λ=123 pm——与石墨原子间距（约 213 pm）可比，因此石墨箔能衍射电子。同电压下质子 λ 约小 43 倍。</span></div>
+    </section>
+
+    <section class="lab" id="lab3">
+      <div class="labhead">
+        <div class="labnum">03</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Required practical: stopping voltage vs frequency (Millikan)</span><span class="zh">互动实验 · 必做实验：遏止电压–频率关系（密立根）</span></div>
+          <h3><span class="en">Record $V_s$ at several frequencies — fit $V_s=\frac{h}{e}f-\frac{\Phi}{e}$: gradient gives $h$, intercept gives $\Phi$</span><span class="zh">记录几个频率下的 $V_s$——拟合 $V_s=\frac{h}{e}f-\frac{\Phi}{e}$：斜率给 $h$，截距给 $\Phi$</span></h3>
+          <p><span class="en">Light of frequency $f$ ejects photoelectrons; the reverse voltage just able to stop the fastest ones is the stopping voltage $V_s$, with $eV_s=hf-\Phi$ (metal $\Phi=1.90$ eV). Increasing $f$ raises $V_s$ linearly with gradient $h/e\approx4.14\times10^{-15}$ V s. Record $(f,V_s)$ at several frequencies, fit a straight line, and read $h$ and $\Phi$ from it — exactly how the book's Figure E2.7 is analysed.</span><span class="zh">频率 $f$ 的光打出光电子；恰好拦住最快电子所需的反向电压即遏止电压 $V_s$，$eV_s=hf-\Phi$（金属 $\Phi=1.90$ eV）。升高 $f$，$V_s$ 线性增大，斜率 $h/e\approx4.14\times10^{-15}$ V s。在几个频率记录 $(f,V_s)$，拟合直线，从斜率与截距读出 $h$ 与 $\Phi$——正是分析书中图 E2.7 的方法。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv3"></canvas>
+          <div class="overlay"><span class="badge amber" id="b3vs">V_s = 0.996 V</span><span class="badge green" id="b3if">f = 7.0×10¹⁴ Hz</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$f$ / $10^{14}$ Hz</label><input id="l3f" type="range" min="4.2" max="10" step="0.1" value="7"><span class="v" id="l3fv">7.0</span></div>
+        <button type="button" class="lbtn amber" id="l3rec">● <span class="en">Record $(f,V_s)$</span><span class="zh">记录 $(f,V_s)$</span></button>
+        <button type="button" class="lbtn ghost" id="l3clear">Clear</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">Photon energy $hf$</span><span class="zh">光子能量 $hf$</span></div><div class="rv" id="l3rE">2.90 <small>eV</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">$E_{\max}=hf-\Phi$</span><span class="zh">$E_{\max}=hf-\Phi$</span></div><div class="rv" id="l3rK">1.00 <small>eV</small></div></div>
+        <div class="ro"><div class="rl">$V_s=E_{\max}/e$</div><div class="rv" id="l3rVs">1.00 <small>V</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">$h$ from gradient $\times e$</span><span class="zh">斜率 $\times e$ 求 $h$</span></div><div class="rv" id="l3rH">— </div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> $eV_s=hf-\Phi$ has the form $y=mx+c$ with $m=h/e$ and $c=-\Phi/e$. Plot $V_s$ against $f$ for one metal: the straight line's gradient is $h/e$ and its $f$-intercept is $f_0=\Phi/h$. <b>Do it yourself:</b> record $f=5.0,6.0,7.0,8.0,9.0\times10^{14}$ Hz, fit the line, then check $h=\text{gradient}\times e\approx6.6\times10^{-34}$ J s and $\Phi\approx1.9$ eV. Below $f_0$ the line simply ends — no electrons, $V_s=0$.</span><span class="zh"><b>实验逻辑：</b>$eV_s=hf-\Phi$ 形如 $y=mx+c$，$m=h/e$、$c=-\Phi/e$。对同一金属作 $V_s$–$f$ 图：直线斜率 $h/e$，$f$ 轴截距 $f_0=\Phi/h$。<b>自己动手：</b>记录 $f=5.0、6.0、7.0、8.0、9.0\times10^{14}$ Hz，拟合直线，检验 $h=$ 斜率 $\times e\approx6.6\times10^{-34}$ J s、$\Phi\approx1.9$ eV。低于 $f_0$ 时没有电子，$V_s=0$，图线到此为止。</span></div>
+    </section>
+
+    <section class="lab" id="lab4">
+      <div class="labhead">
+        <div class="labnum">04</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Compton scattering: $\Delta\lambda$ vs $(1-\cos\theta)$</span><span class="zh">互动实验 · 康普顿散射：$\Delta\lambda$ 与 $(1-\cos\theta)$</span></div>
+          <h3><span class="en">Fire an X-ray photon at a free electron — record the wavelength shift, fit the slope: it is the Compton wavelength $\frac{h}{m_ec}$</span><span class="zh">把 X 射线光子射向自由电子——记录波长偏移，拟合斜率：它就是康普顿波长 $\frac{h}{m_ec}$</span></h3>
+          <p><span class="en">A photon of wavelength $\lambda$ scatters through angle $\theta$ off a stationary electron and emerges with $\lambda'=\lambda+\Delta\lambda$, where $\Delta\lambda=\frac{h}{m_ec}(1-\cos\theta)$. Plot $\Delta\lambda$ against $(1-\cos\theta)$: every point falls on a straight line through the origin whose gradient is the Compton wavelength $2.426\times10^{-12}$ m, independent of the incident wavelength and photon energy.</span><span class="zh">波长 $\lambda$ 的光子经静止电子散射 $\theta$ 角后变为 $\lambda'=\lambda+\Delta\lambda$，其中 $\Delta\lambda=\frac{h}{m_ec}(1-\cos\theta)$。作 $\Delta\lambda$–$(1-\cos\theta)$ 图：各点落在过原点的直线上，斜率即康普顿波长 $2.426\times10^{-12}$ m，与入射波长及光子能量无关。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv4"></canvas>
+          <div class="overlay"><span class="badge amber" id="b4dl">Δλ = 0.325 pm</span><span class="badge green" id="b4lc">λ_C = 2.426 pm</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$\theta$ / °</label><input id="l4th" type="range" min="0" max="180" step="2" value="30"><span class="v" id="l4thv">30</span></div>
+        <div class="ctl"><label>$\lambda$ / pm</label><input id="l4lam" type="range" min="10" max="150" step="5" value="70.9"><span class="v" id="l4lamv">70.9</span></div>
+        <button type="button" class="lbtn amber" id="l4rec">● <span class="en">Record $(1-\cos\theta,\Delta\lambda)$</span><span class="zh">记录 $(1-\cos\theta,\Delta\lambda)$</span></button>
+        <button type="button" class="lbtn ghost" id="l4clear">Clear</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$\Delta\lambda=\frac{h}{m_ec}(1-\cos\theta)$</div><div class="rv" id="l4rdl">0.325 <small>pm</small></div></div>
+        <div class="ro"><div class="rl">$\lambda'=\lambda+\Delta\lambda$</div><div class="rv" id="l4rl2">71.2 <small>pm</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Electron kinetic energy</span><span class="zh">电子动能</span></div><div class="rv" id="l4rek">0.08 <small>keV</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">Fitted gradient = $\lambda_C$</span><span class="zh">拟合斜率 = $\lambda_C$</span></div><div class="rv" id="l4rsl">— </div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> $\Delta\lambda=\lambda_C(1-\cos\theta)$ is linear in $x=1-\cos\theta$ and the constant $\lambda_C=h/(m_ec)=2.426\times10^{-12}$ m is fixed by nature. <b>Do it yourself:</b> record $\theta=30^\circ,60^\circ,90^\circ,120^\circ,180^\circ$ at any fixed $\lambda$, fit a line through the origin and compare its gradient with $2.426$ pm. Notice $\Delta\lambda$ does not change when you move the $\lambda$ slider — it is a shift in wavelength, not a fractional change (the fractional shift $\Delta\lambda/\lambda$ is largest for short-wavelength X-rays).</span><span class="zh"><b>实验逻辑：</b>$\Delta\lambda=\lambda_C(1-\cos\theta)$ 对 $x=1-\cos\theta$ 是线性的，常量 $\lambda_C=h/(m_ec)=2.426\times10^{-12}$ m 由自然决定。<b>自己动手：</b>固定任一 $\lambda$，记录 $\theta=30^\circ、60^\circ、90^\circ、120^\circ、180^\circ$，过原点拟合直线，与 $2.426$ pm 比较。注意拖动 $\lambda$ 滑块时 $\Delta\lambda$ 不变——它是波长「平移量」而非比例变化（相对偏移 $\Delta\lambda/\lambda$ 对短波 X 射线最显著）。</span></div>
+    </section>
+
+    <section class="card" id="derive">
+      <div class="k"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></div>
+      <h2><span class="en">Photons, de Broglie waves and Compton shift from conservation laws</span><span class="zh">光子、德布罗意波与康普顿偏移的守恒推导</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Derivation, line by line</span><span class="zh">逐步推导</span></h4><ol><li><span class="en">A photon of frequency $f$ carries $E=hf=hc/λ$; absorption is one photon to one electron: $hf=Φ+E_{k,\max}$ (Φ = work function).</span><span class="zh">频率 $f$ 的光子能量 $E=hf=hc/λ$；一个光子交给一个电子：$hf=Φ+E_{k,\max}$（Φ 为逸出功）。</span></li><li><span class="en">Threshold: $E_{k,\max}=0$ → $Φ=hf_0$; stopping voltage opposes the fastest electrons: $eV_s=E_{k,\max}$.</span><span class="zh">阈值：$E_{k,\max}=0$ → $Φ=hf_0$；遏止电压阻止最快电子：$eV_s=E_{k,\max}$。</span></li><li><span class="en">De Broglie: $λ=h/p=h/mv$; acceleration from rest $qV=\tfrac12mv²$ → $p=√(2mqV)$ → $λ=h/√(2mqV)$.</span><span class="zh">德布罗意：$λ=h/p=h/mv$；从静止加速 $qV=\tfrac12mv²$ → $p=√(2mqV)$ → $λ=h/√(2mqV)$。</span></li><li><span class="en">Compton: photon momentum $h/λ$; treating the X-ray collision with a free electron as elastic energy–momentum conservation gives $Δλ=(h/m_ec)(1-\cosθ)$.</span><span class="zh">康普顿：光子动量 $h/λ$；把 X 射线与静止电子的碰撞当作弹性碰撞，由能量—动量守恒得 $Δλ=(h/m_ec)(1-\cosθ)$。</span></li></ol></div>
+        <div class="mini"><h4><span class="en">Using the formulas &amp; avoiding slips</span><span class="zh">公式用法与易错点</span></h4><ul><li><span class="en">Intensity = photon flux: brighter light gives more photoelectrons (larger current), same $E_{k,\max}$; below $f_0$ no emission at any intensity.</span><span class="zh">光强 = 光子通量：更亮只增加电子数（电流），$E_{k,\max}$ 不变；低于 $f_0$ 再强也无电子。</span></li><li><span class="en">Convert photon energy to joules before dividing by $h$; $hc≈1240$ eV nm, $h/(m_ec)=2.43$ pm.</span><span class="zh">求频率前先把光子能量换 J；$hc≈1240$ eV nm，$h/(m_ec)=2.43$ pm。</span></li><li><span class="en">For matter waves use $p=mv$ (non-relativistic, IB); for a photon use $p=E/c=h/λ$, never $p=m_ec$.</span><span class="zh">物质波用 $p=mv$（IB 非相对论）；光子用 $p=E/c=h/λ$，不能用 $m_ec$。</span></li><li><span class="en">Electrons (λ~10⁻¹⁰ m) diffract from crystals/foils; heavier particles have far shorter $λ\propto1/√m$; wave–particle duality applies to both light and matter.</span><span class="zh">电子（λ~10⁻¹⁰ m）被晶体/箔衍射；更重粒子 $λ\propto1/√m$ 更短；波粒二象性对光与物质都成立。</span></li></ul></div>
+      </div>
+      <div class="eq"><span>$$E=hf=\frac{hc}{\lambda},\quad hf=\Phi+E_{k,\max},\quad \Phi=hf_0,\quad eV_s=E_{k,\max},\quad \lambda=\frac hp=\frac{h}{\sqrt{2mqV}},\quad \Delta\lambda=\frac{h}{m_ec}(1-\cos\theta)$$</span><span class="tag">derivation chain</span></div>
+      <p><span class="en">Two quick checks — cover the answer, solve, then compare.</span><span class="zh">两道即时自检——先遮住答案自己算，再对照。</span></p>
+      <div class="qlist"><div class="q"><div class="qhead"><span class="qno">C1</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A metal has $Φ=2.00$ eV. Light of 300 nm strikes it. Find $E_{k,\max}$, $V_s$ and the threshold frequency.</span><span class="zh">金属 $Φ=2.00$ eV，用 300 nm 光照射。求 $E_{k,\max}$、$V_s$ 与截止频率。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$E=1240/300=4.133$ eV; $E_{k,\max}=2.13$ eV; $V_s=2.13$ V; $f_0=Φ/h=2.00(1.60\times10^{-19})/6.63\times10^{-34}=4.83\times10^{14}$ Hz.</span><span class="zh">$E=4.133$ eV；$E_{k,\max}=2.13$ eV；$V_s=2.13$ V；$f_0=4.83\times10^{14}$ Hz。</span></p></div></details></div><div class="q"><div class="qhead"><span class="qno">C2</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">Find the de Broglie wavelength of an electron accelerated through 400 V, and the Compton shift at $θ=60^\circ$.</span><span class="zh">求经 400 V 加速电子的德布罗意波长，以及 $θ=60^\circ$ 时的康普顿偏移。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$λ=1.23/√400$ nm $=0.0615$ nm = 61.5 pm; $Δλ=2.43(1-\cos60^\circ)=1.22$ pm.</span><span class="zh">$λ=61.5$ pm；$Δλ=1.22$ pm。</span></p></div></details></div></div>
+    </section>
+
+    <section class="card bookex" id="bookex">
+      <div class="k"><span class="en">Allum · Worked examples</span><span class="zh">教材例题</span></div>
+      <h2><span class="en">The book's own worked examples</span><span class="zh">书中例题原解</span></h2>
+      <p><span class="en">All five HL worked examples from <em>Physics for the IB Diploma</em> (Allum, 3rd ed.), kept in the book's order, data and method — a full photoelectric calculation, reading $f_0$, $\Phi$ and $h$ from a stopping-voltage graph, de Broglie wavelengths (electron and tennis ball), electron diffraction at $5.0$ kV, and the Compton wavelength shift at $30^\circ$.</span><span class="zh">《Physics for the IB Diploma》（Allum，第 3 版）本节全部 5 道 HL 例题，保留原书顺序、数据与解法——完整光电效应计算、由遏止电压图读取 $f_0$、$\Phi$ 与 $h$、德布罗意波长（电子与网球）、$5.0$ kV 电子衍射、以及 $30^\circ$ 的康普顿波长偏移。</span></p>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example E2.1</span><span class="bexpage">p. 531</span></div>
+        <div class="bexq">
+          <p><span class="en">Radiation of wavelength $5.59\times10^{-8}$ m was incident on a metal surface that had a work function of $2.70$ eV. <b>a</b> Calculate the frequency of the radiation. <b>b</b> Determine how much energy is carried by one photon of the radiation. <b>c</b> Calculate the value of the work function expressed in joules. <b>d</b> Explain whether the photoelectric effect occurs under these circumstances. <b>e</b> Determine the maximum kinetic energy of the photoelectrons. <b>f</b> Calculate the threshold frequency for this metal. <b>g</b> Sketch a fully labelled graph to show how the maximum kinetic energy of the photoelectrons would change if the frequency of the incident radiation was varied.</span><span class="zh">波长 $5.59\times10^{-8}$ m 的辐射入射到逸出功为 $2.70$ eV 的金属表面。<b>a</b> 求辐射频率。<b>b</b> 求一个光子携带的能量。<b>c</b> 用焦耳表示该逸出功。<b>d</b> 说明此条件下是否发生光电效应。<b>e</b> 求光电子的最大动能。<b>f</b> 求该金属的截止频率。<b>g</b> 画出并标注光电子最大动能随入射辐射频率变化的图线。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $f=\dfrac{c}{\lambda}=\dfrac{(3.00\times10^8)}{(5.59\times10^{-8})}=5.37\times10^{15}$ Hz</p>
+          <p><span class="part">b</span> $E=hf=(6.63\times10^{-34})\times(5.37\times10^{15})=3.56\times10^{-18}$ J</p>
+          <p><span class="part">c</span> $2.70\times(1.60\times10^{-19})=4.32\times10^{-19}$ J</p>
+          <p><span class="part">d</span> <span class="en">Yes, because the energy of each photon is greater than the work function.</span><span class="zh">会，因为每个光子的能量大于逸出功。</span></p>
+          <p><span class="part">e</span> $E_{\max}=hf-\Phi=(3.56\times10^{-18})-(4.32\times10^{-19})=3.13\times10^{-18}$ J</p>
+          <p><span class="part">f</span> $\Phi=hf_0$</p>
+          <p>$f_0=\dfrac{4.32\times10^{-19}}{6.63\times10^{-34}}=6.52\times10^{14}$ Hz</p>
+          <p><span class="part">g</span> <span class="en">The graph should be similar to Figure E2.3, with numerical values provided for the intercepts.</span><span class="zh">图应与图 E2.3 类似，并在截距处标出数值（频率轴上截距 $f_0=6.52\times10^{14}$ Hz；斜率 $h$；$f&lt;f_0$ 时 $E_{\max}=0$）。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">$\lambda$ of $10^{-8}$ m is ultraviolet: $hf\approx22$ eV easily beats $\Phi=2.70$ eV. Convert eV → J by $\times1.60\times10^{-19}$ before subtracting; $f_0=\Phi/h$ is the frequency-axis intercept of the $E_{\max}$–$f$ line.</span><span class="zh">$10^{-8}$ m 波长属紫外：$hf\approx22$ eV 远超 $\Phi=2.70$ eV。相减前先把 eV ×$1.60\times10^{-19}$ 换成 J；$f_0=\Phi/h$ 是 $E_{\max}$–$f$ 图线在频率轴上的截距。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example E2.2</span><span class="bexpage">p. 533</span></div>
+        <div class="bexq">
+          <p><span class="en">Use Figure E2.7 to determine: <b>a</b> the threshold frequency <b>b</b> the work function <b>c</b> a value for Planck's constant.</span><span class="zh">用图 E2.7 求：<b>a</b> 截止频率；<b>b</b> 逸出功；<b>c</b> 普朗克常量的值。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> <span class="en">$f_0$ can be determined from the intercept on the frequency axis: $f_0=4.8\times10^{14}$ Hz</span><span class="zh">由频率轴截距得 $f_0=4.8\times10^{14}$ Hz</span></p>
+          <p><span class="part">b</span> <span class="en">from the intercept on the $eV$ axis: $1.9$ eV</span><span class="zh">由 $eV$ 轴截距得 $1.9$ eV</span></p>
+          <p><span class="part">c</span> <span class="en">$h$ can be determined from the gradient (remembering to convert electronvolts to joules):</span><span class="zh">$h$ 由斜率求得（别忘了把电子伏换算成焦耳）：</span></p>
+          <p>$h=\dfrac{(2.1\times1.60\times10^{-19})}{((10-4.8)\times10^{14})}=6.5\times10^{-34}$ J s</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">The $E_{\max}$–$f$ graph is $E_{\max}=hf-\Phi$: gradients give $h$, vertical intercept gives $-\Phi$, horizontal intercept gives $f_0$. Take gradient from two points on the line, e.g. $(4.8\times10^{14},0)$ and $(10\times10^{14},2.1$ eV$)$; convert eV to J <em>before</em> dividing by $\Delta f$.</span><span class="zh">$E_{\max}$–$f$ 图即 $E_{\max}=hf-\Phi$：斜率给 $h$，纵截距给 $-\Phi$，横截距给 $f_0$。取线上两点求斜率，如 $(4.8\times10^{14},0)$ 与 $(10\times10^{14},2.1$ eV$)$；除以 $\Delta f$ 之<em>前</em>先把 eV 换成 J。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example E2.3</span><span class="bexpage">p. 536</span></div>
+        <div class="bexq">
+          <p><span class="en"><b>a</b> Calculate the momentum of a moving particle that has a de Broglie wavelength of $200$ pm ($1$ pm $=1\times10^{-12}$ m). <b>b</b> Determine the wavelength associated with an electron moving with a speed of five million metres per second. <b>c</b> If we were to suppose that de Broglie's hypothesis extends to macroscopic objects, estimate the wavelength of a moving tennis ball.</span><span class="zh"><b>a</b> 求德布罗意波长为 $200$ pm（$1$ pm $=1\times10^{-12}$ m）的运动粒子的动量。<b>b</b> 求以五百万米每秒运动的电子的德布罗意波长。<b>c</b> 若把德布罗意假设推广到宏观物体，估算运动网球的波长。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $p=\dfrac{h}{\lambda}=\dfrac{6.63\times10^{-34}}{200\times10^{-12}}=3.32\times10^{-24}$ kg m s⁻¹</p>
+          <p><span class="part">b</span> $\lambda=\dfrac{h}{p}=\dfrac{6.63\times10^{-34}}{(9.110\times10^{-31})\times(5.0\times10^6)}=1.5\times10^{-10}$ m</p>
+          <p><span class="part">c</span> <span class="en">Estimate momentum, $p=mv=0.06\times20\approx1$ kg m s⁻¹</span><span class="zh">估算动量 $p=mv=0.06\times20\approx1$ kg m s⁻¹</span></p>
+          <p>$\lambda=\dfrac{h}{p}=\dfrac{6.63\times10^{-34}}{1}\approx7\times10^{-34}$ m</p>
+          <p><span class="en">If a ball had this wavelength, it would be too small to measure.</span><span class="zh">若球具有这样的波长，它小得无法测量。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Always go through momentum: $\lambda=h/p$ with $p=mv$ (or $\sqrt{2mE_k}$). Macro objects have $p\sim1$ kg m s⁻¹, so $\lambda\sim10^{-34}$ m — far below any measurable scale; that is why wave behaviour is only seen for electrons and other tiny particles (E2.4: $\sim10^{-11}$ m).</span><span class="zh">始终通过动量：$\lambda=h/p$，$p=mv$（或 $\sqrt{2mE_k}$）。宏观物体 $p\sim1$ kg m s⁻¹，故 $\lambda\sim10^{-34}$ m——远低于可测尺度；这就是波动性只在电子等微小粒子上显现的原因（E2.4：约 $10^{-11}$ m）。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example E2.4</span><span class="bexpage">p. 538</span></div>
+        <div class="bexq">
+          <p><span class="en">Using apparatus similar to that seen in Figure E2.11, electrons were accelerated by $5.0$ kV. Calculate the: <b>a</b> kinetic energy of the electrons (J) <b>b</b> speed of the electrons <b>c</b> momentum of the electrons <b>d</b> wavelength of the electrons using de Broglie's hypothesis <b>e</b> diffraction angle for these electrons, assuming that: layers causing the diffraction had a separation of $1.4\times10^{-10}$ m; diffraction can be modelled by the equation $\lambda=2d\sin\theta$.</span><span class="zh">与图 E2.11 类似的装置中，电子被 $5.0$ kV 电压加速。求电子的：<b>a</b> 动能（J）；<b>b</b> 速率；<b>c</b> 动量；<b>d</b> 用德布罗意假设求波长；<b>e</b> 衍射角（设产生衍射的层间距 $1.4\times10^{-10}$ m，衍射用 $\lambda=2d\sin\theta$ 描述）。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $W=qV=(1.60\times10^{-19})\times5000=8.0\times10^{-16}$ J ($=5000$ eV)</p>
+          <p><span class="part">b</span> $E_k=\tfrac12mv^2$</p>
+          <p>$8.0\times10^{-16}=\tfrac12\times(9.110\times10^{-31})\times v^2$</p>
+          <p>$v=4.2\times10^7$ m s⁻¹</p>
+          <p><span class="part">c</span> $p=mv=(9.110\times10^{-31})\times(4.2\times10^7)=3.8\times10^{-23}$ kg m s⁻¹</p>
+          <p><span class="part">d</span> $\lambda=\dfrac{h}{p}=\dfrac{6.63\times10^{-34}}{3.8\times10^{-23}}=1.7\times10^{-11}$ m</p>
+          <p><span class="part">e</span> $\lambda=2d\sin\theta$</p>
+          <p>$(1.7\times10^{-11})=2\times1.4\times10^{-10}\times\sin\theta$</p>
+          <p>$\theta=3.6^\circ$</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Chain the steps: $qV\to E_k\to v=\sqrt{2E_k/m}\to p=mv\to\lambda=h/p\to\theta=\sin^{-1}(\lambda/2d)$. Non-relativistic treatment is fine here ($v\approx0.14c$); $5.0$ kV gives $\lambda\sim10^{-11}$ m, comparable to atomic spacing $10^{-10}$ m — crystals diffract electrons.</span><span class="zh">串联步骤：$qV\to E_k\to v=\sqrt{2E_k/m}\to p=mv\to\lambda=h/p\to\theta=\sin^{-1}(\lambda/2d)$。此处 $v\approx0.14c$，非相对论处理可用；$5.0$ kV 给出 $\lambda\sim10^{-11}$ m，与原子的 $10^{-10}$ m 间距可比——晶体能衍射电子。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example E2.5</span><span class="bexpage">p. 540</span></div>
+        <div class="bexq">
+          <p><span class="en">Determine the change in wavelength for photons scattered at an angle of $30^\circ$ in the Compton effect. ($\frac{h}{m_ec}$ is a constant, called the Compton wavelength, and it has a value of $2.426\times10^{-12}$ m.)</span><span class="zh">求康普顿效应中散射角为 $30^\circ$ 的光子的波长改变量。（$\frac{h}{m_ec}$ 是常量，称康普顿波长，值为 $2.426\times10^{-12}$ m。）</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p>$\Delta\lambda=\dfrac{h}{m_ec}(1-\cos\theta)=(2.426\times10^{-12})\times(1-\cos30^\circ)=3.25\times10^{-13}$ m</p>
+          <p><span class="en">This is a small change of wavelength and requires excellent experimental techniques and equipment to measure.</span><span class="zh">波长变化很小，需要极好的实验技术与设备才能测量。</span></p>
+          <p><span class="en">Photons scattered at different angles will have different wavelengths, as is represented by the equation.</span><span class="zh">不同角度散射的光子波长不同，如公式所示。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">$\Delta\lambda=\lambda_C(1-\cos\theta)$ depends only on the scattering angle, not on the incident wavelength or energy. At $30^\circ$, $1-\cos30^\circ=0.134$, giving $0.325$ pm — a tiny shift, which is why Compton used X-rays ($\lambda\sim0.07$ nm) where $\Delta\lambda/\lambda\sim0.4\%$ can be resolved.</span><span class="zh">$\Delta\lambda=\lambda_C(1-\cos\theta)$ 只取决于散射角，与入射波长或能量无关。$30^\circ$ 时 $1-\cos30^\circ=0.134$，得 $0.325$ pm——偏移极小，所以康普顿用 X 射线（$\lambda\sim0.07$ nm），此时 $\Delta\lambda/\lambda\sim0.4\%$ 才可分辨。</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="exam">
+      <div class="k"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></div>
+      <h2><span class="en">Quantum mark-scheme habits</span><span class="zh">量子物理题得分习惯</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Do</span><span class="zh">应该</span></h4><ol>
+          <li class="en">Convert $\Phi$ to joules ($\times1.60\times10^{-19}$) before $f_0=\Phi/h$.</li>
+          <li class="en">Use $hc\approx1240$ eV nm for photon energy from wavelength.</li>
+          <li class="en">Write $E_{k,\max}=hf-\Phi$ and equate to $eV_s$ (electron charge $e$).</li>
+          <li class="en">For de Broglie, find $p$ first ($mv$ or $h/\lambda$), then $\lambda=h/p$.</li>
+          <li class="en">In Compton use $h/(m_ec)=2.43$ pm and $(1-\cos\theta)$.</li>
+        </ol>
+        <ol class="zh"><li>求 $f_0=\Phi/h$ 前先把 $\Phi$ 换成 J（$\times1.60\times10^{-19}$）。</li><li>由波长求能量用 $hc\approx1240$ eV nm。</li><li>$E_{k,\max}=hf-\Phi$ 并令其等于 $eV_s$。</li><li>德布罗意先求 $p$（$mv$ 或 $h/\lambda$），再 $\lambda=h/p$。</li><li>康普顿用 $h/(m_ec)=2.43$ pm 与 $(1-\cos\theta)$。</li></ol></div>
+        <div class="mini"><h4><span class="en">Traps</span><span class="zh">陷阱</span></h4><ol>
+          <li class="en">Saying brighter light gives faster electrons (it gives more electrons, same $E_{k,\max}$).</li>
+          <li class="en">Using intensity to overcome threshold (impossible if $f&lt;f_0$).</li>
+          <li class="en">Forgetting frequency is unchanged in photoelectric, changed in Compton.</li>
+          <li class="en">Using $p=E/c$ for a massive electron (only for photons).</li>
+          <li class="en">Mixing eV and J in $\lambda=h/\sqrt{2mqV}$.</li>
+          <li class="en">For Compton, using degrees in $\cos$ — the calculator mode matters!</li>
+        </ol>
+        <ol class="zh"><li>说强光让电子更快（只是更多电子，$E_{k,\max}$ 不变）。</li><li>想用光强克服阈值（$f&lt;f_0$ 绝不可能）。</li><li>忘记光电效应频率不变，康普顿改变。</li><li>对有质量电子用 $p=E/c$（仅光子适用）。</li><li>$\lambda=h/\sqrt{2mqV}$ 中 eV 与 J 混用。</li><li>康普顿 $\cos$ 用度/弧度混错。</li></ol></div>
+      </div>
+      <div class="eq"><span>$$E=hf=\frac{hc}{\lambda},\quad hf=\Phi+E_{k,\max},\quad \Phi=hf_0,\quad eV_s=E_{k,\max},\quad \lambda=\frac hp=\frac{h}{mv},\quad \lambda=\frac{h}{\sqrt{2mqV}},\quad \Delta\lambda=\frac{h}{m_ec}(1-\cos\theta)$$</span><span class="tag">formula bank</span></div>
+    </section>
+
+    <section class="card" id="practice">
+      <div class="k"><span class="en">Practice</span><span class="zh">仿真练习</span></div>
+      <h2><span class="en">Six exam-style questions with full solutions</span><span class="zh">六道仿真题（含完整解答与评分点）</span></h2>
+      <div class="qlist">
+        <div class="q"><div class="qhead"><span class="qno">Q1</span><span class="qtag">MCQ · 1 mark</span><span class="qtag ao">AO1</span></div>
+          <div class="qtext"><p class="en">A metal has work function 2.30 eV. It is illuminated by light of wavelength 480 nm. What is the maximum kinetic energy of the emitted photoelectrons?</p><p class="zh">金属逸出功 2.30 eV，用波长 480 nm 的光照射，光电子最大动能是多少？</p>
+          <ul class="choices"><li><b>A</b> 0.28 eV</li><li><b>B</b> 0.58 eV</li><li><b>C</b> 2.30 eV</li><li><b>D</b> 2.58 eV</li></ul></div>
+          <details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans A</span></p><p class="en">Photon energy $E=1240/480=2.58$ eV; $E_{k,\max}=2.58-2.30=0.28$ eV.</p><p class="zh">$E=1240/480=2.58$ eV；$E_{k,\max}=2.58-2.30=0.28$ eV。</p></div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q2</span><span class="qtag">Photoelectric · 5 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">Light of wavelength 400 nm falls on a metal of work function 3.00 eV. (a) Calculate the maximum kinetic energy of the photoelectrons in eV. (b) Calculate the stopping voltage. (c) Calculate the threshold wavelength of the metal.</p><p class="zh">波长 400 nm 的光照逸出功 3.00 eV 的金属。(a) 求光电子最大动能（eV）；(b) 求遏止电压；(c) 求该金属的阈值波长。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $E=1240/400=3.10$ eV; $E_{k,\max}=3.10-3.00=0.10$ eV [2].</p>
+            <p class="en">(b) $eV_s=E_{k,\max}$ → $V_s=0.10$ V [1].</p>
+            <p class="en">(c) $\lambda_0=1240/\Phi=1240/3.00=413$ nm [1–2].</p>
+            <p class="zh">(a) $E=3.10$ eV，$E_{k,\max}=0.10$ eV；(b) $V_s=0.10$ V；(c) $\lambda_0=413$ nm。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q3</span><span class="qtag">Matter wave · 5 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">An electron is accelerated from rest through a potential difference of 1000 V. (a) Calculate its speed. (b) Calculate its de Broglie wavelength. (c) Explain why a proton accelerated through the same voltage has a much shorter de Broglie wavelength. ($m_e=9.11\times10^{-31}$ kg, $e=1.60\times10^{-19}$ C, $h=6.63\times10^{-34}$ J s)</p><p class="zh">电子从静止经 1000 V 加速。(a) 求速度；(b) 求德布罗意波长；(c) 解释为什么质子经同电压加速后德布罗意波长短得多。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $eV=\tfrac12m_ev^2$ → $v=\sqrt{2eV/m_e}=\sqrt{2(1.60\times10^{-19})(1000)/(9.11\times10^{-31})}=1.88\times10^7$ m s⁻¹ [2].</p>
+            <p class="en">(b) $\lambda=h/(m_ev)=6.63\times10^{-34}/[(9.11\times10^{-31})(1.88\times10^7)]=3.88\times10^{-11}$ m = 38.8 pm [2].</p>
+            <p class="en">(c) $\lambda=h/\sqrt{2mqV}$: proton mass is ~1836× electron, so $\lambda\propto1/\sqrt m$ is ~43× smaller (same $q$) [1].</p>
+            <p class="zh">(a) $v=1.88\times10^7$ m s⁻¹；(b) $\lambda=38.8$ pm；(c) 质子质量约为电子 1836 倍，$\lambda\propto1/\sqrt m$，故约小 43 倍。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q4</span><span class="qtag">de Broglie · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">Calculate the de Broglie wavelength of (a) an electron moving at $3.0\times10^6$ m s⁻¹, (b) a 0.050 kg ball moving at 20 m s⁻¹. (c) Comment on why the ball's wave nature is not observed.</p><p class="zh">求 (a) 以 $3.0\times10^6$ m s⁻¹ 运动的电子；(b) 以 20 m s⁻¹ 运动的 0.050 kg 小球的德布罗意波长。(c) 说明为什么观察不到小球的波动性。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $\lambda=h/(m_ev)=6.63\times10^{-34}/[(9.11\times10^{-31})(3.0\times10^6)]=2.43\times10^{-10}$ m ≈ 0.24 nm [2].</p>
+            <p class="en">(b) $\lambda=h/(mv)=6.63\times10^{-34}/(0.050\times20)=6.63\times10^{-34}$ m [1].</p>
+            <p class="en">(c) The ball's wavelength is ~10⁻³⁴ m, far smaller than any aperture/atomic spacing, so no observable diffraction occurs [1].</p>
+            <p class="zh">(a) $\lambda=2.43\times10^{-10}$ m；(b) $\lambda=6.63\times10^{-34}$ m；(c) 小球波长约 10⁻³⁴ m，远小于任何孔径或原子间距，观察不到衍射。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q5</span><span class="qtag">Compton · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">An X-ray photon of wavelength 6.40 pm is scattered by a stationary electron through an angle of 90°. (a) Calculate the wavelength of the scattered photon. (b) Calculate the kinetic energy gained by the electron in eV. (c) State the angle at which the wavelength shift is maximum.</p><p class="zh">波长 6.40 pm 的 X 射线光子被静止电子散射 90°。(a) 求散射光子波长；(b) 求电子获得的动能（eV）；(c) 波长偏移最大对应的散射角是多少？</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $\Delta\lambda=(h/m_ec)(1-\cos90^\circ)=2.43$ pm; $\lambda'=6.40+2.43=8.83$ pm [2].</p>
+            <p class="en">(b) $E-E'=hc(1/\lambda-1/\lambda')$: $E=1240\text{ eV nm}/0.00640\text{ nm}=1.94\times10^5$ eV; $E'=1240/0.00883=1.40\times10^5$ eV; gain $=5.3\times10^4$ eV [1–2].</p>
+            <p class="en">(c) $\theta=180^\circ$ ($\Delta\lambda=4.86$ pm max) [1].</p>
+            <p class="zh">(a) $\lambda'=8.83$ pm；(b) $E=1.94\times10^5$ eV，$E'=1.40\times10^5$ eV，电子获得 $5.3\times10^4$ eV；(c) $\theta=180^\circ$。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q6</span><span class="qtag">Explain · 4 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext"><p class="en">Explain why the photoelectric effect cannot be explained by a wave model of light, referring to the threshold frequency, the instantaneous emission and the effect of intensity.</p><p class="zh">解释为什么光电效应不能用光的波动模型解释，需涉及阈值频率、瞬时发射与光强的影响。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">In a wave model energy arrives continuously, so weak light should eventually liberate electrons after a time delay — experiment shows emission is immediate [1–2].</p>
+            <p class="en">Wave theory predicts increasing intensity increases the energy each electron can gain, so $E_{k,\max}$ would rise; observed $E_{k,\max}$ depends only on frequency and is independent of intensity [1–2].</p>
+            <p class="en">A wave also has no reason to have a sharp threshold frequency; the photon model does: below $f_0=\Phi/h$ each photon lacks the work function, and one photon cannot combine with others because absorption is one-to-one [1].</p>
+            <p class="zh">波动模型中能量连续到达，弱光经过延迟也应释放电子——实验显示发射是即时的。波动理论预测增强光强提高电子能量，$E_{k,\max}$ 应上升；实测 $E_{k,\max}$ 只由频率决定、与光强无关。波动模型也解释不了尖锐截止频率；光子模型可以：低于 $f_0=\Phi/h$ 时每个光子能量不足逸出功，且吸收是一对一的，不能累积多个低能光子。</p>
+          </div></details></div>
+      </div>
+    </section>
+
+    <section class="card" id="pastpapers">
+      <div class="k"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></div>
+      <h2><span class="en">Real IB questions on quantum physics</span><span class="zh">量子物理真题</span></h2>
+      <p class="en">New-syllabus questions from the 2025–2026 papers. Click a row to preview the original question-paper PDF right here (full-screen viewer, with a new-tab link inside).</p>
+      <p class="zh">取自 2025–2026 新大纲试卷，点击任意一行即在页面内全屏预览原卷 PDF（查看器右上角也可新标签打开）。</p>
+      <div class="pplist"><a class="pp" href="../papers/2026-05_P1A_HL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ2 · Q34</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">34. The threshold frequency of a metal plate is 1000 THz. What is the minimum energy needed in order for an electron to be emitted? A. 6.63 × 10⁻¹⁹ J…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q35</span><span class="mk">1 mark</span><span class="ans">Ans D</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">35. What will be the shift in wavelength for a photon that scatters off an electron at an angle of 60°? A. 2h m c e B. h m c e C. 2 3 h m c e D. h m…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A HL TZ1 · Q35</span><span class="mk">1 mark</span><span class="ans">Ans D</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">35. A photon of wavelength λ0 scatters off an electron at rest. The shift in photon wavelength is ∆λ. What is the kinetic energy of the scattered…</span></a>
+<a class="pp" href="../papers/2025-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-05</span><span class="code">P1A HL TZ1 · Q34</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">34. A photoelectron is emitted when a photon of energy E is incident on a metal surface. The work function of the surface is F. What is the maximum…</span></a>
+<a class="pp" href="../papers/2025-05_P2_HL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2025-05</span><span class="code">P2 HL TZ2 · Q5</span><span class="mk">8 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">5. (a) [2] A photon of wavelength 6.40 × 10⁻¹² m and energy 0.194 MeV is incident on an electron at rest. The photon scatters at an angle θ with…</span></a></div>
+      <p class="pastnote"><span class="en">Tip: if a photoelectric question gives $\Phi$ and $\lambda$, compute $hf$ first; if it gives $V_s$, use $E_{k,\max}=eV_s$ directly.</span><span class="zh">提示：给 $\Phi$ 与 $\lambda$ 先算 $hf$；给 $V_s$ 直接用 $E_{k,\max}=eV_s$。</span></p>
+    </section>
+
+    <nav class="pagenav" id="pagenav"><!-- PAGENAV:START -->
+<a class="pv" href="e1-structure-of-the-atom.html"><small>← Previous · 上一节</small><span class="en">§E.1 Structure of the atom</span><span class="zh">§E.1 原子结构</span></a>
+<a class="pv home" href="../index.html">Contents · 目录</a>
+<a class="pv next" href="e3-radioactive-decay.html"><small>Next · 下一节 →</small><span class="en">§E.3 Radioactive decay</span><span class="zh">§E.3 放射性衰变</span></a>
+<!-- PAGENAV:END --></nav>
+  </main>
+</div>
+
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../assets/ibphys.js"></script>
+<script>
+IBPInitTopic();
+
+/* ===== LAB 1 · Photoelectric effect ===== */
+(function(){
+  var cv=document.getElementById('cv1'), $=function(id){return document.getElementById(id)};
+  var mEl=$('l1m'), fEl=$('l1f'), IEl=$('l1I');
+  var W=820, H=420, HPL=4.1357e-15, EC=1.602e-19;
+  var st={t:0, last:0, els:[], acc:0};
+  function P(){return {phi:+mEl.value, f:+fEl.value*1e14, I:+IEl.value/100};}
+  function calc(){
+    var p=P(), phiJ=p.phi*EC, f0=phiJ/6.626e-34, Ep=6.626e-34*p.f/EC, Ek=Ep-p.phi, emit=Ek>0;
+    return {p:p, f0:f0, Ep:Ep, Ek:Math.max(0,Ek), emit:emit, Vs:Math.max(0,Ek)};
+  }
+  function update(){
+    var q=calc(), p=q.p;
+    $('l1fv').textContent=(p.f/1e14).toFixed(1); $('l1Iv').textContent=Math.round(p.I*100)+'%';
+    $('l1rphi').textContent=p.phi.toFixed(2);
+    $('l1rf0').innerHTML=q.f0.toExponential(2).replace('e+','×10')+' <small>Hz</small>';
+    $('l1rek').innerHTML=q.Ek.toFixed(2)+' <small>eV</small>';
+    $('l1rVs').innerHTML=q.Vs.toFixed(2)+' <small>V</small>';
+    $('b1E').textContent='Ek,max = '+q.Ek.toFixed(2)+' eV';
+    $('b1ok').textContent=q.emit?IBP.t('emitting','发射电子中'):IBP.t('no emission (f < f₀)','无电子（f < f₀）');
+    $('b1ok').className='badge '+(q.emit?'green':'rose');
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc(), p=q.p;
+    // lamp left
+    var lx=90, ly=150;
+    c.fillStyle='rgba(148,163,184,.25)'; c.beginPath(); c.roundRect(lx-34,ly-70,68,60,10); c.fill();
+    c.fillStyle='#fef3c7'; c.strokeStyle='#fbbf24'; c.lineWidth=2; c.beginPath(); c.arc(lx,ly,20,0,6.3); c.fill(); c.stroke();
+    IBP.label(c, (p.f/1e14).toFixed(1)+'×10¹⁴ Hz', lx, ly-84, {color:'#fde68a',size:12,align:'center'});
+    // photon beam
+    var col = p.file; // unused
+    var f= p.f;
+    // colour roughly: UV violet if f>7.5e14; red if 4-5; etc
+    var beamCol = f>7.5e14?'#a78bfa':(f>6.5e14?'#60a5fa':(f>5.5e14?'#34d399':'#f87171'));
+    var nBeam=Math.max(1,Math.round(p.I*8));
+    for(var i=0;i<nBeam;i++){
+      var yy=ly-22+i*(44/Math.max(1,nBeam-1));
+      var off=(st.t*90+i*17)%1;
+      var x1=lx+26+off*250;
+      c.strokeStyle=beamCol; c.globalAlpha=0.25+0.55*p.I; c.lineWidth=2.4;
+      c.beginPath(); c.moveTo(x1, yy); c.lineTo(x1+22, yy); c.stroke(); c.globalAlpha=1;
+      c.fillStyle=beamCol; c.beginPath(); c.arc(x1+24, yy, 2, 0, 6.3); c.fill();
+    }
+    // metal plate at x=380
+    var px=380, py=86, ph=150, pw=34;
+    var mg=c.createLinearGradient(px,py,px+pw,py); mg.addColorStop(0,'#cbd5e1'); mg.addColorStop(0.5,'#94a3b8'); mg.addColorStop(1,'#64748b');
+    c.fillStyle=mg; c.beginPath(); c.roundRect(px,py,pw,ph,6); c.fill();
+    c.strokeStyle='#334155'; c.lineWidth=2; c.stroke();
+    IBP.label(c, IBP.t('metal','金属'), px+pw/2, py-14, {color:'#e2e8f0',size:12,align:'center'});
+    IBP.label(c, 'Φ = '+p.phi.toFixed(2)+' eV', px+pw/2, py+ph+20, {color:'#cbd5e1',size:11.5,align:'center'});
+    // electrons emitted rightwards from plate
+    if(q.emit && p.I>0){
+      var count=Math.max(1,Math.round(p.I*9));
+      for(var k=0;k<count;k++){
+        var ph2=((st.t*(0.5+q.Ek*0.12)+k/count)%1);
+        var ex=px+pw+10+ph2*280;
+        var ey=py+24+((k*37)%100);
+        c.fillStyle='#60a5fa'; c.globalAlpha=Math.max(0,1-ph2*0.8);
+        c.beginPath(); c.arc(ex,ey,5,0,6.3); c.fill(); c.globalAlpha=1;
+        c.strokeStyle='rgba(96,165,250,.55)'; c.lineWidth=1.4; c.beginPath(); c.moveTo(ex-18,ey); c.lineTo(ex-7,ey); c.stroke();
+        c.fillStyle='#e0f2fe'; c.font='700 9px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle'; c.fillText('−', ex, ey);
+      }
+    } else {
+      IBP.label(c, IBP.t('photons arrive but no electron can escape','光子到达但没有电子能逸出'), px+pw+40, py+ph/2, {color:'#fda4af',size:12.5});
+    }
+    // energy bar right
+    var bx=530, by=90, bw=220, bh=26;
+    var Egreen=6.626e-34*p.f/EC;
+    var scale=Math.max(4.5, Egreen+1);
+    c.fillStyle='rgba(148,163,184,.18)'; c.beginPath(); c.roundRect(bx,by,bw,bh,8); c.fill();
+    // work function part
+    var wphi=bw*p.phi/scale;
+    c.fillStyle='rgba(251,113,133,.65)'; c.beginPath(); c.roundRect(bx,by,wphi,bh,8); c.fill();
+    // Ek part
+    if(q.emit){
+      var wek=bw*q.Ek/scale;
+      c.fillStyle='#34d399'; c.beginPath(); c.roundRect(bx+wphi,by,wek,bh,8); c.fill();
+    }
+    IBP.label(c, 'Φ', bx+wphi/2, by-12, {color:'#fda4af',size:11.5,align:'center'});
+    IBP.label(c, 'E_k,max', bx+wphi+(q.emit?bw*q.Ek/scale/2:0), by-12, {color:'#6ee7b7',size:11.5,align:'center'});
+    IBP.label(c, 'photon energy hf = '+Egreen.toFixed(2)+' eV', bx, by+bh+22, {color:'#e2e8f0',size:12});
+    // frequency axis
+    var ax0=530, ax1=760, ay=250;
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1.4; c.beginPath(); c.moveTo(ax0,ay); c.lineTo(ax1,ay); c.stroke();
+    for(var fr=4;fr<=16;fr+=2){ var ax=ax0+(fr-4)/12*(ax1-ax0); c.beginPath(); c.moveTo(ax,ay); c.lineTo(ax,ay+6); c.stroke(); c.fillStyle='#94a3b8'; c.font='600 10px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top'; c.fillText(fr, ax, ay+8); }
+    // threshold marker
+    var f0x=ax0+(q.f0/1e14-4)/12*(ax1-ax0);
+    if(f0x>ax0-2){ c.strokeStyle='#fb7185'; c.lineWidth=2; c.beginPath(); c.moveTo(f0x,ay-24); c.lineTo(f0x,ay+6); c.stroke(); IBP.label(c, 'f₀', f0x, ay-36, {color:'#fda4af',size:11.5,align:'center'}); }
+    // current marker
+    var fx=ax0+(p.f/1e14-4)/12*(ax1-ax0);
+    c.fillStyle='#fbbf24'; c.beginPath(); c.arc(fx,ay,6,0,6.3); c.fill();
+    IBP.label(c, 'f (×10¹⁴ Hz)', ax1, ay+28, {color:'#94a3b8',size:11,align:'right'});
+    // emission LEDs
+    if(q.emit){
+      var cur=Math.round(p.I*100);
+      IBP.label(c, IBP.t('photocurrent ∝ intensity = ','光电流 ∝ 光强 = ')+cur+'%', 530, 330, {color:'#6ee7b7',size:12.5});
+    } else {
+      IBP.label(c, IBP.t('photocurrent = 0 (no electrons)','光电流 = 0（无电子）'), 530, 330, {color:'#fda4af',size:12.5});
+    }
+    // footer
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('hf = Φ + E_k,max   f₀ = Φ/h   eV_s = E_k,max', 56, H-20);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(ts){
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts; st.t+=dt;
+    if(!document.hidden) redraw();
+    requestAnimationFrame(tick);
+  }
+  [mEl].forEach(function(el){el.addEventListener('change',function(){update(); redraw();});});
+  [fEl,IEl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});});
+  IBP.onLang(function(){update(); redraw();});
+  update(); requestAnimationFrame(tick);
+})();
+
+/* ===== LAB 2 · Electron diffraction ===== */
+(function(){
+  var cv=document.getElementById('cv2'), $=function(id){return document.getElementById(id)};
+  var pEl=$('l2p'), VEl=$('l2V');
+  var W=820, H=420, H_C=6.626e-34, EC=1.602e-19;
+  var PARTS={e:{m:9.109e-31,q:EC,name:'e⁻'}, p:{m:1.673e-27,q:EC,name:'p⁺'}, a:{m:6.645e-27,q:2*EC,name:'α'}};
+  var st={t:0,last:0};
+  function P(){return {k:pEl.value, V:+VEl.value, part:PARTS[pEl.value]};}
+  function calc(){
+    var p=P(), q=p.part.q, m=p.part.m;
+    var v=Math.sqrt(2*q*p.V/m), lam=H_C/(m*v), mom=m*v;
+    return {p:p, v:v, lam:lam, mom:mom};
+  }
+  function update(){
+    var q=calc(), p=q.p;
+    $('l2Vv').textContent=p.V;
+    $('l2rlam').innerHTML=(q.lam*1e12).toFixed(1)+' <small>pm</small>';
+    $('l2rp').innerHTML=q.mom.toExponential(2).replace('e-','×10⁻')+' <small>kg m s⁻¹</small>';
+    $('l2rv').innerHTML=q.v.toExponential(2).replace('e+','×10')+' <small>m s⁻¹</small>';
+    $('l2rrel').textContent=(q.lam/3.878e-11).toFixed(2)+' ×';
+    $('b2lam').textContent='λ = '+(q.lam*1e12).toFixed(1)+' pm';
+    $('b2v').textContent='v = '+q.v.toExponential(2)+' m s⁻¹';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc(), p=q.p;
+    // electron gun left
+    var gx=92, gy=212;
+    c.fillStyle='rgba(148,163,184,.25)'; c.beginPath(); c.roundRect(gx-42,gy-44,84,88,10); c.fill();
+    c.strokeStyle='#94a3b8'; c.lineWidth=2; c.stroke();
+    c.fillStyle='#fbbf24'; c.beginPath(); c.arc(gx-16,gy,12,0,6.3); c.fill();
+    IBP.label(c, IBP.t('electron gun','电子枪'), gx, gy-58, {color:'#cbd5e1',size:12,align:'center'});
+    IBP.label(c, 'V = '+p.V+' V', gx, gy+58, {color:'#fde68a',size:12,align:'center'});
+    // beam dashed
+    c.strokeStyle='rgba(52,211,153,.8)'; c.lineWidth=2.4; c.setLineDash([7,5]);
+    c.beginPath(); c.moveTo(gx+24,gy); c.lineTo(510,gy); c.stroke(); c.setLineDash([]);
+    // foil at x=430
+    c.fillStyle='rgba(226,232,240,.55)'; c.beginPath(); c.roundRect(430,gy-80,12,160,4); c.fill();
+    IBP.label(c, IBP.t('thin graphite foil','薄石墨箔'), 436, gy+96, {color:'#cbd5e1',size:11.5,align:'center'});
+    // screen at x=700
+    var sx=650, sy=gy, sr=132;
+    c.fillStyle='rgba(2,6,23,.75)'; c.beginPath(); c.arc(sx,sy,sr+14,0,6.3); c.fill();
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=2; c.beginPath(); c.arc(sx,sy,sr+14,0,6.3); c.stroke();
+    // diffraction rings: radius proportional to lambda but clamped
+    var r1=Math.min(102, Math.max(12, 90*(q.lam/5.48e-11)));
+    var radii=[r1*0.55, r1*0.8, r1];
+    radii.forEach(function(r,i){
+      c.strokeStyle='rgba(52,211,153,'+(0.5+0.2*i).toFixed(2)+')'; c.lineWidth=3.2;
+      c.beginPath(); c.arc(sx,sy,r,0,6.3); c.stroke();
+      c.strokeStyle='rgba(167,243,208,.25)'; c.lineWidth=7; c.beginPath(); c.arc(sx,sy,r,0,6.3); c.stroke();
+    });
+    // beam hitting screen center
+    c.fillStyle='#6ee7b7'; c.beginPath(); c.arc(sx,sy,5,0,6.3); c.fill();
+    // concentric scale marker
+    IBP.label(c, IBP.t('fluorescent screen','荧光屏'), sx, sy+sr+38, {color:'#cbd5e1',size:12,align:'center'});
+    // wavelength bracket
+    c.strokeStyle='rgba(251,191,36,.8)'; c.lineWidth=1.4;
+    c.beginPath(); c.moveTo(250,gy-24); c.lineTo(350,gy-24); c.moveTo(250,gy-30); c.lineTo(250,gy-18); c.moveTo(350,gy-30); c.lineTo(350,gy-18); c.stroke();
+    IBP.label(c, 'λ = '+(q.lam*1e12).toFixed(1)+' pm', 300, gy-40, {color:'#fde68a',size:12,align:'center'});
+    // labels
+    IBP.label(c, 'λ = h / √(2 m q V)', 56, 50, {color:'#cbd5e1',size:13});
+    IBP.label(c, 'higher V → more momentum → shorter λ → smaller rings', 56, 76, {color:'#94a3b8',size:11.5});
+    // footer
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('momentum p = h/λ = '+q.mom.toExponential(2)+' kg m s⁻¹   v = '+q.v.toExponential(2)+' m s⁻¹', 56, H-20);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(ts){
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts; st.t+=dt;
+    if(!document.hidden) redraw();
+    requestAnimationFrame(tick);
+  }
+  pEl.addEventListener('change',function(){update(); redraw();});
+  VEl.addEventListener('input',function(){update(); redraw();});
+  IBP.onLang(function(){update(); redraw();});
+  update(); requestAnimationFrame(tick);
+})();
+
+/* LAB 3 · Required practical: stopping voltage vs frequency (Millikan) */
+(function(){
+  var cv=document.getElementById('cv3'), $=function(id){return document.getElementById(id)};
+  var fEl=$('l3f'), W=820, H=455;
+  var ELEM=1.60e-19, H=6.63e-34, PHI=1.90; // eV
+  var f0=PHI*ELEM/H; // 4.586e14 Hz
+  var runs=[];
+  function sim(f14){
+    var f=f14*1e14, Ep=H*f/ELEM; // eV
+    var K=Math.max(0, Ep-PHI);
+    return {f14:f14, f:f, Ep:Ep, K:K, Vs:K};
+  }
+  function fit(){
+    if(runs.length<2) return null;
+    var n=runs.length, sx=0, sy=0, sxx=0, sxy=0;
+    runs.forEach(function(o){ var x=o.f14*1e14; sx+=x; sy+=o.Vs; sxx+=x*x; sxy+=x*o.Vs; });
+    var den=n*sxx-sx*sx; if(!den) return null;
+    var m=(n*sxy-sx*sy)/den, b=(sy-m*sx)/n;
+    return {m:m, b:b, h:m*ELEM, phi:-b};
+  }
+  function update(){
+    var q=sim(+fEl.value), ft=fit();
+    $('l3fv').textContent=(+fEl.value).toFixed(1);
+    $('l3rE').innerHTML=q.Ep.toFixed(2)+' <small>eV</small>';
+    $('l3rK').innerHTML=q.K.toFixed(2)+' <small>eV</small>';
+    $('l3rVs').innerHTML=q.Vs.toFixed(2)+' <small>V</small>';
+    if(ft) $('l3rH').innerHTML=(ft.h/1e-34).toFixed(2)+'×10⁻³⁴ <small>J s</small>';
+    else $('l3rH').innerHTML='— ';
+    $('b3vs').textContent='V_s = '+q.Vs.toFixed(3)+' V';
+    $('b3if').textContent='f = '+(+fEl.value).toFixed(1)+'×10¹⁴ Hz';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=sim(+fEl.value), ft=fit();
+    // ---------- left: phototube ----------
+    var tubeX=44, tubeY=142, tubeW=268, tubeH=86;
+    // light beam
+    var emitting=q.K>0.001;
+    var lc=q.Ep>3.1?'#a78bfa':'#c4b5fd';
+    var g=c.createLinearGradient(8,0,80,0);
+    g.addColorStop(0,'rgba(167,139,250,0)'); g.addColorStop(1, lc);
+    c.fillStyle=g; c.beginPath(); c.moveTo(8, tubeY+tubeH/2-16); c.lineTo(78,tubeY+tubeH/2-8); c.lineTo(78,tubeY+tubeH/2+8); c.lineTo(8,tubeY+tubeH/2+16); c.closePath(); c.fill();
+    IBP.label(c, IBP.t('light','光')+' f', 14, tubeY+tubeH/2-30, {color:'#c4b5fd', size:10.5});
+    // tube glass
+    c.fillStyle='rgba(148,163,184,.06)'; c.strokeStyle='rgba(148,163,184,.4)'; c.lineWidth=1.6;
+    c.beginPath(); c.roundRect(tubeX, tubeY, tubeW, tubeH, 18); c.fill(); c.stroke();
+    // cathode plate
+    c.fillStyle='#94a3b8'; c.fillRect(70, tubeY+12, 9, tubeH-24);
+    IBP.label(c, IBP.t('cathode (metal)','阴极（金属）'), 74, tubeY+tubeH+18, {align:'center', color:'#94a3b8', size:10});
+    // anode
+    c.fillStyle='#475569'; c.fillRect(286, tubeY+16, 8, tubeH-32);
+    IBP.label(c, IBP.t('anode','阳极'), 290, tubeY+tubeH+18, {align:'center', color:'#94a3b8', size:10});
+    // electrons: only when emitting; speed faster for larger K; some turned back if reverse V near Vs
+    var frac=emitting?Math.max(0.0, 1-Math.min(1,st.Vrev/Math.max(q.Vs,0.05))):0;
+    if(emitting){
+      for(var k=0;k<7;k++){
+        var ph=((st.phase*0.45 + k/7)%1);
+        if(k/7 > frac+0.05) continue;
+        var ex=86+ph*196;
+        var ey=tubeY+tubeH/2 + Math.sin(k*2.1+st.phase*4)*16;
+        c.fillStyle='#7dd3fc'; c.beginPath(); c.arc(ex,ey,3.2,0,6.3); c.fill();
+        c.strokeStyle='rgba(125,211,252,.5)'; c.lineWidth=1; c.beginPath(); c.moveTo(ex-8,ey); c.lineTo(ex,ey); c.stroke();
+      }
+      if(frac<0.5) IBP.label(c, IBP.t('slow ones turned back','慢电子被推回'), 182, tubeY+tubeH/2-26, {align:'center', color:'#fda4af', size:9.5});
+    } else {
+      IBP.label(c, IBP.t('f < f₀: no photoelectrons','f < f₀：没有光电子'), 178, tubeY+tubeH/2, {align:'center', color:'#94a3b8', size:11});
+    }
+    // battery + variable reverse voltage
+    var by=tubeY+tubeH+44;
+    c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=1.4;
+    c.beginPath(); c.moveTo(79, tubeY+tubeH); c.lineTo(79, by+12); c.lineTo(130,by+12); c.stroke();
+    c.beginPath(); c.moveTo(290, tubeY+tubeH); c.lineTo(290, by+12); c.lineTo(240,by+12); c.stroke();
+    c.beginPath(); c.moveTo(150,by+2); c.lineTo(150,by+22); c.stroke();
+    c.beginPath(); c.moveTo(164,by+7); c.lineTo(164,by+17); c.stroke();
+    IBP.label(c, 'V', 157, by-8, {align:'center', color:'#cbd5e1', size:11});
+    IBP.label(c, IBP.t('reverse voltage','反向电压'), 196, by+12, {color:'#94a3b8', size:9.5});
+    // ammeter dial (right of tube)
+    var ax=360, ay=182;
+    c.fillStyle='#0f172a'; c.strokeStyle='rgba(148,163,184,.45)'; c.lineWidth=1.4;
+    c.beginPath(); c.arc(ax,ay,36,0,6.3); c.fill(); c.stroke();
+    for(var t=0;t<=4;t++){
+      var an=-Math.PI*0.85 + t*Math.PI*0.425/2;
+      c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(ax+Math.cos(an)*26, ay+Math.sin(an)*26); c.lineTo(ax+Math.cos(an)*32, ay+Math.sin(an)*32); c.stroke();
+    }
+    var needle=-Math.PI*0.85 + frac*Math.PI*0.85;
+    c.strokeStyle='#f87171'; c.lineWidth=2; c.beginPath(); c.moveTo(ax,ay); c.lineTo(ax+Math.cos(needle)*28, ay+Math.sin(needle)*28); c.stroke();
+    c.fillStyle='#e2e8f0'; c.beginPath(); c.arc(ax,ay,3,0,6.3); c.fill();
+    IBP.label(c, 'μA', ax, ay+22, {align:'center', color:'#94a3b8', size:9.5});
+    IBP.label(c, IBP.t('current I','电流 I'), ax, ay+50, {align:'center', color:'#94a3b8', size:10});
+    // connecting wire coil→ammeter
+    c.strokeStyle='rgba(148,163,184,.35)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(290, tubeY+16); c.lineTo(ax, tubeY+16); c.stroke();
+
+    // ---------- right: V_s vs f graph ----------
+    var gx=470, gy=66, gw=320, gh=292;
+    var fmin=4.2, fmax=10, vmax=2.3;
+    function X(f14){return gx+gw*(f14-fmin)/(fmax-fmin);} function Y(v){return gy+gh-gh*v/vmax;}
+    c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    for(var j=1;j<=4;j++){
+      c.strokeStyle='rgba(148,163,184,.13)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(gx,Y(j*vmax/4)); c.lineTo(gx+gw,Y(j*vmax/4)); c.stroke();
+      c.beginPath(); c.moveTo(X(fmin+j*(fmax-fmin)/4),gy); c.lineTo(X(fmin+j*(fmax-fmin)/4),gy+gh); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+      c.fillText((j*vmax/4).toFixed(2), gx-6, Y(j*vmax/4));
+      c.textAlign='center'; c.textBaseline='top';
+      c.fillText((fmin+j*(fmax-fmin)/4).toFixed(1), X(fmin+j*(fmax-fmin)/4), gy+gh+4);
+    }
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('V_s / V', gx+4, gy-6);
+    c.textAlign='right'; c.textBaseline='top'; c.fillText('f / 10¹⁴ Hz', gx+gw, gy+gh+20);
+    // f0 vertical dashed
+    if(f0>fmin*1e14 && f0<fmax*1e14){
+      c.strokeStyle='rgba(148,163,184,.4)'; c.lineWidth=1; c.setLineDash([3,4]);
+      c.beginPath(); c.moveTo(X(f0/1e14),gy); c.lineTo(X(f0/1e14),gy+gh); c.stroke(); c.setLineDash([]);
+      IBP.label(c, 'f₀', X(f0/1e14), gy+gh-10, {align:'center', color:'#94a3b8', size:10});
+    }
+    if(ft){
+      // line clipped to graph
+      c.save(); c.beginPath(); c.rect(gx,gy,gw,gh); c.clip();
+      var v1=ft.m*(fmin*1e14)+ft.b, v2=ft.m*(fmax*1e14)+ft.b;
+      c.strokeStyle='rgba(251,191,36,.95)'; c.lineWidth=2.2;
+      c.beginPath(); c.moveTo(X(fmin),Y(v1)); c.lineTo(X(fmax),Y(v2)); c.stroke();
+      c.restore();
+      c.fillStyle='#fde68a'; c.font='700 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+      c.fillText('gradient = '+ft.m.toExponential(3)+' V s', gx+10, gy+8);
+      c.fillText('→ h = '+(ft.h/1e-34).toFixed(2)+'×10⁻³⁴ J s', gx+10, gy+25);
+      c.fillStyle='#a7f3d0';
+      c.fillText('→ Φ = '+ft.phi.toFixed(2)+' eV', gx+10, gy+42);
+    }
+    runs.forEach(function(o){
+      c.fillStyle='#38bdf8'; c.beginPath(); c.arc(X(o.f14),Y(o.Vs),4.4,0,6.3); c.fill();
+      c.strokeStyle='rgba(15,23,42,.65)'; c.lineWidth=1; c.stroke();
+    });
+    // live marker
+    if(q.K>0.001){
+      var lx=X(q.f14), ly=Y(q.Vs);
+      c.strokeStyle='rgba(255,255,255,.85)'; c.lineWidth=1.3;
+      c.beginPath(); c.moveTo(lx-7,ly); c.lineTo(lx+7,ly); c.moveTo(lx,ly-7); c.lineTo(lx,ly+7); c.stroke();
+    }
+  }
+  var st={phase:0, Vrev:0.6};
+  var redraw=IBP.stage(cv,W,H,draw);
+  var last=0;
+  function tick(ts){
+    if(!last) last=ts;
+    var dt=Math.min((ts-last)/1000,0.05); last=ts;
+    st.phase+=dt;
+    var q=sim(+fEl.value);
+    st.Vrev=Math.max(0.05, 0.55*q.Vs); // reverse voltage set to 55% of V_s so a current flows
+    redraw();
+    requestAnimationFrame(tick);
+  }
+  $('l3rec').addEventListener('click',function(){
+    var q=sim(+fEl.value);
+    if(q.K<=0.001) return;
+    if(!runs.some(function(o){return Math.abs(o.f14-q.f14)<0.01;})) runs.push(q);
+    update(); redraw();
+  });
+  $('l3clear').addEventListener('click',function(){ runs=[]; update(); redraw(); });
+  fEl.addEventListener('input',function(){ update(); redraw(); });
+  IBP.onLang(function(){ update(); redraw(); });
+  [5.0,6.0,7.0,8.0,9.0].forEach(function(f){ runs.push(sim(f)); });
+  update(); redraw(); requestAnimationFrame(tick);
+})();
+
+/* LAB 4 · Compton scattering: delta lambda vs (1 - cos theta) */
+(function(){
+  var cv=document.getElementById('cv4'), $=function(id){return document.getElementById(id)};
+  var thEl=$('l4th'), lamEl=$('l4lam'), W=820, H=455;
+  var LC=2.426; // pm
+  var HC=1239.84; // keV pm
+  var runs=[];
+  var st={phase:0};
+  function sim(thDeg, lam){
+    var x=1-Math.cos(thDeg*Math.PI/180);
+    var dl=LC*x;
+    var l2=lam+dl;
+    var E1=HC/lam, E2=HC/l2;
+    return {th:thDeg, x:x, dl:dl, lam:lam, l2:l2, E1:E1, E2:E2, ek:E1-E2};
+  }
+  function fit(){
+    if(runs.length<2) return null;
+    var sxx=0, sxy=0;
+    runs.forEach(function(o){ sxx+=o.x*o.x; sxy+=o.x*o.dl; });
+    return sxx?sxy/sxx:null;
+  }
+  function update(){
+    var q=sim(+thEl.value, +lamEl.value), m=fit();
+    $('l4thv').textContent=(+thEl.value);
+    $('l4lamv').textContent=(+lamEl.value).toFixed(1);
+    $('l4rdl').innerHTML=q.dl.toFixed(3)+' <small>pm</small>';
+    $('l4rl2').innerHTML=q.l2.toFixed(2)+' <small>pm</small>';
+    $('l4rek').innerHTML=q.ek.toFixed(3)+' <small>keV</small>';
+    $('l4rsl').innerHTML=(m?m.toFixed(3)+' <small>pm</small>':'— ');
+    $('b4dl').textContent='Δλ = '+q.dl.toFixed(3)+' pm';
+  }
+  function wavy(c, x1, y1, x2, y2, amp, waves, phase, color, lw){
+    var dx=x2-x1, dy=y2-y1, len=Math.hypot(dx,dy), ux=dx/len, uy=dy/len;
+    var px=-uy, py=ux;
+    c.strokeStyle=color; c.lineWidth=lw; c.beginPath();
+    for(var t=0;t<=1.0001;t+=0.01){
+      var off=Math.sin(t*waves*2*Math.PI - phase)*amp*Math.sin(Math.PI*t);
+      var xx=x1+ux*len*t+px*off, yy=y1+uy*len*t+py*off;
+      if(t===0) c.moveTo(xx,yy); else c.lineTo(xx,yy);
+    }
+    c.stroke();
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=sim(+thEl.value, +lamEl.value), m=fit();
+    // ---------- left: scattering diagram ----------
+    var ox=170, oy=250;
+    // incoming photon from left
+    wavy(c, 24, oy, ox-26, oy, 9, 5, st.phase*3, '#fde047', 2);
+    IBP.arrow(c, ox-40, oy, ox-12, oy, '#fde047', 2, 8);
+    IBP.label(c, 'λ = '+q.lam.toFixed(1)+' pm', 28, oy-22, {color:'#fde047', size:10.5});
+    // scattered photon at angle θ (above horizontal in physics → up on canvas)
+    var th=q.th*Math.PI/180, plen=150;
+    var px=ox+Math.cos(th)*plen, py=oy-Math.sin(th)*plen;
+    var waves2=Math.max(3, Math.round(plen/ (q.l2/ q.lam * 26)));
+    wavy(c, ox+10*Math.cos(th), oy-10*Math.sin(th), px, py, 9, waves2, st.phase*3+1, '#fb923c', 2);
+    IBP.arrow(c, ox+Math.cos(th)*(plen-18), oy-Math.sin(th)*(plen-18), ox+Math.cos(th)*(plen+10), oy-Math.sin(th)*(plen+10), '#fb923c', 2, 8);
+    IBP.label(c, "λ' = "+q.l2.toFixed(2)+' pm', px+6, py-14, {color:'#fdba74', size:10.5});
+    // angle arc
+    c.strokeStyle='rgba(253,224,71,.55)'; c.lineWidth=1.3;
+    c.beginPath(); c.arc(ox,oy,46,-th,0); c.stroke();
+    IBP.label(c, 'θ = '+q.th+'°', ox+54*Math.cos(th/2), oy-54*Math.sin(th/2)+14, {color:'#fde68a', size:10.5, align:'center'});
+    // electron (at rest initially, recoils down-right)
+    c.fillStyle='#38bdf8'; c.beginPath(); c.arc(ox,oy,11,0,6.3); c.fill();
+    c.strokeStyle='#e0f2fe'; c.lineWidth=1.4; c.stroke();
+    IBP.label(c, 'e⁻', ox-16, oy+14, {color:'#7dd3fc', size:10, align:'right'});
+    // recoil arrow from momentum conservation
+    var E1=HC/q.lam, E2=HC/q.l2;
+    var pex=E1-E2*Math.cos(th), pey=-E2*Math.sin(th); // y in physics (up positive); electron goes downward → canvas +y
+    var pl=Math.hypot(pex,pey);
+    if(pl>0.01){
+      var rl=Math.min(110, 40+70*Math.sqrt(pl/E1));
+      var ex=ox+(pex/pl)*rl, ey=oy-(pey/pl)*rl*0.85;
+      IBP.arrow(c, ox+(pex/pl)*14, oy-(pey/pl)*14, ex, ey, '#34d399', 2, 8);
+      IBP.label(c, 'e⁻', ex+8, ey+12, {color:'#6ee7b7', size:10.5});
+    }
+    // static electron ghost dashed circle
+    c.strokeStyle='rgba(56,189,248,.35)'; c.setLineDash([3,4]); c.lineWidth=1;
+    c.beginPath(); c.arc(ox,oy,18,0,6.3); c.stroke(); c.setLineDash([]);
+    IBP.label(c, IBP.t('photon: λ → λ′ (longer)', '光子：λ → λ′（变长）'), 24, 408, {color:'#94a3b8', size:10.5});
+    IBP.label(c, IBP.t('electron: stationary → recoils with KE', '电子：静止 → 反冲获得动能'), 24, 426, {color:'#94a3b8', size:10.5});
+
+    // ---------- right: graph delta lambda vs (1-cos theta) ----------
+    var gx=468, gy=66, gw=322, gh=292;
+    var xmax=2.05, ymax=5.4;
+    function X(x){return gx+gw*x/xmax;} function Y(y){return gy+gh-gh*y/ymax;}
+    c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    for(var j=1;j<=4;j++){
+      c.strokeStyle='rgba(148,163,184,.13)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(gx,Y(j*ymax/4)); c.lineTo(gx+gw,Y(j*ymax/4)); c.stroke();
+      c.beginPath(); c.moveTo(X(j*xmax/4),gy); c.lineTo(X(j*xmax/4),gy+gh); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+      c.fillText((j*ymax/4).toFixed(1), gx-6, Y(j*ymax/4));
+      c.textAlign='center'; c.textBaseline='top';
+      c.fillText((j*xmax/4).toFixed(2), X(j*xmax/4), gy+gh+4);
+    }
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('Δλ / pm', gx+4, gy-6);
+    c.textAlign='right'; c.textBaseline='top'; c.fillText('1 − cos θ', gx+gw, gy+4);
+    if(m){
+      var xe=Math.min(xmax, ymax/m);
+      c.strokeStyle='rgba(251,191,36,.95)'; c.lineWidth=2.2;
+      c.beginPath(); c.moveTo(X(0),Y(0)); c.lineTo(X(xe),Y(m*xe)); c.stroke();
+      c.fillStyle='#fde68a'; c.font='700 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+      c.fillText('gradient = '+m.toFixed(3)+' pm', gx+10, gy+10);
+      c.fillStyle='#a7f3d0';
+      c.fillText('h/(m_e c) = 2.426 pm', gx+10, gy+27);
+    }
+    runs.forEach(function(o){
+      c.fillStyle='#38bdf8'; c.beginPath(); c.arc(X(o.x),Y(o.dl),4.3,0,6.3); c.fill();
+      c.strokeStyle='rgba(15,23,42,.65)'; c.lineWidth=1; c.stroke();
+    });
+    var lx=X(q.x), ly=Y(q.dl);
+    c.strokeStyle='rgba(255,255,255,.85)'; c.lineWidth=1.3;
+    c.beginPath(); c.moveTo(lx-7,ly); c.lineTo(lx+7,ly); c.moveTo(lx,ly-7); c.lineTo(lx,ly+7); c.stroke();
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  var last=0;
+  function tick(ts){
+    if(!last) last=ts;
+    var dt=Math.min((ts-last)/1000,0.05); last=ts;
+    st.phase+=dt;
+    redraw();
+    requestAnimationFrame(tick);
+  }
+  $('l4rec').addEventListener('click',function(){
+    var q=sim(+thEl.value, +lamEl.value);
+    if(!runs.some(function(o){return Math.abs(o.th-q.th)<0.5;})) runs.push(q);
+    update(); redraw();
+  });
+  $('l4clear').addEventListener('click',function(){ runs=[]; update(); redraw(); });
+  thEl.addEventListener('input',function(){ update(); redraw(); });
+  lamEl.addEventListener('input',function(){ update(); redraw(); });
+  IBP.onLang(function(){ update(); redraw(); });
+  [30,60,90,120,180].forEach(function(t){ runs.push(sim(t,70.9)); });
+  update(); redraw(); requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

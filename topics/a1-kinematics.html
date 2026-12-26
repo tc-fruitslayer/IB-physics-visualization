@@ -1,0 +1,1131 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="A">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>§A.1 Kinematics · 运动学 | IB DP Physics · Visual Lab</title>
+<script>(function(){try{var l=localStorage.getItem('ibphys_lang_v1');if(l==='zh'||l==='en')document.documentElement.setAttribute('data-lang',l);}catch(e){}})();</script>
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/ibphys.css">
+</head>
+<body data-theme="A">
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../index.html">
+      <span class="logo">φ</span>
+      <span><span class="bname">IB DP Physics · Visual Lab</span><br><span class="bsub">Theme A · Space, time and motion</span></span>
+    </a>
+    <div class="crumb"><span class="sep">/</span><span>Theme A</span><span class="sep">/</span><b>§A.1</b><span class="en">Kinematics</span><span class="zh">运动学</span></div>
+    <div class="spacer"></div>
+    <a class="backlink" href="../index.html">← <span class="en">Contents</span><span class="zh">目录</span></a>
+    <div class="langswitch" role="group" aria-label="Language">
+      <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang-btn="zh" aria-pressed="false">中文</button>
+    </div>
+  </div>
+</header>
+
+<div class="page">
+  <aside class="sidebar">
+    <div class="sidebox">
+      <div class="sidelabel"><span class="en">On this page</span><span class="zh">本页目录</span></div>
+      <a href="#concept"><span class="en">1 · Core notes</span><span class="zh">1 · 核心精讲</span></a>
+      <a href="#graphs"><span class="en">2 · Motion graphs</span><span class="zh">2 · 运动图像</span></a>
+      <a href="#suvat"><span class="en">3 · SUVAT &amp; free fall</span><span class="zh">3 · 匀变速公式与自由落体</span></a>
+      <a href="#projectile"><span class="en">4 · Projectiles</span><span class="zh">4 · 抛体运动</span></a>
+      <a href="#relative"><span class="en">5 · Relative motion &amp; drag</span><span class="zh">5 · 相对运动与阻力</span></a>
+      <a href="#lab1"><span class="en">Lab 1 · Motion graphs</span><span class="zh">实验 1 · 运动图像台</span></a>
+      <a href="#lab2"><span class="en">Lab 2 · Projectile launcher</span><span class="zh">实验 2 · 抛体发射器</span></a>
+      <a href="#lab3"><span class="en">Lab 3 · Catch-up race</span><span class="zh">实验 3 · 追及与相对速度</span></a>
+      <a href="#lab4"><span class="en">Lab 4 · Ticker-tape timer</span><span class="zh">实验 4 · 打点计时器</span></a>
+      <a href="#derive"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></a>
+      <a href="#bookex"><span class="en">Book worked examples</span><span class="zh">教材例题精解</span></a>
+      <a href="#exam"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></a>
+      <a href="#practice"><span class="en">Practice questions</span><span class="zh">仿真练习</span></a>
+      <a href="#pastpapers"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></a>
+      <div class="sidefoot">
+        <span class="en">Book §A.1 · pp. 1–30<br>4 interactive labs · 7 exam-style questions</span>
+        <span class="zh">教材 §A.1 · 第 1–30 页<br>4 个互动实验 · 7 道仿真考题</span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="maincol">
+    <section class="thero">
+      <div class="kicker"><span class="chip acc">A.1</span><span class="chip">SL + HL</span><span>Theory of knowledge in motion</span></div>
+      <h1><span class="en">Kinematics</span><span class="zh">运动学</span></h1>
+      <p class="tlead"><span class="en">Describe motion before asking what causes it: position, velocity and acceleration — on graphs, in SUVAT equations, and along the curved path of a projectile.</span><span class="zh">先描述运动，再追问原因：位置、速度与加速度——在图像里、在匀变速公式中、也在抛体的弯曲轨迹上。</span></p>
+      <div class="tmeta">
+        <span><i></i><span class="en">Book pp. 1–30</span><span class="zh">教材 p.1–30</span></span>
+        <span><i></i><span class="en">4 labs</span><span class="zh">4 个实验</span></span>
+        <span><i></i><span class="en">6 practice questions</span><span class="zh">6 道练习</span></span>
+        <span><i></i><span class="en">2025 syllabus</span><span class="zh">2025 新大纲</span></span>
+      </div>
+    </section>
+
+    <section class="card" id="concept">
+      <div class="k"><span class="en">01 · Core notes</span><span class="zh">01 · 核心精讲</span></div>
+      <h2><span class="en">Motion in one and two dimensions</span><span class="zh">一维与二维运动</span></h2>
+      <p class="en">Kinematics answers <em>how</em> things move, not <em>why</em>. The whole subtopic rests on one distinction: <strong>scalars</strong> have magnitude only (distance, speed, time, mass), while <strong>vectors</strong> carry direction too (displacement, velocity, acceleration, force). Choose a positive direction once, then let signs tell the story.</p>
+      <p class="zh">运动学回答的是「怎么动」，而不是「为什么动」。整节只围绕一个区分：<strong>标量</strong>只有大小（路程、速率、时间、质量），<strong>矢量</strong>同时有方向（位移、速度、加速度、力）。开始前先规定正方向，之后让正负号讲故事。</p>
+      <div class="grid2">
+        <div class="mini">
+          <h4><span class="en">Distance vs displacement</span><span class="zh">路程与位移</span></h4>
+          <p class="en"><b>Distance</b> $d$ = total path length (scalar). <b>Displacement</b> $\Delta \mathbf{s}$ = straight-line change of position (vector). A lap of a 400 m track: distance 400 m, displacement 0.</p>
+          <p class="zh"><b>路程</b> $d$ = 轨迹总长（标量）；<b>位移</b> $\Delta \mathbf{s}$ = 位置变化的有向线段（矢量）。400 m 跑道跑一圈：路程 400 m，位移 0。</p>
+        </div>
+        <div class="mini">
+          <h4><span class="en">Speed vs velocity</span><span class="zh">速率与速度</span></h4>
+          <p class="en"><b>Average speed</b> $=\dfrac{\text{distance}}{\text{time}}$; <b>average velocity</b> $=\dfrac{\text{displacement}}{\text{time}}$. <b>Instantaneous</b> velocity is the slope of the tangent to an $s$–$t$ graph.</p>
+          <p class="zh"><b>平均速率</b> $=\dfrac{\text{路程}}{\text{时间}}$；<b>平均速度</b> $=\dfrac{\text{位移}}{\text{时间}}$。$s$–$t$ 图上某点切线斜率即<b>瞬时速度</b>。</p>
+        </div>
+      </div>
+      <div class="eq"><span>$\text{average speed}=\dfrac{d}{\Delta t},\qquad \text{average velocity}=\dfrac{\Delta s}{\Delta t},\qquad a=\dfrac{\Delta v}{\Delta t}=\dfrac{dv}{dt}$</span><span class="tag">definitions</span></div>
+      <div class="callout">
+        <b><span class="en">Instantaneous ≠ average.</span><span class="zh">瞬时 ≠ 平均。</span></b>
+        <span class="en"> A car's speedometer reads instantaneous speed; dividing the whole trip's distance by the whole time gives only the average. On an $s$–$t$ graph, average velocity is the chord slope, instantaneous velocity is the tangent slope.</span>
+        <span class="zh">汽车速度表读的是瞬时速率；用全程路程除以全程时间只得到平均速率。在 $s$–$t$ 图上，平均速度是割线斜率，瞬时速度是切线斜率。</span>
+      </div>
+    </section>
+
+    <section class="card" id="graphs">
+      <div class="k"><span class="en">02 · Graphs</span><span class="zh">02 · 运动图像</span></div>
+      <h2><span class="en">Reading the three motion graphs</span><span class="zh">读懂三类运动图像</span></h2>
+      <p class="en">Every kinematics graph question is decided by two operations — a <strong>slope</strong> and an <strong>area</strong>. Learn them as a chain: slope of $s$–$t$ gives $v$; slope of $v$–$t$ gives $a$; area under $v$–$t$ gives displacement; area under $a$–$t$ gives change in velocity.</p>
+      <p class="zh">运动图像题只靠两种运算——<strong>斜率</strong>与<strong>面积</strong>。把它们记成一条链：$s$–$t$ 的斜率给 $v$；$v$–$t$ 的斜率给 $a$；$v$–$t$ 下面积给位移；$a$–$t$ 下面积给速度变化量。</p>
+      <table class="tbl">
+        <thead><tr><th><span class="en">Graph</span><span class="zh">图像</span></th><th><span class="en">Slope gives</span><span class="zh">斜率 =</span></th><th><span class="en">Area gives</span><span class="zh">面积 =</span></th><th><span class="en">Shape meaning</span><span class="zh">形状含义</span></th></tr></thead>
+        <tbody>
+          <tr><td><b>$s$–$t$</b></td><td>$v$</td><td><span class="en">—</span><span class="zh">—</span></td><td><span class="en">straight line → constant $v$; parabola → constant $a$</span><span class="zh">直线 → $v$ 不变；抛物线 → $a$ 不变</span></td></tr>
+          <tr><td><b>$v$–$t$</b></td><td>$a$</td><td>$\Delta s$</td><td><span class="en">horizontal → constant $v$; straight slope → uniform $a$</span><span class="zh">水平 → 匀速；斜直线 → 匀变速</span></td></tr>
+          <tr><td><b>$a$–$t$</b></td><td><span class="en">—</span><span class="zh">—</span></td><td>$\Delta v$</td><td><span class="en">horizontal → constant $a$</span><span class="zh">水平 → 加速度恒定</span></td></tr>
+        </tbody>
+      </table>
+      <div class="warnbox">
+        <b><span class="en">Three grader traps:</span><span class="zh">三个阅卷陷阱：</span></b>
+        <span class="en"> ① Area below the $t$-axis is <em>negative</em> displacement — add areas with signs. ② A negative $v$ with increasing magnitude means the object is accelerating in the negative direction (slope negative), not decelerating. ③ "Decelerating" means $a$ and $v$ have opposite signs, not that $a&lt;0$.</span>
+        <span class="zh">① $t$ 轴下方的面积是<em>负</em>位移——带符号相加。② $v$ 为负且绝对值变大，表示物体沿负方向加速（斜率负），不是减速。③ 「减速」指 $a$ 与 $v$ 符号相反，不是 $a&lt;0$。</span>
+      </div>
+    </section>
+
+    <section class="card" id="suvat">
+      <div class="k"><span class="en">03 · Equations of motion</span><span class="zh">03 · 运动方程</span></div>
+      <h2><span class="en">The SUVAT suite — only for uniform acceleration</span><span class="zh">SUVAT 四式——只适用于匀变速</span></h2>
+      <p class="en">When acceleration is constant, three of the five quantities $(s,u,v,a,t)$ pin down the other two. Write down what you know, spot which variable is missing, and choose the equation that leaves it out.</p>
+      <p class="zh">当加速度恒定时，五个量 $(s,u,v,a,t)$ 中任取三个就能确定另外两个。先列出已知量，找出「缺的那个量」，再选不包含它的方程。</p>
+      <div class="eq"><span>$$v=u+at \qquad s=ut+\tfrac12 at^2 \qquad v^2=u^2+2as \qquad s=\frac{(u+v)}{2}\,t$$</span><span class="tag">uniform a only</span></div>
+      <table class="tbl">
+        <thead><tr><th><span class="en">Missing quantity</span><span class="zh">缺的量</span></th><th><span class="en">Use</span><span class="zh">用哪条</span></th></tr></thead>
+        <tbody>
+          <tr><td>$s$</td><td>$v=u+at$</td></tr>
+          <tr><td>$v$</td><td>$s=ut+\tfrac12 at^2$</td></tr>
+          <tr><td>$t$</td><td>$v^2=u^2+2as$</td></tr>
+          <tr><td>$a$</td><td>$s=\tfrac{(u+v)}{2}t$</td></tr>
+        </tbody>
+      </table>
+      <h3><span class="en">Free fall and sign convention</span><span class="zh">自由落体与符号约定</span></h3>
+      <p class="en">For free fall (neglect air resistance) $a=g=9.81\ \mathrm{m\,s^{-2}}$ downward. Choose up as positive: then $a=-9.81$; at the top of the flight $v=0$ but $a$ is still $-9.81$ — the acceleration never switches off. Speed is the magnitude $|v|$.</p>
+      <p class="zh">自由落体（忽略空气阻力）时 $a=g=9.81\ \mathrm{m\,s^{-2}}$ 向下。若规定向上为正，则 $a=-9.81$；到达最高点时 $v=0$ 但 $a$ 仍为 $-9.81$——加速度从不「消失」。速率是 $|v|$。</p>
+      <div class="okbox"><b><span class="en">IB tip:</span><span class="zh">IB 得分点：</span></b>
+        <span class="en"> In "show that" questions, use the given value and finish to the same number of significant figures; in "determine", quote your answer to 2–3 s.f. with unit. Always state your positive direction if the motion reverses.</span>
+        <span class="zh">「show that」题要使用题给数据，最后按相同有效数字作答；「determine」题答案给 2–3 位有效数字并带单位。有往复运动时一定先声明正方向。</span>
+      </div>
+    </section>
+
+    <section class="card" id="projectile">
+      <div class="k"><span class="en">04 · Projectiles</span><span class="zh">04 · 抛体运动</span></div>
+      <h2><span class="en">Two independent one-dimensional motions</span><span class="zh">两个独立的直线运动</span></h2>
+      <p class="en">A projectile has only gravity acting on it (air resistance neglected). The horizontal velocity never changes; the vertical motion is plain free fall. Time $t$ is the single variable that links the two.</p>
+      <p class="zh">抛体只受重力（忽略空气阻力）。水平速度始终不变；竖直方向就是普通的自由落体。时间 $t$ 是连接两个方向的唯一变量。</p>
+      <div class="grid2">
+        <div class="mini">
+          <h4><span class="en">Horizontal</span><span class="zh">水平方向</span></h4>
+          <p class="en">$a_x=0$, $v_x=u\cos\theta$ constant, $x=(u\cos\theta)t$.</p>
+          <p class="zh">$a_x=0$，$v_x=u\cos\theta$ 不变，$x=(u\cos\theta)t$。</p>
+        </div>
+        <div class="mini">
+          <h4><span class="en">Vertical</span><span class="zh">竖直方向</span></h4>
+          <p class="en">$a_y=-g$, $v_y=u\sin\theta-gt$, $y=h+(u\sin\theta)t-\tfrac12 gt^2$.</p>
+          <p class="zh">$a_y=-g$，$v_y=u\sin\theta-gt$，$y=h+(u\sin\theta)t-\tfrac12 gt^2$。</p>
+        </div>
+      </div>
+      <div class="eq"><span>$$T=\frac{u\sin\theta+\sqrt{(u\sin\theta)^2+2gh}}{g},\quad R=\frac{u^2\sin 2\theta}{g}\ (h=0),\quad H=h+\frac{(u\sin\theta)^2}{2g}$$</span><span class="tag">flight · range · apex</span></div>
+      <ul>
+        <li class="en">For a given launch speed on level ground, <strong>complementary angles</strong> ($\theta$ and $90^\circ-\theta$) give the same range; $45^\circ$ maximises range; the larger angle stays in the air longer and rises higher.</li>
+        <li class="zh">同一初速、同一水平面发射时，<strong>互余的两个角度</strong>（$\theta$ 与 $90^\circ-\theta$）射程相同；$45^\circ$ 射程最大；较大的角飞行时间更长、上升更高。</li>
+        <li class="en">At the apex $v_y=0$ but $v_x$ is unchanged, so the speed at the top is $u\cos\theta$ (not zero!).</li>
+        <li class="zh">最高点处 $v_y=0$ 但 $v_x$ 不变，所以最高点速度是 $u\cos\theta$（不是零！）。</li>
+        <li class="en">Dropped and horizontally launched from the same height at the same time: both land simultaneously — vertical motion does not know about horizontal motion.</li>
+        <li class="zh">同时从同一高度自由落下与水平抛出：两者同时落地——竖直运动「不知道」水平运动的存在。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="relative">
+      <div class="k"><span class="en">05 · Relative motion &amp; fluid resistance</span><span class="zh">05 · 相对运动与流体阻力</span></div>
+      <h2><span class="en">Frames, catch-up and terminal speed</span><span class="zh">参考系、追及与终端速度</span></h2>
+      <p class="en">Velocity is frame-dependent. For one-dimensional motion, the velocity of A as measured by B is $v_{AB}=v_A-v_B$. A chase problem becomes simple in the frame of the leading object: the gap $d$ closes at the relative speed $|v_A-v_B|$, so they meet after $t=d/|v_A-v_B|$ when A is faster.</p>
+      <p class="zh">速度依赖参考系。一维运动中，A 相对 B 的速度为 $v_{AB}=v_A-v_B$。追及问题站在前车参考系里最清楚：间距 $d$ 以相对速度 $|v_A-v_B|$ 缩小，当后车更快时经过 $t=d/|v_A-v_B|$ 相遇。</p>
+      <p class="en">With air resistance, drag grows with speed (often modelled as $\propto v$ or $\propto v^2$). When drag equals weight, acceleration is zero and the object keeps a constant <strong>terminal velocity</strong>. A heavier or more streamlined object has a larger terminal velocity.</p>
+      <p class="zh">有空气阻力时，阻力随速度增大（常建模为 $\propto v$ 或 $\propto v^2$）。当阻力等于重力时加速度为零，物体以恒定的<strong>终端速度</strong>下落。越重或越流线的物体终端速度越大。</p>
+      <div class="callout"><b><span class="en">Careful:</span><span class="zh">注意：</span></b>
+        <span class="en"> In the frame of the moving object, relative velocity is opposite in sign; speeds add only along one line. Never add velocities perpendicular to each other as scalars.</span>
+        <span class="zh">站在运动物体参考系看，相对速度反号；只有同一直线上的速度才能直接相加减。互相垂直的速度不能按标量相加。</span>
+      </div>
+    </section>
+
+    <!-- ================= LAB 1 ================= -->
+    <section class="lab" id="lab1">
+      <div class="labhead">
+        <div class="labnum">01</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Motion graphs</span><span class="zh">互动实验 · 运动图像台</span></div>
+          <h3><span class="en">Drag initial velocity and acceleration — watch both graphs grow together</span><span class="zh">拖动初速度与加速度，看两条图像同步生长</span></h3>
+          <p><span class="en">The shaded area under the $v$–$t$ line is the displacement — compare it with the $s$–$t$ value at the cursor.</span><span class="zh">$v$–$t$ 线下的阴影面积就是位移——把它和 $s$–$t$ 图上游标处的读数对照。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv1"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge" id="b1t">t = 0.00 s</span><span class="badge amber" id="b1mode">uniform acceleration</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$u$ / m s⁻¹</label><input id="l1u" type="range" min="-10" max="20" step="0.5" value="0"><span class="v" id="l1uv">0.0</span></div>
+        <div class="ctl"><label>$a$ / m s⁻²</label><input id="l1a" type="range" min="-12" max="12" step="0.25" value="2"><span class="v" id="l1av">+2.00</span></div>
+        <div class="ctl"><label>$t$ / s</label><input id="l1t" type="range" min="0" max="10" step="0.05" value="0"><span class="v" id="l1tv">0.00</span></div>
+        <button type="button" class="lbtn amber" id="l1play">▶ Play</button>
+        <button type="button" class="lbtn ghost" id="l1reset">Reset</button>
+        <button type="button" class="lbtn" data-preset="8,0">Constant v</button>
+        <button type="button" class="lbtn" data-preset="0,9.81">Free fall</button>
+        <button type="button" class="lbtn" data-preset="20,-4">Braking</button>
+        <button type="button" class="lbtn" data-preset="20,-9.81">Throw up</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">s(t)</div><div class="rv" id="l1s">0.00 <small>m</small></div></div>
+        <div class="ro"><div class="rl">v(t)</div><div class="rv" id="l1v">0.00 <small>m s⁻¹</small></div></div>
+        <div class="ro"><div class="rl">a</div><div class="rv" id="l1ar">+2.00 <small>m s⁻²</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">area under v–t = Δs</span><span class="zh">v–t 下面积 = Δs</span></div><div class="rv" id="l1area">0.00 <small>m</small></div></div>
+      </div>
+    </section>
+
+    <!-- ================= LAB 2 ================= -->
+    <section class="lab" id="lab2">
+      <div class="labhead">
+        <div class="labnum">02</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Projectile launcher</span><span class="zh">互动实验 · 抛体发射器</span></div>
+          <h3><span class="en">Change the angle — keep the ghosts to see complementary angles land together</span><span class="zh">改变发射角——保留旧轨迹，看互余角度落点相同</span></h3>
+          <p><span class="en">Axes auto-scale. Tick "keep ghost shots" then launch at 30° and 60° with the same speed.</span><span class="zh">坐标轴自动缩放。勾选「保留旧轨迹」，再用同一初速分别以 30° 和 60° 发射。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv2"></canvas>
+          <div class="overlay"><span class="badge amber" id="b2v">v₀ = 20 m s⁻¹ · θ = 45°</span><span class="badge" id="b2air">air resistance: ignored</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$v_0$ / m s⁻¹</label><input id="l2v" type="range" min="5" max="40" step="1" value="20"><span class="v" id="l2vv">20</span></div>
+        <div class="ctl"><label>$\theta$ / °</label><input id="l2th" type="range" min="5" max="85" step="1" value="45"><span class="v" id="l2thv">45°</span></div>
+        <div class="ctl"><label>$h$ / m</label><input id="l2h" type="range" min="0" max="25" step="1" value="0"><span class="v" id="l2hv">0</span></div>
+        <div class="ctl"><label>$g$ / m s⁻²</label><select id="l2g"><option value="9.81">Earth 9.81</option><option value="1.62">Moon 1.62</option><option value="3.71">Mars 3.71</option></select></div>
+        <button type="button" class="lbtn amber" id="l2fire">Launch ▶</button>
+        <button type="button" class="lbtn ghost" id="l2clear">Clear trails</button>
+        <label class="chk"><input type="checkbox" id="l2keep" checked> <span class="en">keep ghost shots</span><span class="zh">保留旧轨迹</span></label>
+      </div>
+      <div class="readout">
+        <div class="ro accent"><div class="rl"><span class="en">Range R</span><span class="zh">射程 R</span></div><div class="rv" id="l2r">42.6 <small>m</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Max height</span><span class="zh">最大高度</span></div><div class="rv" id="l2hm">10.2 <small>m</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Flight time</span><span class="zh">飞行时间</span></div><div class="rv" id="l2T">2.88 <small>s</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Impact speed</span><span class="zh">落地速度</span></div><div class="rv" id="l2vi">20.0 <small>m s⁻¹</small></div></div>
+        <div class="ro"><div class="rl">$v_x$</div><div class="rv" id="l2vx">14.1 <small>m s⁻¹</small></div></div>
+        <div class="ro"><div class="rl">$v_y$ (<span class="en">land</span><span class="zh">落地</span>)</div><div class="rv" id="l2vy">−14.1 <small>m s⁻¹</small></div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Try:</b> with $v_0=20$ m s⁻¹, $h=0$, launch 30° then 60° — the two ghosts land on the same spot. On the Moon the same shot travels ~6× farther and hangs ~2.5× longer.</span><span class="zh"><b>试试：</b>$v_0=20$ m s⁻¹、$h=0$ 时，先打 30° 再打 60°——两条轨迹落在同一点。换到月球，同样的发射会远约 6 倍、久约 2.5 倍。</span></div>
+    </section>
+
+    <!-- ================= LAB 3 ================= -->
+    <section class="lab" id="lab3">
+      <div class="labhead">
+        <div class="labnum">03</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Catch-up race</span><span class="zh">互动实验 · 追及与相对速度</span></div>
+          <h3><span class="en">When does A catch B? It is the intersection of two $x$–$t$ lines</span><span class="zh">A 何时追上 B？就是两条 $x$–$t$ 直线的交点</span></h3>
+          <p><span class="en">The gap closes at the relative speed $v_A-v_B$. Watch the bracket shrink and the intersection appear.</span><span class="zh">间距以相对速度 $v_A-v_B$ 缩小。看标尺收缩、交点出现。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv3"></canvas>
+          <div class="overlay"><span class="badge amber" id="b3a">A · vA</span><span class="badge" id="b3b">B · vB</span><span class="badge green" id="b3gap">gap</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$v_A$ / m s⁻¹</label><input id="l3va" type="range" min="0" max="40" step="1" value="25"><span class="v" id="l3vav">25</span></div>
+        <div class="ctl"><label>$v_B$ / m s⁻¹</label><input id="l3vb" type="range" min="0" max="40" step="1" value="18"><span class="v" id="l3vbv">18</span></div>
+        <div class="ctl"><label>$d_0$ / m</label><input id="l3d" type="range" min="10" max="300" step="5" value="60"><span class="v" id="l3dv">60</span></div>
+        <button type="button" class="lbtn amber" id="l3play">▶ Play</button>
+        <button type="button" class="lbtn ghost" id="l3reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro accent"><div class="rl"><span class="en">Relative speed</span><span class="zh">相对速度</span></div><div class="rv" id="l3rel">+7 <small>m s⁻¹</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Catch-up time</span><span class="zh">追及时间</span></div><div class="rv" id="l3t">8.57 <small>s</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Catch-up position</span><span class="zh">相遇位置</span></div><div class="rv" id="l3x">214 <small>m</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Gap now</span><span class="zh">当前间距</span></div><div class="rv" id="l3g">60.0 <small>m</small></div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Logic check:</b> if $v_A\le v_B$ the gap never closes — the readout says "never". Speed up A or shrink the head start.</span><span class="zh"><b>逻辑检查：</b>若 $v_A\le v_B$，间距永远不会闭合——读数显示「永远追不上」。加大 A 的速度或减小初始间距。</span></div>
+    </section>
+
+        <section class="lab" id="lab4">
+      <div class="labhead">
+        <div class="labnum">04</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Required practical: ticker-tape timer</span><span class="zh">互动实验 · 必做实验：打点计时器</span></div>
+          <h3><span class="en">Print the tape, measure gaps, plot $v$–$t$ and get $a$ from the slope</span><span class="zh">打出一条纸带，量间距，画 $v$–$t$ 图，用斜率求 $a$</span></h3>
+          <p><span class="en">A trolley accelerates from $u_0$. The timer marks a dot every interval $T$. Read the gaps, find the velocity at each mid-point, and let the graph — not the formula — tell you $a$.</span><span class="zh">小车从 $u_0$ 开始匀加速，计时器每隔 $T$ 打一个点。量出各段间距，求各中间时刻的速度，让图像（而不是公式）告诉你 $a$。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv4"></canvas>
+          <div class="overlay"><span class="badge amber" id="b4true">a set</span><span class="badge green" id="b4fit">a from tape</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$u_0$ / m s⁻¹</label><input id="l4u" type="range" min="0" max="2" step="0.1" value="0.5"><span class="v" id="l4uv">0.50</span></div>
+        <div class="ctl"><label>$a$ / m s⁻²</label><input id="l4a" type="range" min="0.5" max="4" step="0.1" value="1.8"><span class="v" id="l4av">1.80</span></div>
+        <div class="ctl"><label>$T$ / s</label><input id="l4t" type="range" min="0.05" max="0.20" step="0.05" value="0.10"><span class="v" id="l4tv">0.10</span></div>
+        <button type="button" class="lbtn amber" id="l4run">▶ Print tape</button>
+        <button type="button" class="lbtn ghost" id="l4reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">Successive gap difference</span><span class="zh">相邻间距差</span></div><div class="rv" id="l4dd">0.90 <small>cm</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">$a$ from tape ($\Delta x$–$T^2$)</span><span class="zh">由纸带求 $a$（$\Delta x$–$T^2$）</span></div><div class="rv" id="l4am">— <small>m s⁻²</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">$a$ from $v$–$t$ slope</span><span class="zh">由 $v$–$t$ 斜率求 $a$</span></div><div class="rv" id="l4af">— <small>m s⁻²</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Interval $T$</span><span class="zh">打点间隔 $T$</span></div><div class="rv" id="l4tvro">0.10 <small>s</small></div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> each gap is $\Delta x_k=u_0T+\tfrac12aT^2(2k+1)$, so every gap grows by the same amount $aT^2$. Plotting the mid-point velocity $v_k=(x_{k+1}-x_{k-1})/2T$ against $t_k=kT$ gives a straight line of slope $a$ and intercept $u_0$. <b>Do it yourself:</b> read three gaps from the tape and confirm the constant difference.</span><span class="zh"><b>实验逻辑：</b>每段间距 $\Delta x_k=u_0T+\tfrac12aT^2(2k+1)$，所以相邻间距差恒为 $aT^2$。把中间时刻速度 $v_k=(x_{k+1}-x_{k-1})/2T$ 对 $t_k=kT$ 作图，直线斜率就是 $a$，截距是 $u_0$。<b>自己动手：</b>从纸带读出三段间距，验证差值恒定。</span></div>
+    </section>
+
+    <section class="card" id="derive">
+      <div class="k"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></div>
+      <h2><span class="en">From $a=\Delta v/\Delta t$ to the four SUVAT equations</span><span class="zh">从 $a=\Delta v/\Delta t$ 推出四个匀变速公式</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Derivation, line by line</span><span class="zh">逐步推导</span></h4><ol><li><span class="en">Constant acceleration: $a=(v-u)/t$ rearranges to $v=u+at$.</span><span class="zh">匀加速：$a=(v-u)/t$ 移项得 $v=u+at$。</span></li><li><span class="en">Displacement = average velocity $\times$ time: $s=\frac{u+v}{2}t=ut+\frac12at^2$.</span><span class="zh">位移 = 平均速度 $\times$ 时间：$s=\frac{u+v}{2}t=ut+\frac12at^2$。</span></li><li><span class="en">Square $v=u+at$: $v^2=u^2+2uat+a^2t^2$; substitute $at^2=2(s-ut)$ → $v^2=u^2+2as$.</span><span class="zh">将 $v=u+at$ 平方：$v^2=u^2+2uat+a^2t^2$；代入 $at^2=2(s-ut)$ → $v^2=u^2+2as$。</span></li><li><span class="en">Only valid for <em>constant</em> acceleration in a straight line; choose one positive direction first.</span><span class="zh">仅适用于直线<em>匀</em>加速；先规定正方向。</span></li></ol></div>
+        <div class="mini"><h4><span class="en">Using the formulas &amp; avoiding slips</span><span class="zh">公式用法与易错点</span></h4><ul><li><span class="en">Pick a sign convention and stick to it: if up is +, then $g=-9.81$ m s⁻² (or $a=-g$).</span><span class="zh">先定符号：若向上为正，则 $g=-9.81$ m s⁻²（或 $a=-g$）。</span></li><li><span class="en">At the top of a projectile's path $v_y=0$, but $v_x$ (and speed) is not zero; $a=-g$ still acts.</span><span class="zh">抛体最高点 $v_y=0$，但 $v_x$（及速率）不为零；仍有 $a=-g$。</span></li><li><span class="en">To find which equation to use, list $u,v,a,s,t$ and see which one is missing.</span><span class="zh">先列 $u,v,a,s,t$，看哪个量缺失，选不含它的公式。</span></li><li><span class="en">Convert km h⁻¹ → m s⁻¹ by ÷3.6; read displacement from the <em>area</em> under a $v$–$t$ graph and acceleration from its <em>gradient</em>.</span><span class="zh">km h⁻¹ → m s⁻¹ 除 3.6；$v$–$t$ 图<em>面积</em>读位移、<em>斜率</em>读加速度。</span></li></ul></div>
+      </div>
+      <div class="eq"><span>$$v=u+at,\quad s=ut+\tfrac12at^2,\quad v^2=u^2+2as,\quad s=\frac{u+v}{2}t,\quad R_{\text{level}}=\frac{u^2\sin2\theta}{g}$$</span><span class="tag">derivation chain</span></div>
+      <p><span class="en">Two quick checks — cover the answer, solve, then compare.</span><span class="zh">两道即时自检——先遮住答案自己算，再对照。</span></p>
+      <div class="qlist"><div class="q"><div class="qhead"><span class="qno">C1</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A car travelling at 20 m s⁻¹ brakes with constant acceleration $-4.0$ m s⁻². Find its stopping distance and time.</span><span class="zh">汽车以 20 m s⁻¹ 行驶，以恒定加速度 $-4.0$ m s⁻² 刹车。求停止距离与时间。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$0=20^2+2(-4.0)s$ → $s=50$ m; $t=(0-20)/(-4.0)=5.0$ s.</span><span class="zh">$0=400-8s$ → $s=50$ m；$t=5.0$ s。</span></p></div></details></div><div class="q"><div class="qhead"><span class="qno">C2</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A ball is dropped from rest from a 45 m cliff. Find the time to reach the ground and its speed just before impact ($g=9.81$ m s⁻², ignore air resistance).</span><span class="zh">小球从 45 m 悬崖由静止落下。求落地时间与落地前速度（$g=9.81$，忽略空气阻力）。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$45=\tfrac12(9.81)t^2$ → $t=3.03$ s; $v=gt=29.7$ m s⁻¹ downward.</span><span class="zh">$t=3.03$ s；$v=29.7$ m s⁻¹ 向下。</span></p></div></details></div></div>
+    </section>
+
+        <section class="card bookex" id="bookex">
+      <div class="k"><span class="en">Allum · Worked examples</span><span class="zh">教材例题</span></div>
+      <h2><span class="en">The book's own worked examples</span><span class="zh">书中例题原解</span></h2>
+      <p><span class="en">These are the worked examples from <em>Physics for the IB Diploma</em> (Allum, 3rd ed.) for this subtopic, kept in the book's order and method.</span><span class="zh">以下为《Physics for the IB Diploma》（Allum，第 3 版）本节配套例题，按原书顺序与解法保留。</span></p>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example A1.1</span><span class="bexpage">p. 6</span></div>
+        <div class="bexq">
+          <p><span class="en">A satellite moves in circles along the same path around the Earth at a constant distance of $6.7\times10^3$ km from the Earth's centre. Each orbit takes a time of 90 minutes.</span><span class="zh">一颗卫星沿同一圆形轨道绕地球运行，距地心恒为 $6.7\times10^3$ km。绕行一周需 90 分钟。</span></p>
+          <p><span class="en"><b>a</b> Calculate the average speed of the satellite. <b>b</b> Describe the instantaneous velocity of the satellite. <b>c</b> Determine its displacement from the centre of the Earth after (i) 360 minutes (ii) 405 minutes.</span><span class="zh"><b>a</b> 求卫星的平均速率。<b>b</b> 描述卫星的瞬时速度。<b>c</b> 求它在 (i) 360 分钟后 (ii) 405 分钟后相对地心的位移。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $v=\dfrac{\text{circumference}}{\text{time for orbit}}=\dfrac{2\pi r}{\Delta t}=\dfrac{2\times\pi\times6.7\times10^6}{90\times60}=7.8\times10^3\ \text{m s}^{-1}$</p>
+          <p><span class="part">b</span> <span class="en">The velocity also has a constant magnitude of $7.8\times10^3$ m s⁻¹, but its direction is continuously changing. Its instantaneous velocity is always directed along a tangent to its circular orbit (Figure A1.8).</span><span class="zh">速度的大小也恒为 $7.8\times10^3$ m s⁻¹，但方向不断改变。瞬时速度始终沿圆轨道的切线方向（图 A1.8）。</span></p>
+          <p><span class="part">c i</span> <span class="en">360 minutes is the time for four complete orbits. The satellite returns to the same place; its displacement from the centre of the Earth compared to 360 minutes earlier is the same. (But the Earth will have rotated.)</span><span class="zh">360 分钟正好是 4 个完整轨道。卫星回到同一位置，与 360 分钟前相比，相对地心的位移相同。（但地球已自转。）</span></p>
+          <p><span class="part">c ii</span> <span class="en">In the extra 45 minutes the satellite travels half of its orbit. It will be on the opposite side of the Earth's centre, but at the same distance. We could represent this as $-6.7\times10^6$ km from the Earth's centre.</span><span class="zh">再多 45 分钟，卫星走了半个轨道，位于地心另一侧但距离相同，可表示为距地心 $-6.7\times10^6$ km。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">The average speed uses the path length $2\pi r$; displacement is a vector measured from the centre. After $n$ whole orbits the satellite is back at the same point, so its displacement has not changed.</span><span class="zh">平均速率用轨迹长 $2\pi r$；位移是从地心量起的有向线段。整数个轨道后卫星回到原处，相对地心的位移不变。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example A1.2</span><span class="bexpage">p. 8</span></div>
+        <div class="bexq">
+          <p><span class="en">A high-speed train travelling with a velocity of $84$ m s⁻¹ needs to slow down and stop in a time of one minute.</span><span class="zh">一列高速列车以 $84$ m s⁻¹ 行驶，需在 1 分钟内减速停下。</span></p>
+          <p><span class="en"><b>a</b> Determine the necessary average acceleration. <b>b</b> Calculate the distance that the train will travel in this time assuming that the acceleration is uniform.</span><span class="zh"><b>a</b> 求所需的平均加速度。<b>b</b> 假设加速度均匀，求这段时间内列车行驶的距离。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $a=\dfrac{\Delta v}{\Delta t}=\dfrac{0-84}{60}=-1.4\ \text{m s}^{-2}$</p>
+          <p><span class="en">The acceleration is negative. The negative sign shows that the velocity is decreasing.</span><span class="zh">加速度为负，负号表示速度在减小。</span></p>
+          <p><span class="part">b</span> <span class="en">average speed</span> $=\dfrac{84-0}{2}=42$ m s⁻¹; <span class="en">distance</span> $=$ average speed $\times$ time $=42\times60=2.5\times10^3$ m.</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">A negative acceleration does not automatically mean "slowing down" — it means the acceleration points opposite the chosen positive direction. Here $v$ is positive and $a$ negative, so the train decelerates.</span><span class="zh">负加速度不等于「减速」——它只表示加速度与所选正方向相反。本题 $v$ 为正、$a$ 为负，所以列车在减速。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example A1.4</span><span class="bexpage">p. 12</span></div>
+        <div class="bexq">
+          <p><span class="en">The red line in Figure A1.23 shows an object decelerating (a decreasing negative acceleration). Use the graph to determine the instantaneous acceleration at a time of $10.0$ s.</span><span class="zh">图 A1.23 中的红线表示一个在减速的物体（负加速度的绝对值在减小）。利用图像求 $t=10.0$ s 时的瞬时加速度。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="en">Using a tangent to the curve drawn at $t=10$ s:</span><span class="zh">在 $t=10$ s 处作曲线切线：</span></p>
+          <p>$a=\dfrac{\Delta v}{\Delta t}=\dfrac{0-12}{22-0}=-0.55\ \text{m s}^{-2}$</p>
+          <p><span class="en">The negative sign indicates a deceleration. In this example the large triangle used to determine the gradient accurately was drawn by extending the tangent to the axes for convenience.</span><span class="zh">负号表示减速。为准确求斜率，图中把切线延长到坐标轴，画出尽可能大的三角形。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">On a curved $v$–$t$ graph, draw the tangent <em>at the required instant</em>, extend it to both axes, then read $\Delta v/\Delta t$ from the largest triangle. No tangent → no instantaneous acceleration.</span><span class="zh">弯曲 $v$–$t$ 图上，在<em>所求时刻</em>作切线并延长到两轴，用尽量大的三角形读 $\Delta v/\Delta t$。不作切线就得不到瞬时加速度。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example A1.5</span><span class="bexpage">p. 18</span></div>
+        <div class="bexq">
+          <p><span class="en">A Formula One racing car accelerates from rest at $18$ m s⁻².</span><span class="zh">一辆一级方程式赛车从静止以 $18$ m s⁻² 加速。</span></p>
+          <p><span class="en"><b>a</b> Calculate its speed after 3.0 s. <b>b</b> Calculate how far it travels in this time. <b>c</b> If it continues to accelerate at the same rate, determine its velocity after it has travelled 200 m from the start.</span><span class="zh"><b>a</b> 求 3.0 s 后的速度。<b>b</b> 求这段时间内行驶的距离。<b>c</b> 若以同样加速度继续加速，求行驶 200 m 后的速度。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $v=u+at=0+(18\times3.0)=54$ m s⁻¹</p>
+          <p><span class="part">b</span> $s=\dfrac{(u+v)}{2}t=\dfrac{(0+54)}{2}\times3.0=81$ m</p>
+          <p><span class="en">But note that the distance can be calculated directly, without first calculating the final velocity, as follows:</span><span class="zh">注意：不求末速度也能直接算距离：</span></p>
+          <p>$s=ut+\tfrac12at^2=(0\times3.0)+(0.5\times18\times3.0^2)=81$ m</p>
+          <p><span class="part">c</span> $v^2=u^2+2as=0^2+(2\times18\times200)=7200$ → $v=85$ m s⁻¹</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Part (b) shows two routes to the same distance; part (c) needs the equation that has no $t$. Choose the SUVAT equation by the quantity that is missing.</span><span class="zh">(b) 给出两条算距离的路；(c) 需要不含 $t$ 的公式。选公式的诀窍是看哪个量缺失。</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="exam">
+      <div class="k"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></div>
+      <h2><span class="en">Command terms &amp; classic mistakes</span><span class="zh">指令词与经典失分点</span></h2>
+      <div class="grid2">
+        <div class="mini">
+          <h4><span class="en">Command terms</span><span class="zh">指令词</span></h4>
+          <p class="en"><b>State / Define</b> — one precise sentence, no calculation. <b>Determine</b> — show substitution and units. <b>Show that</b> — derive the given value; marks are for the working, not the final line. <b>Sketch</b> — axes labelled, shape and intercepts right, no plotting needed. <b>Explain</b> — cause → effect in physics words.</p>
+          <p class="zh"><b>State / Define</b>——一句精确定义，不计算；<b>Determine</b>——写出代入与单位；<b>Show that</b>——推到题给值，分数在工作过程；<b>Sketch</b>——标轴、形状与截距正确即可；<b>Explain</b>——用物理语言说清「因 → 果」。</p>
+        </div>
+        <div class="mini">
+          <h4><span class="en">Top 6 slips</span><span class="zh">六大高频失分</span></h4>
+          <ol>
+            <li class="en">Using $v^2=u^2+2as$ when $a$ is not constant — illegal.</li>
+            <li class="en">Setting $v_x=0$ at the top of a projectile.</li>
+            <li class="en">Forgetting that area below the $t$-axis is negative.</li>
+            <li class="en">Mixing signs after choosing "up positive".</li>
+            <li class="en">Quoting $g$ effects: $g$ is the same for all masses.</li>
+            <li class="en">Report 3 s.f. unless the data says otherwise.</li>
+          </ol>
+          <ol class="zh">
+            <li>加速度不恒定却套用 $v^2=u^2+2as$。</li>
+            <li>抛体最高点误设 $v_x=0$。</li>
+            <li>忘记 $t$ 轴下方面积为负位移。</li>
+            <li>规定「向上为正」后正负号混用。</li>
+            <li>误以为重的物体下落加速度更大。</li>
+            <li>答案未按 2–3 位有效数字给。</li>
+          </ol>
+        </div>
+      </div>
+      <div class="eq"><span>$$\text{gradient}=\frac{\Delta y}{\Delta x}\text{ on graph}\quad\Longleftrightarrow\quad \text{area}=\sum y\,\Delta x\ \text{below it}$$</span><span class="tag">one idea</span></div>
+    </section>
+
+    <section class="card" id="practice">
+      <div class="k"><span class="en">Practice</span><span class="zh">仿真练习</span></div>
+      <h2><span class="en">Six exam-style questions with full solutions</span><span class="zh">六道仿真题（含完整解答与评分点）</span></h2>
+      <p class="small"><span class="en">Target: ~25 minutes. Use $g=9.81$ m s⁻². Answers are collapsed — attempt first.</span><span class="zh">建议用时约 25 分钟。取 $g=9.81$ m s⁻²。答案默认折叠，先做再看。</span></p>
+      <div class="qlist">
+        <div class="q">
+          <div class="qhead"><span class="qno">Q1</span><span class="qtag">MCQ · 1 mark</span><span class="qtag ao">AO1</span></div>
+          <div class="qtext">
+            <p class="en">A runner jogs 120 m due north, turns and jogs 90 m due east in a total time of 30 s. What are the average speed and the magnitude of the average velocity?</p>
+            <p class="zh">一名跑者先向正北跑 120 m，再转向正东跑 90 m，总用时 30 s。平均速率与平均速度大小分别是多少？</p>
+            <ul class="choices">
+              <li><b>A</b> 7.0 m s⁻¹ and 5.0 m s⁻¹</li>
+              <li><b>B</b> 5.0 m s⁻¹ and 7.0 m s⁻¹</li>
+              <li><b>C</b> 7.0 m s⁻¹ and 7.0 m s⁻¹</li>
+              <li><b>D</b> 5.0 m s⁻¹ and 5.0 m s⁻¹</li>
+            </ul>
+          </div>
+          <details class="sol"><summary><span class="en">Show answer &amp; reasoning</span><span class="zh">查看答案与解析</span></summary>
+            <div class="solbody">
+              <p><span class="ansline">Ans A</span></p>
+              <p class="en">Distance $=120+90=210$ m → speed $=210/30=7.0$ m s⁻¹.</p>
+              <p class="en">Displacement magnitude $=\sqrt{120^2+90^2}=150$ m → velocity $=150/30=5.0$ m s⁻¹.</p>
+              <p class="zh">路程 $=120+90=210$ m → 速率 $=210/30=7.0$ m s⁻¹。</p>
+              <p class="zh">位移大小 $=\sqrt{120^2+90^2}=150$ m → 速度 $=150/30=5.0$ m s⁻¹。</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="q">
+          <div class="qhead"><span class="qno">Q2</span><span class="qtag">Structured · 4 marks</span><span class="qtag ao">AO1</span></div>
+          <div class="qtext">
+            <p class="en">A car travelling at 25 m s⁻¹ brakes uniformly and stops in a distance of 80 m. (a) Calculate the deceleration. (b) Determine the time taken to stop.</p>
+            <p class="zh">一辆以 25 m s⁻¹ 行驶的汽车匀减速刹停，制动距离 80 m。(a) 计算减速度；(b) 求刹停所用时间。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $v^2=u^2+2as$ → $0=25^2+2a(80)$ → $a=-625/160=-3.91$ m s⁻². Deceleration is $3.9$ m s⁻² (2 s.f.).</p>
+              <p class="en">(b) $s=\frac{u+v}{2}t$ → $80=\frac{25}{2}t$ → $t=6.4$ s. (Or $v=u+at$ → $t=25/3.91=6.4$ s.)</p>
+              <p class="zh">(a) $v^2=u^2+2as$ → $0=25^2+2a(80)$ → $a=-625/160=-3.91$ m s⁻²，减速度 $3.9$ m s⁻²。</p>
+              <p class="zh">(b) $s=\frac{u+v}{2}t$ → $80=\frac{25}{2}t$ → $t=6.4$ s（或用 $v=u+at$）。</p>
+              <p class="small"><span class="en">Mark points: correct equation (1) · substitution &amp; $-3.91$ (1) · correct $t$ (1) · unit/2 s.f. (1).</span><span class="zh">得分点：公式正确（1）· 代入并得 −3.91（1）· 时间正确（1）· 单位与有效数字（1）。</span></p>
+            </div>
+          </details>
+        </div>
+
+        <div class="q">
+          <div class="qhead"><span class="qno">Q3</span><span class="qtag">Graphs · 5 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A lift's velocity–time graph consists of three straight segments: from rest, $v$ rises uniformly to 12 m s⁻¹ in 4.0 s; $v$ stays at 12 m s⁻¹ for 6.0 s; then $v$ falls uniformly to 0 in 3.0 s. (a) Sketch the graph. (b) Find the total displacement. (c) Find the average speed for the whole trip.</p>
+            <p class="zh">电梯的 $v$–$t$ 图由三段直线组成：从静止起 4.0 s 内速度均匀增至 12 m s⁻¹；保持 12 m s⁻¹ 共 6.0 s；随后 3.0 s 内均匀减至 0。(a) 画出图像；(b) 求总位移；(c) 求全程平均速率。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en"><b>Shape:</b> rising straight line (0→12 in 4 s), horizontal plateu at 12 for 6 s, falling straight line to zero in 3 s.</p>
+              <p class="en"><b>Displacement = area:</b> $\tfrac12(4)(12)+6(12)+\tfrac12(3)(12)=24+72+18=114$ m.</p>
+              <p class="en"><b>Average speed:</b> total distance/total time $=114/(4+6+3)=8.8$ m s⁻¹ (2 s.f.).</p>
+              <p class="zh"><b>图形：</b>0→12（4 s 斜直上升）；12 水平线 6 s；12→0（3 s 斜直下降）。</p>
+              <p class="zh"><b>位移 = 面积：</b>$\tfrac12(4)(12)+6(12)+\tfrac12(3)(12)=24+72+18=114$ m。</p>
+              <p class="zh"><b>平均速率：</b>$114/13=8.8$ m s⁻¹。</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="q">
+          <div class="qhead"><span class="qno">Q4</span><span class="qtag">Projectile · 5 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A football is kicked from level ground at 20 m s⁻¹ at 35° above the horizontal. Air resistance is negligible. Determine (a) the time of flight, (b) the horizontal range, (c) the maximum height.</p>
+            <p class="zh">足球从水平地面以 20 m s⁻¹、仰角 35° 踢出，忽略空气阻力。求 (a) 飞行时间；(b) 水平射程；(c) 最大高度。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">Vertical: $u_y=20\sin35^\circ=11.47$ m s⁻¹. Time up $=u_y/g=1.17$ s → total $T=2.34$ s.</p>
+              <p class="en">Range: $R=\dfrac{u^2\sin70^\circ}{g}=\dfrac{400\times0.9397}{9.81}=38.3$ m.</p>
+              <p class="en">Height: $H=\dfrac{u_y^2}{2g}=\dfrac{11.47^2}{19.62}=6.71$ m.</p>
+              <p class="zh">竖直分速度 $u_y=20\sin35^\circ=11.47$ m s⁻¹，上升时间 $=1.17$ s → 总时间 $T=2.34$ s。</p>
+              <p class="zh">射程 $R=\dfrac{u^2\sin70^\circ}{g}=38.3$ m；最大高度 $H=\dfrac{u_y^2}{2g}=6.71$ m。</p>
+              <p class="small"><span class="en">Mark points: component resolution (1) · correct time (1) · range (1) · height (1) · units/2–3 s.f. (1).</span><span class="zh">得分点：分解速度（1）· 时间（1）· 射程（1）· 高度（1）· 单位与有效数字（1）。</span></p>
+            </div>
+          </details>
+        </div>
+
+        <div class="q">
+          <div class="qhead"><span class="qno">Q5</span><span class="qtag">Explain · 4 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext">
+            <p class="en">Two identical balls are projected horizontally from the top of the same cliff at the same instant, one with twice the speed of the other. Air resistance is negligible. Explain which ball hits the ground first and which lands farther from the cliff.</p>
+            <p class="zh">两个相同小球在同一瞬间从同一悬崖顶水平抛出，其中一个初速是另一个的两倍，忽略空气阻力。说明哪个先落地、哪个落点离崖底更远。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">They land at the same time: vertical motion starts from rest with the same acceleration $g$ and falls the same height, independent of horizontal velocity.</p>
+              <p class="en">The faster ball lands farther away: horizontal velocity is constant and $x=v_x t$ with the same $t$, so doubling $v_x$ doubles the horizontal distance.</p>
+              <p class="zh">同时落地：竖直方向都从静止开始、以相同加速度 $g$ 下落相同高度，与水平速度无关。</p>
+              <p class="zh">较快的小球落得更远：水平速度不变，$x=v_x t$，时间 $t$ 相同，所以 $v_x$ 加倍则水平距离加倍。</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="q">
+          <div class="qhead"><span class="qno">Q6</span><span class="qtag">Show that + explain · 4 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext">
+            <p class="en">A ball is launched from ground level at speed $u$ and angle $\theta$; a second identical ball is launched at the same speed and angle $90^\circ-\theta$. (a) Show that both have the same horizontal range. (b) State and explain which ball reaches the greater maximum height.</p>
+            <p class="zh">一球以初速 $u$、仰角 $\theta$ 从地面抛出；另一相同小球以相同初速、角度 $90^\circ-\theta$ 抛出。(a) 证明两者水平射程相同；(b) 判断并解释哪个最大高度更大。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $R=\dfrac{u^2\sin2\theta}{g}$. For $90^\circ-\theta$, $\sin(180^\circ-2\theta)=\sin2\theta$, so $R$ is the same.</p>
+              <p class="en">(b) The ball launched at the larger angle (if $\theta&lt;45^\circ$, the $90^\circ-\theta$ launch) has the larger vertical component $u\sin\theta$, so $H=u^2\sin^2\theta/(2g)$ is larger. It also stays in the air longer: $T=2u\sin\theta/g$.</p>
+              <p class="zh">(a) $R=\dfrac{u^2\sin2\theta}{g}$。对 $90^\circ-\theta$，$\sin(180^\circ-2\theta)=\sin2\theta$，射程相同。</p>
+              <p class="zh">(b) 发射角较大者（若 $\theta&lt;45^\circ$ 即 $90^\circ-\theta$ 的那一个）竖直分速度 $u\sin\theta$ 更大，故 $H=u^2\sin^2\theta/(2g)$ 更大，滞空时间也更长：$T=2u\sin\theta/g$。</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="pastpapers">
+      <div class="k"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></div>
+      <h2><span class="en">Real IB questions on kinematics (2025–2026 syllabus)</span><span class="zh">运动学真题（2025–2026 新大纲）</span></h2>
+      <p class="en">New-syllabus questions from the 2025-05, 2025-11 and 2026-05 papers. Click a row to preview the original question-paper PDF right here (full-screen viewer, with a new-tab link inside).</p>
+      <p class="zh">取自 2025-05、2025-11、2026-05 的新大纲试卷，点击任意一行即在页面内全屏预览原卷 PDF（查看器右上角也可新标签打开）。</p>
+      <div class="pplist">
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q1</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">1. A ball is dropped from rest. The ball hits the ground and bounces back up. Which of the following diagrams shows the variation with time t of the…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ2 · Q2</span><span class="mk">1 mark</span><span class="ans">Ans B</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">2. A ball is launched with an initial velocity of 10 m s⁻¹ and an angle of 30° to the horizontal. Air resistance is ignored. What is the…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A HL TZ1 · Q1</span><span class="mk">1 mark</span><span class="ans">Ans B</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">1. A projectile is launched with an initial velocity v at an angle θ above the horizontal. The projectile lands at the same height from which it was…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A HL TZ1 · Q2</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">2. A cart starts from rest at point S and moves in a straight line with a constant acceleration. Two points X and Y are 0.50 m and 1.0 m from S. S X…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A HL TZ1 · Q3</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">3. A ball is thrown vertically upwards. Air resistance is not negligible. Four positions of the ball are shown: A and B on the way up, C at the…</span></a>
+<a class="pp" href="../papers/2026-05_P2_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P2 HL TZ1 · Q1</span><span class="mk">5 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">1. A ball is thrown horizontally from a height of 2.4 m above the ground. The horizontal distance travelled by the ball is 5.3 m. Air resistance is…</span></a>
+<a class="pp" href="../papers/2026-05_P2_HL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P2 HL TZ2 · Q8</span><span class="mk">20 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">8. Scientists are planning a skydive jump from a height of 39 km above the surface of the Earth. To reach that altitude, a skydiver is to be lifted…</span></a>
+      </div>
+      <p class="pastnote"><span class="en">Tip: do the 1-mark MCQs in under 60 s each; then attempt the structured questions without a calculator first to test the setup.</span><span class="zh">建议：1 分选择题每题 60 秒内完成；结构化题先不看计算器写出方程，再动笔算。</span></p>
+    </section>
+
+    <nav class="pagenav" id="pagenav"><!-- PAGENAV:START -->
+<span class="pv dis"><small>← Previous</small>Start of book · 全书第一节</span>
+<a class="pv home" href="../index.html">Contents · 目录</a>
+<a class="pv next" href="a2-forces-and-momentum.html"><small>Next · 下一节 →</small><span class="en">§A.2 Forces and momentum</span><span class="zh">§A.2 力与动量</span></a>
+<!-- PAGENAV:END --></nav>
+  </main>
+</div>
+
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../assets/ibphys.js"></script>
+<script>
+IBPInitTopic();
+
+/* ============================================================
+   LAB 1 · Motion graphs
+   ============================================================ */
+(function(){
+  var cv=document.getElementById('cv1');
+  var $=function(id){return document.getElementById(id)};
+  var uEl=$('l1u'), aEl=$('l1a'), tEl=$('l1t');
+  var T=10, st={t:0, playing:false, raf:0, last:0};
+  var COL={v:'#38bdf8', s:'#fbbf24', area:'rgba(56,189,248,.20)', grid:'rgba(148,163,184,.13)', axis:'rgba(226,232,240,.55)'};
+
+  function vals(){
+    var u=+uEl.value, a=+aEl.value, t=st.t;
+    return {u:u,a:a,t:t,s:u*t+0.5*a*t*t,v:u+a*t};
+  }
+  function updateReadout(){
+    var x=vals();
+    $('l1uv').textContent=(x.u>=0?'+':'')+x.u.toFixed(1);
+    $('l1av').textContent=(x.a>=0?'+':'')+x.a.toFixed(2);
+    $('l1tv').textContent=x.t.toFixed(2);
+    $('l1s').innerHTML=x.s.toFixed(2)+' <small>m</small>';
+    $('l1v').innerHTML=x.v.toFixed(2)+' <small>m s⁻¹</small>';
+    $('l1ar').innerHTML=(x.a>=0?'+':'')+x.a.toFixed(2)+' <small>m s⁻²</small>';
+    $('l1area').innerHTML=(x.u*x.t+0.5*x.a*x.t*x.t).toFixed(2)+' <small>m</small>';
+    $('b1t').textContent='t = '+x.t.toFixed(2)+' s';
+    $('b1mode').textContent = Math.abs(x.a)<1e-9 ? IBP.t('uniform velocity','匀速运动') : (x.a>0?IBP.t('accelerating +','正向加速'):IBP.t('accelerating −','负向加速'));
+  }
+  function niceRange(lo,hi){
+    if(hi-lo<1){lo-=1;hi+=1;}
+    var pad=(hi-lo)*0.15; lo-=pad; hi+=pad;
+    var span=hi-lo||1; var step=span/4;
+    var mag=Math.pow(10,Math.floor(Math.log10(step))); var n=step/mag;
+    if(n<1.5)n=1; else if(n<3)n=2; else if(n<7)n=5; else n=10;
+    step=n*mag;
+    var L=Math.floor(lo/step)*step, Hh=Math.ceil(hi/step)*step;
+    if(Hh<=L)Hh=L+step;
+    return {lo:L,hi:Hh,step:step};
+  }
+  var W=820, H=430, x0=70, x1=792;
+  var p1={top:34, bot:196}, p2={top:244, bot:404};
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var x=vals(), end={v:x.u+x.a*T, s:x.u*T+0.5*x.a*T*T};
+    // ranges
+    var sSamples=[0]; for(var i=1;i<=80;i++){var tt=T*i/80; sSamples.push(x.u*tt+0.5*x.a*tt*tt);}
+    var vr=niceRange(Math.min(0,x.u,end.v),Math.max(0,x.u,end.v));
+    var sr=niceRange(Math.min.apply(null,sSamples),Math.max.apply(null,sSamples));
+    function drawPanel(p, rng, color, label, unit, tExpr){
+      // panel bg
+      c.fillStyle='rgba(255,255,255,0.028)'; c.strokeStyle='rgba(148,163,184,.18)'; c.lineWidth=1;
+      roundRect(c,x0-14,p.top-12,x1-x0+22,p.bot-p.top+16,10); c.fill(); c.stroke();
+      // grid + y ticks
+      c.font='11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+      for(var val=rng.lo; val<=rng.hi+1e-9; val+=rng.step){
+        var yy=p.bot-(val-rng.lo)/(rng.hi-rng.lo)*(p.bot-p.top);
+        c.strokeStyle=COL.grid; c.beginPath(); c.moveTo(x0,yy); c.lineTo(x1,yy); c.stroke();
+        c.fillStyle='#8ea0bd'; c.fillText(fmtTick(val),x0-8,yy);
+      }
+      // x ticks every 2 s
+      c.textAlign='center'; c.textBaseline='top';
+      for(var tt=0;tt<=T;tt+=2){
+        var xx=x0+(tt/T)*(x1-x0);
+        c.strokeStyle=COL.grid; c.beginPath(); c.moveTo(xx,p.top); c.lineTo(xx,p.bot); c.stroke();
+        c.fillStyle='#8ea0bd'; c.fillText(tt+'',xx,p.bot+5);
+      }
+      c.fillStyle=color; c.textAlign='left'; c.textBaseline='top'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+      c.fillText(label,x0, p.top-24);
+      var lw=c.measureText(label).width;
+      c.fillStyle='#8ea0bd'; c.font='500 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left';
+      c.fillText(unit, x0+lw+10, p.top-23);
+      return function(vv){ return p.bot-(vv-rng.lo)/(rng.hi-rng.lo)*(p.bot-p.top); };
+    }
+    var yv=drawPanel(p1,vr,COL.v,IBP.t('velocity v','速度 v'),'m s⁻¹');
+    var ys=drawPanel(p2,sr,COL.s,IBP.t('displacement s','位移 s'),'m');
+    var xt=function(tt){return x0+(tt/T)*(x1-x0);};
+
+    // v-t line
+    c.strokeStyle=COL.v; c.lineWidth=2.6; c.beginPath();
+    c.moveTo(xt(0),yv(x.u)); c.lineTo(xt(T),yv(x.u+x.a*T)); c.stroke();
+    // shaded area 0..t
+    c.beginPath();
+    c.moveTo(xt(0),yv(0)); c.lineTo(xt(0),yv(x.u)); c.lineTo(xt(st.t),yv(x.v)); c.lineTo(xt(st.t),yv(0)); c.closePath();
+    c.fillStyle=COL.area; c.fill();
+    // cursor
+    c.save(); c.setLineDash([4,4]); c.strokeStyle='rgba(226,232,240,.35)'; c.lineWidth=1;
+    c.beginPath(); c.moveTo(xt(st.t),p1.top); c.lineTo(xt(st.t),p2.bot); c.stroke(); c.restore();
+    // s-t curve dim + bright up to t
+    function sAt(tt){return x.u*tt+0.5*x.a*tt*tt;}
+    c.strokeStyle='rgba(251,191,36,.28)'; c.lineWidth=2; c.beginPath();
+    for(var i=0;i<=120;i++){var tt=T*i/120; var px=xt(tt), py=ys(sAt(tt)); if(i===0)c.moveTo(px,py); else c.lineTo(px,py);} c.stroke();
+    c.strokeStyle=COL.s; c.lineWidth=2.8; c.beginPath();
+    for(var i=0;i<=120;i++){var tt=T*i/120; if(tt>st.t)break; var px=xt(tt), py=ys(sAt(tt)); if(i===0)c.moveTo(px,py); else c.lineTo(px,py);} c.stroke();
+    // dots
+    function dot(px,py,col){c.fillStyle='#0b1326'; c.beginPath(); c.arc(px,py,7,0,6.3); c.fill(); c.fillStyle=col; c.beginPath(); c.arc(px,py,4.5,0,6.3); c.fill();}
+    dot(xt(st.t),yv(x.v),COL.v);
+    dot(xt(st.t),ys(x.s),COL.s);
+    // area label
+    var mid=st.t/2, lab=IBP.t('area = ','面积 = ')+(x.u*st.t+0.5*x.a*st.t*st.t).toFixed(1)+' m';
+    if(st.t>0.6){ c.fillStyle='#a5d8ff'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='middle'; c.fillText(lab, Math.min(xt(mid)+8,x1-150), yv(0)+18);}
+  }
+  function fmtTick(v){ if(Math.abs(v)<1e-9)return '0'; return (Math.abs(v)>=100||Number.isInteger(Math.round(v*10)/10)&&Math.abs(v-Math.round(v))<1e-9)?Math.round(v)+'':v.toFixed(1); }
+  function roundRect(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath();}
+
+  var redraw=IBP.stage(cv,W,H,draw);
+  function syncFromState(){
+    tEl.value=st.t; updateReadout(); redraw();
+  }
+  function stop(){st.playing=false; cancelAnimationFrame(st.raf); $('l1play').textContent='▶ '+IBP.t('Play','播放');}
+  function loop(ts){
+    if(!st.playing) return;
+    if(!st.last) st.last=ts;
+    var dt=(ts-st.last)/1000; st.last=ts;
+    st.t=Math.min(T, st.t+dt*1.25);
+    syncFromState();
+    if(st.t>=T){stop(); return;}
+    st.raf=requestAnimationFrame(loop);
+  }
+  $('l1play').addEventListener('click',function(){
+    if(st.playing){stop(); return;}
+    if(st.t>=T-1e-6) st.t=0;
+    st.playing=true; st.last=0; $('l1play').textContent='❚❚ '+IBP.t('Pause','暂停');
+    st.raf=requestAnimationFrame(loop);
+  });
+  $('l1reset').addEventListener('click',function(){stop(); st.t=0; syncFromState();});
+  [uEl,aEl].forEach(function(el){el.addEventListener('input',function(){stop(); updateReadout(); redraw();});});
+  tEl.addEventListener('input',function(){stop(); st.t=+tEl.value; updateReadout(); redraw();});
+  document.querySelectorAll('[data-preset]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      stop(); var p=btn.getAttribute('data-preset').split(',');
+      uEl.value=p[0]; aEl.value=p[1]; st.t=0; syncFromState();
+    });
+  });
+  IBP.onLang(function(){updateReadout(); redraw();});
+  updateReadout();
+})();
+
+/* ============================================================
+   LAB 2 · Projectile launcher
+   ============================================================ */
+(function(){
+  var cv=document.getElementById('cv2'), $=function(id){return document.getElementById(id)};
+  var vEl=$('l2v'), thEl=$('l2th'), hEl=$('l2h'), gEl=$('l2g');
+  var W=820, H=420, ghosts=[], shots=['#38bdf8','#a78bfa','#34d399','#f472b6'];
+  var st={t:0, T:1, playing:false, raf:0, last:0, trail:null};
+  function params(){return {v:+vEl.value, th:+thEl.value, h:+hEl.value, g:+gEl.value};}
+  function solve(p){
+    var r=p.th*Math.PI/180, vx=p.v*Math.cos(r), vy=p.v*Math.sin(r), g=p.g;
+    var T=(vy+Math.sqrt(vy*vy+2*g*p.h))/g;
+    var R=vx*T, Hm=p.h+vy*vy/(2*g);
+    return {vx:vx, vy:vy, T:T, R:R, Hm:Math.max(Hm,p.h), g:g, h:p.h};
+  }
+  function updateReadout(){
+    var p=params(), q=solve(p);
+    $('l2vv').textContent=p.v; $('l2thv').textContent=p.th+'°'; $('l2hv').textContent=p.h;
+    $('l2r').innerHTML=q.R.toFixed(1)+' <small>m</small>';
+    $('l2hm').innerHTML=q.Hm.toFixed(1)+' <small>m</small>';
+    $('l2T').innerHTML=q.T.toFixed(2)+' <small>s</small>';
+    var vyLand=q.vy-q.g*q.T; var vi=Math.hypot(q.vx,vyLand);
+    $('l2vi').innerHTML=vi.toFixed(1)+' <small>m s⁻¹</small>';
+    $('l2vx').innerHTML=q.vx.toFixed(1)+' <small>m s⁻¹</small>';
+    $('l2vy').innerHTML=(vyLand>=0?'+':'−')+Math.abs(vyLand).toFixed(1)+' <small>m s⁻¹</small>';
+    $('b2v').textContent='v₀ = '+p.v+' m s⁻¹ · θ = '+p.th+'° · h = '+p.h+' m';
+  }
+  function nice(max, n){
+    var raw=max/n, mag=Math.pow(10,Math.floor(Math.log10(raw||1))), f=raw/mag;
+    var step=f<1.5?1:f<3?2:f<7?5:10; step*=mag;
+    return {step:step, top:Math.ceil(max/step)*step};
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var p=params(), q=solve(p);
+    var maxAll={R:q.R,H:q.Hm};
+    ghosts.forEach(function(gh){maxAll.R=Math.max(maxAll.R,gh.R); maxAll.H=Math.max(maxAll.H,gh.Hm);});
+    var xr=nice(Math.max(maxAll.R*1.12,4), 5), yr=nice(Math.max(maxAll.H*1.25,3), 4);
+    var gx0=62, gx1=W-26, gy0=H-48, gy1=28;
+    var mx=function(x){return gx0+x/xr.top*(gx1-gx0);};
+    var my=function(y){return gy0-y/yr.top*(gy0-gy1);};
+    // grid
+    c.font='11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+    for(var xv=0; xv<=xr.top+1e-9; xv+=xr.step){
+      var px=mx(xv); c.strokeStyle='rgba(148,163,184,.11)'; c.beginPath(); c.moveTo(px,gy1); c.lineTo(px,gy0); c.stroke();
+      c.fillStyle='#8ea0bd'; c.textAlign='center'; c.textBaseline='top'; c.fillText(fmt(xv)+'', px, gy0+8);
+    }
+    for(var yv=0; yv<=yr.top+1e-9; yv+=yr.step){
+      var py=my(yv); c.strokeStyle='rgba(148,163,184,.11)'; c.beginPath(); c.moveTo(gx0,py); c.lineTo(gx1,py); c.stroke();
+      c.fillStyle='#8ea0bd'; c.textAlign='right'; c.textBaseline='middle'; c.fillText(fmt(yv)+'', gx0-8, py);
+    }
+    // axes
+    c.strokeStyle='rgba(226,232,240,.5)'; c.lineWidth=1.5;
+    c.beginPath(); c.moveTo(gx0,gy1); c.lineTo(gx0,gy0); c.lineTo(gx1,gy0); c.stroke();
+    // ground hatch
+    c.fillStyle='rgba(148,163,184,.10)'; c.fillRect(gx0,gy0+1,gx1-gx0,26);
+    c.fillStyle='#8ea0bd'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText(IBP.t('x / m','水平距离 x / m'), gx1-120, gy0+42);
+    c.save(); c.translate(18,(gy1+gy0)/2); c.rotate(-Math.PI/2); c.textAlign='center'; c.textBaseline='middle'; c.fillText(IBP.t('y / m','高度 y / m'),0,0); c.restore();
+    // ghosts
+    ghosts.forEach(function(gh,i){
+      var col=shots[i%shots.length];
+      c.save(); c.setLineDash([5,5]); c.strokeStyle=col; c.globalAlpha=.62; c.lineWidth=1.8;
+      c.beginPath();
+      for(var k=0;k<=80;k++){
+        var tt=gh.T*k/80, x=gh.vx*tt, y=gh.h+gh.vy*tt-0.5*gh.g*tt*tt;
+        if(k===0)c.moveTo(mx(x),my(Math.max(y,0))); else c.lineTo(mx(x),my(Math.max(y,0)));
+      }
+      c.stroke(); c.restore();
+      c.fillStyle=col; c.globalAlpha=.85; c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+      c.fillText(gh.th+'°  R='+gh.R.toFixed(1)+' m', mx(gh.R)-34, my(0)-8); c.globalAlpha=1;
+    });
+    // current trajectory
+    c.save(); c.strokeStyle='#fbbf24'; c.lineWidth=2.6; c.beginPath();
+    for(var k=0;k<=120;k++){
+      var tt=q.T*k/120, x=q.vx*tt, y=q.h+q.vy*tt-0.5*q.g*tt*tt;
+      if(k===0)c.moveTo(mx(x),my(Math.max(y,0))); else c.lineTo(mx(x),my(Math.max(y,0)));
+    }
+    c.stroke();
+    // shaded fill under trajectory
+    c.beginPath(); c.moveTo(mx(0),my(0));
+    for(var k=0;k<=120;k++){var tt=q.T*k/120, x=q.vx*tt, y=q.h+q.vy*tt-0.5*q.g*tt*tt; c.lineTo(mx(x),my(Math.max(y,0)));}
+    c.lineTo(mx(q.R),my(0)); c.closePath(); c.fillStyle='rgba(251,191,36,.08)'; c.fill();
+    c.restore();
+    // launch point / height marker
+    if(p.h>0){ c.strokeStyle='rgba(226,232,240,.35)'; c.setLineDash([3,4]); c.beginPath(); c.moveTo(mx(0),my(0)); c.lineTo(mx(0),my(p.h)); c.stroke(); c.setLineDash([]); }
+    // current position dot
+    var tcur = st.playing || st.t>0 ? Math.min(st.t,q.T) : 0;
+    var px=mx(q.vx*tcur), py=my(Math.max(0,p.h+q.vy*tcur-0.5*q.g*tcur*tcur));
+    // velocity vectors
+    if(st.playing || st.t>0){
+      var vyNow=q.vy-q.g*tcur, k=4.2;
+      IBP.arrow(c,px,py,px+q.vx*k,py,'#38bdf8',2.2,7);
+      IBP.arrow(c,px,py,px,py-vyNow*k,'#fb7185',2.2,7);
+      IBP.arrow(c,px,py,px+q.vx*k,py-vyNow*k,'#f8fafc',2.4,8);
+      c.fillStyle='#38bdf8'; c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='middle';
+      c.fillText('vx', Math.min(px+q.vx*k+6,gx1-20), py);
+      c.fillStyle='#fb7185'; c.fillText('vy', px+6, Math.max(py-vyNow*k-6,gy1+6));
+    }
+    // projectile dot glow
+    c.fillStyle='rgba(251,191,36,.25)'; c.beginPath(); c.arc(px,py,10,0,6.3); c.fill();
+    c.fillStyle='#fde68a'; c.beginPath(); c.arc(px,py,5,0,6.3); c.fill();
+    // range marker
+    c.strokeStyle='rgba(251,191,36,.35)'; c.setLineDash([4,4]); c.beginPath(); c.moveTo(mx(q.R),gy0); c.lineTo(mx(q.R),my(0)); c.stroke(); c.setLineDash([]);
+    // launch angle arc
+    if(!st.playing && st.t===0 && p.th<88){
+      var rad=p.th*Math.PI/180, rr=34, ox=mx(0), oy=my(p.h);
+      c.strokeStyle='rgba(251,191,36,.8)'; c.lineWidth=1.6; c.beginPath(); c.arc(ox,oy,rr,-rad,0); c.stroke();
+      c.fillStyle='#fde68a'; c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='middle';
+      c.fillText(p.th+'°', ox+rr*Math.cos(rad/2)+5, oy-rr*Math.sin(rad/2)-2);
+    }
+  }
+  function fmt(v){return Math.abs(v-Math.round(v))<1e-9?Math.round(v):v.toFixed(1);}
+  var redraw=IBP.stage(cv,W,H,draw);
+  function stopAnim(){st.playing=false; cancelAnimationFrame(st.raf);}
+  function loop(ts){
+    if(!st.playing)return;
+    if(!st.last)st.last=ts;
+    var dt=(ts-st.last)/1000; st.last=ts;
+    var q=solve(params());
+    st.t+=dt*(q.T/1.9);
+    if(st.t>=q.T){st.t=q.T; st.playing=false; redraw(); return;}
+    redraw(); st.raf=requestAnimationFrame(loop);
+  }
+  $('l2fire').addEventListener('click',function(){
+    stopAnim();
+    var p=params(), q=solve(p);
+    if($('l2keep').checked){
+      ghosts.push({th:p.th, vx:q.vx, vy:q.vy, T:q.T, g:q.g, h:q.h, R:q.R, Hm:q.Hm});
+      if(ghosts.length>5) ghosts.shift();
+    }
+    st.t=0; st.playing=true; st.last=0; redraw();
+    st.raf=requestAnimationFrame(loop);
+  });
+  $('l2clear').addEventListener('click',function(){ghosts=[]; st.t=0; st.playing=false; cancelAnimationFrame(st.raf); redraw();});
+  [vEl,thEl,hEl].forEach(function(el){el.addEventListener('input',function(){stopAnim(); st.t=0; updateReadout(); redraw();});});
+  gEl.addEventListener('change',function(){stopAnim(); st.t=0; updateReadout(); redraw();});
+  IBP.onLang(function(){updateReadout(); redraw();});
+  updateReadout();
+})();
+
+/* ============================================================
+   LAB 3 · Catch-up race
+   ============================================================ */
+(function(){
+  var cv=document.getElementById('cv3'), $=function(id){return document.getElementById(id)};
+  var aEl=$('l3va'), bEl=$('l3vb'), dEl=$('l3d');
+  var W=820, H=420;
+  var st={t:0, T:10, playing:false, raf:0, last:0};
+  function params(){return {va:+aEl.value, vb:+bEl.value, d:+dEl.value};}
+  function timing(){
+    var p=params();
+    if(p.va>p.vb+1e-9){
+      var tm=p.d/(p.va-p.vb);
+      return {p:p, can:true, tm:tm, xm:p.va*tm, T:Math.min(14, Math.max(4, tm*1.22))};
+    }
+    return {p:p, can:false, tm:Infinity, xm:NaN, T:10};
+  }
+  function updateReadout(){
+    var s=timing(), p=s.p, rel=p.va-p.vb;
+    $('l3vav').textContent=p.va; $('l3vbv').textContent=p.vb; $('l3dv').textContent=p.d;
+    $('l3rel').innerHTML=(rel>=0?'+':'−')+Math.abs(rel)+' <small>m s⁻¹</small>';
+    if(s.can){
+      $('l3t').innerHTML=s.tm.toFixed(2)+' <small>s</small>';
+      $('l3x').innerHTML=s.xm.toFixed(0)+' <small>m</small>';
+    }else{
+      $('l3t').innerHTML='<span style="color:#fda4af">'+IBP.t('never','追不上')+'</span>';
+      $('l3x').innerHTML='—';
+    }
+    var gapNow=Math.max(0, p.d+(p.vb-p.va)*st.t);
+    $('l3g').innerHTML=gapNow.toFixed(1)+' <small>m</small>';
+    $('b3a').textContent='A · '+p.va+' m s⁻¹';
+    $('b3b').textContent='B · '+p.vb+' m s⁻¹';
+    $('b3gap').textContent=IBP.t('gap ','间距 ')+gapNow.toFixed(1)+' m';
+  }
+  function car(c,x,y,color,label){
+    c.save();
+    c.fillStyle='rgba(0,0,0,.35)'; c.beginPath(); c.ellipse(x+22,y+25,26,5,0,0,6.3); c.fill();
+    c.fillStyle=color; roundRect(c,x,y,44,18,6); c.fill();
+    c.fillStyle='rgba(15,23,42,.55)'; roundRect(c,x+9,y-7,24,11,4); c.fill();
+    c.fillStyle='#0b1326'; c.beginPath(); c.arc(x+10,y+19,4.2,0,6.3); c.fill(); c.beginPath(); c.arc(x+34,y+19,4.2,0,6.3); c.fill();
+    c.fillStyle='#f8fafc'; c.font='700 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle';
+    c.fillText(label,x+22,y+9);
+    c.restore();
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var s=timing(), p=s.p, T=s.T;
+    var xMaxWorld=Math.max(p.d+p.vb*T, p.va*T, 10)*1.06;
+    var gx0=66, gx1=W-24, gt0=232, gt1=394;
+    // --- road strip
+    c.fillStyle='rgba(255,255,255,.028)'; c.strokeStyle='rgba(148,163,184,.18)'; roundRect(c,24,26,W-48,154,14); c.fill(); c.stroke();
+    var roadY=132;
+    c.strokeStyle='rgba(148,163,184,.35)'; c.lineWidth=2; c.beginPath(); c.moveTo(46,roadY+20); c.lineTo(W-40,roadY+20); c.stroke();
+    c.save(); c.setLineDash([16,14]); c.strokeStyle='rgba(226,232,240,.3)'; c.lineWidth=2; c.beginPath(); c.moveTo(46,roadY+29); c.lineTo(W-40,roadY+29); c.stroke(); c.restore();
+    function roadX(x){return 52+x/xMaxWorld*(W-142);}
+    var xa=p.va*st.t, xb=Math.min(xMaxWorld, p.d+p.vb*st.t);
+    var ax=roadX(xa), bx=roadX(xb);
+    car(c, Math.min(ax,W-110), roadY-4, '#fbbf24', 'A');
+    car(c, Math.min(bx,W-110), roadY+4, '#38bdf8', 'B');
+    // gap bracket
+    var bxFixed=Math.min(bx,W-110)+22, axFixed=Math.min(ax,W-110)+22;
+    if(bxFixed>axFixed+44){
+      var gy=roadY-38;
+      c.strokeStyle='rgba(52,211,153,.8)'; c.lineWidth=1.5; c.beginPath();
+      c.moveTo(axFixed+22,gy); c.lineTo(bxFixed-22,gy);
+      c.moveTo(axFixed+22,gy-4); c.lineTo(axFixed+22,gy+4); c.moveTo(bxFixed-22,gy-4); c.lineTo(bxFixed-22,gy+4); c.stroke();
+      c.fillStyle='#6ee7b7'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='bottom';
+      c.fillText(IBP.t('gap ','间距 ')+Math.max(0,p.d+(p.vb-p.va)*st.t).toFixed(1)+' m', (axFixed+bxFixed)/2, gy-6);
+    }
+    // --- graph
+    c.fillStyle='rgba(255,255,255,.028)'; c.strokeStyle='rgba(148,163,184,.18)'; roundRect(c,24,196,W-48,200,14); c.fill(); c.stroke();
+    var mx=function(tt){return gx0+tt/T*(gx1-gx0);};
+    var my=function(x){return gt1-x/xMaxWorld*(gt1-gt0);};
+    // grid & labels
+    c.font='11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+    for(var k=0;k<=4;k++){
+      var xv=xMaxWorld*k/4, py=my(xv);
+      c.strokeStyle='rgba(148,163,184,.11)'; c.beginPath(); c.moveTo(gx0,py); c.lineTo(gx1,py); c.stroke();
+      c.fillStyle='#8ea0bd'; c.textAlign='right'; c.textBaseline='middle'; c.fillText(Math.round(xv)+'', gx0-8, py);
+      var tt=T*k/4, px=mx(tt);
+      c.strokeStyle='rgba(148,163,184,.11)'; c.beginPath(); c.moveTo(px,gt0); c.lineTo(px,gt1); c.stroke();
+      c.fillStyle='#8ea0bd'; c.textAlign='center'; c.textBaseline='top'; c.fillText(tt.toFixed(1), px, gt1+6);
+    }
+    c.strokeStyle='rgba(226,232,240,.5)'; c.lineWidth=1.4; c.beginPath(); c.moveTo(gx0,gt0); c.lineTo(gx0,gt1); c.lineTo(gx1,gt1); c.stroke();
+    c.fillStyle='#8ea0bd'; c.textAlign='right'; c.textBaseline='bottom'; c.fillText('t / s', gx1, gt0-2);
+    c.save(); c.translate(20,(gt0+gt1)/2); c.rotate(-Math.PI/2); c.textAlign='center'; c.textBaseline='middle'; c.fillText(IBP.t('position x / m','位置 x / m'),0,0); c.restore();
+    // lines A and B
+    function line(xAtT, color){
+      c.strokeStyle=color; c.lineWidth=2.6; c.beginPath();
+      c.moveTo(mx(0),my(xAtT===0?0:p.d)); c.lineTo(mx(T),my(Math.min(xMaxWorld,xAtT))); c.stroke();
+    }
+    c.save(); c.beginPath(); c.rect(gx0,gt0,gx1-gx0,gt1-gt0); c.clip();
+    c.strokeStyle='#fbbf24'; c.lineWidth=2.6; c.beginPath(); c.moveTo(mx(0),my(0)); c.lineTo(mx(T),my(p.va*T)); c.stroke();
+    c.strokeStyle='#38bdf8'; c.lineWidth=2.6; c.beginPath(); c.moveTo(mx(0),my(p.d)); c.lineTo(mx(T),my(p.d+p.vb*T)); c.stroke();
+    c.restore();
+    // intersection
+    if(s.can && s.tm<=T){
+      var ix=mx(s.tm), iy=my(Math.min(xMaxWorld,s.xm));
+      c.save(); c.setLineDash([4,4]); c.strokeStyle='rgba(52,211,153,.7)'; c.lineWidth=1.3;
+      c.beginPath(); c.moveTo(ix,iy); c.lineTo(ix,gt1); c.moveTo(ix,iy); c.lineTo(gx0,iy); c.stroke(); c.restore();
+      c.fillStyle='rgba(52,211,153,.22)'; c.beginPath(); c.arc(ix,iy,12,0,6.3); c.fill();
+      c.fillStyle='#6ee7b7'; c.beginPath(); c.arc(ix,iy,5,0,6.3); c.fill();
+      c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+      c.fillText(IBP.t('catch-up  ','相遇  ')+'t='+s.tm.toFixed(2)+' s', Math.min(ix+12,gx1-120), Math.max(iy-8,gt0+14));
+    }
+    // cursor & dots
+    var cx=mx(Math.min(st.t,T));
+    c.save(); c.setLineDash([3,4]); c.strokeStyle='rgba(226,232,240,.35)'; c.beginPath(); c.moveTo(cx,gt0); c.lineTo(cx,gt1); c.stroke(); c.restore();
+    if(st.t<=T){
+      var ya=Math.min(xMaxWorld,p.va*st.t), yb=Math.min(xMaxWorld,p.d+p.vb*st.t);
+      c.fillStyle='#fbbf24'; c.beginPath(); c.arc(cx,my(ya),4.5,0,6.3); c.fill();
+      c.fillStyle='#38bdf8'; c.beginPath(); c.arc(cx,my(yb),4.5,0,6.3); c.fill();
+    }
+  }
+  function roundRect(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath();}
+  var redraw=IBP.stage(cv,W,H,draw);
+  function sync(){updateReadout(); redraw();}
+  function stop(){st.playing=false; cancelAnimationFrame(st.raf); $('l3play').textContent='▶ '+IBP.t('Play','播放');}
+  function loop(ts){
+    if(!st.playing)return;
+    if(!st.last)st.last=ts;
+    var dt=(ts-st.last)/1000; st.last=ts;
+    var s=timing(); st.T=s.T;
+    st.t=Math.min(st.T, st.t+dt*(st.T/4.2));
+    sync();
+    if(st.t>=st.T){stop(); return;}
+    st.raf=requestAnimationFrame(loop);
+  }
+  $('l3play').addEventListener('click',function(){
+    if(st.playing){stop(); return;}
+    var s=timing(); st.T=s.T;
+    if(st.t>=st.T-1e-6) st.t=0;
+    st.playing=true; st.last=0; $('l3play').textContent='❚❚ '+IBP.t('Pause','暂停');
+    st.raf=requestAnimationFrame(loop);
+  });
+  $('l3reset').addEventListener('click',function(){stop(); st.t=0; sync();});
+  [aEl,bEl,dEl].forEach(function(el){el.addEventListener('input',function(){stop(); st.t=0; st.T=timing().T; sync();});});
+  IBP.onLang(function(){sync();});
+  st.T=timing().T;
+  sync();
+})();
+
+/* ============================================================
+   LAB 4 · Ticker-tape timer (required practical)
+   ============================================================ */
+(function(){
+  var cv=document.getElementById('cv4'), $=function(id){return document.getElementById(id)};
+  var uEl=$('l4u'), aEl=$('l4a'), tEl=$('l4t');
+  var W=820, H=455, N=10;
+  var st={shown:N, playing:false, raf:0, last:0, tAcc:0};
+  function P(){return {u:+uEl.value, a:+aEl.value, T:+tEl.value};}
+  function xs(p){var arr=[],k; for(k=0;k<N;k++){var tk=k*p.T; arr.push(p.u*tk+0.5*p.a*tk*tk);} return arr;}
+  function analyse(p){
+    var x=xs(p), gaps=[], vs=[], k;
+    for(k=0;k<N-1;k++) gaps.push((x[k+1]-x[k])*100);
+    for(k=1;k<N-1;k++) vs.push({t:k*p.T, v:(x[k+1]-x[k-1])/(2*p.T)});
+    // least squares slope of v vs t
+    var n=vs.length, st_=0,sv=0,stt=0,stv=0;
+    vs.forEach(function(o){st_+=o.t; sv+=o.v; stt+=o.t*o.t; stv+=o.t*o.v;});
+    var slope=(n*stv-st_*sv)/(n*stt-st_*st_);
+    var dd = gaps.length>1 ? (gaps[gaps.length-1]-gaps[gaps.length-2]) : 0;
+    return {x:x, gaps:gaps, vs:vs, slope:slope, dd:dd};
+  }
+  function update(){
+    var p=P(), q=analyse(p);
+    $('l4uv').textContent=p.u.toFixed(2); $('l4av').textContent=p.a.toFixed(2); $('l4tv').textContent=p.T.toFixed(2);
+    $('l4dd').innerHTML=(q.dd/100).toFixed(3)+' <small>m</small>  (= aT²)';
+    $('l4am').innerHTML=(q.dd/100/(p.T*p.T)).toFixed(2)+' <small>m s⁻²</small>';
+    $('l4tvro').innerHTML=p.T.toFixed(2)+' <small>s</small>';
+    $('b4true').textContent='a = '+p.a.toFixed(2)+' m s⁻²';
+    if(st.shown>=N){
+      $('l4af').innerHTML=q.slope.toFixed(2)+' <small>m s⁻²</small>';
+      $('b4fit').textContent='slope = '+q.slope.toFixed(2)+' m s⁻²';
+    } else {
+      $('l4af').innerHTML='— <small>m s⁻²</small>';
+      $('b4fit').textContent='printing…';
+    }
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var p=P(), q=analyse(p), x=q.x, xMax=x[N-1]||1;
+    // tape strip
+    var tx0=62, tw=696, ty=58, th=88;
+    c.save();
+    c.fillStyle='rgba(2,6,23,.5)'; c.beginPath(); c.roundRect(tx0-8,ty-8,tw+16,th+16,12); c.fill();
+    var g=c.createLinearGradient(tx0,ty,tx0,ty+th); g.addColorStop(0,'#fdf6e3'); g.addColorStop(1,'#f1e2bd');
+    c.fillStyle=g; c.beginPath(); c.roundRect(tx0,ty,tw,th,6); c.fill();
+    c.strokeStyle='rgba(120,90,30,.25)'; c.lineWidth=1; c.strokeRect(tx0,ty,tw,th);
+    // tape holes/dots
+    var pad=26, scale=(tw-2*pad)/xMax;
+    for(var k=0;k<st.shown;k++){
+      var dx=tx0+pad+x[k]*scale, dy=ty+th/2;
+      c.fillStyle='rgba(120,80,30,.18)'; c.beginPath(); c.arc(dx,dy,6.2,0,6.3); c.fill();
+      c.fillStyle='#0f172a'; c.beginPath(); c.arc(dx,dy,4.1,0,6.3); c.fill();
+      c.fillStyle='rgba(255,255,255,.35)'; c.beginPath(); c.arc(dx-1.1,dy-1.1,1.3,0,6.3); c.fill();
+      c.fillStyle='rgba(30,41,59,.75)'; c.font='600 10px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+      c.fillText(k, dx, ty+th+4);
+    }
+    c.fillStyle='rgba(30,41,59,.6)'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+    c.fillText(IBP.t('paper tape · one dot every T = ','纸带 · 每 T = ')+p.T.toFixed(2)+' s', tx0, ty-24);
+    if(st.shown>=N){
+      // mark gaps for last two intervals
+      var gx0=tx0+pad+x[N-3]*scale, gx1=tx0+pad+x[N-2]*scale, gx2=tx0+pad+x[N-1]*scale;
+      c.strokeStyle='rgba(180,83,9,.75)'; c.lineWidth=1.4;
+      [ [gx0,gx1,'Δx₈'] , [gx1,gx2,'Δx₉'] ].forEach(function(o,i){
+        var yy=ty+th-18-i*13;
+        c.beginPath(); c.moveTo(o[0],yy); c.lineTo(o[1],yy); c.stroke();
+        c.beginPath(); c.moveTo(o[0],yy-3); c.lineTo(o[0],yy+3); c.moveTo(o[1],yy-3); c.lineTo(o[1],yy+3); c.stroke();
+        c.fillStyle='rgba(146,64,14,.95)'; c.font='600 10px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='bottom';
+        c.fillText(o[2]+' = '+((x[N-1-i]-x[N-2-i])*100).toFixed(1)+' cm', (o[0]+o[1])/2, yy-2);
+      });
+    }
+    c.restore();
+    // graph
+    var gx=86, gy=205, gw=400, gh=205;
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+    c.fillText(IBP.t('v / m s⁻¹','v / m s⁻¹'), gx-44, gy-16);
+    c.textAlign='right'; c.textBaseline='bottom'; c.fillText(IBP.t('t / s','t / s'), gx+gw+16, gy+gh+16);
+    var tMax=(N-1)*p.T, vMax=Math.max(0.1,(p.u+p.a*tMax)*1.08);
+    function X(t){return gx+gw*t/tMax;} function Y(v){return gy+gh-(gh-8)*v/vMax;}
+    // grid lines
+    c.strokeStyle='rgba(148,163,184,.14)'; c.lineWidth=1;
+    for(var i2=1;i2<=4;i2++){var yy2=gy+gh-(gh-8)*i2/4; c.beginPath(); c.moveTo(gx,yy2); c.lineTo(gx+gw,yy2); c.stroke();}
+    // fitted line once complete
+    if(st.shown>=N){
+      var v0=q.vs[0].v-q.slope*q.vs[0].t;
+      c.strokeStyle='rgba(251,191,36,.9)'; c.lineWidth=2;
+      c.beginPath(); c.moveTo(X(0),Y(Math.max(0,v0))); c.lineTo(X(tMax),Y(q.vs[q.vs.length-1].v+q.slope*(tMax-q.vs[q.vs.length-1].t))); c.stroke();
+      q.vs.forEach(function(o){
+        c.fillStyle='#38bdf8'; c.beginPath(); c.arc(X(o.t),Y(o.v),4,0,6.3); c.fill();
+        c.fillStyle='#7dd3fc'; c.font='600 10px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='bottom';
+        c.fillText(o.v.toFixed(2), X(o.t), Y(o.v)-6);
+      });
+      c.fillStyle='#fde68a'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+      c.fillText(IBP.t('slope = a = ','斜率 = a = ')+q.slope.toFixed(2)+' m s⁻²', gx+10, gy+8);
+    } else {
+      c.fillStyle='#64748b'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle';
+      c.fillText(IBP.t('print the full tape to plot v–t','打完整条纸带后显示 v–t 图'), gx+gw/2, gy+gh/2);
+    }
+    // data table
+    var tx=530, ty2=210;
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+    c.fillText(IBP.t('measured from tape','由纸带量得'), tx, ty2-18);
+    c.fillStyle='rgba(255,255,255,.05)'; c.beginPath(); c.roundRect(tx-10, ty2-8, 270, 212, 10); c.fill();
+    c.fillStyle='#cbd5e1'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+    c.fillText(IBP.t('k','k'), tx, ty2); c.fillText(IBP.t('t / s','t / s'), tx+38, ty2); c.fillText(IBP.t('v / m s⁻¹','v / m s⁻¹'), tx+118, ty2); c.fillText(IBP.t('gap / cm','间距 / cm'), tx+198, ty2);
+    var maxRow=Math.min(st.shown-1, 8);
+    for(var r=0;r<maxRow;r++){
+      var rowY=ty2+20+r*22; if(rowY>ty2+196) break;
+      var tv=q.vs[r]; if(!tv) continue;
+      c.fillStyle='#e2e8f0'; c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+      c.fillText(String(r+1), tx+6, rowY);
+      c.fillText(tv.t.toFixed(2), tx+38, rowY);
+      c.fillText(tv.v.toFixed(2), tx+120, rowY);
+      c.fillStyle='#fcd34d'; c.fillText(q.gaps[r+1].toFixed(2), tx+208, rowY);
+    }
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function stop(){st.playing=false; cancelAnimationFrame(st.raf); $('l4run').textContent='▶ '+IBP.t('Print tape','打出纸带');}
+  function loop(ts){
+    if(!st.playing) return;
+    if(!st.last) st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts; st.tAcc+=dt;
+    if(st.tAcc>0.16){ st.tAcc=0; st.shown++; update(); redraw(); }
+    if(st.shown>=N){ stop(); update(); redraw(); return; }
+    st.raf=requestAnimationFrame(loop);
+  }
+  $('l4run').addEventListener('click',function(){
+    if(st.playing){ stop(); return; }
+    if(st.shown>=N){ st.shown=1; }
+    st.playing=true; st.last=0; st.tAcc=0; $('l4run').textContent='❚❚ '+IBP.t('Pause','暂停');
+    update(); redraw(); st.raf=requestAnimationFrame(loop);
+  });
+  $('l4reset').addEventListener('click',function(){ stop(); st.shown=N; st.tAcc=0; update(); redraw(); });
+  [uEl,aEl,tEl].forEach(function(el){ el.addEventListener('input',function(){ stop(); st.shown=N; update(); redraw(); }); });
+  IBP.onLang(function(){ update(); redraw(); });
+  update(); redraw();
+})();
+
+</script>
+</body>
+</html>

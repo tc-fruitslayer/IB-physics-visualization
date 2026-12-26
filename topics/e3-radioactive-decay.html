@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="E">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>§E.3 Radioactive decay · 放射性衰变 | IB DP Physics · Visual Lab</title>
+<script>(function(){try{var l=localStorage.getItem('ibphys_lang_v1');if(l==='zh'||l==='en')document.documentElement.setAttribute('data-lang',l);}catch(e){}})();</script>
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/ibphys.css">
+</head>
+<body data-theme="E">
+<header class="topbar"><div class="inner">
+  <a class="brand" href="../index.html"><span class="logo">φ</span><span><span class="bname">IB DP Physics · Visual Lab</span><br><span class="bsub">Theme E · Nuclear and quantum</span></span></a>
+  <div class="crumb"><span class="sep">/</span><span>Theme E</span><span class="sep">/</span><b>§E.3</b><span class="en">Radioactive decay</span><span class="zh">放射性衰变</span></div>
+  <div class="spacer"></div><a class="backlink" href="../index.html">← <span class="en">Contents</span><span class="zh">目录</span></a>
+  <div class="langswitch" role="group" aria-label="Language"><button type="button" data-lang-btn="en" aria-pressed="true">EN</button><button type="button" data-lang-btn="zh" aria-pressed="false">中文</button></div>
+</div></header>
+<div class="page">
+  <aside class="sidebar"><div class="sidebox">
+    <div class="sidelabel"><span class="en">On this page</span><span class="zh">本页目录</span></div>
+    <a href="#radiation"><span class="en">1 · Alpha, beta, gamma</span><span class="zh">1 · α、β、γ 射线</span></a>
+    <a href="#random"><span class="en">2 · Random decay &amp; half-life</span><span class="zh">2 · 随机衰变与半衰期</span></a>
+    <a href="#binding"><span class="en">3 · Mass defect &amp; binding energy</span><span class="zh">3 · 质量亏损与结合能</span></a>
+    <a href="#lab1"><span class="en">Lab 1 · Half-life simulator</span><span class="zh">实验 1 · 半衰期模拟器</span></a>
+    <a href="#lab2"><span class="en">Lab 2 · Radiation &amp; shielding</span><span class="zh">实验 2 · 射线与屏蔽</span></a>
+    <a href="#lab3"><span class="en">Lab 3 · Decay curve & half-life</span><span class="zh">实验 3 · 衰变曲线与半衰期</span></a>
+    <a href="#lab4"><span class="en">Lab 4 · Absorption & half-value thickness</span><span class="zh">实验 4 · 吸收与半值厚度</span></a>
+    <a href="#derive"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></a>
+      <a href="#bookex"><span class="en">Book worked examples</span><span class="zh">教材例题精解</span></a>
+      <a href="#exam"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></a>
+    <a href="#practice"><span class="en">Practice questions</span><span class="zh">仿真练习</span></a>
+    <a href="#pastpapers"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></a>
+    <div class="sidefoot"><span class="en">Book §E.3 · pp. 541–574<br>4 interactive labs · 7 exam-style questions</span><span class="zh">教材 §E.3 · 第 541–574 页<br>4 个互动实验 · 7 道仿真考题</span></div>
+  </div></aside>
+
+  <main class="maincol">
+    <section class="thero">
+      <div class="kicker"><span class="chip acc">E.3</span><span class="chip">SL + HL</span><span class="en">Unstable nuclei decay to reach stability</span><span class="zh">不稳定核通过衰变趋向稳定</span></div>
+      <h1><span class="en">Radioactive decay</span><span class="zh">放射性衰变</span></h1>
+      <p class="tlead"><span class="en">Some nuclei are unstable and transform spontaneously, emitting alpha particles, beta particles or gamma rays. Each decay is random, yet a large sample decays with a precisely predictable exponential law — the basis of half-life dating, medical tracers and nuclear power.</span><span class="zh">有些原子核不稳定，会自发转变，放出 α 粒子、β 粒子或 γ 射线。每次衰变随机，但大量核的衰变精确服从指数规律——这是半衰期测年、医用示踪与核能的基础。</span></p>
+      <div class="tmeta"><span><i></i><span class="en">Book pp. 541–574</span><span class="zh">教材 p.541–574</span></span><span><i></i><span class="en">4 labs</span><span class="zh">4 个实验</span></span><span><i></i><span class="en">6 practice questions</span><span class="zh">6 道练习</span></span><span><i></i><span class="en">2025 syllabus</span><span class="zh">2025 新大纲</span></span></div>
+    </section>
+
+    <section class="card" id="radiation">
+      <div class="k"><span class="en">01 · Alpha, beta, gamma</span><span class="zh">01 · α、β、γ 射线</span></div>
+      <h2><span class="en">Three ways to shed energy</span><span class="zh">释放能量的三种方式</span></h2>
+      <table class="tbl">
+        <thead><tr><th><span class="en">Radiation</span><span class="zh">射线</span></th><th><span class="en">Nature</span><span class="zh">本质</span></th><th><span class="en">Change in nucleus</span><span class="zh">核的变化</span></th><th><span class="en">Ionising / penetration</span><span class="zh">电离 / 穿透</span></th></tr></thead>
+        <tbody>
+          <tr><td><strong>α</strong></td><td>${}^{4}_{2}\text{He}$ nucleus ($2p+2n$)</td><td>$A\to A-4,\ Z\to Z-2$</td><td><span class="en">strong ionising, stopped by paper/skin (~cm in air)</span><span class="zh">电离强，纸/皮肤即可挡（空气中几 cm）</span></td></tr>
+          <tr><td><strong>β⁻</strong></td><td>fast electron + antineutrino</td><td>$A$ same, $Z\to Z+1$ ($n\to p+e^-+\bar\nu_e$)</td><td><span class="en">moderate, stopped by few mm aluminium</span><span class="zh">中等，几 mm 铝可挡</span></td></tr>
+          <tr><td><strong>β⁺</strong></td><td>positron + neutrino</td><td>$Z\to Z-1$ ($p\to n+e^++\nu_e$)</td><td><span class="en">moderate; annihilates with electron → two γ</span><span class="zh">中等；与电子湮灭成两个 γ 光子</span></td></tr>
+          <tr><td><strong>γ</strong></td><td>high-energy photon</td><td>$A,Z$ unchanged; nucleus drops to lower energy level</td><td><span class="en">weak ionising, absorbed by thick lead/concrete</span><span class="zh">电离弱，需厚铅/混凝土</span></td></tr>
+        </tbody>
+      </table>
+      <ul>
+        <li class="en"><strong>Conservation rules</strong> apply to every decay equation: nucleon number $A$ and charge $Z$ (proton number) must balance; mass-energy is conserved with $E=\Delta mc^2$.</li>
+        <li class="zh"><strong>守恒定律</strong>适用于每个衰变方程：核子数 $A$ 与电荷（质子数）$Z$ 必须配平；质能由 $E=\Delta mc^2$ 守恒。</li>
+        <li class="en"><strong>Beta spectrum:</strong> β particles are emitted with a continuous range of kinetic energies, not a single value. The missing energy is carried by the <strong>antineutrino</strong> — evidence for the neutrino. In contrast, alpha and gamma emissions have discrete energies (nuclear energy levels).</li>
+        <li class="zh"><strong>β 谱：</strong>β 粒子的动能是连续的而非单一值；缺失的能量由<strong>反中微子</strong>带走——中微子存在的证据。α 与 γ 发射能量是分立的（核能级）。</li>
+        <li class="en"><strong>Background radiation</strong> (cosmic rays, rocks, radon, food, medical sources) adds a constant count rate; subtract it before analysing a sample. In experiments keep source–detector geometry fixed and measure counts over several half-lives, subtracting background.</li>
+        <li class="zh"><strong>本底辐射</strong>（宇宙线、岩石、氡、食物、医疗源）给出恒定计数率；分析样品前先扣除。实验中保持源—探测器几何不变，测多个半衰期并扣本底。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="random">
+      <div class="k"><span class="en">02 · Random decay &amp; half-life</span><span class="zh">02 · 随机衰变与半衰期</span></div>
+      <h2><span class="en">Every nucleus has a constant chance per second</span><span class="zh">每个核每秒有恒定衰变概率</span></h2>
+      <p class="en">Radioactive decay is <strong>spontaneous</strong> (independent of chemical bonding, temperature or pressure) and <strong>random</strong>: we cannot predict which nucleus decays when, only the probability. The decay constant $\lambda$ is the probability per unit time that a given nucleus decays (unit s⁻¹; approximations only valid for short intervals):</p>
+      <p class="zh">放射性衰变是<strong>自发的</strong>（与化学键合、温度、压强无关）且<strong>随机的</strong>：无法预测哪个核何时衰变，只能给概率。衰变常数 $\lambda$ 是单位时间内一个核衰变的概率（单位 s⁻¹；仅对短时间近似成立）：</p>
+      <div class="eq"><span>$$N=N_0e^{-\lambda t},\qquad \frac{dN}{dt}=-\lambda N,\qquad A=\lambda N,\qquad T_{1/2}=\frac{\ln2}{\lambda}\approx\frac{0.693}{\lambda}$$</span><span class="tag">decay law</span></div>
+      <ul>
+        <li class="en"><strong>Half-life</strong> $T_{1/2}$: time for half the nuclei (or half the activity/count rate) to decay. After $n$ half-lives: $N=N_0/2^n$, $A=A_0/2^n$ — a quick shortcut when $t$ is a whole number of half-lives.</li>
+        <li class="zh"><strong>半衰期</strong> $T_{1/2}$：半数原子核（或活度/计数率减半）所需时间。经过 $n$ 个半衰期：$N=N_0/2^n$，$A=A_0/2^n$——整数倍半衰期时的快捷算法。</li>
+        <li class="en"><strong>Activity</strong> $A$ is decays per second; unit becquerel (Bq), 1 Bq = 1 decay s⁻¹. A GM tube measures <em>count rate</em> (counts s⁻¹), which is only a fraction of $A$ — efficiency matters, and background must be subtracted.</li>
+        <li class="zh"><strong>活度</strong> $A$ 为每秒衰变数；单位贝可勒尔（Bq），1 Bq = 1 次衰变 s⁻¹。盖革管测的是<em>计数率</em>（每秒计数），只是 $A$ 的一部分——有探测效率，且需扣本底。</li>
+        <li class="en"><strong>Carbon-14 dating:</strong> living things exchange carbon with the atmosphere, keeping the $^{14}$C/$^{12}$C ratio constant; when they die, $^{14}$C decays with $T_{1/2}\approx5730$ years. Measuring remaining activity relative to a living sample gives the age: $t=\dfrac{\ln(A_0/A)}{\lambda}$. Range up to ~50 000 years.</li>
+        <li class="zh"><strong>碳-14 测年：</strong>生物与大气交换碳，$^{14}$C/$^{12}$C 比例恒定；死亡后 $^{14}$C 以 $T_{1/2}\approx5730$ 年衰变。测残余活度与活体之比得年龄：$t=\dfrac{\ln(A_0/A)}{\lambda}$。可测约 5 万年。</li>
+        <li class="en">Decay chains: a parent decays into a daughter that may itself be radioactive, e.g. $^{238}\text{U}\to{}^{234}\text{Th}+\alpha$, then further β⁻/α steps ending at stable $^{206}$Pb.</li>
+        <li class="zh">衰变链：母核衰变成的子核可能仍具放射性，例如 $^{238}\text{U}\to{}^{234}\text{Th}+\alpha$，随后经 β⁻/α 步最终到稳定 $^{206}$Pb。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="binding">
+      <div class="k"><span class="en">03 · Mass defect &amp; binding energy</span><span class="zh">03 · 质量亏损与结合能</span></div>
+      <h2><span class="en">A nucleus weighs less than its parts</span><span class="zh">原子核比组成它的核子更轻</span></h2>
+      <p class="en">The mass of a nucleus is less than the sum of the masses of its separate protons and neutrons. This <strong>mass defect</strong> $\Delta m$ corresponds to the <strong>binding energy</strong> $E_B=\Delta mc^2$ — the energy needed to split the nucleus into free nucleons. Binding energy per nucleon $E_B/A$ measures stability.</p>
+      <p class="zh">原子核质量小于其组成质子与中子的质量之和。这一<strong>质量亏损</strong> $\Delta m$ 对应<strong>结合能</strong> $E_B=\Delta mc^2$——把核拆成自由核子所需的能量。比结合能 $E_B/A$ 衡量稳定性。</p>
+      <div class="eq"><span>$$\Delta m=Zm_p+(A-Z)m_n-M_{\text{nucleus}},\qquad E_B=\Delta m\,c^2,\qquad 1\ \text{u}=1.66\times10^{-27}\ \text{kg}=931.5\ \text{MeV}/c^2$$</span><span class="tag">binding energy</span></div>
+      <ul>
+        <li class="en">Use $931.5$ MeV per u to get $E_B$ in MeV quickly: $E_B(\text{MeV})=931.5\,\Delta m(\text{u})$. Be consistent: masses in u give energy in MeV/u × u.</li>
+        <li class="zh">用每 u 931.5 MeV 快速得 $E_B$：$E_B(\text{MeV})=931.5\,\Delta m(\text{u})$。注意单位一致。</li>
+        <li class="en"><strong>Binding-energy curve:</strong> $E_B/A$ rises steeply for light nuclei, peaks near $A\approx56$ (iron-56, ~8.8 MeV per nucleon), then falls slowly to ~7.6 MeV for uranium. Above $A\approx6$, $E_B/A$ is roughly constant (~8 MeV).</li>
+        <li class="zh"><strong>比结合能曲线：</strong>轻核 $E_B/A$ 陡升，在 $A\approx56$（铁-56，约 8.8 MeV/核子）达峰，随后缓慢降至铀约 7.6 MeV。$A\approx6$ 以上大致恒定（约 8 MeV）。</li>
+        <li class="en">Fusion of light nuclei and fission of heavy nuclei both move nucleons <em>toward</em> the iron peak, increasing $E_B/A$ and releasing energy. The strong nuclear force is short-range and attractive, overcoming proton–proton repulsion within ~few fm.</li>
+        <li class="zh">轻核聚变与重核裂变都使核子<em>趋向</em>铁峰，提高 $E_B/A$ 并放能。强相互作用短程吸引，在几 fm 内克服质子间库仑斥力。</li>
+        <li class="en">Nuclear stability depends on the neutron-to-proton ratio: light stable nuclei have $N\approx Z$; heavier stable nuclei need more neutrons ($N&gt;Z$). Too many protons → β⁺/α decay; too many neutrons → β⁻ decay; excited nucleus → γ emission.</li>
+        <li class="zh">核稳定性取决于中子/质子比：轻稳定核 $N\approx Z$；重核需更多中子（$N&gt;Z$）。质子过多 → β⁺/α 衰变；中子过多 → β⁻；激发态核 → 放 γ。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="comic">
+      <div class="k"><span class="en">04 · Concept comic</span><span class="zh">04 · 概念漫画</span></div>
+      <h2><span class="en">Random arrows, smooth curve</span><span class="zh">随机的箭头，光滑的曲线</span></h2>
+      <div class="comic"><div class="cgrid">
+        <div class="panel"><span class="num">1</span><svg viewBox="0 0 200 156" role="img" aria-label="Alpha beta gamma penetration">
+          <rect width="200" height="156" fill="#fff7ed"/>
+          <rect x="18" y="60" width="22" height="34" rx="4" fill="#fbbf24" stroke="#78350f" stroke-width="2"/>
+          <rect x="66" y="26" width="9" height="104" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.6"/>
+          <rect x="112" y="26" width="14" height="104" fill="#9ca3af" stroke="#374151" stroke-width="1.6"/>
+          <rect x="160" y="26" width="22" height="104" fill="#4b5563" stroke="#111827" stroke-width="1.6"/>
+          <path d="M40 77 H64" stroke="#ef4444" stroke-width="3"/><path d="M40 77 H105" stroke="#f59e0b" stroke-width="2.6"/><path d="M40 77 H195" stroke="#38bdf8" stroke-width="2.2" stroke-dasharray="4 3"/>
+          <text x="54" y="20" font-size="8.6" font-weight="700" fill="#6b7280">paper</text><text x="104" y="20" font-size="8.6" font-weight="700" fill="#374151">Al</text><text x="158" y="20" font-size="8.6" font-weight="700" fill="#111827">Pb</text>
+          <text x="14" y="148" class="lab" fill="#334155">1 · α, β, γ stop differently.</text>
+        </svg></div>
+        <div class="panel"><span class="num">2</span><svg viewBox="0 0 200 156" role="img" aria-label="Random decay dice">
+          <rect width="200" height="156" fill="#eff6ff"/>
+          <g><rect x="26" y="40" width="44" height="44" rx="9" fill="#fff" stroke="#1f2937" stroke-width="2.4"/><circle cx="40" cy="54" r="4" fill="#dc2626"/><circle cx="56" cy="70" r="4" fill="#dc2626"/><rect x="80" y="40" width="44" height="44" rx="9" fill="#fff" stroke="#1f2937" stroke-width="2.4"/><circle cx="94" cy="54" r="3.2" fill="#1f2937"/><circle cx="110" cy="70" r="3.2" fill="#1f2937"/><rect x="134" y="40" width="44" height="44" rx="9" fill="#fff" stroke="#1f2937" stroke-width="2.4"/><circle cx="148" cy="54" r="3.2" fill="#1f2937"/><circle cx="158" cy="64" r="3.2" fill="#1f2937"/><circle cx="164" cy="74" r="3.2" fill="#1f2937"/></g>
+          <text x="18" y="28" class="lab" fill="#1e3a8a">p = 1 − e^(−λt)</text>
+          <text x="16" y="148" class="lab" fill="#334155">2 · Can't predict one nucleus — only a crowd.</text>
+        </svg></div>
+        <div class="panel"><span class="num">3</span><svg viewBox="0 0 200 156" role="img" aria-label="Exponential decay curve">
+          <rect width="200" height="156" fill="#f0fdf4"/>
+          <path d="M28 124 V24 M28 124 H178" class="ink" stroke="#334155" stroke-width="2"/>
+          <g stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 3"><path d="M28 75 H178 M74 75 V124 M120 100 H178"/></g>
+          <path d="M30 32 C50 64 92 108 174 118" fill="none" stroke="#16a34a" stroke-width="3"/>
+          <circle cx="74" cy="75" r="4" fill="#f59e0b"/><circle cx="120" cy="100" r="4" fill="#f59e0b"/>
+          <text x="58" y="140" font-size="8.6" font-weight="700" fill="#475569">T½</text><text x="102" y="116" font-size="8.6" font-weight="700" fill="#475569">2T½</text>
+          <text x="36" y="22" font-size="8.6" font-weight="700" fill="#166534">N = N₀e^(−λt)</text>
+          <text x="16" y="148" class="lab" fill="#334155">3 · Half-life: halve again, every T½.</text>
+        </svg></div>
+        <div class="panel"><span class="num">4</span><svg viewBox="0 0 200 156" role="img" aria-label="Binding energy per nucleon curve">
+          <rect width="200" height="156" fill="#faf5ff"/>
+          <path d="M26 124 V26 M26 124 H180" class="ink" stroke="#334155" stroke-width="2"/>
+          <path d="M28 118 C36 70 44 44 58 40 C86 34 112 48 142 56 C156 59 170 62 178 64" fill="none" stroke="#7c3aed" stroke-width="3"/>
+          <circle cx="58" cy="40" r="4" fill="#f59e0b"/>
+          <text x="44" y="32" font-size="8.4" font-weight="700" fill="#92400e">Fe-56</text>
+          <text x="130" y="46" font-size="8.4" font-weight="700" fill="#5b21b6">fission →</text>
+          <text x="32" y="64" font-size="8.4" font-weight="700" fill="#5b21b6">fusion →</text>
+          <text x="16" y="148" class="lab" fill="#334155">4 · Both roads lead to iron.</text>
+        </svg></div>
+      </div>
+      <div class="cbar"><span class="ctitle"><span class="en">Random decays, predictable crowd</span><span class="zh">个体随机，群体可预测</span></span><span class="ccap"><span class="en">Alpha, beta and gamma differ in charge, penetration and what happens to the nucleus. Each nucleus has a fixed probability λ per second, so the number left follows N=N₀e⁻ᵝᵗ and halves every T½. Moving toward the iron peak of E_B/A releases energy.</span><span class="zh">α、β、γ 在电荷、穿透力与核的变化上各不相同。每个核每秒有固定概率 λ，故剩余核数服从 N=N₀e⁻ᵝᵗ，每过 T½ 减半。向比结合能铁峰移动会释放能量。</span></span></div>
+      </div>
+    </section>
+
+    <section class="lab" id="lab1">
+      <div class="labhead"><div class="labnum">01</div><div class="labt">
+        <div class="labk"><span class="en">Interactive Lab · Half-life simulator</span><span class="zh">互动实验 · 半衰期模拟器</span></div>
+        <h3><span class="en">240 nuclei decay one by one at random — yet the curve follows $N_0e^{-\lambda t}$</span><span class="zh">240 个核逐个随机衰变——但曲线服从 $N_0e^{-\lambda t}$</span></h3>
+        <p><span class="en">Each square is a nucleus with a random lifetime drawn from the exponential distribution for the chosen half-life. The graph plots remaining nuclei against time (in half-lives); dashed line is the theoretical $2^{-t/T_{1/2}}$. Watch the activity $A=\lambda N$ fall on the same curve.</span><span class="zh">每个方块是一个核，寿命按所选半衰期的指数分布随机抽取。右图绘制剩余核数随时间（以半衰期为单位）的变化；虚线为理论值 $2^{-t/T_{1/2}}$。活度 $A=\lambda N$ 按同一曲线下降。</span></p>
+      </div></div>
+      <div class="stagewrap"><div class="stage"><canvas id="cv1"></canvas>
+        <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b1N">N = 240 / 240</span><span class="badge green" id="b1A">A / A₀ = 1.00</span></div>
+      </div></div>
+      <div class="controls">
+        <div class="ctl"><label>$T_{1/2}$ / s</label><input id="l1T" type="range" min="2" max="10" step="0.5" value="4"><span class="v" id="l1Tv">4.0</span></div>
+        <button type="button" class="lbtn amber" id="l1play">❚❚ Pause</button>
+        <button type="button" class="lbtn ghost" id="l1reset">New sample</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$t$ / s</div><div class="rv" id="l1rt">0.0 <small>s</small></div></div>
+        <div class="ro"><div class="rl">$N$</div><div class="rv" id="l1rN">240</div></div>
+        <div class="ro"><div class="rl">$A/A_0=N/N_0$</div><div class="rv" id="l1rA">1.00</div></div>
+        <div class="ro accent"><div class="rl">$\lambda=\ln2/T_{1/2}$</div><div class="rv" id="l1rlam">0.173 <small>s⁻¹</small></div></div>
+      </div>
+      <div class="labnote"><span class="en">The nuclei do NOT all die at $T_{1/2}$: at $t=T_{1/2}$ roughly half remain, with small random fluctuations. Reset for a fresh sample and see how the individual pattern changes while the curve stays the same.</span><span class="zh">并非所有核都在 $T_{1/2}$ 同时衰变：$t=T_{1/2}$ 时约一半剩余，有小幅随机涨落。重新取样可看到个体图样改变而曲线不变。</span></div>
+    </section>
+
+    <section class="lab" id="lab2">
+      <div class="labhead"><div class="labnum">02</div><div class="labt">
+        <div class="labk"><span class="en">Interactive Lab · Radiation in fields &amp; shielding</span><span class="zh">互动实验 · 射线在电场与屏蔽中的表现</span></div>
+        <h3><span class="en">Switch the radiation type and the field — watch how each beam bends or stops</span><span class="zh">切换射线种类与电场——看每束射线如何偏转或停止</span></h3>
+        <p><span class="en">A beam enters an electric field between plates (field points down, so positive bends down and negative bends up), then meets paper (red), aluminium (blue) and lead (purple) barriers. Alpha (+2e, heavy) bends slightly; beta (−e, light) bends strongly the other way; gamma (neutral) passes straight and needs thick lead.</span><span class="zh">射线进入两板间电场（场向下，正偏下、负偏上），随后遇到纸（红）、铝（蓝）、铅（紫）三层屏障。α（+2e，重）微偏；β（−e，轻）强烈反向偏转；γ（中性）不偏，需厚铅阻挡。</span></p>
+      </div></div>
+      <div class="stagewrap"><div class="stage"><canvas id="cv2"></canvas>
+        <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b2q">charge +2e</span><span class="badge green" id="b2stop">stopped by paper</span></div>
+      </div></div>
+      <div class="controls">
+        <div class="ctl"><label><span class="en">radiation</span><span class="zh">射线</span></label><select id="l2rad"><option value="a">Alpha α</option><option value="b">Beta β⁻</option><option value="g" selected>Gamma γ</option></select></div>
+        <button type="button" class="lbtn amber" id="l2field">Turn E field off</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">charge</span><span class="zh">电荷</span></div><div class="rv" id="l2rq" style="font-size:17px">0</div></div>
+        <div class="ro"><div class="rl"><span class="en">ionising ability</span><span class="zh">电离能力</span></div><div class="rv" id="l2rion" style="font-size:16px">weak</div></div>
+        <div class="ro"><div class="rl"><span class="en">penetration</span><span class="zh">穿透力</span></div><div class="rv" id="l2rpen" style="font-size:15px">high</div></div>
+        <div class="ro accent"><div class="rl"><span class="en">barrier that stops it</span><span class="zh">可阻挡材料</span></div><div class="rv" id="l2rbar" style="font-size:15px">thick lead</div></div>
+      </div>
+      <div class="labnote"><span class="en">Try all three with the field on: α bends down with the field, β bends up against it, and γ never deflects because it has no charge.</span><span class="zh">三种射线都在电场开启时试一遍：α 顺着电场向下弯、β 逆着电场向上弯，γ 因不带电从不偏转。</span></div>
+    </section>
+
+    <section class="lab" id="lab3">
+      <div class="labhead">
+        <div class="labnum">03</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Required practical: decay curve and half-life</span><span class="zh">互动实验 · 必做实验：衰变曲线与半衰期</span></div>
+          <h3><span class="en">Subtract the background, take logs — the gradient of $\ln(C-b)$ against $t$ is $-\lambda$, so $T_{1/2}=\ln2/\lambda$</span><span class="zh">先扣本底，再取对数——$\ln(C-b)$–$t$ 的斜率即 $-\lambda$，故 $T_{1/2}=\ln2/\lambda$</span></h3>
+          <p><span class="en">A detector records the count rate $C$ from a source plus a steady background $b$. The source itself decays as $C_{\text{src}}=C_0e^{-\lambda t}$, so after subtracting $b$ the points lie on a straight line of gradient $-\lambda$ when $\ln(C-b)$ is plotted against $t$. Slide the clock to read the ratemeter, record $(t,C)$ pairs, subtract $b$, plot the log graph and find the half-life.</span><span class="zh">探测器测到的是源的计数率 $C$ 加恒定本底 $b$。源本身按 $C_{\text{src}}=C_0e^{-\lambda t}$ 衰减，故减去 $b$ 后以 $\ln(C-b)$ 对 $t$ 作图，各点在斜率为 $-\lambda$ 的直线上。拖动时间读计数率，记录若干 $(t,C)$，扣除 $b$，作对数图并求半衰期。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv3"></canvas>
+          <div class="overlay"><span class="badge amber" id="b3C">C = 820 cpm</span><span class="badge green" id="b3T">T½ = 6.0 min</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label><span class="en">time $t$</span><span class="zh">时间 $t$</span> / min</label><input id="l3t" type="range" min="0" max="30" step="0.5" value="0"><span class="v" id="l3tv">0</span></div>
+        <div class="ctl"><label><span class="en">background $b$</span><span class="zh">本底 $b$</span> / cpm</label><input id="l3b" type="range" min="0" max="40" step="1" value="20"><span class="v" id="l3bv">20</span></div>
+        <button type="button" class="lbtn amber" id="l3rec">● <span class="en">Record $(t,C)$</span><span class="zh">记录 $(t,C)$</span></button>
+        <button type="button" class="lbtn ghost" id="l3clr">Clear</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">count rate $C$</span><span class="zh">计数率 $C$</span></div><div class="rv" id="l3rC">820 <small>cpm</small></div></div>
+        <div class="ro"><div class="rl">$C-b$</div><div class="rv" id="l3rcorr">800 <small>cpm</small></div></div>
+        <div class="ro"><div class="rl">$\lambda=-\text{gradient}$</div><div class="rv" id="l3rlam">— </div></div>
+        <div class="ro accent"><div class="rl">$T_{1/2}=\dfrac{\ln2}{\lambda}$</div><div class="rv" id="l3rT">— </div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> the ratemeter measures source + background, $C=C_0e^{-\lambda t}+b$; subtracting $b$ and taking natural logs gives the straight line $\ln(C-b)=\ln C_0-\lambda t$, whose gradient is $-\lambda$ and whose intercept is $\ln C_0$. <b>Do it yourself:</b> $b=20$ cpm and the five starting points are at $t=0,5,10,15,20$ min; record two or three more by sliding the clock, then fit the gradient and compute $\lambda$ and $T_{1/2}=\ln2/\lambda$. Now set $b=0$ — the log graph bends (it is no longer a straight line) and the half-life comes out wrong: subtracting the background is not optional.</span><span class="zh"><b>实验逻辑：</b>计数率表测的是源加本底 $C=C_0e^{-\lambda t}+b$；扣掉 $b$ 后取自然对数得直线 $\ln(C-b)=\ln C_0-\lambda t$，斜率 $-\lambda$、截距 $\ln C_0$。<b>自己动手：</b>$b=20$ cpm，起始五点取 $t=0、5、10、15、20$ min；再拖动时间记录两三组，拟合斜率求 $\lambda$ 与 $T_{1/2}=\ln2/\lambda$。再把 $b$ 改成 $0$——对数图会弯曲（不再是直线），算出的半衰期也偏大：扣本底不是可选项。</span></div>
+    </section>
+
+    <section class="lab" id="lab4">
+      <div class="labhead">
+        <div class="labnum">04</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Required practical: absorption in aluminium and half-value thickness</span><span class="zh">互动实验 · 必做实验：铝中的吸收与半值厚度</span></div>
+          <h3><span class="en">Add aluminium sheets and watch the count rate fall — the gradient of $\ln(C-b)$ against thickness $x$ is $-\mu$, and $x_{1/2}=\ln2/\mu$</span><span class="zh">加铝片，看计数率下降——$\ln(C-b)$ 对厚度 $x$ 的斜率为 $-\mu$，半值厚度 $x_{1/2}=\ln2/\mu$</span></h3>
+          <p><span class="en">Beta radiation is absorbed exponentially: $C=C_0e^{-\mu x}+b$. With the background $b$ subtracted, $\ln(C-b)$ against absorber thickness $x$ is a straight line of gradient $-\mu$. The thickness that halves the corrected count rate is the half-value thickness $x_{1/2}=\ln2/\mu$ — the absorption analogue of half-life. Record $(x,C)$, fit the gradient and compare $\mu$ with the expected $0.20$ mm⁻¹ for this beta source in aluminium.</span><span class="zh">β 射线按指数被吸收：$C=C_0e^{-\mu x}+b$。扣除本底 $b$ 后，$\ln(C-b)$ 对吸收体厚度 $x$ 为斜率 $-\mu$ 的直线。使校正计数率减半的厚度即半值厚度 $x_{1/2}=\ln2/\mu$——吸收中的「半衰期」。记录 $(x,C)$、拟合斜率，并与该 β 源在铝中的预期值 $0.20$ mm⁻¹ 比较。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv4"></canvas>
+          <div class="overlay"><span class="badge amber" id="b4C">C = 1220 cpm</span><span class="badge green" id="b4mu">μ = 0.200 mm⁻¹</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label><span class="en">aluminium thickness $x$</span><span class="zh">铝片厚度 $x$</span> / mm</label><input id="l4x" type="range" min="0" max="12" step="0.5" value="0"><span class="v" id="l4xv">0</span></div>
+        <button type="button" class="lbtn amber" id="l4rec">● <span class="en">Record $(x,C)$</span><span class="zh">记录 $(x,C)$</span></button>
+        <button type="button" class="lbtn ghost" id="l4clr">Clear</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">count rate $C$</span><span class="zh">计数率 $C$</span></div><div class="rv" id="l4rC">1220 <small>cpm</small></div></div>
+        <div class="ro"><div class="rl">$C-b$</div><div class="rv" id="l4rcorr">1200 <small>cpm</small></div></div>
+        <div class="ro"><div class="rl">$\mu=-\text{gradient}$</div><div class="rv" id="l4rmu">— </div></div>
+        <div class="ro accent"><div class="rl">$x_{1/2}=\dfrac{\ln2}{\mu}$</div><div class="rv" id="l4rhvt">— </div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> $C=C_0e^{-\mu x}+b$ with a fixed background $b=20$ cpm; taking logs of the corrected count rate gives $\ln(C-b)=\ln C_0-\mu x$, so the gradient is $-\mu$ and the half-value thickness is $x_{1/2}=\ln2/\mu$ (the same algebra as $T_{1/2}=\ln2/\lambda$). <b>Do it yourself:</b> the five starting points are at $x=0,2,4,6,8$ mm; record two or three more, fit the gradient and compute $\mu$ and $x_{1/2}$ — you should get $\mu=0.20$ mm⁻¹ and $x_{1/2}=3.5$ mm. Double $x$ from 0 to 6.9 mm (two half-value thicknesses) and the corrected rate falls to a quarter: $x_{1/2}$ is a constant, which is why "how much absorber" is judged in half-value thicknesses in radiology and shielding.</span><span class="zh"><b>实验逻辑：</b>$C=C_0e^{-\mu x}+b$，本底固定 $b=20$ cpm；对校正计数率取对数得 $\ln(C-b)=\ln C_0-\mu x$，斜率 $-\mu$，半值厚度 $x_{1/2}=\ln2/\mu$（与 $T_{1/2}=\ln2/\lambda$ 是同一套代数）。<b>自己动手：</b>起始五点取 $x=0、2、4、6、8$ mm；再记录两三组，拟合斜率求 $\mu$ 与 $x_{1/2}$——应得 $\mu=0.20$ mm⁻¹、$x_{1/2}=3.5$ mm。把 $x$ 从 0 加到 6.9 mm（两个半值厚度），校正计数率降到四分之一：$x_{1/2}$ 是常数，所以放射防护里用「几个半值层」来衡量屏蔽厚度。</span></div>
+    </section>
+
+    <section class="card" id="derive">
+      <div class="k"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></div>
+      <h2><span class="en">Deriving the decay law and half-life; balancing decays and $E=Δmc²$</span><span class="zh">推导衰变律与半衰期；配平衰变与 $E=Δmc²$</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Derivation, line by line</span><span class="zh">逐步推导</span></h4><ol><li><span class="en">Each nucleus has probability $λ$ per second to decay, so the decay rate is proportional to the number present: $dN/dt=-λN$.</span><span class="zh">每个核每秒衰变概率 $λ$，故衰变速率正比于现存核数：$dN/dt=-λN$。</span></li><li><span class="en">Separate variables and integrate: $\int dN/N=-\int λ\,dt$ → $\ln N=-λt+\ln N_0$ → $N=N_0e^{-λt}$.</span><span class="zh">分离变量积分：$\ln N=-λt+\ln N_0$ → $N=N_0e^{-λt}$。</span></li><li><span class="en">Half-life: put $N=N_0/2$: $\tfrac12=e^{-λT_{1/2}}$ → $λT_{1/2}=\ln2$ → $T_{1/2}=\ln2/λ$.</span><span class="zh">半衰期：令 $N=N_0/2$：$\tfrac12=e^{-λT_{1/2}}$ → $λT_{1/2}=\ln2$ → $T_{1/2}=\ln2/λ$。</span></li><li><span class="en">Activity $A=λN$ follows the same exponential; decay equations balance nucleon number $A$ (top) and charge $Z$ (bottom); missing mass $Δm$ becomes $E=Δmc²$.</span><span class="zh">活度 $A=λN$ 同样指数衰减；衰变方程配平核子数 $A$（上）与电荷 $Z$（下）；亏损质量 $Δm$ 变为 $E=Δmc²$。</span></li></ol></div>
+        <div class="mini"><h4><span class="en">Using the formulas &amp; avoiding slips</span><span class="zh">公式用法与易错点</span></h4><ul><li><span class="en">If $t=nT_{1/2}$ exactly, use $N=N_0/2^n$; otherwise $N=N_0e^{-λt}$ with consistent time units (convert years ↔ seconds).</span><span class="zh">若 $t=nT_{1/2}$ 正好整数，用 $N=N_0/2^n$；否则 $N=N_0e^{-λt}$，时间单位一致（年↔秒）。</span></li><li><span class="en">Count rate = activity × detector efficiency + background; subtract background first.</span><span class="zh">计数率 = 活度 × 探测效率 + 本底；先扣本底。</span></li><li><span class="en">α: $A-4,Z-2$; β⁻: $A$ same, $Z+1$ (plus antineutrino, explaining continuous β spectrum); γ: $A,Z$ unchanged, photon only.</span><span class="zh">α：$A-4,Z-2$；β⁻：$A$ 不变、$Z+1$（加反中微子，解释连续 β 谱）；γ：$A,Z$ 不变，只放光子。</span></li><li><span class="en">Decay is spontaneous and random — unaffected by temperature/pressure/chemistry; $1\ 	ext{u}=931.5$ MeV/c²; $T_{1/2}$ is a constant of the nuclide.</span><span class="zh">衰变自发随机——不受温度/压强/化学影响；$1\ 	ext{u}=931.5$ MeV/c²；$T_{1/2}$ 是核素常数。</span></li></ul></div>
+      </div>
+      <div class="eq"><span>$$\frac{dN}{dt}=-\lambda N\ \Rightarrow\ N=N_0e^{-\lambda t},\quad T_{1/2}=\frac{\ln2}{\lambda},\quad A=\lambda N,\quad E=\Delta mc^2,\quad 1\ \text{u}=931.5\ \text{MeV}/c^2$$</span><span class="tag">derivation chain</span></div>
+      <p><span class="en">Two quick checks — cover the answer, solve, then compare.</span><span class="zh">两道即时自检——先遮住答案自己算，再对照。</span></p>
+      <div class="qlist"><div class="q"><div class="qhead"><span class="qno">C1</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A source has initial activity 800 Bq and half-life 6.0 h. Find its activity after 18 h and the time to fall to 50 Bq.</span><span class="zh">放射源初始活度 800 Bq、半衰期 6.0 h。求 18 h 后活度及降至 50 Bq 的时间。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$18/6=3$ half-lives → $800/8=100$ Bq; $800/50=16=2^4$ → 4 half-lives = 24 h.</span><span class="zh">$100$ Bq；$800/50=16=2^4$ → 4 个半衰期 = 24 h。</span></p></div></details></div><div class="q"><div class="qhead"><span class="qno">C2</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A sample has $4.0\times10^{20}$ nuclei and $T_{1/2}=5.0$ days. Find $λ$ and the activity after 15 days.</span><span class="zh">样品有 $4.0\times10^{20}$ 个核、$T_{1/2}=5.0$ 天。求 $λ$ 与 15 天后活度。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$λ=\ln2/(5.0\times86400)=1.60\times10^{-6}$ s⁻¹; after 15 d (3 half-lives) $N=5.0\times10^{19}$; $A=λN=8.0\times10^{13}$ Bq.</span><span class="zh">$λ=1.60\times10^{-6}$ s⁻¹；15 天后 $N=5.0\times10^{19}$，$A=8.0\times10^{13}$ Bq。</span></p></div></details></div></div>
+    </section>
+
+    <section class="card bookex" id="bookex">
+      <div class="k"><span class="en">Allum · Worked examples</span><span class="zh">教材例题</span></div>
+      <h2><span class="en">The book's own worked examples</span><span class="zh">书中例题原解</span></h2>
+      <p><span class="en">Five representative worked examples from <em>Physics for the IB Diploma</em> (Allum, 3rd ed.), kept in the book's order, data and method — mass left after two half-lives and the number of nuclei decayed, the mass defect and binding energy of helium-4, the number of nuclei behind a given activity, a decay fraction that hides three half-lives, and the activity four years later from $A=A_0e^{-\lambda t}$.</span><span class="zh">《Physics for the IB Diploma》（Allum，第 3 版）本节 14 道例题中精选 5 道代表题，保留原书顺序、数据与解法——两个半衰期后剩余的 Ra-226 质量与已衰变核数、氦-4 的质量亏损与结合能、由活度求剩余核数、藏在「衰变掉 7/8」里的三个半衰期、以及用 $A=A_0e^{-\lambda t}$ 求四年后的活度。</span></p>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example E3.2</span><span class="bexpage">p. 553</span></div>
+        <div class="bexq">
+          <p><span class="en">Radium-226 has a half-life of $1620$ years. A source which has a total mass of $0.010$ g contains $30\%$ of Ra-226 and no other radionuclides. <b>a</b> Calculate the mass of Ra-226 that will remain in the source after $3240$ years. <b>b</b> Determine how many Ra-226 nuclei will have decayed in this time.</span><span class="zh">镭-226 的半衰期为 $1620$ 年。某源总质量 $0.010$ g，其中 $30\%$ 是 Ra-226，不含其他放射性核素。<b>a</b> 求 $3240$ 年后源中剩余的 Ra-226 质量。<b>b</b> 求这段时间内已衰变的 Ra-226 核数。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> After two half-lives, $\frac{1}{2}\times\frac{1}{2}=\frac{1}{4}$ of the unstable nuclei will remain ($\frac{3}{4}$ has decayed).</p>
+          <p>Mass of Ra-226 remaining $=\frac{1}{4}\times0.30\times0.010=7.5\times10^{-4}$ g</p>
+          <p><span class="part">b</span> Mass of Ra-226 decayed $=\frac{3}{4}\times0.30\times0.010=22.5\times10^{-4}$ g</p>
+          <p>$226$ g of radium-226 contain $6.02\times10^{23}$ atoms (Avogadro constant)</p>
+          <p>$\dfrac{22.5\times10^{-4}}{226}\times6.02\times10^{23}=5.99\times10^{18}$ nuclei.</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Only the radioactive part ($30\%$ of $0.010$ g) counts. $3240/1620=2$ half-lives, and after $n$ half-lives the fraction left is $(1/2)^n$ — no exponential equation needed. For part b convert mass to nuclei with $N=(m/M)N_A$, using the molar mass $226$ g mol⁻¹ of Ra-226.</span><span class="zh">只有放射性的那部分（$0.010$ g 的 $30\%$）参与计算。$3240/1620=2$ 个半衰期，经过 $n$ 个半衰期剩下 $(1/2)^n$——不必用指数方程。b 问用 $N=(m/M)N_A$ 把质量换成核数，Ra-226 的摩尔质量取 $226$ g mol⁻¹。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example E3.7</span><span class="bexpage">p. 562</span></div>
+        <div class="bexq">
+          <p><span class="en">Calculate the mass defect (in electronvolts) and binding energy of a helium-4 atom (mass $4.00260$ u). It consists of two protons (each of mass $1.007276$ u), two neutrons (each of mass $1.008665$u) and two electrons (each of mass $0.000549$ u).</span><span class="zh">求氦-4 原子的质量亏损（以电子伏表示）与结合能。氦-4 原子质量 $4.00260$ u，由两个质子（各 $1.007276$ u）、两个中子（各 $1.008665$ u）与两个电子（各 $0.000549$ u）组成。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p>The total mass of the separate particles $=(2\times1.007276)+(2\times1.008665)+(2\times0.000549)=4.03298$ u</p>
+          <p>Mass defect $=4.03298-4.00260=0.03038$ u</p>
+          <p>$\Delta E=0.03038\times931.5=28.30$ MeV</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Mass defect is the mass lost when separated nucleons bind: add the masses of the separate protons, neutrons and electrons, then subtract the mass of the atom. Multiply by $931.5$ MeV u⁻¹ to get the binding energy. Because an atom's mass already includes its electrons, the electron masses must appear on the "separate particles" side — they cancel out to give the same defect as the nuclear calculation.</span><span class="zh">质量亏损是分离的核子结合成核时减少的质量：把各自分开的质子、中子、电子质量相加，再减去原子质量。乘 $931.5$ MeV u⁻¹ 得结合能。原子质量已包含电子，所以「分开的粒子」一侧也要加上电子质量——它们两边抵消，与只用原子核算出的亏损相同。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example E3.9</span><span class="bexpage">p. 569</span></div>
+        <div class="bexq">
+          <p><span class="en">The activity of a radioactive sample is $2.5\times10^{5}$ Bq. The sample has a decay constant of $1.8\times10^{-6}$ s⁻¹. Determine the number of undecayed nuclei remaining in the sample at that time.</span><span class="zh">某放射源的活度为 $2.5\times10^{5}$ Bq，衰变常数为 $1.8\times10^{-6}$ s⁻¹。求此时源中尚未衰变的核数。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p>$A=\lambda N$</p>
+          <p>$2.5\times10^{5}=(1.8\times10^{-6})\times N$</p>
+          <p>$N=\dfrac{2.5\times10^{5}}{1.8\times10^{-6}}$</p>
+          <p>$=1.4\times10^{11}$ undecayed nuclei.</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Activity is the decay rate, $A=\lambda N$, so $N=A/\lambda$. Keep SI units (Bq = s⁻¹ with $\lambda$ in s⁻¹); a Bq is one decay per second, so $\lambda N$ is in s⁻¹. A large sample has of the order of $10^{11}$–$10^{23}$ nuclei — activity is only a tiny fraction of them decaying each second.</span><span class="zh">活度即衰变率 $A=\lambda N$，故 $N=A/\lambda$。用国际单位（Bq = s⁻¹，$\lambda$ 也取 s⁻¹）；1 Bq 就是每秒一次衰变。大样品的核数在 $10^{11}$–$10^{23}$ 量级——活度只是每秒衰变掉的极小一部分。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example E3.11</span><span class="bexpage">p. 570</span></div>
+        <div class="bexq">
+          <p><span class="en">The number of radioactive atoms in a source decays by $7/8$ in $12$ days. Predict the fraction of radioactive atoms remaining after $24$ days.</span><span class="zh">某源的放射性原子数在 $12$ 天内衰变掉 $7/8$。预测 $24$ 天后剩余的放射性原子所占比例。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p>This can be done in a straightforward way without using exponentials: the source passes through three half-lives to reduce to $1/8$, so the half-life is four days. In $24$ days, there are six half-lives, so the fraction reduces to $1/64$ ($1/2^{6}$).</p>
+          <p>We could get the same answer using the exponential equation $N=N_0e^{-\lambda t}$.</p>
+          <p>After $12$ days: $N/N_0=1/8=e^{-\lambda(12)}$</p>
+          <p>$8=e^{12\lambda}$</p>
+          <p>$\ln 8=12\lambda$</p>
+          <p>$\lambda=\ln 8/12=0.173$</p>
+          <p>After $24$ days: $N/N_0=e^{-0.173(24)}=0.0157=1/64$</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">"Decays by $7/8$" leaves $1/8=(1/2)^3$ — three half-lives in 12 days, so $T_{1/2}=4$ days. Half-lives are the quickest route for whole numbers of $T_{1/2}$; the exponential route gives the same $1/64$ and is the one to use when the time is not a neat multiple. Note the book's own check: $e^{-0.173\times24}=0.0157$.</span><span class="zh">「衰变掉 $7/8$」即剩下 $1/8=(1/2)^3$——12 天经历 3 个半衰期，$T_{1/2}=4$ 天。时间是半衰期的整数倍时，用半衰期数最快；时间不凑整时才用指数方程，结果同样是 $1/64$。原书还自检：$e^{-0.173\times24}=0.0157$。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example E3.12</span><span class="bexpage">p. 570</span></div>
+        <div class="bexq">
+          <p><span class="en">The decay constant for a radioisotope is $0.054$ y⁻¹. If the activity at the start of year $2022$ was $470$ Bq, calculate the activity at the start of year $2026$.</span><span class="zh">某放射性同位素的衰变常数为 $0.054$ y⁻¹。若 $2022$ 年初活度为 $470$ Bq，求 $2026$ 年初的活度。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p>$A=A_0e^{-\lambda t}$</p>
+          <p>$A_{2026}=470\times e^{-0.054\times4}$</p>
+          <p>$\ln A_{2026}=\ln 470-(0.054\times4)$</p>
+          <p>$A_{2026}=379$ Bq</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">$t$ is the elapsed time, $2026-2022=4$ years, and $\lambda$ must be in the matching unit (y⁻¹). Activity falls on the same exponential as the number of nuclei because $A=\lambda N$ with $\lambda$ constant. Check the size: $e^{-0.216}=0.806$, and $470\times0.806=379$ Bq — a fall to about $81\%$ in four years.</span><span class="zh">$t$ 是经过的时间 $2026-2022=4$ 年，$\lambda$ 要与其单位匹配（y⁻¹）。由于 $A=\lambda N$ 且 $\lambda$ 不变，活度与核数按同一指数规律衰减。量级自检：$e^{-0.216}=0.806$，$470\times0.806=379$ Bq——四年降到约 $81\%$。</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="exam">
+      <div class="k"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></div>
+      <h2><span class="en">Radioactivity mark-scheme habits</span><span class="zh">放射性题得分习惯</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Do</span><span class="zh">应该</span></h4><ol>
+          <li class="en">Count whole half-lives first: after $n$ half-lives $N=N_0/2^n$; state $n$ explicitly.</li>
+          <li class="en">For non-integer times use $N=N_0e^{-\lambda t}$ with $\lambda=\ln2/T_{1/2}$ in the same time unit.</li>
+          <li class="en">Balance every decay equation for $A$ (top) and $Z$ (bottom), then identify the particle.</li>
+          <li class="en">Mass defect in u × 931.5 gives MeV.</li>
+          <li class="en">Subtract background count rate before finding half-life or activity.</li>
+        </ol>
+        <ol class="zh"><li>先数整数个半衰期：$n$ 个后 $N=N_0/2^n$，写明 $n$。</li><li>非整数时间用 $N=N_0e^{-\lambda t}$，$\lambda=\ln2/T_{1/2}$ 时间单位一致。</li><li>衰变方程配平 $A$（上）与 $Z$（下），再判断粒子。</li><li>质量亏损（u）×931.5 得 MeV。</li><li>求半衰期或活度前先扣本底计数率。</li></ol></div>
+        <div class="mini"><h4><span class="en">Traps</span><span class="zh">陷阱</span></h4><ol>
+          <li class="en">Using $t$ in years with $T_{1/2}$ in seconds without converting (or use ratio $t/T_{1/2}$ directly).</li>
+          <li class="en">Beta decay leaves $A$ unchanged but increases $Z$ by 1 (β⁻).</li>
+          <li class="en">Gamma emission does not change $A$ or $Z$ — do not add a particle to the nuclei.</li>
+          <li class="en">Forgetting the neutrino/antineutrino in beta decays (continuous spectrum).</li>
+          <li class="en">Using $m_p$ for neutrons or counting electron mass in atomic masses carelessly.</li>
+          <li class="en">Assuming half-life depends on temperature or mass.</li>
+        </ol>
+        <ol class="zh"><li>$t$ 用年而 $T_{1/2}$ 用秒却不换算（或直接用比值 $t/T_{1/2}$）。</li><li>β⁻ 衰变 $A$ 不变、$Z$ 增 1。</li><li>γ 发射不改变 $A$、$Z$——不要把粒子加进核里。</li><li>β 衰变漏写中微子/反中微子（连续谱）。</li><li>中子用了 $m_p$，或原子质量里电子质量未处理。</li><li>以为半衰期随温度或质量变化。</li></ol></div>
+      </div>
+      <div class="eq"><span>$$N=N_0e^{-\lambda t},\quad A=\lambda N,\quad T_{1/2}=\frac{\ln2}{\lambda},\quad E=\Delta mc^2,\quad 1\ \text{u}=931.5\ \text{MeV}/c^2$$</span><span class="tag">formula bank</span></div>
+    </section>
+
+    <section class="card" id="practice">
+      <div class="k"><span class="en">Practice</span><span class="zh">仿真练习</span></div>
+      <h2><span class="en">Six exam-style questions with full solutions</span><span class="zh">六道仿真题（含完整解答与评分点）</span></h2>
+      <div class="qlist">
+        <div class="q"><div class="qhead"><span class="qno">Q1</span><span class="qtag">MCQ · 1 mark</span><span class="qtag ao">AO1</span></div>
+          <div class="qtext"><p class="en">A radioactive sample has an initial activity of 640 Bq. What is its activity after 3 half-lives?</p><p class="zh">放射源初始活度 640 Bq，经过 3 个半衰期后活度是多少？</p>
+          <ul class="choices"><li><b>A</b> 80 Bq</li><li><b>B</b> 160 Bq</li><li><b>C</b> 213 Bq</li><li><b>D</b> 107 Bq</li></ul></div>
+          <details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans A</span></p><p class="en">$640/2^3=640/8=80$ Bq.</p><p class="zh">$640/2^3=80$ Bq。</p></div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q2</span><span class="qtag">Half-life · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">A source has a half-life of 8.0 days and an initial activity of 2400 Bq (background negligible). (a) Calculate its activity after 24 days. (b) Calculate the time for the activity to fall to 150 Bq.</p><p class="zh">放射源半衰期 8.0 天，初始活度 2400 Bq（本底可忽略）。(a) 求 24 天后的活度；(b) 求活度降至 150 Bq 的时间。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $24/8=3$ half-lives → $A=2400/2^3=300$ Bq [2].</p>
+            <p class="en">(b) $150/2400=1/16=2^{-4}$ → 4 half-lives = 32 days [1–2].</p>
+            <p class="zh">(a) 3 个半衰期 → $A=300$ Bq；(b) $150/2400=1/16=2^{-4}$ → 4 个半衰期 = 32 天。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q3</span><span class="qtag">Decay law · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">Carbon-14 has a half-life of 5730 years. (a) Calculate its decay constant in s⁻¹ (take 1 year = 3.16×10⁷ s). (b) A piece of wood from an archaeological site has a $^{14}$C activity that is 40% of that of living wood. Estimate its age.</p><p class="zh">碳-14 半衰期 5730 年。(a) 求衰变常数（s⁻¹，1 年 = 3.16×10⁷ s）；(b) 古木样本的 $^{14}$C 活度为活树的 40%，估算其年龄。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $\lambda=\ln2/(5730\times3.16\times10^7)=3.83\times10^{-12}$ s⁻¹ [2].</p>
+            <p class="en">(b) $t=\dfrac{\ln(A_0/A)}{\lambda}=\dfrac{\ln(1/0.40)}{3.83\times10^{-12}}=2.39\times10^{11}$ s $=7590$ years ≈ 7.6×10³ years [1–2].</p>
+            <p class="zh">(a) $\lambda=3.83\times10^{-12}$ s⁻¹；(b) $t=\ln(1/0.40)/\lambda=2.39\times10^{11}$ s $=7590$ 年。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q4</span><span class="qtag">Decay equations · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">Complete the following nuclear equations and name the type of decay each represents: (a) ${}^{238}_{92}\text{U}\to{}^{234}_{90}\text{Th}+?$  (b) ${}^{14}_{6}\text{C}\to{}^{14}_{7}\text{N}+?$  (c) ${}^{60}_{27}\text{Co}^*\to{}^{60}_{27}\text{Co}+?$</p><p class="zh">补全核反应方程并说明衰变类型：(a) ${}^{238}_{92}\text{U}\to{}^{234}_{90}\text{Th}+?$；(b) ${}^{14}_{6}\text{C}\to{}^{14}_{7}\text{N}+?$；(c) ${}^{60}_{27}\text{Co}^*\to{}^{60}_{27}\text{Co}+?$</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) ${}^{4}_{2}\text{He}$ (alpha particle) — alpha decay [1–2].</p>
+            <p class="en">(b) ${}^{0}_{-1}\text{e}$ (beta⁻) + $\bar\nu_e$ — beta-minus decay; $A$ unchanged, $Z$ +1 [1].</p>
+            <p class="en">(c) $\gamma$ (photon) — gamma emission from excited nucleus; $A$ and $Z$ unchanged [1].</p>
+            <p class="zh">(a) ${}^{4}_{2}\text{He}$（α），α 衰变；(b) ${}^{0}_{-1}\text{e}$（β⁻）+反中微子，β⁻ 衰变；(c) γ 光子，激发核放 γ，A、Z 不变。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q5</span><span class="qtag">Mass–energy · 5 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">In the alpha decay of uranium-238, the masses are: U-238 = 238.050788 u, Th-234 = 234.043601 u, He-4 = 4.002603 u. (a) Calculate the mass defect. (b) Calculate the energy released in MeV and in joules. (c) State what happens to the energy (principle).</p><p class="zh">铀-238 发生 α 衰变，质量：U-238 = 238.050788 u，Th-234 = 234.043601 u，He-4 = 4.002603 u。(a) 求质量亏损；(b) 求释放能量（MeV 与 J）；(c) 说明能量去向（原理）。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $\Delta m=238.050788-(234.043601+4.002603)=0.004584$ u [1–2].</p>
+            <p class="en">(b) $E=0.004584\times931.5=4.27$ MeV; $=4.27\times10^6\times1.60\times10^{-19}=6.83\times10^{-13}$ J [2].</p>
+            <p class="en">(c) Energy is conserved: it appears as kinetic energy of the alpha particle and the recoiling thorium nucleus (plus possibly a gamma photon); total momentum is zero so the alpha gets most of the kinetic energy [1].</p>
+            <p class="zh">(a) $\Delta m=0.004584$ u；(b) $E=4.27$ MeV $=6.83\times10^{-13}$ J；(c) 能量守恒：变为 α 与反冲钍核的动能（可能还有 γ 光子）；总动量为零，α 获得大部分动能。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q6</span><span class="qtag">Explain · 4 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext"><p class="en">Explain why a radioactive sample's activity falls exponentially and why its half-life is independent of temperature, pressure and the chemical state of the sample.</p><p class="zh">解释为什么放射源活度按指数下降，以及为什么半衰期与温度、压强、化学状态无关。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">Each nucleus has a fixed probability $\lambda$ per second of decaying, independent of how many other nuclei are present or the external conditions; the rate of decay is therefore proportional to the number remaining, $\Delta N/\Delta t=-\lambda N$ [1–2].</p>
+            <p class="en">Solving gives $N=N_0e^{-\lambda t}$, an exponential fall: when $N$ halves, the rate halves too, so the next half takes the same time — a constant half-life [1–2].</p>
+            <p class="en">Decay is a nuclear process (governed by the weak/strong force inside the nucleus), not a chemical or thermal one; temperature and pressure affect electron energies and molecular motion (eV scale) far too weakly to change nuclear energy levels (MeV scale) [1].</p>
+            <p class="zh">每个核每秒有固定衰变概率 $\lambda$，与其他核数及外界条件无关；故衰变速率与剩余核数成正比：$\Delta N/\Delta t=-\lambda N$。解得 $N=N_0e^{-\lambda t}$，呈指数下降：核数减半时速率也减半，所以下一个半衰期耗时相同——半衰期恒定。衰变是核内过程（由弱/强相互作用支配），不是化学或热过程；温度、压强只影响 eV 量级的电子能量，远不足以改变 MeV 量级的核能级。</p>
+          </div></details></div>
+      </div>
+    </section>
+
+    <section class="card" id="pastpapers">
+      <div class="k"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></div>
+      <h2><span class="en">Real IB questions on radioactive decay</span><span class="zh">放射性衰变真题</span></h2>
+      <p class="en">New-syllabus questions from the 2025–2026 papers. Click a row to preview the original question-paper PDF right here (full-screen viewer, with a new-tab link inside).</p>
+      <p class="zh">取自 2025–2026 新大纲试卷，点击任意一行即在页面内全屏预览原卷 PDF（查看器右上角也可新标签打开）。</p>
+      <div class="pplist"><a class="pp" href="../papers/2026-05_P1A_HL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ2 · Q35</span><span class="mk">1 mark</span><span class="ans">Ans B</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">35. The following statements are made about alpha, beta and gamma radiation. Which is correct? A. Electric fields can deflect gamma rays. B. Beta…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ2 · Q36</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">36. The graph shows the radioactive decay curve for an isotope. N 1200 1000 800 600 400 200 0 0 500 1000 1500 2000 2500 3000 t / s What is its…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q37</span><span class="mk">1 mark</span><span class="ans">Ans B</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">37. In an experiment, the count rate of a radioactive sample is measured to be 64 Bq. After two half-lives have passed, the count rate is measured to…</span></a>
+<a class="pp" href="../papers/2026-05_P2_HL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P2 HL TZ2 · Q7</span><span class="mk">9 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">7. The radioactive decay of rubidium 37 87Rb into strontium 38 87Sr is used to date rocks. The rocks do not contain strontium when they are formed.…</span></a>
+<a class="pp" href="../papers/2026-05_P2_SL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P2 SL TZ2 · Q6</span><span class="mk">6 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">6. The radioactive decay of rubidium 37 87Rb into strontium 38 87Sr is used to date rocks. The rocks do not contain strontium when they are formed.…</span></a></div>
+      <p class="pastnote"><span class="en">Tip: for a decay curve, read the time for the count to halve, then halve again — never use two points that aren't half-lives apart to estimate $T_{1/2}$ carelessly.</span><span class="zh">提示：读衰变曲线时找计数减半的时间，再减半一次；不要随便用非半衰期关系的两点估 $T_{1/2}$。</span></p>
+    </section>
+
+    <nav class="pagenav" id="pagenav"><!-- PAGENAV:START -->
+<a class="pv" href="e2-quantum-physics.html"><small>← Previous · 上一节</small><span class="en">§E.2 Quantum physics</span><span class="zh">§E.2 量子物理</span></a>
+<a class="pv home" href="../index.html">Contents · 目录</a>
+<a class="pv next" href="e4-fission.html"><small>Next · 下一节 →</small><span class="en">§E.4 Fission</span><span class="zh">§E.4 核裂变</span></a>
+<!-- PAGENAV:END --></nav>
+  </main>
+</div>
+
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../assets/ibphys.js"></script>
+<script>
+IBPInitTopic();
+
+/* ===== LAB 1 · Half-life simulator ===== */
+(function(){
+  var cv=document.getElementById('cv1'), $=function(id){return document.getElementById(id)};
+  var TEl=$('l1T'), playBtn=$('l1play'), resetBtn=$('l1reset');
+  var W=820, H=420, N0=240, ROWS=12, COLS=20;
+  var st={t:0, times:[], playing:true, last:0};
+  function seed(){
+    st.t=0; st.times=[];
+    var T=+TEl.value;
+    for(var i=0;i<N0;i++){ var u=Math.max(1e-6,Math.random()); st.times.push(-T/Math.LN2*Math.log(u)); }
+    st.times.sort(function(a,b){return a-b;});
+  }
+  function remaining(t){
+    var lo=0, hi=N0;
+    while(lo<hi){ var mid=(lo+hi)>>1; if(st.times[mid]<=t) lo=mid+1; else hi=mid; }
+    return N0-lo;
+  }
+  function update(){
+    var T=+TEl.value, lam=Math.LN2/T, n=remaining(st.t);
+    $('l1Tv').textContent=T.toFixed(1);
+    $('l1rt').innerHTML=st.t.toFixed(1)+' <small>s</small>';
+    $('l1rN').textContent=n;
+    $('l1rA').textContent=(n/N0).toFixed(2);
+    $('l1rlam').innerHTML=lam.toFixed(3)+' <small>s⁻¹</small>';
+    $('b1N').textContent='N = '+n+' / '+N0;
+    $('b1A').textContent='A / A₀ = '+(n/N0).toFixed(2);
+    playBtn.textContent=st.playing?'❚❚ '+IBP.t('Pause','暂停'):'▶ '+IBP.t('Play','播放');
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var T=+TEl.value, n=remaining(st.t), lam=Math.LN2/T;
+    // grid of nuclei left half
+    var gx0=58, gy0=64, cw=15, ch=15, gap=4.5;
+    var aliveSet = n; // first n in sorted? times sorted ascending, remaining = N0 - lo; alive are indices >= lo = last n
+    for(var i=0;i<N0;i++){
+      var col=i%COLS, row=Math.floor(i/COLS);
+      var xx=gx0+col*(cw+gap), yy=gy0+row*(ch+gap);
+      var alive = i>=N0-n;
+      if(alive){
+        var g=c.createRadialGradient(xx+4,yy+4,1,xx+cw/2,yy+ch/2,cw*0.8);
+        g.addColorStop(0,'#fef08a'); g.addColorStop(1,'#f59e0b');
+        c.fillStyle=g; c.beginPath(); c.roundRect(xx,yy,cw,ch,4); c.fill();
+        c.strokeStyle='rgba(120,53,15,.7)'; c.lineWidth=1; c.stroke();
+      } else {
+        c.fillStyle='rgba(100,116,139,.22)'; c.beginPath(); c.roundRect(xx,yy,cw,ch,4); c.fill();
+        c.fillStyle='rgba(148,163,184,.35)'; c.beginPath(); c.arc(xx+cw/2,yy+ch/2,2.3,0,6.3); c.fill();
+      }
+    }
+    IBP.label(c, IBP.t('each square = one nucleus (gold = still undecayed)','每格一个原子核（金色 = 尚未衰变）'), gx0, 40, {color:'#cbd5e1',size:11.5});
+    IBP.label(c, 'N = '+n+'   t = '+st.t.toFixed(1)+' s', gx0, 372, {color:'#fde68a',size:13});
+    // graph right
+    var gx=430, gy0p=74, gx1=770, gyb=328;
+    c.fillStyle='rgba(2,6,23,.35)'; c.beginPath(); c.roundRect(gx-14,42,gx1-gx+26,312,10); c.fill();
+    c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=1.6;
+    c.beginPath(); c.moveTo(gx,gy0p); c.lineTo(gx,gyb); c.lineTo(gx1,gyb); c.stroke();
+    var tmax=5*T;
+    function X(t){ return gx + t/tmax*(gx1-gx); }
+    function Y(N){ return gyb - (N/N0)*(gyb-gy0p); }
+    // grid half-lives
+    for(var k=1;k<=5;k++){
+      c.strokeStyle='rgba(148,163,184,.16)'; c.lineWidth=1; c.beginPath(); c.moveTo(X(k*T),gy0p); c.lineTo(X(k*T),gyb); c.stroke();
+      c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top'; c.fillText(k+'T½', X(k*T), gyb+7);
+    }
+    for(var nf=0.5;nf<=1.01;nf+=0.5){
+      c.strokeStyle='rgba(148,163,184,.16)'; c.lineWidth=1; c.beginPath(); c.moveTo(gx,Y(nf*N0)); c.lineTo(gx1,Y(nf*N0)); c.stroke();
+      c.fillStyle='#94a3b8'; c.textAlign='right'; c.textBaseline='middle'; c.fillText(Math.round(nf*N0), gx-6, Y(nf*N0));
+    }
+    // theory curve
+    c.strokeStyle='rgba(52,211,153,.85)'; c.lineWidth=2; c.setLineDash([5,5]); c.beginPath();
+    for(var i=0;i<=120;i++){ var tt=tmax*i/120, nn=N0*Math.exp(-Math.LN2*tt/T); var px=X(tt),py=Y(nn); if(i===0)c.moveTo(px,py);else c.lineTo(px,py); }
+    c.stroke(); c.setLineDash([]);
+    // data curve up to current time
+    c.strokeStyle='#fbbf24'; c.lineWidth=2.6; c.beginPath();
+    var steps=Math.max(1,Math.ceil(st.t/0.05));
+    for(var i=0;i<=steps;i++){
+      var tt=Math.min(st.t, i*0.05);
+      var nn=remaining(tt);
+      var px=X(tt), py=Y(nn);
+      if(i===0)c.moveTo(px,py); else c.lineTo(px,py);
+    }
+    c.stroke();
+    // current marker
+    var cx0=X(Math.min(st.t,tmax)), cy0=Y(n);
+    c.fillStyle='#fbbf24'; c.beginPath(); c.arc(cx0,cy0,5.5,0,6.3); c.fill();
+    c.strokeStyle='#fff'; c.lineWidth=1.3; c.stroke();
+    IBP.label(c, IBP.t('N vs t (sliding 0–5T½ window)','N 随 t 曲线（0–5T½ 窗口滑动）'), gx, 60, {color:'#cbd5e1',size:11});
+    // formula
+    IBP.label(c, 'N = N₀ e^(−λt)   T½ = ln2 / λ', gx+4, gy0p+24, {color:'#e2e8f0',size:12});
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function loop(ts){
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    if(st.playing){
+      st.t+=dt;
+      if(st.t>5*(+TEl.value)){ st.t=0; }
+      update(); redraw();
+    }
+    requestAnimationFrame(loop);
+  }
+  TEl.addEventListener('input',function(){ seed(); update(); redraw(); });
+  playBtn.addEventListener('click',function(){ st.playing=!st.playing; st.last=0; update(); });
+  resetBtn.addEventListener('click',function(){ seed(); st.playing=true; update(); redraw(); });
+  IBP.onLang(function(){update(); redraw();});
+  seed(); update(); requestAnimationFrame(loop);
+})();
+
+/* ===== LAB 2 · Radiation in fields & shielding ===== */
+(function(){
+  var cv=document.getElementById('cv2'), $=function(id){return document.getElementById(id)};
+  var radEl=$('l2rad'), fieldBtn=$('l2field');
+  var W=820, H=420, fieldOn=true;
+  var INFO={
+    a:{name:'α', q:'+2e', qv:2, ion:'very strong', ionzh:'极强', pen:'low', penzh:'低', bar:'paper / skin', barzh:'纸 / 皮肤', mass:'4 u', color:'#fb7185', bend:1, stopAt:'paper'},
+    b:{name:'β⁻', q:'−e', qv:-1, ion:'moderate', ionzh:'中等', pen:'medium', penzh:'中', bar:'few mm aluminium', barzh:'几 mm 铝', mass:'1/1836 u', color:'#38bdf8', bend:-1, stopAt:'al'},
+    g:{name:'γ', q:'0', qv:0, ion:'weak', ionzh:'弱', pen:'high', penzh:'高', bar:'thick lead', barzh:'厚铅', mass:'0', color:'#a78bfa', bend:0, stopAt:'lead'}
+  };
+  function update(){
+    var r=INFO[radEl.value];
+    $('l2rq').textContent=r.q;
+    $('l2rion').textContent=IBP.t(r.ion,r.ionzh);
+    $('l2rpen').textContent=IBP.t(r.pen,r.penzh);
+    $('l2rbar').textContent=IBP.t(r.bar,r.barzh);
+    $('b2q').textContent=IBP.t('charge ','电荷 ')+r.q;
+    $('b2stop').textContent=IBP.t('stopped by ','被阻挡：')+IBP.t(r.stopAt,r.stopAt==='paper'?'纸':(r.stopAt==='al'?'铝':'铅'));
+    $('b2stop').className='badge '+(r.stopAt==='lead'?'amber':'green');
+    fieldBtn.textContent=fieldOn?IBP.t('Turn E field off','关闭电场'):IBP.t('Turn E field on','开启电场');
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var r=INFO[radEl.value], yc=222;
+    // source
+    c.fillStyle='rgba(251,191,36,.18)'; c.beginPath(); c.arc(74,yc,30,0,6.3); c.fill();
+    c.fillStyle='#fbbf24'; c.beginPath(); c.arc(74,yc,16,0,6.3); c.fill();
+    c.strokeStyle='#78350f'; c.lineWidth=2; c.stroke();
+    IBP.label(c, r.name, 74, yc, {color:'#1f2937',size:14,align:'center',weight:700});
+    IBP.label(c, IBP.t('source','放射源'), 74, yc+44, {color:'#fde68a',size:11.5,align:'center'});
+    // E field plates region x=150..360
+    if(fieldOn){
+      c.fillStyle='rgba(251,191,36,.16)'; c.fillRect(150,yc-118,210,14);
+      c.fillStyle='rgba(59,130,246,.2)'; c.fillRect(150,yc+104,210,14);
+      IBP.label(c, '+', 160, yc-126, {color:'#fde68a',size:13});
+      IBP.label(c, '−', 160, yc+126, {color:'#93c5fd',size:13});
+      for(var x=180;x<=350;x+=42) IBP.arrow(c, x, yc-100, x, yc+88, 'rgba(148,163,184,.35)', 1.3, 6);
+      IBP.label(c, 'E', 342, yc+12, {color:'#94a3b8',size:11.5});
+    }
+    // barriers: paper x=470 thickness 8; aluminium x=560 thickness 26; lead x=680 thickness 70
+    var barriers=[{x:468,w:8,col:'#fca5a5',lab:'paper',labzh:'纸'},{x:548,w:26,col:'#94a3b8',lab:'Al',labzh:'铝'},{x:672,w:72,col:'#475569',lab:'Pb',labzh:'铅'}];
+    barriers.forEach(function(b){
+      c.fillStyle=b.col; c.beginPath(); c.roundRect(b.x,yc-118,b.w,236,4); c.fill();
+      c.strokeStyle='rgba(15,23,42,.5)'; c.lineWidth=1.2; c.stroke();
+      IBP.label(c, IBP.t(b.lab,b.labzh), b.x+b.w/2, yc-132, {color:'#cbd5e1',size:11.5,align:'center'});
+    });
+    // beam path
+    var stopX;
+    if(r.stopAt==='paper') stopX=468;
+    else if(r.stopAt==='al') stopX=550;
+    else stopX=760; // passes lead? gamma partially passes; draw through
+    var bend=r.bend; // +1 down, -1 up
+    var bx0=100, bendEnd=380, bendAmt=(bend*(fieldOn? (radEl.value==='a'?18:(radEl.value==='b'?58:0)) :0));
+    c.strokeStyle=r.color; c.lineWidth=3.2; c.shadowColor=r.color; c.shadowBlur=10;
+    c.beginPath(); c.moveTo(bx0,yc);
+    // quadratic curve through E region
+    var midX=265, midY=yc + (fieldOn?bendAmt*0.45:0);
+    var yAtExit=yc+bendAmt, xExit=360;
+    c.quadraticCurveTo(midX, midY, xExit, yAtExit);
+    if(stopX<=xExit){ c.stroke(); }
+    else {
+      // straight to barrier or screen; account vertical shift
+      c.lineTo(stopX, yAtExit);
+      c.stroke();
+    }
+    c.shadowBlur=0;
+    // particles along beam (simple glow dots)
+    var beamYAt = function(x){
+      if(x<=bx0) return yc;
+      if(x<=xExit){ var u=(x-bx0)/(xExit-bx0); return yc + bendAmt*u*u*(fieldOn?1:0); }
+      return yAtExit;
+    };
+    for(var k=0;k<7;k++){
+      var ph=((performance.now()/900)+k/7)%1;
+      var xx=bx0+ph*Math.max(1,Math.min(stopX,760)-bx0);
+      if(xx>stopX) continue;
+      var yy=beamYAt(xx);
+      c.fillStyle=r.color; c.beginPath(); c.arc(xx,yy,4.5,0,6.3); c.fill();
+    }
+    // if stopped: flash at barrier
+    if(stopX<=660){
+      c.fillStyle='rgba(251,191,36,.85)'; c.beginPath(); c.arc(stopX,yAtExit,7,0,6.3); c.fill();
+      IBP.label(c, IBP.t('absorbed','被吸收'), stopX, yAtExit-18, {color:'#fde68a',size:11.5,align:'center'});
+    } else {
+      IBP.label(c, IBP.t('partly transmitted','部分穿透'), 760, yAtExit-18, {color:'#fde68a',size:11.5,align:'center'});
+    }
+    // labels
+    IBP.label(c, IBP.t('E field region','电场区'), 255, 54, {color:'#cbd5e1',size:11.5,align:'center'});
+    IBP.label(c, IBP.t('shielding','屏蔽'), 610, 54, {color:'#cbd5e1',size:11.5,align:'center'});
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText(r.qv>0?IBP.t('Positive charge: forced in direction of E (down)','正电荷：受力沿电场方向（向下）'):(r.qv<0?IBP.t('Negative charge: forced opposite E (up)','负电荷：受力逆电场方向（向上）'):IBP.t('Neutral: no electric force, no deflection','不带电：不受电场力，不偏转')), 56, H-20);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(){ if(!document.hidden) redraw(); requestAnimationFrame(tick); }
+  radEl.addEventListener('change',function(){update(); redraw();});
+  fieldBtn.addEventListener('click',function(){ fieldOn=!fieldOn; update(); redraw(); });
+  IBP.onLang(function(){update(); redraw();});
+  update(); requestAnimationFrame(tick);
+})();
+
+/* LAB 3 · Required practical: decay curve with background subtraction — ln(C−b) against t */
+(function(){
+  var cv=document.getElementById('cv3'), $=function(id){return document.getElementById(id)};
+  var tEl=$('l3t'), bEl=$('l3b'), W=820, H=455;
+  var C0=800, T0=6.0, LAM=Math.LN2/T0;
+  var runs=[0,5,10,15,20].map(function(t){ return {t:t, C:20+C0*Math.exp(-LAM*t)}; });
+  function sim(t, b){
+    var src=C0*Math.exp(-LAM*t), C=src+b;
+    return {t:t, b:Math.max(0,b), src:src, C:C, corr:C-Math.max(0,b)};
+  }
+  function fit(b){
+    var pts=runs.map(function(o){ return {t:o.t, y:Math.log(Math.max(1e-6, o.C-b))}; });
+    if(pts.length<2) return null;
+    var n=pts.length, st=0, sy=0, stt=0, sty=0;
+    pts.forEach(function(p){ st+=p.t; sy+=p.y; stt+=p.t*p.t; sty+=p.t*p.y; });
+    var den=n*stt-st*st;
+    var m=den?(n*sty-st*sy)/den:0, c=(sy-m*st)/n;
+    return {m:m, c:c, lam:-m, T:(-m)>1e-9?Math.LN2/(-m):null};
+  }
+  function update(){
+    var q=sim(+tEl.value, +bEl.value), f=fit(q.b);
+    $('l3tv').textContent=(+tEl.value).toFixed(1);
+    $('l3bv').textContent=(+bEl.value);
+    $('l3rC').innerHTML=q.C.toFixed(0)+' <small>cpm</small>';
+    $('l3rcorr').innerHTML=Math.max(0,q.corr).toFixed(0)+' <small>cpm</small>';
+    $('b3C').textContent='C = '+q.C.toFixed(0)+' cpm';
+    if(f && f.lam>0){
+      $('l3rlam').innerHTML=f.lam.toFixed(3)+' <small>min⁻¹</small>';
+      $('l3rT').innerHTML=f.T.toFixed(1)+' <small>min</small>';
+      $('b3T').textContent='T½ = '+f.T.toFixed(1)+' min';
+    } else { $('l3rlam').innerHTML='— '; $('l3rT').innerHTML='— '; $('b3T').textContent=IBP.t('record more points','再多记几组'); }
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=sim(+tEl.value, +bEl.value), f=fit(q.b);
+    // ---------- left: source, detector, ratemeter ----------
+    var sy=206;
+    // source
+    c.fillStyle='#334155'; c.strokeStyle='rgba(148,163,184,.6)'; c.lineWidth=1.4;
+    c.fillRect(62, sy-26, 46, 52); c.strokeRect(62, sy-26, 46, 52);
+    IBP.label(c, IBP.t('source','放射源'), 85, sy+42, {align:'center', color:'#cbd5e1', size:10.5});
+    // emission rays (number/brightness scales with source rate)
+    for(var k=-2;k<=2;k++){
+      c.strokeStyle='rgba(248,113,113,'+(0.25+0.55*q.src/C0)+')'; c.lineWidth=1.6;
+      c.beginPath(); c.moveTo(112, sy+k*4); c.lineTo(150+ (k===0?10:0), sy+k*15); c.stroke();
+    }
+    // background wiggles
+    for(var j=0;j<3;j++){
+      c.strokeStyle='rgba(148,163,184,.35)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(70+j*30, sy-74); c.quadraticCurveTo(80+j*30, sy-82, 90+j*30, sy-74); c.stroke();
+    }
+    IBP.label(c, IBP.t('background b','本底 b'), 66, sy-88, {color:'#94a3b8', size:10});
+    // detector
+    c.fillStyle='#1d4ed8'; c.strokeStyle='rgba(191,219,254,.6)'; c.lineWidth=1.4;
+    var dx=168, dw=58, dh=74;
+    c.beginPath(); c.rect(dx, sy-dh/2, dw, dh); c.fill(); c.stroke();
+    IBP.label(c, IBP.t('GM tube','盖革管'), dx+dw/2, sy+dh/2+14, {align:'center', color:'#93c5fd', size:10.5});
+    // wire to ratemeter
+    c.strokeStyle='rgba(148,163,184,.65)'; c.lineWidth=1.6;
+    c.beginPath(); c.moveTo(dx+dw, sy); c.lineTo(dx+dw+34, sy); c.lineTo(dx+dw+34, sy+74); c.stroke();
+    // ratemeter box
+    var rx=dx+dw+6, ry=sy+74, rw=130, rh=64;
+    c.fillStyle='#0f172a'; c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=1.3;
+    c.beginPath(); c.rect(rx, ry, rw, rh); c.fill(); c.stroke();
+    IBP.label(c, q.C.toFixed(0)+' cpm', rx+rw/2, ry+34, {align:'center', color:'#4ade80', size:17, weight:700, baseline:'middle'});
+    IBP.label(c, IBP.t('ratemeter','计数率表'), rx+rw/2, ry+rh+14, {align:'center', color:'#94a3b8', size:10});
+    IBP.label(c, 't = '+q.t.toFixed(1)+' min', 72, 62, {color:'#cbd5e1', size:11});
+    // ---------- right: ln(C−b) against t ----------
+    var gx=452, gy=66, gw=340, gh=300;
+    var tmax=30, ymax=7;
+    function X(t){return gx+gw*t/tmax;}
+    function Y(y){return gy+gh-gh*Math.min(1.03,Math.max(0,y)/ymax);}
+    c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    for(var k=0;k<=5;k++){
+      c.strokeStyle='rgba(148,163,184,.12)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(gx,X(k*tmax/5)); c.lineTo(gx+gw,X(k*tmax/5)); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+      c.textAlign='center'; c.textBaseline='top'; c.fillText((k*tmax/5).toFixed(0), X(k*tmax/5), gy+gh+4);
+    }
+    for(var k=0;k<=7;k++){
+      c.strokeStyle='rgba(148,163,184,.12)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(gx,Y(k)); c.lineTo(gx+gw,Y(k)); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+      c.textAlign='right'; c.textBaseline='middle'; c.fillText(k.toFixed(0), gx-6, Y(k));
+    }
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+    c.textAlign='left'; c.textBaseline='bottom'; c.fillText('ln (C − b)', gx+2, gy-6);
+    c.textAlign='right'; c.textBaseline='top'; c.fillText('t / min', gx+gw, gy+gh+20);
+    if(f){
+      // fit line
+      c.strokeStyle='#fbbf24'; c.lineWidth=2; c.beginPath();
+      var y1=f.c+f.m*0, y2=f.c+f.m*tmax;
+      c.moveTo(X(0), Y(y1)); c.lineTo(X(tmax), Y(y2)); c.stroke();
+      IBP.label(c, 'gradient = '+f.m.toFixed(3)+' min⁻¹', gx+10, gy+gh-44, {color:'#fde68a', size:10.5});
+      IBP.label(c, 'λ = '+Math.max(0,f.lam).toFixed(3)+' min⁻¹', gx+10, gy+gh-28, {color:'#fde68a', size:10.5});
+      IBP.label(c, f.T?'T½ = ln2/λ = '+f.T.toFixed(1)+' min':'', gx+10, gy+gh-12, {color:'#fde68a', size:10.5});
+    } else {
+      IBP.label(c, IBP.t('record at least 2 points','至少记录 2 组数据'), gx+10, gy+gh-28, {color:'#94a3b8', size:10.5});
+    }
+    runs.forEach(function(o){
+      var y=Math.log(Math.max(1e-6, o.C-q.b));
+      c.fillStyle='#38bdf8'; c.beginPath(); c.arc(X(o.t), Y(y), 4.5, 0, 6.3); c.fill();
+      c.strokeStyle='rgba(15,23,42,.7)'; c.lineWidth=1.1; c.stroke();
+    });
+    // current working point on graph (not stored)
+    if(q.corr>0){
+      c.strokeStyle='rgba(74,222,128,.7)'; c.lineWidth=1.3; c.setLineDash([3,3]);
+      var yc=Math.log(q.corr);
+      c.beginPath(); c.moveTo(gx, Y(yc)); c.lineTo(X(q.t), Y(yc)); c.lineTo(X(q.t), gy+gh); c.stroke(); c.setLineDash([]);
+      c.fillStyle='rgba(74,222,128,.9)'; c.beginPath(); c.arc(X(q.t), Y(yc), 3.4, 0, 6.3); c.fill();
+    }
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  [tEl,bEl].forEach(function(el){ el.addEventListener('input',function(){ update(); redraw(); }); });
+  $('l3rec').addEventListener('click', function(){ runs.push(sim(+tEl.value, +bEl.value)); update(); redraw(); });
+  $('l3clr').addEventListener('click', function(){ runs=[]; update(); redraw(); });
+  IBP.onLang(function(){ update(); redraw(); });
+  update(); redraw();
+})();
+
+/* LAB 4 · Required practical: absorption of beta radiation in aluminium — ln(C−b) against thickness */
+(function(){
+  var cv=document.getElementById('cv4'), $=function(id){return document.getElementById(id)};
+  var xEl=$('l4x'), W=820, H=455;
+  var C0=1200, MU=0.20, B=20;
+  var runs=[0,2,4,6,8].map(function(x){ return {x:x, C:B+C0*Math.exp(-MU*x)}; });
+  function sim(x){
+    var src=C0*Math.exp(-MU*x), C=src+B;
+    return {x:x, src:src, C:C, corr:C-B};
+  }
+  function fit(){
+    var pts=runs.map(function(o){ return {x:o.x, y:Math.log(Math.max(1e-6, o.C-B))}; });
+    if(pts.length<2) return null;
+    var n=pts.length, sx=0, sy=0, sxx=0, sxy=0;
+    pts.forEach(function(p){ sx+=p.x; sy+=p.y; sxx+=p.x*p.x; sxy+=p.x*p.y; });
+    var den=n*sxx-sx*sx;
+    var m=den?(n*sxy-sx*sy)/den:0, c=(sy-m*sx)/n;
+    return {m:m, c:c, mu:-m, hvt:(-m)>1e-9?Math.LN2/(-m):null};
+  }
+  function update(){
+    var q=sim(+xEl.value), f=fit();
+    $('l4xv').textContent=(+xEl.value).toFixed(1);
+    $('l4rC').innerHTML=q.C.toFixed(0)+' <small>cpm</small>';
+    $('l4rcorr').innerHTML=q.corr.toFixed(0)+' <small>cpm</small>';
+    $('b4C').textContent='C = '+q.C.toFixed(0)+' cpm';
+    if(f && f.mu>0){
+      $('l4rmu').innerHTML=f.mu.toFixed(3)+' <small>mm⁻¹</small>';
+      $('l4rhvt').innerHTML=f.hvt.toFixed(2)+' <small>mm</small>';
+      $('b4mu').textContent='μ = '+f.mu.toFixed(3)+' mm⁻¹';
+    } else { $('l4rmu').innerHTML='— '; $('l4rhvt').innerHTML='— '; $('b4mu').textContent=IBP.t('record more points','再多记几组'); }
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=sim(+xEl.value), f=fit();
+    // ---------- left: source, absorber, detector ----------
+    var sy=214;
+    c.fillStyle='#334155'; c.strokeStyle='rgba(148,163,184,.6)'; c.lineWidth=1.4;
+    c.fillRect(56, sy-26, 44, 52); c.strokeRect(56, sy-26, 44, 52);
+    IBP.label(c, IBP.t('beta source','β 源'), 78, sy+42, {align:'center', color:'#cbd5e1', size:10.5});
+    // beam
+    var bx0=104, bx1=300;
+    for(var k=-2;k<=2;k++){
+      c.strokeStyle='rgba(56,189,248,'+(0.15+0.65*Math.exp(-MU*q.x))+')'; c.lineWidth=k===0?2:1.4;
+      c.beginPath(); c.moveTo(bx0, sy+k*3); c.lineTo(bx1, sy+k*15); c.stroke();
+    }
+    // absorber slab (thickness ∝ x)
+    var sw=Math.max(2, q.x*15);
+    c.fillStyle='rgba(148,163,184,.55)'; c.strokeStyle='rgba(226,232,240,.8)'; c.lineWidth=1.4;
+    c.fillRect(176, sy-64, sw, 128); c.strokeRect(176, sy-64, sw, 128);
+    if(q.x>0.2) IBP.label(c, q.x.toFixed(1)+' mm', 176+sw/2, sy-74, {align:'center', color:'#e2e8f0', size:10.5});
+    IBP.label(c, IBP.t('aluminium','铝'), 176, sy+80, {align:'left', color:'#cbd5e1', size:10.5});
+    // detector
+    c.fillStyle='#1d4ed8'; c.strokeStyle='rgba(191,219,254,.6)'; c.lineWidth=1.4;
+    c.beginPath(); c.rect(306, sy-42, 62, 84); c.fill(); c.stroke();
+    IBP.label(c, IBP.t('GM tube','盖革管'), 337, sy+60, {align:'center', color:'#93c5fd', size:10.5});
+    c.strokeStyle='rgba(148,163,184,.65)'; c.lineWidth=1.6;
+    c.beginPath(); c.moveTo(368, sy); c.lineTo(408, sy); c.lineTo(408, sy+86); c.stroke();
+    c.fillStyle='#0f172a'; c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=1.3;
+    c.beginPath(); c.rect(356, sy+86, 126, 62); c.fill(); c.stroke();
+    IBP.label(c, q.C.toFixed(0)+' cpm', 419, sy+117, {align:'center', color:'#4ade80', size:16, weight:700, baseline:'middle'});
+    // background note
+    for(var j=0;j<3;j++){
+      c.strokeStyle='rgba(148,163,184,.35)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(300+j*26, sy-150); c.quadraticCurveTo(310+j*26, sy-158, 320+j*26, sy-150); c.stroke();
+    }
+    IBP.label(c, IBP.t('background b = 20 cpm','本底 b = 20 cpm'), 300, sy-164, {color:'#94a3b8', size:10});
+    // ---------- right: ln(C−b) against x ----------
+    var gx=500, gy=66, gw=300, gh=300;
+    var xmax=12, ymax=7.2;
+    function X(x){return gx+gw*x/xmax;}
+    function Y(y){return gy+gh-gh*Math.min(1.03,Math.max(0,y)/ymax);}
+    c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    for(var k=0;k<=6;k++){
+      c.strokeStyle='rgba(148,163,184,.12)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(X(k*xmax/6),gy); c.lineTo(X(k*xmax/6),gy+gh); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+      c.textAlign='center'; c.textBaseline='top'; c.fillText((k*xmax/6).toFixed(0), X(k*xmax/6), gy+gh+4);
+    }
+    for(var k=0;k<=6;k++){
+      c.strokeStyle='rgba(148,163,184,.12)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(gx,Y(k*ymax/6)); c.lineTo(gx+gw,Y(k*ymax/6)); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+      c.textAlign='right'; c.textBaseline='middle'; c.fillText((k*ymax/6).toFixed(1), gx-6, Y(k*ymax/6));
+    }
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+    c.textAlign='left'; c.textBaseline='bottom'; c.fillText('ln (C − b)', gx+2, gy-6);
+    c.textAlign='right'; c.textBaseline='top'; c.fillText('x / mm', gx+gw, gy+gh+20);
+    if(f){
+      c.strokeStyle='#fbbf24'; c.lineWidth=2; c.beginPath();
+      c.moveTo(X(0), Y(f.c)); c.lineTo(X(xmax), Y(f.c+f.m*xmax)); c.stroke();
+      IBP.label(c, 'gradient = '+f.m.toFixed(3)+' mm⁻¹', gx+10, gy+gh-44, {color:'#fde68a', size:10.5});
+      IBP.label(c, 'μ = '+Math.max(0,f.mu).toFixed(3)+' mm⁻¹', gx+10, gy+gh-28, {color:'#fde68a', size:10.5});
+      IBP.label(c, f.hvt?'x½ = ln2/μ = '+f.hvt.toFixed(1)+' mm':'', gx+10, gy+gh-12, {color:'#fde68a', size:10.5});
+    } else {
+      IBP.label(c, IBP.t('record at least 2 points','至少记录 2 组数据'), gx+10, gy+gh-28, {color:'#94a3b8', size:10.5});
+    }
+    runs.forEach(function(o){
+      c.fillStyle='#38bdf8'; c.beginPath(); c.arc(X(o.x), Y(Math.log(Math.max(1e-6, o.C-B))), 4.5, 0, 6.3); c.fill();
+      c.strokeStyle='rgba(15,23,42,.7)'; c.lineWidth=1.1; c.stroke();
+    });
+    c.strokeStyle='rgba(74,222,128,.7)'; c.lineWidth=1.3; c.setLineDash([3,3]);
+    var yc=Math.log(q.corr);
+    c.beginPath(); c.moveTo(gx, Y(yc)); c.lineTo(X(q.x), Y(yc)); c.lineTo(X(q.x), gy+gh); c.stroke(); c.setLineDash([]);
+    c.fillStyle='rgba(74,222,128,.9)'; c.beginPath(); c.arc(X(q.x), Y(yc), 3.4, 0, 6.3); c.fill();
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  xEl.addEventListener('input', function(){ update(); redraw(); });
+  $('l4rec').addEventListener('click', function(){ runs.push(sim(+xEl.value)); update(); redraw(); });
+  $('l4clr').addEventListener('click', function(){ runs=[]; update(); redraw(); });
+  IBP.onLang(function(){ update(); redraw(); });
+  update(); redraw();
+})();
+</script>
+</body>
+</html>

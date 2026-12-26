@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="C">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>§C.2 Wave model · 波模型 | IB DP Physics · Visual Lab</title>
+<script>(function(){try{var l=localStorage.getItem('ibphys_lang_v1');if(l==='zh'||l==='en')document.documentElement.setAttribute('data-lang',l);}catch(e){}})();</script>
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/ibphys.css">
+</head>
+<body data-theme="C">
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../index.html">
+      <span class="logo">φ</span>
+      <span><span class="bname">IB DP Physics · Visual Lab</span><br><span class="bsub">Theme C · Wave behaviour</span></span>
+    </a>
+    <div class="crumb"><span class="sep">/</span><span>Theme C</span><span class="sep">/</span><b>§C.2</b><span class="en">Wave model</span><span class="zh">波模型</span></div>
+    <div class="spacer"></div>
+    <a class="backlink" href="../index.html">← <span class="en">Contents</span><span class="zh">目录</span></a>
+    <div class="langswitch" role="group" aria-label="Language">
+      <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang-btn="zh" aria-pressed="false">中文</button>
+    </div>
+  </div>
+</header>
+
+<div class="page">
+  <aside class="sidebar">
+    <div class="sidebox">
+      <div class="sidelabel"><span class="en">On this page</span><span class="zh">本页目录</span></div>
+      <a href="#whatis"><span class="en">1 · What is a wave?</span><span class="zh">1 · 什么是波？</span></a>
+      <a href="#types"><span class="en">2 · Transverse &amp; longitudinal</span><span class="zh">2 · 横波与纵波</span></a>
+      <a href="#quantities"><span class="en">3 · λ, f, T and wave speed</span><span class="zh">3 · λ、f、T 与波速</span></a>
+      <a href="#graphs"><span class="en">4 · Wave graphs &amp; intensity</span><span class="zh">4 · 波动图像与强度</span></a>
+      <a href="#em"><span class="en">5 · Electromagnetic waves</span><span class="zh">5 · 电磁波</span></a>
+      <a href="#lab1"><span class="en">Lab 1 · Transverse wave</span><span class="zh">实验 1 · 横波</span></a>
+      <a href="#lab2"><span class="en">Lab 2 · Longitudinal wave</span><span class="zh">实验 2 · 纵波</span></a>
+      <a href="#lab3"><span class="en">Lab 3 · Wave equation explorer</span><span class="zh">实验 3 · 波方程探索</span></a>
+      <a href="#lab4"><span class="en">Lab 4 · Speed of sound (two mics)</span><span class="zh">实验 4 · 双话筒测声速</span></a>
+      <a href="#derive"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></a>
+      <a href="#bookex"><span class="en">Book worked examples</span><span class="zh">教材例题精解</span></a>
+      <a href="#exam"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></a>
+      <a href="#practice"><span class="en">Practice questions</span><span class="zh">仿真练习</span></a>
+      <a href="#pastpapers"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></a>
+      <div class="sidefoot">
+        <span class="en">Book §C.2 · pp. 335–349<br>4 interactive labs · 7 exam-style questions</span>
+        <span class="zh">教材 §C.2 · 第 335–349 页<br>4 个互动实验 · 7 道仿真考题</span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="maincol">
+    <section class="thero">
+      <div class="kicker"><span class="chip acc">C.2</span><span class="chip">SL + HL</span><span class="en">Energy travels, matter stays</span><span class="zh">能量传走，物质留下</span></div>
+      <h1><span class="en">Wave model</span><span class="zh">波模型</span></h1>
+      <p class="tlead"><span class="en">A wave is a disturbance that carries energy and momentum through space without transporting matter. Once you can describe one with amplitude, wavelength, frequency and speed, every wave phenomenon becomes geometry.</span><span class="zh">波是穿过空间传播能量与动量而不搬运物质的扰动。只要能用振幅、波长、频率、波速描述它，后面所有波动现象都只是几何。</span></p>
+      <div class="tmeta">
+        <span><i></i><span class="en">Book pp. 335–349</span><span class="zh">教材 p.335–349</span></span>
+        <span><i></i><span class="en">4 labs</span><span class="zh">4 个实验</span></span>
+        <span><i></i><span class="en">6 practice questions</span><span class="zh">6 道练习</span></span>
+        <span><i></i><span class="en">2025 syllabus</span><span class="zh">2025 新大纲</span></span>
+      </div>
+    </section>
+
+    <section class="card" id="whatis">
+      <div class="k"><span class="en">01 · What is a wave?</span><span class="zh">01 · 什么是波？</span></div>
+      <h2><span class="en">A traveling disturbance</span><span class="zh">传播中的扰动</span></h2>
+      <p class="en">A wave is a self-sustaining disturbance that travels through a medium (mechanical waves: sound, water, seismic) or through fields (electromagnetic waves: light, microwaves, X-rays). The medium's particles oscillate about fixed equilibrium positions; the <strong>wave</strong> travels on, carrying energy and momentum, but no net mass moves with it.</p>
+      <p class="zh">波是能够自行传播的扰动，可以在介质中传播（机械波：声、水波、地震波），也可以在电磁场中传播（电磁波：光、微波、X 射线）。介质粒子只在固定平衡位置附近振动，<strong>波</strong>继续前进，携带能量与动量，但没有净物质随波迁移。</p>
+      <ul>
+        <li class="en"><strong>Wavefront:</strong> a surface joining points vibrating in phase; <strong>rays</strong> are lines perpendicular to wavefronts showing the direction of travel.</li>
+        <li class="zh"><strong>波前：</strong>同相振动点的连线；<strong>波线（射线）</strong>垂直于波前，指向传播方向。</li>
+        <li class="en"><strong>Mechanical waves</strong> need a medium (vacuum blocks sound); <strong>electromagnetic waves</strong> are oscillating electric and magnetic fields and need no medium — they travel through vacuum at $c$.</li>
+        <li class="zh"><strong>机械波</strong>需要介质（真空不能传声）；<strong>电磁波</strong>是振荡的电场与磁场，不需要介质——在真空中以 $c$ 传播。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="types">
+      <div class="k"><span class="en">02 · Transverse &amp; longitudinal</span><span class="zh">02 · 横波与纵波</span></div>
+      <h2><span class="en">How do the particles move?</span><span class="zh">粒子怎样振动？</span></h2>
+      <table class="tbl">
+        <thead><tr><th></th><th><span class="en">Transverse</span><span class="zh">横波</span></th><th><span class="en">Longitudinal</span><span class="zh">纵波</span></th></tr></thead>
+        <tbody>
+          <tr><td><b><span class="en">Particle motion</span><span class="zh">粒子振动</span></b></td><td><span class="en">perpendicular to wave direction</span><span class="zh">垂直于传播方向</span></td><td><span class="en">parallel to wave direction</span><span class="zh">平行于传播方向</span></td></tr>
+          <tr><td><b><span class="en">Features</span><span class="zh">特征</span></b></td><td><span class="en">crests and troughs; can be polarised</span><span class="zh">波峰/波谷；可偏振</span></td><td><span class="en">compressions and rarefactions; cannot be polarised</span><span class="zh">密部/疏部；不可偏振</span></td></tr>
+          <tr><td><b><span class="en">Examples</span><span class="zh">实例</span></b></td><td><span class="en">light, waves on a string, seismic S-waves</span><span class="zh">光、弦波、地震 S 波</span></td><td><span class="en">sound, ultrasound, seismic P-waves</span><span class="zh">声、超声、地震 P 波</span></td></tr>
+        </tbody>
+      </table>
+      <p class="en">All electromagnetic waves are transverse. Sound in air is longitudinal: the particles bunch into compressions (high pressure) and rarefactions (low pressure). In a solid, P-waves (longitudinal) travel faster than S-waves (transverse), which is why seismometers detect them at different times.</p>
+      <p class="zh">所有电磁波都是横波。空气中的声波是纵波：粒子聚成密部（高压）与疏部（低压）。固体中 P 波（纵波）比 S 波（横波）更快，因此地震仪在不同时刻接收到它们。</p>
+    </section>
+
+    <section class="card" id="quantities">
+      <div class="k"><span class="en">03 · λ, f, T and wave speed</span><span class="zh">03 · λ、f、T 与波速</span></div>
+      <h2><span class="en">The wave equation</span><span class="zh">波方程</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Wavelength λ</span><span class="zh">波长 λ</span></h4>
+          <p class="en">Distance between successive crests (or between any two adjacent points in phase). Unit: m.</p>
+          <p class="zh">相邻波峰之间（或任意相邻同相点之间）的距离，单位 m。</p></div>
+        <div class="mini"><h4><span class="en">Frequency f and period T</span><span class="zh">频率 f 与周期 T</span></h4>
+          <p class="en">$f$ = number of full waves passing a point per second (Hz); $T=1/f$ = time for one full wave to pass (s). Set by the source, not the medium.</p>
+          <p class="zh">$f$ = 每秒通过某点的完整波数（Hz）；$T=1/f$ = 一个完整波通过的时间（s）。由波源决定，不由介质决定。</p></div>
+      </div>
+      <div class="eq"><span>$$v=f\lambda=\frac{\lambda}{T},\qquad f=\frac1T,\qquad \omega=2\pi f$$</span><span class="tag">wave equation</span></div>
+      <p class="en"><strong>Wave speed</strong> $v$ is set by the medium (tension and mass per length for a string, density/stiffness for sound). When a wave passes from one medium to another, its <em>frequency stays the same</em> (the source keeps oscillating at that rate); its speed and wavelength change together.</p>
+      <p class="zh"><strong>波速</strong> $v$ 由介质决定（弦的张力与线密度、声波介质的密度与模量）。波从一种介质进入另一种介质时，<em>频率不变</em>（波源持续以该频率振动）；波速与波长同时改变。</p>
+      <div class="callout"><b><span class="en">Amplitude</span><span class="zh">振幅</span></b>
+        <span class="en"> $x_0$ is the maximum displacement of a particle from equilibrium. Larger amplitude = more energy per wave: intensity $I\propto A^2$. Amplitude does not affect wave speed.</span>
+        <span class="zh">$x_0$ 是粒子偏离平衡位置的最大位移。振幅越大，每个波携带的能量越多：强度 $I\propto A^2$。振幅不影响波速。</span>
+      </div>
+    </section>
+
+    <section class="card" id="graphs">
+      <div class="k"><span class="en">04 · Wave graphs &amp; intensity</span><span class="zh">04 · 波动图像与强度</span></div>
+      <h2><span class="en">Displacement–position vs displacement–time</span><span class="zh">位移–位置图 vs 位移–时间图</span></h2>
+      <table class="tbl">
+        <thead><tr><th></th><th><span class="en">y–x graph (snapshot)</span><span class="zh">y–x 图（瞬时快照）</span></th><th><span class="en">y–t graph (one point)</span><span class="zh">y–t 图（某一点）</span></th></tr></thead>
+        <tbody>
+          <tr><td><b><span class="en">What it shows</span><span class="zh">表示</span></b></td><td><span class="en">all particles at one instant</span><span class="zh">某一时刻所有粒子的位移</span></td><td><span class="en">one particle over time</span><span class="zh">某一粒子随时间的变化</span></td></tr>
+          <tr><td><b><span class="en">Horizontal axis</span><span class="zh">横轴</span></b></td><td><span class="en">position x (m)</span><span class="zh">位置 x（m）</span></td><td><span class="en">time t (s)</span><span class="zh">时间 t（s）</span></td></tr>
+          <tr><td><b><span class="en">Reads directly</span><span class="zh">直接读出</span></b></td><td>λ <span class="en">(crest to crest)</span><span class="zh">（峰到峰）</span></td><td>T <span class="en">(peak to peak)</span><span class="zh">（峰到峰）</span></td></tr>
+        </tbody>
+      </table>
+      <p class="en">Intensity is the power carried per unit area: $I=\dfrac{P}{A}$, unit W m⁻². For a wave, intensity is proportional to the square of the amplitude, $I\propto A^2$ (for a point source spreading in 3D, $I\propto 1/r^2$). Doubling amplitude quadruples intensity.</p>
+      <p class="zh">强度是单位面积携带的功率：$I=\dfrac{P}{A}$，单位 W m⁻²。波的强度与振幅的平方成正比 $I\propto A^2$（点源在三维空间扩散时 $I\propto 1/r^2$）。振幅翻倍，强度变为四倍。</p>
+    </section>
+
+    <section class="card" id="em">
+      <div class="k"><span class="en">05 · Electromagnetic waves</span><span class="zh">05 · 电磁波</span></div>
+      <h2><span class="en">One spectrum, one speed in vacuum</span><span class="zh">一个波谱，真空中一个速度</span></h2>
+      <p class="en">All electromagnetic waves travel in vacuum at $c=3.00\times10^8\ \mathrm{m\,s^{-1}}$, are transverse, and differ only in frequency/wavelength. From longest to shortest wavelength: <strong>radio → microwave → infrared → visible (700→400 nm) → ultraviolet → X-ray → gamma</strong>.</p>
+      <p class="zh">所有电磁波在真空中速度都是 $c=3.00\times10^8\ \mathrm{m\,s^{-1}}$，都是横波，仅频率/波长不同。波长由长到短：<strong>无线电 → 微波 → 红外 → 可见光（700→400 nm）→ 紫外 → X 射线 → γ 射线</strong>。</p>
+      <div class="eq"><span>$$c=f\lambda\quad(\text{vacuum}),\qquad v=\frac{c}{n}\quad(\text{in a medium of refractive index }n)$$</span><span class="tag">EM waves</span></div>
+      <p class="en">In a medium, an EM wave slows to $v=c/n$ while its frequency is unchanged, so its wavelength shortens to $\lambda/n$. Visible light sits roughly 400 nm (violet) to 700 nm (red); violet bends more in glass (higher $n$).</p>
+      <p class="zh">进入折射率为 $n$ 的介质后，电磁波速降为 $v=c/n$，频率不变，波长缩为 $\lambda/n$。可见光约 400 nm（紫）至 700 nm（红）；紫光在玻璃中偏折更大（$n$ 较大）。</p>
+    </section>
+
+    <!-- LAB 1 -->
+    <section class="lab" id="lab1">
+      <div class="labhead">
+        <div class="labnum">01</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Transverse wave</span><span class="zh">互动实验 · 横波</span></div>
+          <h3><span class="en">A pulse of disturbance runs right — particles only bob up and down</span><span class="zh">扰动向右跑——粒子只在原地上下振动</span></h3>
+          <p><span class="en">Watch the highlighted particle: its vertical motion is the wave passing. Change amplitude, frequency and speed; λ = v/f updates.</span><span class="zh">盯住高亮粒子：它的竖直运动就是波在通过。改变振幅、频率与波速；λ = v/f 同步更新。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv1"></canvas>
+          <div class="overlay"><span class="badge amber" id="b1v">v = 2.0 m s⁻¹</span><span class="badge green" id="b1l">λ = 1.54 m</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$A$ / m</label><input id="l1A" type="range" min="0.1" max="0.5" step="0.02" value="0.28"><span class="v" id="l1Av">0.28</span></div>
+        <div class="ctl"><label>$f$ / Hz</label><input id="l1f" type="range" min="0.2" max="1.5" step="0.05" value="0.80"><span class="v" id="l1fv">0.80</span></div>
+        <div class="ctl"><label>$v$ / m s⁻¹</label><input id="l1v" type="range" min="0.8" max="4" step="0.1" value="2.0"><span class="v" id="l1vv">2.0</span></div>
+        <button type="button" class="lbtn amber" id="l1play">❚❚ Pause</button>
+        <button type="button" class="lbtn ghost" id="l1reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$T=1/f$</div><div class="rv" id="l1T">1.25 <small>s</small></div></div>
+        <div class="ro"><div class="rl">$\lambda=v/f$</div><div class="rv" id="l1lam">2.50 <small>m</small></div></div>
+        <div class="ro accent"><div class="rl">$I\propto A^2$</div><div class="rv" id="l1I">1.00 <small>rel.</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">particle speed max</span><span class="zh">粒子最大速率</span></div><div class="rv" id="l1vp">1.41 <small>m s⁻¹</small></div></div>
+      </div>
+    </section>
+
+    <!-- LAB 2 -->
+    <section class="lab" id="lab2">
+      <div class="labhead">
+        <div class="labnum">02</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Longitudinal wave</span><span class="zh">互动实验 · 纵波</span></div>
+          <h3><span class="en">Compressions and rarefactions: particles oscillate left and right</span><span class="zh">密部与疏部：粒子左右来回振动</span></h3>
+          <p><span class="en">Each dot is a molecule of air; colour shows local density/pressure. The wave moves right, molecules stay near home.</span><span class="zh">每个点是一个空气分子；颜色表示局部密度/压强。波向右传播，分子只在原处附近振动。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv2"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b2p">high pressure</span><span class="badge" id="b2lam">λ = 2.0 m</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$f$ / Hz</label><input id="l2f" type="range" min="0.2" max="1.5" step="0.05" value="0.8"><span class="v" id="l2fv">0.80</span></div>
+        <div class="ctl"><label>$v$ / m s⁻¹</label><input id="l2v" type="range" min="0.8" max="4" step="0.1" value="2.0"><span class="v" id="l2vv">2.0</span></div>
+        <button type="button" class="lbtn amber" id="l2play">❚❚ Pause</button>
+        <button type="button" class="lbtn ghost" id="l2reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$\lambda=v/f$</div><div class="rv" id="l2lam">2.50 <small>m</small></div></div>
+        <div class="ro"><div class="rl">$T=1/f$</div><div class="rv" id="l2T">1.25 <small>s</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">truth</span><span class="zh">关键事实</span></div><div class="rv" style="font-size:12px">λ = v/f</div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Key contrast:</b> in a longitudinal wave the displacement is along the wave, so the graph of <em>pressure</em> or <em>density</em> is shifted by a quarter cycle relative to the displacement graph.</span><span class="zh"><b>核心对比：</b>纵波位移沿传播方向，因此<em>压强</em>/<em>密度</em>分布图与位移图相差四分之一周期。</span></div>
+    </section>
+
+    <!-- LAB 3 -->
+    <section class="lab" id="lab3">
+      <div class="labhead">
+        <div class="labnum">03</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Wave equation explorer</span><span class="zh">互动实验 · 波方程探索</span></div>
+          <h3><span class="en">Pick frequency and wavelength; see the speed that follows</span><span class="zh">选择频率与波长，看波速随之确定</span></h3>
+          <p><span class="en">Left: y–x snapshot at this instant. Right: y–t graph of one particle. Both drawn from $y=A\sin(kx-\omega t)$.</span><span class="zh">左：当前时刻的 y–x 快照。右：某粒子的 y–t 图。都由 $y=A\sin(kx-\omega t)$ 生成。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv3"></canvas>
+          <div class="overlay"><span class="badge amber" id="b3v">v = fλ</span><span class="badge green" id="b3T">T = 1/f</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$\lambda$ / m</label><input id="l3lam" type="range" min="0.5" max="4" step="0.05" value="2"><span class="v" id="l3lamv">2.00</span></div>
+        <div class="ctl"><label>$f$ / Hz</label><input id="l3f" type="range" min="0.2" max="2" step="0.05" value="1"><span class="v" id="l3fv">1.00</span></div>
+        <div class="ctl"><label>$A$ / m</label><input id="l3A" type="range" min="0.1" max="0.5" step="0.02" value="0.3"><span class="v" id="l3Av">0.30</span></div>
+        <button type="button" class="lbtn amber" id="l3play">❚❚ Pause</button>
+        <button type="button" class="lbtn ghost" id="l3reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro accent"><div class="rl">$v=f\lambda$</div><div class="rv" id="l3v">2.00 <small>m s⁻¹</small></div></div>
+        <div class="ro"><div class="rl">$T=1/f$</div><div class="rv" id="l3T">1.00 <small>s</small></div></div>
+        <div class="ro"><div class="rl">$k=2\pi/\lambda$</div><div class="rv" id="l3k">3.14 <small>rad m⁻¹</small></div></div>
+        <div class="ro"><div class="rl">$\omega=2\pi f$</div><div class="rv" id="l3w">6.28 <small>rad s⁻¹</small></div></div>
+      </div>
+    </section>
+
+    <section class="lab" id="lab4">
+      <div class="labhead">
+        <div class="labnum">04</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Required practical: measuring the speed of sound</span><span class="zh">互动实验 · 必做实验：测声速</span></div>
+          <h3><span class="en">Two microphones, one pulse: read the delay $\Delta t$, plot $d$ against $\Delta t$ — slope $=v$</span><span class="zh">两个话筒、一个脉冲：读延迟 $\Delta t$，作 $d$–$\Delta t$ 图——斜率 $=v$</span></h3>
+          <p><span class="en">A click from a loudspeaker reaches microphone 1 and, later, microphone 2 a distance $d$ farther away. The oscilloscope shows two pulses separated by $\Delta t=d/v$. Recording several distances and fitting $d=\Delta t\cdot v$ measures the speed of sound directly.</span><span class="zh">扬声器一声短脉冲先到话筒 1，再过一会儿到达远 $d$ 处的话筒 2。示波器上两脉冲相隔 $\Delta t=d/v$。测几个距离并拟合 $d=\Delta t\cdot v$，即可直接求出声速。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv4"></canvas>
+          <div class="overlay"><span class="badge amber" id="b4vset">v set = 343 m s⁻¹</span><span class="badge green" id="b4vfit">v from slope</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$d$ / m</label><input id="l4d" type="range" min="1" max="10" step="0.5" value="4"><span class="v" id="l4dv">4.0</span></div>
+        <button type="button" class="lbtn amber" id="l4rec">● <span class="en">Record $(d,\Delta t)$</span><span class="zh">记录 $(d,\Delta t)$</span></button>
+        <button type="button" class="lbtn ghost" id="l4clear">Clear</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">Delay $\Delta t=d/v$</span><span class="zh">延迟 $\Delta t=d/v$</span></div><div class="rv" id="l4dt">11.7 <small>ms</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">$v=d/\Delta t$</span><span class="zh">$v=d/\Delta t$</span></div><div class="rv" id="l4v">343 <small>m s⁻¹</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Echo delay $2d/v$</span><span class="zh">回声延迟 $2d/v$</span></div><div class="rv" id="l4ec">23.3 <small>ms</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">$v$ from slope of $d$–$\Delta t$</span><span class="zh">$d$–$\Delta t$ 斜率求 $v$</span></div><div class="rv" id="l4vf">— <small>m s⁻¹</small></div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> true speed $v=343$ m s⁻¹ at 20 °C. Measure $\Delta t$ in milliseconds, convert to seconds, and plot $d$ against $\Delta t$: the gradient is $v$ (m s⁻¹). <b>Do it yourself:</b> record $d=2,4,6,8$ m; check the line through the origin gives $v\approx343$ m s⁻¹ and that the echo doubles the delay.</span><span class="zh"><b>实验逻辑：</b>20 °C 时声速 $v=343$ m s⁻¹。测出的 $\Delta t$ 为毫秒，化为秒；作 $d$–$\Delta t$ 图，斜率即 $v$（m s⁻¹）。<b>自己动手：</b>记录 $d=2,4,6,8$ m，检查过原点直线给出 $v\approx343$ m s⁻¹，且回声延迟加倍。</span></div>
+    </section>
+
+    <section class="card" id="derive">
+      <div class="k"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></div>
+      <h2><span class="en">Why $v=f\lambda$, what changes at a boundary, and $I\propto A^2$</span><span class="zh">为什么 $v=f\lambda$，波跨界变什么，$I\propto A^2$</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Derivation, line by line</span><span class="zh">逐步推导</span></h4><ol><li><span class="en">During one period $T$ the wave pattern advances by exactly one wavelength $\lambda$, so $v=\lambda/T=f\lambda$.</span><span class="zh">一个周期 $T$ 内波形前进恰好一个波长 $\lambda$，故 $v=\lambda/T=f\lambda$。</span></li><li><span class="en">Frequency $f$ is set by the source. Crossing into another medium changes wave speed $v$, so $\lambda=v/f$ changes; $f$ stays the same.</span><span class="zh">频率 $f$ 由波源决定。进入另一介质时波速 $v$ 变，故 $\lambda=v/f$ 变，$f$ 不变。</span></li><li><span class="en">Intensity is power per unit area; for a wave the power carried is proportional to the square of the amplitude (and to $f^2$ for a mechanical wave): $I\propto A^2$.</span><span class="zh">强度是单位面积功率；波携带功率与振幅平方成正比（机械波还与 $f^2$ 成正比）：$I\propto A^2$。</span></li><li><span class="en">Two graphs: displacement–position (a snapshot, $\lambda$ = crest spacing) vs displacement–time (one point, $T$ = repeat time).</span><span class="zh">两类图：位移–位置（某时刻快照，波峰间距 = $\lambda$） vs 位移–时间（某点，重复时间 = $T$）。</span></li></ol></div>
+        <div class="mini"><h4><span class="en">Using the formulas &amp; avoiding slips</span><span class="zh">公式用法与易错点</span></h4><ul><li><span class="en">Use $v=f\lambda$ with wavelength in m and frequency in Hz; electromagnetic waves in vacuum $c=f\lambda=3.00\times10^8$ m s⁻¹.</span><span class="zh">$v=f\lambda$ 中波长用 m、频率用 Hz；真空中电磁波 $c=f\lambda=3.00\times10^8$ m s⁻¹。</span></li><li><span class="en">Transverse: particles oscillate ⊥ energy transfer (light, string); longitudinal: particles oscillate ∥ transfer (sound, compressions/rarefactions).</span><span class="zh">横波：质点振动 ⊥ 能量传播（光、弦）；纵波：质点振动 ∥ 传播（声、密部/疏部）。</span></li><li><span class="en">At a boundary, frequency is unchanged; if a wave enters a slower medium, $\lambda$ shrinks. Amplitude reduction means energy spreads or is absorbed.</span><span class="zh">跨界时频率不变；进入更慢介质 $\lambda$ 变小。振幅减小意味着能量分散或吸收。</span></li><li><span class="en">Phase difference between two points separated by $\Delta x$ is $\Delta\phi=2\pi\Delta x/\lambda$; points $\lambda$ apart are in phase.</span><span class="zh">相距 $\Delta x$ 两点的相位差 $\Delta\phi=2\pi\Delta x/\lambda$；相距 $\lambda$ 同相。</span></li></ul></div>
+      </div>
+      <div class="eq"><span>$$v=f\lambda=\frac{\lambda}{T},\quad f=\frac1T,\quad \Delta\phi=\frac{2\pi\Delta x}{\lambda},\quad I\propto A^2,\quad c=f\lambda\quad(\text{EM in vacuum})$$</span><span class="tag">derivation chain</span></div>
+      <p><span class="en">Two quick checks — cover the answer, solve, then compare.</span><span class="zh">两道即时自检——先遮住答案自己算，再对照。</span></p>
+      <div class="qlist"><div class="q"><div class="qhead"><span class="qno">C1</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A wave has frequency 250 Hz and wavelength 1.4 m. Find its speed and period.</span><span class="zh">一列波频率 250 Hz、波长 1.4 m，求波速与周期。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$v=f\lambda=250(1.4)=350$ m s⁻¹; $T=1/f=0.0040$ s.</span><span class="zh">$v=350$ m s⁻¹；$T=0.0040$ s。</span></p></div></details></div><div class="q"><div class="qhead"><span class="qno">C2</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A radio station broadcasts at 98.0 MHz. Find the wavelength in vacuum.</span><span class="zh">电台以 98.0 MHz 广播，求真空中波长。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$\lambda=c/f=(3.00\times10^8)/(9.80\times10^7)=3.06$ m.</span><span class="zh">$\lambda=3.06$ m。</span></p></div></details></div></div>
+    </section>
+
+        <section class="card bookex" id="bookex">
+      <div class="k"><span class="en">Allum · Worked examples</span><span class="zh">教材例题</span></div>
+      <h2><span class="en">The book's own worked examples</span><span class="zh">书中例题原解</span></h2>
+      <p><span class="en">All three worked examples from <em>Physics for the IB Diploma</em> (Allum, 3rd ed.) for this subtopic, kept in the book's order, data and method — waves in a harbour, sound in air and steel, and light entering glass.</span><span class="zh">《Physics for the IB Diploma》（Allum，第 3 版）本节全部三道例题，保留原书顺序、数据与解法——港口里的波、空气中的声速与钢中的声速、光进入玻璃。</span></p>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example C2.1</span><span class="bexpage">p. 338</span></div>
+        <div class="bexq">
+          <p><span class="en">Water waves are passing into a harbour. Five crests are separated by a distance of $9.6$ m. An observer notes that $12$ waves pass during a time of one minute. Determine: <b>a</b> the wavelength <b>b</b> the period <b>c</b> the frequency <b>d</b> the speed of the waves.</span><span class="zh">水波传入港口：5 个波峰相隔总距离 $9.6$ m，观察者记录 1 分钟内通过 12 个波。求：<b>a</b> 波长 <b>b</b> 周期 <b>c</b> 频率 <b>d</b> 波速。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $\lambda=\dfrac{9.6}{4}=2.4$ m</p>
+          <p><span class="part">b</span> $T=\dfrac{60}{12}=5.0$ s</p>
+          <p><span class="part">c</span> $f=\dfrac{1}{5.0}=0.20$ Hz</p>
+          <p><span class="part">d</span> $v=f\lambda=0.20\times2.4=0.48$ m s⁻¹</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Five crests make <em>four</em> gaps — wavelength is crest-to-crest spacing, so divide by $4$, not $5$. Then $T=60/12$ s and $v=f\lambda=\lambda/T$.</span><span class="zh">5 个波峰之间只有 <em>4</em> 个间隔——波长是相邻波峰间距，所以除以 $4$ 而不是 $5$。随后 $T=60/12$ s，$v=f\lambda=\lambda/T$。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example C2.2</span><span class="bexpage">p. 343</span></div>
+        <div class="bexq">
+          <p><span class="en"><b>a</b> Calculate the wavelength of a sound of frequency $196$ Hz if the speed of sound in air is $338$ m s⁻¹. <b>b</b> If a longitudinal compression wave of the same frequency has a wavelength of $26.1$ m in steel, determine the speed of the wave. <b>c</b> Explain why the wave speed is greater in steel than in air.</span><span class="zh"><b>a</b> 声速 $338$ m s⁻¹ 时，求频率 $196$ Hz 的声波波长。<b>b</b> 同频率的纵向压缩波在钢中波长 $26.1$ m，求波速。<b>c</b> 解释为何钢中波速大于空气中。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $\lambda=\dfrac{v}{f}=\dfrac{338}{196}=1.72$ m</p>
+          <p><span class="part">b</span> $v=f\lambda=196\times26.1=5.12\times10^3$ m s⁻¹</p>
+          <p><span class="part">c</span> <span class="en">Because the particles are closer together and there are stronger forces between them.</span><span class="zh">因为钢中粒子间距更小、粒子间作用力更强。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Frequency is set by the source and is the <em>same</em> in both media (196 Hz); only $v$ and $\lambda$ change. In a solid, stiffer bonds and closer particles give a much higher speed.</span><span class="zh">频率由波源决定，在两种介质中<em>相同</em>（196 Hz）；变的只是 $v$ 与 $\lambda$。固体中键更硬、粒子更近，波速大得多。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example C2.3</span><span class="bexpage">p. 346</span></div>
+        <div class="bexq">
+          <p><span class="en">An orange light has a frequency of $4.96\times10^{14}$ Hz. Determine its wavelength as it passes through <b>a</b> air <b>b</b> a type of glass in which the speed of light has reduced to $1.94\times10^8$ m s⁻¹.</span><span class="zh">橙色光频率 $4.96\times10^{14}$ Hz。求它通过 <b>a</b> 空气 <b>b</b> 光速降为 $1.94\times10^8$ m s⁻¹ 的玻璃时的波长。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $\lambda=\dfrac{c}{f}=\dfrac{3.00\times10^8}{4.96\times10^{14}}=6.05\times10^{-7}$ m</p>
+          <p><span class="part">b</span> $\lambda=\dfrac{v}{f}=\dfrac{1.94\times10^8}{4.96\times10^{14}}=3.91\times10^{-7}$ m</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Use $c$ in air/vacuum and the material speed $v$ in glass, but the <em>same</em> $f$. Frequency does not change on entering a medium; wavelength shrinks in proportion to speed.</span><span class="zh">空气/真空中用 $c$，玻璃中用介质波速 $v$，但 $f$ <em>不变</em>。进入介质频率不变，波长按波速同比例缩短。</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="exam">
+      <div class="k"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></div>
+      <h2><span class="en">Wave-model mark-scheme habits</span><span class="zh">波模型题得分习惯</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Do</span><span class="zh">应该</span></h4>
+          <ol>
+            <li class="en">Always write $v=f\lambda$ with units; convert cm → m.</li>
+            <li class="en">State "frequency unchanged on refraction; speed changes → λ changes".</li>
+            <li class="en">Say "energy is transferred, matter is not" for the wave definition.</li>
+            <li class="en">Use $I\propto A^2$, so ratio $I_2/I_1=(A_2/A_1)^2$.</li>
+          </ol>
+          <ol class="zh">
+            <li>写 $v=f\lambda$ 带单位；cm → m。</li>
+            <li>折射时写「频率不变，波速改变 → 波长改变」。</li>
+            <li>波的定义要写「传递能量与动量，不迁移物质」。</li>
+            <li>用 $I\propto A^2$，比值 $I_2/I_1=(A_2/A_1)^2$。</li>
+          </ol></div>
+        <div class="mini"><h4><span class="en">Traps</span><span class="zh">陷阱</span></h4>
+          <ol>
+            <li class="en">Confusing λ with T when reading a graph — check the horizontal axis label first.</li>
+            <li class="en">Thinking a particle moves along with the wave.</li>
+            <li class="en">Assuming frequency changes when a wave enters a new medium.</li>
+            <li class="en">Using $v=f\lambda$ with $f$ in ms⁻¹ or λ in cm.</li>
+            <li class="en">Saying sound can travel through vacuum / EM waves need a medium.</li>
+          </ol>
+          <ol class="zh">
+            <li>读图把 λ 与 T 混淆——先看横轴单位。</li>
+            <li>认为粒子随波一起前进。</li>
+            <li>认为波进入新介质后频率改变。</li>
+            <li>$v=f\lambda$ 里 $f$ 用 ms⁻¹ 或 λ 用 cm。</li>
+            <li>说声波能在真空传 / 电磁波需要介质。</li>
+          </ol></div>
+      </div>
+      <div class="eq"><span>$$v=f\lambda=\frac{\lambda}{T},\quad T=\frac1f,\quad \omega=2\pi f,\quad k=\frac{2\pi}{\lambda},\quad I=\frac PA\propto A^2,\quad c=3.00\times10^8\ \mathrm{m\,s^{-1}}$$</span><span class="tag">formula bank</span></div>
+    </section>
+
+    <section class="card" id="practice">
+      <div class="k"><span class="en">Practice</span><span class="zh">仿真练习</span></div>
+      <h2><span class="en">Six exam-style questions with full solutions</span><span class="zh">六道仿真题（含完整解答与评分点）</span></h2>
+      <div class="qlist">
+        <div class="q">
+          <div class="qhead"><span class="qno">Q1</span><span class="qtag">MCQ · 1 mark</span><span class="qtag ao">AO1</span></div>
+          <div class="qtext">
+            <p class="en">A wave of frequency 250 Hz travels at 340 m s⁻¹ in air. What is its wavelength?</p>
+            <p class="zh">频率 250 Hz 的声波在空气中传播速度 340 m s⁻¹，波长是多少？</p>
+            <ul class="choices"><li><b>A</b> 0.74 m</li><li><b>B</b> 1.36 m</li><li><b>C</b> 2.72 m</li><li><b>D</b> 85 m</li></ul>
+          </div>
+          <details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary>
+            <div class="solbody"><p><span class="ansline">Ans B</span></p>
+              <p class="en">$\lambda=v/f=340/250=1.36$ m.</p>
+              <p class="zh">$\lambda=v/f=340/250=1.36$ m。</p></div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q2</span><span class="qtag">Wave equation · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">The graph of displacement against position for a transverse wave shows crests separated by 0.80 m. The period of the wave is 0.25 s. Calculate (a) the frequency, (b) the wave speed, (c) the amplitude if the maximum displacement is 0.060 m.</p>
+            <p class="zh">某横波的位移–位置图中相邻波峰间距 0.80 m，周期 0.25 s。求 (a) 频率；(b) 波速；(c) 若最大位移 0.060 m，振幅是多少？</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $f=1/T=1/0.25=4.0$ Hz. (b) $v=f\lambda=4.0(0.80)=3.2$ m s⁻¹. (c) $A=0.060$ m.</p>
+              <p class="zh">(a) $f=4.0$ Hz；(b) $v=4.0\times0.80=3.2$ m s⁻¹；(c) $A=0.060$ m。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q3</span><span class="qtag">Medium change · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A sound wave of frequency 440 Hz travels from air into water, where its speed is 1500 m s⁻¹. In air its wavelength is 0.77 m. Determine (a) the speed in air, (b) the wavelength in water, (c) state what happens to the frequency.</p>
+            <p class="zh">频率 440 Hz 的声波从空气进入水中（水中波速 1500 m s⁻¹），空气中波长为 0.77 m。求 (a) 空气中波速；(b) 水中波长；(c) 说明频率如何变化。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $v_{\text{air}}=f\lambda=440(0.77)=339$ m s⁻¹ (≈340).</p>
+              <p class="en">(b) $\lambda_{\text{water}}=v/f=1500/440=3.41$ m.</p>
+              <p class="en">(c) Frequency remains 440 Hz — set by the source; only speed and wavelength change.</p>
+              <p class="zh">(a) $v=440\times0.77=339$ m s⁻¹；(b) $\lambda=1500/440=3.41$ m；(c) 频率保持 440 Hz 不变（由波源决定），只有波速与波长改变。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q4</span><span class="qtag">Intensity · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A wave has intensity $I$ and amplitude 3.0 cm. (a) Determine the amplitude needed to double the intensity. (b) The wave is emitted by a point source. Determine the ratio of the intensity at 6.0 m to that at 2.0 m from the source.</p>
+            <p class="zh">某波强度 $I$、振幅 3.0 cm。(a) 若强度变为 2 倍，振幅应为多少？(b) 点源发出的波，6.0 m 处与 2.0 m 处强度之比是多少？</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $I\propto A^2$ → $A' = A\sqrt2 = 4.24$ cm.</p>
+              <p class="en">(b) $I\propto 1/r^2$ → $I_6/I_2=(2/6)^2=1/9$.</p>
+              <p class="zh">(a) $I\propto A^2$ → $A'=3.0\sqrt2=4.24$ cm；(b) $I\propto1/r^2$ → 比值 $=(2/6)^2=1/9$。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q5</span><span class="qtag">Explain · 4 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext">
+            <p class="en">Sound waves travel through air as longitudinal waves, while light from a laser is a transverse electromagnetic wave. Describe two differences between the two waves and explain why light can travel through a vacuum while sound cannot.</p>
+            <p class="zh">声波在空气中是纵波，激光是横波电磁波。描述两者的两点区别，并解释为什么光能在真空中传播而声不能。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">Sound: particles oscillate parallel to the direction of travel, creating compressions and rarefactions; needs a medium (requires particles to collide and pass on the oscillation). Light: oscillating electric and magnetic fields perpendicular to the direction of travel; is transverse and can be polarised; is a self-propagating field disturbance and needs no medium, so it travels through vacuum at c. (Also: sound speed is determined by the medium and is much smaller; light in vacuum is always c for all observers.)</p>
+              <p class="zh">声波：粒子沿传播方向平行振动，形成密部与疏部，需要介质（靠粒子碰撞传递振动）。光：电场与磁场垂直于传播方向振荡，是横波、可偏振，属于自持传播的场扰动，无需介质，因此在真空中以 c 传播。（另：声速由介质决定且远小于光速；真空中光速对所有观察者恒为 c。）</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q6</span><span class="qtag">EM spectrum · 4 marks</span><span class="qtag ao">AO1</span></div>
+          <div class="qtext">
+            <p class="en">An electromagnetic wave in vacuum has wavelength 0.050 m. (a) Calculate its frequency. (b) State the band of the EM spectrum this belongs to. (c) A second wave has wavelength 450 nm. State which wave has the higher frequency and explain how you know.</p>
+            <p class="zh">真空中某电磁波波长 0.050 m。(a) 求频率；(b) 属于电磁波谱哪个波段？(c) 另一波波长 450 nm，哪个频率更高？说明依据。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $f=c/\lambda=3.00\times10^8/0.050=6.0\times10^9$ Hz (6.0 GHz).</p>
+              <p class="en">(b) Microwave band.</p>
+              <p class="en">(c) The 450 nm wave (visible light, blue/violet) has the higher frequency because for EM waves in vacuum $f=c/\lambda$, so frequency is inversely proportional to wavelength; 450 nm = 4.5×10⁻⁷ m is much smaller than 0.050 m.</p>
+              <p class="zh">(a) $f=c/\lambda=6.0\times10^9$ Hz；(b) 微波波段；(c) 450 nm 的波频率更高：真空中电磁波 $f=c/\lambda$，频率与波长成反比，$4.5\times10^{-7}$ m ≪ 0.050 m。</p>
+            </div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="pastpapers">
+      <div class="k"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></div>
+      <h2><span class="en">Real IB questions on the wave model</span><span class="zh">波模型真题</span></h2>
+      <p class="en">New-syllabus questions from the 2025–2026 papers. Click a row to preview the original question-paper PDF right here (full-screen viewer, with a new-tab link inside).</p>
+      <p class="zh">取自 2025–2026 新大纲试卷，点击任意一行即在页面内全屏预览原卷 PDF（查看器右上角也可新标签打开）。</p>
+      <div class="pplist">
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ2 · Q19</span><span class="mk">1 mark</span><span class="ans">Ans B</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">19. Two waves, X and Y, are sent simultaneously through the Earth with a frequency of 5 Hz. They travel through different materials in the Earth’s…</span></a>
+<a class="pp" href="../papers/2025-05_P1A_HL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2025-05</span><span class="code">P1A HL TZ2 · Q18</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">18. An ultraviolet wave is travelling in a vacuum. What is the frequency and the nature of the wave? Wave frequency / Hz Nature of the wave A. 10¹⁵…</span></a>
+<a class="pp" href="../papers/2025-05_P1A_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2025-05</span><span class="code">P1A HL TZ3 · Q21</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">21. The diagram below shows a snapshot of a transverse wave on a rope. Points P and Q are two points on the rope at a position shown in the diagram.…</span></a>
+<a class="pp" href="../papers/2025-05_P2_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2025-05</span><span class="code">P2 HL TZ3 · Q4</span><span class="mk">11 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">4. (a) [2] Graph 1 shows the variation of particle displacement d with position x for a travelling sound wave. Graph 1 d / mm 0.001 x / m 0 0.5 1 1.5…</span></a>
+<a class="pp" href="../papers/2025-05_P2_SL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2025-05</span><span class="code">P2 SL TZ3 · Q2</span><span class="mk">6 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">2. Graph 1 shows the variation of particle displacement d with position x for a travelling sound wave. Graph 1 d / mm 0.001 x / m 0 0.5 1 1.5 2 2.5 3…</span></a>
+      </div>
+    </section>
+
+    <nav class="pagenav" id="pagenav"><!-- PAGENAV:START -->
+<a class="pv" href="c1-simple-harmonic-motion.html"><small>← Previous · 上一节</small><span class="en">§C.1 Simple harmonic motion</span><span class="zh">§C.1 简谐运动</span></a>
+<a class="pv home" href="../index.html">Contents · 目录</a>
+<a class="pv next" href="c3-wave-phenomena.html"><small>Next · 下一节 →</small><span class="en">§C.3 Wave phenomena</span><span class="zh">§C.3 波的现象</span></a>
+<!-- PAGENAV:END --></nav>
+  </main>
+</div>
+
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../assets/ibphys.js"></script>
+<script>
+IBPInitTopic();
+
+/* ===== LAB 1 · Transverse wave ===== */
+(function(){
+  var cv=document.getElementById('cv1'), $=function(id){return document.getElementById(id)};
+  var AEl=$('l1A'), fEl=$('l1f'), vEl=$('l1v');
+  var W=820, H=420;
+  var st={t:0, playing:true, raf:0, last:0};
+  function P(){return {A:+AEl.value, f:+fEl.value, v:+vEl.value};}
+  function update(){
+    var p=P(), T=1/p.f, lam=p.v/p.f, vp=2*Math.PI*p.f*p.A;
+    $('l1Av').textContent=p.A.toFixed(2); $('l1fv').textContent=p.f.toFixed(2); $('l1vv').textContent=p.v.toFixed(1);
+    $('l1T').innerHTML=T.toFixed(2)+' <small>s</small>';
+    $('l1lam').innerHTML=lam.toFixed(2)+' <small>m</small>';
+    $('l1I').innerHTML=(p.A*p.A/(0.28*0.28)).toFixed(2)+' <small>rel.</small>';
+    $('l1vp').innerHTML=vp.toFixed(2)+' <small>m s⁻¹</small>';
+    $('b1v').textContent='v = '+p.v.toFixed(1)+' m s⁻¹';
+    $('b1l').textContent='λ = '+lam.toFixed(2)+' m';
+    $('l1play').textContent = st.playing ? '❚❚ '+IBP.t('Pause','暂停') : '▶ '+IBP.t('Play','播放');
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var p=P(), lam=p.v/p.f, Wpix=W-100, scale=AEl.value? 95/p.A : 1;
+    // particle chain: number of visible wavelengths ~ 3.2; map x in metres 0..Xlen
+    var Xlen=lam*3.2;
+    var k=2*Math.PI/lam, w=2*Math.PI*p.f;
+    var x0=60, yMid=210;
+    // grid vertical lines at each wavelength
+    for(var m=0;m<=3;m++){
+      var px=x0+(m*lam)/Xlen*Wpix;
+      if(px<=x0+Wpix){ c.strokeStyle='rgba(148,163,184,.12)'; c.setLineDash([3,4]); c.beginPath(); c.moveTo(px,70); c.lineTo(px,350); c.stroke(); c.setLineDash([]); }
+    }
+    // wavelength bracket
+    var lx=x0, lx2=x0+lam/Xlen*Wpix;
+    c.strokeStyle='rgba(251,191,36,.8)'; c.lineWidth=1.6; c.beginPath(); c.moveTo(lx,76); c.lineTo(lx2,76); c.stroke();
+    c.beginPath(); c.moveTo(lx,70); c.lineTo(lx,82); c.moveTo(lx2,70); c.lineTo(lx2,82); c.stroke();
+    IBP.label(c,'λ = '+lam.toFixed(2)+' m', (lx+lx2)/2, 62, {color:'#fde68a',size:12,align:'center',weight:700});
+    // particles: grid of dots along y axis? draw string curve with beads
+    c.strokeStyle='rgba(56,189,248,.85)'; c.lineWidth=2.6; c.beginPath();
+    var N=140;
+    for(var i=0;i<=N;i++){
+      var xm=Xlen*i/N, px=x0+i/N*Wpix;
+      var y=yMid - p.A*Math.sin(k*xm - w*st.t)*scale;
+      if(i===0)c.moveTo(px,y); else c.lineTo(px,y);
+    }
+    c.stroke();
+    // beads
+    for(var j=0;j<=46;j++){
+      var xm=Xlen*j/46, px=x0+j/46*Wpix;
+      var y=yMid - p.A*Math.sin(k*xm - w*st.t)*scale;
+      c.fillStyle='rgba(125,211,252,.45)'; c.beginPath(); c.arc(px,y,3.2,0,6.3); c.fill();
+    }
+    // highlighted particle at fixed x = 0.35*Xlen
+    var hx=0.35*Xlen, hpx=x0+0.35*Wpix;
+    var hy=yMid - p.A*Math.sin(k*hx - w*st.t)*scale;
+    c.fillStyle='rgba(251,191,36,.25)'; c.beginPath(); c.arc(hpx,hy,13,0,6.3); c.fill();
+    c.fillStyle='#fde68a'; c.beginPath(); c.arc(hpx,hy,6,0,6.3); c.fill();
+    // vertical arrow showing motion
+    c.strokeStyle='rgba(226,232,240,.3)'; c.setLineDash([3,4]); c.beginPath(); c.moveTo(hpx,yMid-62); c.lineTo(hpx,yMid+62); c.stroke(); c.setLineDash([]);
+    IBP.label(c,IBP.t('this particle only moves up/down','这个粒子只上下振动'), hpx+12, yMid-66, {color:'#fde68a',size:11.5});
+    // direction of propagation
+    IBP.arrow(c, x0+Wpix-150, 344, x0+Wpix-64, 344, '#34d399', 2.4, 9);
+    IBP.label(c, IBP.t('wave travels →','波传播方向 →'), x0+Wpix-158, 344, {color:'#6ee7b7',size:12,align:'right',weight:600});
+    // amplitude marker on left
+    c.strokeStyle='rgba(251,113,133,.8)'; c.lineWidth=1.6; c.beginPath(); c.moveTo(x0-22,yMid); c.lineTo(x0-22,yMid-p.A*scale); c.stroke();
+    IBP.label(c,'A = '+p.A.toFixed(2)+' m', 58, 170, {color:'#fecdd3',size:11,align:'left'});
+    // bottom note
+    IBP.label(c, IBP.t('v = fλ = '+p.v.toFixed(1)+' m s⁻¹   ·   T = '+ (1/p.f).toFixed(2) +' s   ·   particles oscillate vertically only','v = fλ = '+p.v.toFixed(1)+' m s⁻¹   ·   T = '+(1/p.f).toFixed(2)+' s   ·   粒子只上下振动'), 62, H-24, {color:'#94a3b8',size:12});
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(ts){
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    if(st.playing){ st.t+=dt; redraw(); }
+    st.raf=requestAnimationFrame(tick);
+  }
+  $('l1play').addEventListener('click',function(){st.playing=!st.playing; st.last=0; update();});
+  $('l1reset').addEventListener('click',function(){AEl.value=0.28; fEl.value=0.80; vEl.value=2.0; st.t=0; update(); redraw();});
+  [AEl,fEl,vEl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});});
+  IBP.onLang(function(){update(); redraw();});
+  update(); st.raf=requestAnimationFrame(tick);
+})();
+
+/* ===== LAB 2 · Longitudinal wave ===== */
+(function(){
+  var cv=document.getElementById('cv2'), $=function(id){return document.getElementById(id)};
+  var fEl=$('l2f'), vEl=$('l2v');
+  var W=820, H=380;
+  var st={t:0, playing:true, raf:0, last:0};
+  function P(){return {f:+fEl.value, v:+vEl.value};}
+  function update(){
+    var p=P(), lam=p.v/p.f;
+    $('l2fv').textContent=p.f.toFixed(2); $('l2vv').textContent=p.v.toFixed(1);
+    $('l2lam').innerHTML=lam.toFixed(2)+' <small>m</small>';
+    $('l2T').innerHTML=(1/p.f).toFixed(2)+' <small>s</small>';
+    $('b2lam').textContent='λ = '+lam.toFixed(2)+' m';
+    $('l2play').textContent = st.playing ? '❚❚ '+IBP.t('Pause','暂停') : '▶ '+IBP.t('Play','播放');
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var p=P(), lam=p.v/p.f, Xlen=lam*3.0, k=2*Math.PI/lam, w=2*Math.PI*p.f;
+    var rows=7, x0=80, x1=W-60, pxLen=x1-x0;
+    // background pressure band (top strip)
+    for(var i=0;i<220;i++){
+      var xm=Xlen*i/219, px=x0+i/219*pxLen;
+      var dense=0.5+0.5*Math.sin(k*xm - w*st.t); // 0..1
+      var col=Math.round(40+180*dense);
+      c.fillStyle='rgba('+col+','+Math.round(80+120*dense)+',255,'+(0.10+0.25*dense)+')';
+      c.fillRect(px,66,pxLen/219+1,26);
+    }
+    IBP.label(c, IBP.t('pressure / density','压强 / 密度'), x0, 54, {color:'#94a3b8',size:11});
+    // particles
+    for(var r=0;r<rows;r++){
+      var y=150+r*26;
+      for(var j=0;j<70;j++){
+        var xm=Xlen*j/69;
+        var disp=0.22*Math.sin(k*xm - w*st.t); // metres displacement along x
+        var px=x0+(xm+disp)/Xlen*pxLen;
+        var dense=0.5+0.5*Math.sin(k*xm - w*st.t);
+        var alpha=0.35+0.6*dense;
+        c.fillStyle='rgba(56,189,248,'+alpha+')';
+        c.beginPath(); c.arc(px,y,3.2,0,6.3); c.fill();
+      }
+    }
+    // compression & rarefaction labels at a fixed time
+    // find positions where dense=1 and 0 in first wavelength
+    var xComp=(Math.PI/2 + w*st.t)/k; // sin(k x - wt)=1
+    var xRare=(3*Math.PI/2 + w*st.t)/k;
+    function mark(xm,label,col){
+      var f=((xm/Xlen)%1+1)%1; var px=x0+f*pxLen;
+      c.strokeStyle=col; c.lineWidth=1.4; c.beginPath(); c.moveTo(px,96); c.lineTo(px,336); c.stroke();
+      IBP.label(c,label,px,340,{color:col,size:11.5,align:'center'});
+    }
+    markMod(xComp,IBP.t('compression','密部'),'#fb7185');
+    markMod(xRare,IBP.t('rarefaction','疏部'),'#38bdf8');
+    function markMod(xm,label,col){
+      var f=((xm/Xlen)%1+1)%1; var px=x0+f*pxLen;
+      c.save(); c.setLineDash([4,4]); c.strokeStyle=col; c.lineWidth=1.4; c.beginPath(); c.moveTo(px,96); c.lineTo(px,330); c.stroke(); c.restore();
+      IBP.label(c,label,px,342,{color:col,size:11.5,align:'center'});
+    }
+    // wavelength bracket
+    var lx=x0, lx2=x0+pxLen/3;
+    c.strokeStyle='rgba(251,191,36,.85)'; c.lineWidth=1.6; c.beginPath(); c.moveTo(lx,30); c.lineTo(lx2,30); c.moveTo(lx,24); c.lineTo(lx,36); c.moveTo(lx2,24); c.lineTo(lx2,36); c.stroke();
+    IBP.label(c,'λ = '+lam.toFixed(2)+' m',(lx+lx2)/2,18,{color:'#fde68a',size:12,align:'center',weight:700});
+    // note
+    IBP.label(c, IBP.t('Wave moves → ; each molecule oscillates ← → about a fixed point.','波向右 → ；每个分子只在固定点附近左右振动。'), 62, H-18, {color:'#94a3b8',size:12});
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(ts){
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    if(st.playing){ st.t+=dt; redraw(); }
+    st.raf=requestAnimationFrame(tick);
+  }
+  $('l2play').addEventListener('click',function(){st.playing=!st.playing; st.last=0; update();});
+  $('l2reset').addEventListener('click',function(){fEl.value=0.8; vEl.value=2.0; st.t=0; update(); redraw();});
+  [fEl,vEl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});});
+  IBP.onLang(function(){update(); redraw();});
+  update(); st.raf=requestAnimationFrame(tick);
+})();
+
+/* ===== LAB 3 · Wave equation explorer ===== */
+(function(){
+  var cv=document.getElementById('cv3'), $=function(id){return document.getElementById(id)};
+  var lamEl=$('l3lam'), fEl=$('l3f'), AEl=$('l3A');
+  var W=820, H=420;
+  var st={t:0, playing:true, raf:0, last:0};
+  function P(){return {lam:+lamEl.value, f:+fEl.value, A:+AEl.value};}
+  function update(){
+    var p=P(), v=p.lam*p.f, T=1/p.f, k=2*Math.PI/p.lam, w=2*Math.PI*p.f;
+    $('l3lamv').textContent=p.lam.toFixed(2); $('l3fv').textContent=p.f.toFixed(2); $('l3Av').textContent=p.A.toFixed(2);
+    $('l3v').innerHTML=v.toFixed(2)+' <small>m s⁻¹</small>';
+    $('l3T').innerHTML=T.toFixed(2)+' <small>s</small>';
+    $('l3k').innerHTML=k.toFixed(2)+' <small>rad m⁻¹</small>';
+    $('l3w').innerHTML=w.toFixed(2)+' <small>rad s⁻¹</small>';
+    $('b3v').textContent='v = fλ = '+v.toFixed(2)+' m s⁻¹';
+    $('b3T').textContent='T = 1/f = '+T.toFixed(2)+' s';
+    $('l3play').textContent = st.playing ? '❚❚ '+IBP.t('Pause','暂停') : '▶ '+IBP.t('Play','播放');
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var p=P(), k=2*Math.PI/p.lam, w=2*Math.PI*p.f, v=p.lam*p.f;
+    // two panels
+    var panels=[{x:50,y:66,w:340,h:300,label:'y–x  '+IBP.t('(snapshot at fixed t)','（固定时刻的快照）'),xlab:'x / m',xmax:Math.max(1.5,p.lam*2.2)},
+                {x:440,y:66,w:340,h:300,label:'y–t  '+IBP.t('(one particle at fixed x)','（固定位置的一个粒子）'),xlab:'t / s',xmax:2*Math.max(1.2,1/p.f)}];
+    panels.forEach(function(pn,idx){
+      var gx0=pn.x+40, gx1=pn.x+pn.w, gy0=pn.y+pn.h-36, gy1=pn.y+34, mid=(gy0+gy1)/2;
+      c.fillStyle='rgba(255,255,255,.03)'; c.strokeStyle='rgba(148,163,184,.2)'; c.beginPath(); c.roundRect(pn.x-4,pn.y-4,pn.w+8,pn.h+8,12); c.fill(); c.stroke();
+      IBP.label(c,pn.label,pn.x+8,pn.y+16,{color:'#e2e8f0',size:12,weight:700});
+      // axes
+      c.strokeStyle='rgba(226,232,240,.45)'; c.lineWidth=1.4; c.beginPath(); c.moveTo(gx0,gy1); c.lineTo(gx0,gy0); c.lineTo(gx1,gy0); c.stroke();
+      c.save(); c.setLineDash([3,4]); c.strokeStyle='rgba(148,163,184,.3)'; c.beginPath(); c.moveTo(gx0,mid); c.lineTo(gx1,mid); c.stroke(); c.restore();
+      c.fillStyle='#8ea0bd'; c.font='11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='bottom'; c.fillText(pn.xlab, gx1, gy0+24);
+      IBP.label(c,'+A', gx0-4, mid-58, {color:'#94a3b8',size:10.5,align:'right'});
+      IBP.label(c,'−A', gx0-4, mid+58, {color:'#94a3b8',size:10.5,align:'right'});
+      var mx=function(u){return gx0+u/pn.xmax*(gx1-gx0);};
+      var myy=function(y){return mid - y/p.A*58;};
+      c.strokeStyle='#38bdf8'; c.lineWidth=2.6; c.beginPath();
+      for(var i=0;i<=200;i++){
+        var u=pn.xmax*i/200, y= p.A*Math.sin(idx===0 ? k*u - w*st.t : w*(st.t - u));
+        var X=mx(u), Y=myy(y);
+        if(i===0)c.moveTo(X,Y); else c.lineTo(X,Y);
+      }
+      c.stroke();
+      // highlight marker
+      if(idx===0){
+        // wavelength bracket
+        var l1=mx(0), l2=mx(Math.min(p.lam,pn.xmax));
+        c.strokeStyle='rgba(251,191,36,.85)'; c.lineWidth=1.5; c.beginPath(); c.moveTo(l1,gy0+16); c.lineTo(l2,gy0+16); c.moveTo(l1,gy0+10); c.lineTo(l1,gy0+22); c.moveTo(l2,gy0+10); c.lineTo(l2,gy0+22); c.stroke();
+        IBP.label(c,'λ = '+p.lam.toFixed(2)+' m',(l1+l2)/2, gy0+32,{color:'#fde68a',size:11,align:'center'});
+        // current point at x=0.6 m? show crest moving? Put dot at fixed x=0.5*λ
+        var u0=Math.min(p.lam*0.75,pn.xmax);
+        var yy=p.A*Math.sin(k*u0 - w*st.t);
+        c.fillStyle='rgba(251,191,36,.25)'; c.beginPath(); c.arc(mx(u0),myy(yy),10,0,6.3); c.fill();
+        c.fillStyle='#fde68a'; c.beginPath(); c.arc(mx(u0),myy(yy),4.5,0,6.3); c.fill();
+      } else {
+        // period bracket
+        var t1=mx(0), t2=mx(Math.min(1/p.f,pn.xmax));
+        c.strokeStyle='rgba(52,211,153,.85)'; c.lineWidth=1.5; c.beginPath(); c.moveTo(t1,gy0+16); c.lineTo(t2,gy0+16); c.moveTo(t1,gy0+10); c.lineTo(t1,gy0+22); c.moveTo(t2,gy0+10); c.lineTo(t2,gy0+22); c.stroke();
+        IBP.label(c,'T = '+(1/p.f).toFixed(2)+' s',(t1+t2)/2, gy0+32,{color:'#6ee7b7',size:11,align:'center'});
+        // moving dot at current time
+        var yy2=p.A*Math.sin(w*(st.t-pn.xmax));
+        c.fillStyle='rgba(52,211,153,.25)'; c.beginPath(); c.arc(gx1,myy(yy2),10,0,6.3); c.fill();
+        c.fillStyle='#6ee7b7'; c.beginPath(); c.arc(gx1,myy(yy2),4.5,0,6.3); c.fill();
+      }
+    });
+    IBP.label(c, IBP.t('Same wave, two views: λ is read from y–x; T is read from y–t. v = λ/T = fλ.','同一列波的两种画法：λ 从 y–x 读；T 从 y–t 读。v = λ/T = fλ。'), 62, H-20, {color:'#94a3b8',size:12});
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(ts){
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    if(st.playing){ st.t+=dt; redraw(); }
+    st.raf=requestAnimationFrame(tick);
+  }
+  $('l3play').addEventListener('click',function(){st.playing=!st.playing; st.last=0; update();});
+  $('l3reset').addEventListener('click',function(){lamEl.value=2; fEl.value=1; AEl.value=0.3; st.t=0; update(); redraw();});
+  [lamEl,fEl,AEl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});});
+  IBP.onLang(function(){update(); redraw();});
+  update(); st.raf=requestAnimationFrame(tick);
+})();
+
+/* ============================================================
+   LAB 4 · Speed of sound: two-microphone delay experiment
+   ============================================================ */
+(function(){
+  var cv=document.getElementById('cv4'), $=function(id){return document.getElementById(id)};
+  var dEl=$('l4d'), W=820, H=455;
+  var V=343;
+  var runs=[];
+  function sim(d){ var dt=d/V; return {d:d, dt:dt, dtms:dt*1000}; }
+  function fit(){
+    if(runs.length<2) return null;
+    var sxx=0,sxy=0;
+    runs.forEach(function(o){ sxx+=o.dt*o.dt; sxy+=o.dt*o.d; });
+    return sxx?sxy/sxx:null;
+  }
+  function update(){
+    var q=sim(+dEl.value), sl=fit();
+    $('l4dv').textContent=(+dEl.value).toFixed(1);
+    $('l4dt').innerHTML=q.dtms.toFixed(1)+' <small>ms</small>';
+    $('l4v').innerHTML=V.toFixed(0)+' <small>m s⁻¹</small>';
+    $('l4ec').innerHTML=(q.dtms*2).toFixed(1)+' <small>ms</small>';
+    if(sl){ $('l4vf').innerHTML=sl.toFixed(0)+' <small>m s⁻¹</small>'; $('b4vfit').textContent='v = '+sl.toFixed(0)+' m s⁻¹'; }
+    else { $('l4vf').innerHTML='— <small>m s⁻¹</small>'; $('b4vfit').textContent='record points'; }
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=sim(+dEl.value), sl=fit();
+    // ---- speaker + mics + scope (left)
+    var sx0=56, sy0=120;
+    // speaker
+    c.fillStyle='#1e293b'; c.beginPath(); c.roundRect(sx0,sy0-34,40,68,8); c.fill();
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1.6; c.stroke();
+    c.fillStyle='#0f172a'; c.beginPath(); c.arc(sx0+20,sy0,13,0,6.3); c.fill();
+    c.strokeStyle='#94a3b8'; c.lineWidth=1.4; c.stroke();
+    c.fillStyle='#fbbf24'; c.beginPath(); c.arc(sx0+20,sy0,4,0,6.3); c.fill();
+    c.fillStyle='#94a3b8'; c.font='600 10px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+    c.fillText(IBP.t('speaker','扬声器'), sx0+20, sy0+40);
+    // pulse arcs
+    for(var i=1;i<=3;i++){
+      c.strokeStyle='rgba(251,191,36,'+(0.35-i*0.08).toFixed(2)+')'; c.lineWidth=1.6;
+      c.beginPath(); c.arc(sx0+36,sy0,i*15,sy0-0.6,sy0+0.6); c.stroke();
+    }
+    // rail + mics
+    var rx0=sx0+40, rx1=310;
+    c.strokeStyle='rgba(148,163,184,.35)'; c.lineWidth=2;
+    c.beginPath(); c.moveTo(rx0,sy0+26); c.lineTo(rx1,sy0+26); c.stroke();
+    // mic1 fixed at 100, mic2 at 100 + d*scale
+    var scale=16, m1=102, m2=m1+q.d*scale;
+    if(m2>rx1-4) m2=rx1-4;
+    [[m1,'1'],[m2,'2']].forEach(function(o){
+      c.fillStyle='#0f172a'; c.beginPath(); c.arc(o[0],sy0+26,9,0,6.3); c.fill();
+      c.strokeStyle='#94a3b8'; c.lineWidth=1.6; c.stroke();
+      c.fillStyle='#e2e8f0'; c.font='700 10px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle';
+      c.fillText(o[1], o[0], sy0+26);
+      c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=1.6;
+      c.beginPath(); c.moveTo(o[0],sy0+35); c.lineTo(o[0],sy0+62); c.stroke();
+    });
+    // distance dimension
+    c.strokeStyle='rgba(251,191,36,.8)'; c.lineWidth=1.5;
+    c.beginPath(); c.moveTo(m1,sy0+74); c.lineTo(m2,sy0+74); c.stroke();
+    c.beginPath(); c.moveTo(m1,sy0+70); c.lineTo(m1,sy0+78); c.moveTo(m2,sy0+70); c.lineTo(m2,sy0+78); c.stroke();
+    c.fillStyle='#fde68a'; c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+    c.fillText('d = '+q.d.toFixed(1)+' m', (m1+m2)/2, sy0+80);
+    // oscilloscope screen
+    var ox=62, oy=236, ow=240, oh=150;
+    c.fillStyle='rgba(2,6,23,.65)'; c.beginPath(); c.roundRect(ox,oy,ow,oh,10); c.fill();
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1.6; c.stroke();
+    // grid
+    for(var gx=1;gx<8;gx++){ c.strokeStyle='rgba(148,163,184,.10)'; c.lineWidth=1; c.beginPath(); c.moveTo(ox+ow*gx/8,oy+4); c.lineTo(ox+ow*gx/8,oy+oh-4); c.stroke(); }
+    for(var gy=1;gy<4;gy++){ c.strokeStyle='rgba(148,163,184,.10)'; c.beginPath(); c.moveTo(ox+4,oy+oh*gy/4); c.lineTo(ox+ow-4,oy+oh*gy/4); c.stroke(); }
+    // time axis: 0..30 ms maps across
+    var tMax=32, x0p=ox+14, xw=ow-28, yb=oy+oh-52, amp=38;
+    function TX(ms){return x0p+xw*ms/tMax;}
+    function pulse(xpx,col){
+      c.strokeStyle=col; c.lineWidth=2.4; c.beginPath();
+      c.moveTo(xpx-18,yb); c.lineTo(xpx-4,yb); c.quadraticCurveTo(xpx+2,yb-amp,xpx+8,yb); c.lineTo(xpx+22,yb); c.stroke();
+    }
+    pulse(TX(0)+14,'#38bdf8'); // mic 1 at t=0
+    pulse(TX(q.dtms)+14,'#fbbf24'); // mic 2 at dt
+    // dashed markers
+    c.strokeStyle='rgba(125,211,252,.5)'; c.setLineDash([3,3]); c.lineWidth=1;
+    c.beginPath(); c.moveTo(TX(0)+14,oy+8); c.lineTo(TX(0)+14,yb+8); c.stroke();
+    c.strokeStyle='rgba(251,191,36,.55)';
+    c.beginPath(); c.moveTo(TX(q.dtms)+14,oy+8); c.lineTo(TX(q.dtms)+14,yb+8); c.stroke(); c.setLineDash([]);
+    c.fillStyle='#7dd3fc'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+    c.fillText('mic 1  t=0', TX(0)+16, oy+8);
+    c.fillStyle='#fde68a'; c.fillText('mic 2', TX(q.dtms)+14, oy+22);
+    c.fillStyle='#94a3b8'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='bottom';
+    c.fillText('t / ms', ox+ow-8, oy+oh-6);
+    // Δt bracket
+    var bx0=TX(0)+14, bx1=TX(q.dtms)+14;
+    c.strokeStyle='rgba(110,231,183,.85)'; c.lineWidth=1.4;
+    c.beginPath(); c.moveTo(bx0,yb-amp-8); c.lineTo(bx1,yb-amp-8); c.stroke();
+    c.beginPath(); c.moveTo(bx0,yb-amp-12); c.lineTo(bx0,yb-amp-4); c.moveTo(bx1,yb-amp-12); c.lineTo(bx1,yb-amp-4); c.stroke();
+    c.fillStyle='#6ee7b7'; c.font='700 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='bottom';
+    c.fillText('Δt = '+q.dtms.toFixed(1)+' ms', (bx0+bx1)/2, yb-amp-11);
+    // ---- graph d vs Δt (right)
+    var gx=372, gy=76, gw=392, gh=286;
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    var dtMax=0.032, dMax=10.5;
+    function X(dt){return gx+gw*dt/dtMax;} function Y(d){return gy+gh-(gh-8)*d/dMax;}
+    for(var j=1;j<=4;j++){
+      c.strokeStyle='rgba(148,163,184,.12)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(gx,Y(j*dMax/4)); c.lineTo(gx+gw,Y(j*dMax/4)); c.stroke();
+      c.beginPath(); c.moveTo(X(j*dtMax/4),gy); c.lineTo(X(j*dtMax/4),gy+gh); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+      c.fillText((j*dMax/4).toFixed(1), gx-5, Y(j*dMax/4));
+      c.textAlign='center'; c.textBaseline='top';
+      c.fillText((j*dtMax/4*1000).toFixed(0), X(j*dtMax/4), gy+gh+4);
+    }
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('d / m', gx+6, gy-6);
+    c.textAlign='right'; c.textBaseline='top'; c.fillText('Δt / ms', gx+gw, gy+gh+20);
+    if(sl){
+      var dtEnd=Math.min(dtMax, dMax/sl);
+      c.strokeStyle='rgba(251,191,36,.95)'; c.lineWidth=2.2;
+      c.beginPath(); c.moveTo(X(0),Y(0)); c.lineTo(X(dtEnd),Y(sl*dtEnd)); c.stroke();
+      c.fillStyle='#fde68a'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+      c.fillText('slope = v = '+sl.toFixed(0)+' m s⁻¹', gx+12, gy+10);
+    }
+    runs.forEach(function(o){
+      c.fillStyle='#38bdf8'; c.beginPath(); c.arc(X(o.dt),Y(o.d),4.4,0,6.3); c.fill();
+      c.strokeStyle='rgba(15,23,42,.6)'; c.lineWidth=1; c.stroke();
+    });
+    var lx=X(q.dt), ly=Y(q.d);
+    c.strokeStyle='rgba(255,255,255,.8)'; c.lineWidth=1.3;
+    c.beginPath(); c.moveTo(lx-7,ly); c.lineTo(lx+7,ly); c.moveTo(lx,ly-7); c.lineTo(lx,ly+7); c.stroke();
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  $('l4rec').addEventListener('click',function(){
+    var q=sim(+dEl.value);
+    if(!runs.some(function(o){return Math.abs(o.d-q.d)<1e-6;})) runs.push(q);
+    update(); redraw();
+  });
+  $('l4clear').addEventListener('click',function(){ runs=[]; update(); redraw(); });
+  dEl.addEventListener('input',function(){ update(); redraw(); });
+  IBP.onLang(function(){ update(); redraw(); });
+  [2,4,6,8].forEach(function(d){ runs.push(sim(d)); });
+  update(); redraw();
+})();
+</script>
+</body>
+</html>

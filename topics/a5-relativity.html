@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="A">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>§A.5 Relativity · 相对论 | IB DP Physics · Visual Lab</title>
+<script>(function(){try{var l=localStorage.getItem('ibphys_lang_v1');if(l==='zh'||l==='en')document.documentElement.setAttribute('data-lang',l);}catch(e){}})();</script>
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/ibphys.css">
+</head>
+<body data-theme="A">
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../index.html">
+      <span class="logo">φ</span>
+      <span><span class="bname">IB DP Physics · Visual Lab</span><br><span class="bsub">Theme A · Space, time and motion</span></span>
+    </a>
+    <div class="crumb"><span class="sep">/</span><span>Theme A</span><span class="sep">/</span><b>§A.5</b><span class="en">Relativity</span><span class="zh">相对论</span></div>
+    <div class="spacer"></div>
+    <a class="backlink" href="../index.html">← <span class="en">Contents</span><span class="zh">目录</span></a>
+    <div class="langswitch" role="group" aria-label="Language">
+      <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang-btn="zh" aria-pressed="false">中文</button>
+    </div>
+  </div>
+</header>
+
+<div class="page">
+  <aside class="sidebar">
+    <div class="sidebox">
+      <div class="sidelabel"><span class="en">On this page</span><span class="zh">本页目录</span></div>
+      <a href="#postulates"><span class="en">1 · Frames &amp; postulates</span><span class="zh">1 · 参考系与公设</span></a>
+      <a href="#dilation"><span class="en">2 · Time dilation</span><span class="zh">2 · 时间膨胀</span></a>
+      <a href="#contraction"><span class="en">3 · Length contraction</span><span class="zh">3 · 长度收缩</span></a>
+      <a href="#spacetime"><span class="en">4 · Spacetime diagrams</span><span class="zh">4 · 时空图</span></a>
+      <a href="#energy"><span class="en">5 · Relativistic momentum &amp; energy</span><span class="zh">5 · 相对论动量与能量</span></a>
+      <a href="#lab1"><span class="en">Lab 1 · Light clock &amp; γ</span><span class="zh">实验 1 · 光钟与 γ</span></a>
+      <a href="#lab2"><span class="en">Lab 2 · Spacetime diagram</span><span class="zh">实验 2 · 时空图</span></a>
+      <a href="#lab3"><span class="en">Lab 3 · Energy vs speed</span><span class="zh">实验 3 · 能量随速度</span></a>
+      <a href="#lab4"><span class="en">Lab 4 · Muon lifetime (time dilation)</span><span class="zh">实验 4 · μ 子寿命（时间膨胀）</span></a>
+      <a href="#derive"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></a>
+      <a href="#bookex"><span class="en">Book worked examples</span><span class="zh">教材例题精解</span></a>
+      <a href="#exam"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></a>
+      <a href="#practice"><span class="en">Practice questions</span><span class="zh">仿真练习</span></a>
+      <a href="#pastpapers"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></a>
+      <div class="sidefoot">
+        <span class="en">Book §A.5 · pp. 140–175 · HL only<br>4 interactive labs · 7 exam-style questions</span>
+        <span class="zh">教材 §A.5 · 第 140–175 页 · 仅 HL<br>4 个互动实验 · 7 道仿真考题</span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="maincol">
+    <section class="thero">
+      <div class="kicker"><span class="chip acc">A.5</span><span class="chip">HL only</span><span class="en">Space and time are relative</span><span class="zh">时空是相对的</span></div>
+      <h1><span class="en">Relativity</span><span class="zh">相对论</span></h1>
+      <p class="tlead"><span class="en">The speed of light is the same for everyone. Accept that one fact and moving clocks must run slow, moving rulers must shrink, and mass itself is a form of energy.</span><span class="zh">光速对所有人都一样。接受这一个事实，就会推出：运动的钟变慢、运动的尺缩短，而质量本身就是能量。</span></p>
+      <div class="tmeta">
+        <span><i></i><span class="en">Book pp. 140–175</span><span class="zh">教材 p.140–175</span></span>
+        <span><i></i><span class="en">4 labs</span><span class="zh">4 个实验</span></span>
+        <span><i></i><span class="en">6 practice questions</span><span class="zh">6 道练习</span></span>
+        <span><i></i><span class="en">HL only</span><span class="zh">仅 HL</span></span>
+      </div>
+    </section>
+
+    <section class="card" id="postulates">
+      <div class="k"><span class="en">01 · Frames &amp; postulates</span><span class="zh">01 · 参考系与公设</span></div>
+      <h2><span class="en">Two postulates, one shocking consequence</span><span class="zh">两条公设，一个惊人结论</span></h2>
+      <p class="en">An <strong>inertial frame</strong> is one in which Newton's first law holds (non-accelerating, non-rotating). Einstein's special relativity rests on two postulates:</p>
+      <p class="zh"><strong>惯性参考系</strong>是牛顿第一定律成立的参考系（不加速、不转动）。爱因斯坦狭义相对论建立在两条公设上：</p>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">1 · Principle of relativity</span><span class="zh">1 · 相对性原理</span></h4>
+          <p class="en">The laws of physics have the same form in all inertial frames; no experiment can identify an "absolute rest" frame.</p>
+          <p class="zh">在所有惯性系中物理定律形式相同；没有任何实验能找出「绝对静止」的参考系。</p></div>
+        <div class="mini"><h4><span class="en">2 · Constancy of c</span><span class="zh">2 · 光速不变</span></h4>
+          <p class="en">The speed of light in vacuum is $c=3.00\times10^8\ \mathrm{m\,s^{-1}}$ in every inertial frame, independent of source or observer motion.</p>
+          <p class="zh">真空中光速 $c=3.00\times10^8\ \mathrm{m\,s^{-1}}$ 在所有惯性系中都相同，与光源、观察者的运动无关。</p></div>
+      </div>
+      <p class="en">Classical relativity adds velocities like $u'=u-v$. That fails for light and for fast objects: if light moves at $c$ for one observer, it cannot move at $c-v$ for another. The resolution is that <strong>simultaneity itself is relative</strong> — observers moving relative to each other disagree about which events happen at the same time.</p>
+      <p class="zh">经典相对性用 $u'=u-v$ 叠加速度，对光和高速度物体失效：若光对一个观察者是 $c$，对另一个就不能是 $c-v$。出路是<strong>同时性本身是相对的</strong>——相对运动的观察者对「哪些事件同时发生」看法不同。</p>
+      <div class="eq"><span>$$\gamma=\frac{1}{\sqrt{1-\dfrac{v^2}{c^2}}},\qquad \Delta t=\gamma\,\Delta t_0,\qquad L=\frac{L_0}{\gamma}$$</span><span class="tag">Lorentz factor</span></div>
+      <div class="callout"><b><span class="en">Proper means "at rest with the object":</span><span class="zh">「本征」指「与物体一起静止时测的」：</span></b>
+        <span class="en"> Proper time $\Delta t_0$ is measured by a clock at rest in the event's own frame (the single clock on the moving ship). Proper length $L_0$ is measured in the frame where the object is at rest. $\gamma\ge1$, and $\gamma\to\infty$ as $v\to c$.</span>
+        <span class="zh">本征时间 $\Delta t_0$ 由事件自身参考系中的静止钟测得（飞船上那只唯一的钟）。本征长度 $L_0$ 在物体静止的参考系中测得。$\gamma\ge1$，$v\to c$ 时 $\gamma\to\infty$。</span>
+      </div>
+    </section>
+
+    <section class="card" id="dilation">
+      <div class="k"><span class="en">02 · Time dilation</span><span class="zh">02 · 时间膨胀</span></div>
+      <h2><span class="en">Moving clocks tick slowly</span><span class="zh">运动的钟走得慢</span></h2>
+      <p class="en">A clock at rest relative to you runs slowest: proper time $\Delta t_0$. Any observer moving at speed $v$ relative to the clock measures a longer interval $\Delta t=\gamma\Delta t_0$. The effect is symmetric — each observer sees the other's clock slow — and becomes significant only near $c$: at $0.1c$, $\gamma=1.005$; at $0.9c$, $\gamma=2.29$; at $0.99c$, $\gamma=7.09$.</p>
+      <p class="zh">相对你静止的钟走得最慢：本征时间 $\Delta t_0$。相对它以速度 $v$ 运动的观察者测得时间间隔更长 $\Delta t=\gamma\Delta t_0$。效应是对称的——双方都看到对方的钟变慢——且只在接近 $c$ 时显著：$0.1c$ 时 $\gamma=1.005$；$0.9c$ 时 $\gamma=2.29$；$0.99c$ 时 $\gamma=7.09$。</p>
+      <div class="eq"><span>$$\Delta t=\frac{\Delta t_0}{\sqrt{1-v^2/c^2}}=\gamma\Delta t_0$$</span><span class="tag">time dilation</span></div>
+      <div class="okbox"><b><span class="en">Muon proof:</span><span class="zh">μ 子证据：</span></b>
+        <span class="en"> Muons created high in the atmosphere have proper lifetime $\sim2.2\,\mu$s, so even at $c$ they should decay within ~660 m. Fast muons ($v\approx0.98c$, $\gamma\approx5$) reach the ground because in the Earth frame their lifetime is dilated to $\sim11\,\mu$s and they travel several km.</span>
+        <span class="zh">大气高层产生的 μ 子本征寿命约 $2.2\,\mu$s，即使以 $c$ 运动也只能走约 660 m。高速 μ 子（$v\approx0.98c$，$\gamma\approx5$）能到达地面，因为在地球参考系中寿命被拉长到约 $11\,\mu$s，可飞行数公里。</span>
+      </div>
+    </section>
+
+    <section class="card" id="contraction">
+      <div class="k"><span class="en">03 · Length contraction</span><span class="zh">03 · 长度收缩</span></div>
+      <h2><span class="en">Rulers shrink along the direction of motion only</span><span class="zh">尺子只在运动方向上缩短</span></h2>
+      <p class="en">An object's proper length $L_0$ (measured at rest) appears shortened to $L=L_0/\gamma$ to an observer moving relative to it. Dimensions perpendicular to the motion are unaffected. There is no contradiction between time dilation and length contraction: the muon sees the atmosphere contracted, the Earth observer sees the muon's clock dilated — both agree it reaches the ground.</p>
+      <p class="zh">物体在本征参考系中的长度 $L_0$，相对它运动的观察者测得 $L=L_0/\gamma$。垂直于运动方向的尺寸不变。时间膨胀与长度收缩并不矛盾：μ 子看到大气层收缩，地球上看到 μ 子的钟变慢——两者都同意它能到达地面。</p>
+      <div class="eq"><span>$$L=\frac{L_0}{\gamma}=L_0\sqrt{1-\frac{v^2}{c^2}}$$</span><span class="tag">length contraction</span></div>
+      <div class="warnbox"><b><span class="en">Which frame?</span><span class="zh">用哪个参考系？</span></b>
+        <span class="en"> Time dilation and length contraction always compare the proper quantity (same frame as the object) with the quantity measured in a frame relative to which the object moves. Identify that frame before substituting, or the answer will be off by $\gamma$ or $1/\gamma$.</span>
+        <span class="zh">时间膨胀与长度收缩总是把「本征量」（与物体同系）和「相对运动系中测得的量」比较。代入前先判断是哪个参考系，否则答案会差 $\gamma$ 或 $1/\gamma$。</span>
+      </div>
+    </section>
+
+    <section class="card" id="spacetime">
+      <div class="k"><span class="en">04 · Spacetime diagrams</span><span class="zh">04 · 时空图</span></div>
+      <h2><span class="en">Worldlines, light cones and tilted "now"</span><span class="zh">世界线、光锥与倾斜的「现在」</span></h2>
+      <p class="en">Plot position $x$ horizontally and time $ct$ vertically (both in metres). A particle at rest is a vertical worldline; moving at speed $v$ gives slope $c/v$; a light ray is a $45^\circ$ line. A frame $S'$ moving at $v$ relative to $S$ has tilted axes: its $ct'$ axis has slope $c/v$ and its $x'$ axis tilts up by the same amount, so lines of simultaneity in $S'$ are tilted — different observers slice spacetime into "now" differently.</p>
+      <p class="zh">横轴位置 $x$，纵轴 $ct$（都用长度单位）。静止粒子是竖直世界线；速度 $v$ 的斜率为 $c/v$；光线是 $45^\circ$ 线。相对 $S$ 以 $v$ 运动的 $S'$ 系坐标轴倾斜：$ct'$ 轴斜率 $c/v$，$x'$ 轴同样向上倾斜——因此 $S'$ 的同时线倾斜，「现在」这张切片因人而异。</p>
+      <div class="eq"><span>$$x'=\gamma(x-vt),\qquad t'=\gamma\left(t-\frac{vx}{c^2}\right)$$</span><span class="tag">Lorentz transformation</span></div>
+      <p class="small"><span class="en">IB does not require deriving the Lorentz transformation, but being able to read simultaneous events off a tilted spacetime diagram is examinable qualitative AO3.</span><span class="zh">IB 不要求推导洛伦兹变换，但能在一张倾斜的时空图上判断「是否同时」属于可考的定性 AO3。</span></p>
+    </section>
+
+    <section class="card" id="energy">
+      <div class="k"><span class="en">05 · Relativistic momentum &amp; energy</span><span class="zh">05 · 相对论动量与能量</span></div>
+      <h2><span class="en">Mass is energy</span><span class="zh">质量就是能量</span></h2>
+      <p class="en">At relativistic speeds, Newton's $p=mv$ fails. Momentum is $p=\gamma mv$ and total energy is $E=\gamma mc^2$. Even at rest an object has rest energy $E_0=mc^2$; the extra is kinetic energy $E_k=(\gamma-1)mc^2$. The exact relation is $E^2=(pc)^2+(mc^2)^2$.</p>
+      <p class="zh">在相对论速度下，$p=mv$ 失效。动量 $p=\gamma mv$，总能量 $E=\gamma mc^2$。即使静止也有静能 $E_0=mc^2$；多出来的是动能 $E_k=(\gamma-1)mc^2$。严格关系为 $E^2=(pc)^2+(mc^2)^2$。</p>
+      <div class="eq"><span>$$p=\gamma mv,\qquad E=\gamma mc^2,\qquad E_0=mc^2,\qquad E_k=(\gamma-1)mc^2,\qquad E^2=(pc)^2+(mc^2)^2$$</span><span class="tag">relativistic dynamics</span></div>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Low-speed check</span><span class="zh">低速检验</span></h4>
+          <p class="en">For $v\ll c$, $\gamma\approx1+\tfrac12v^2/c^2$, so $E_k\approx\tfrac12mv^2$ — Newton returns.</p>
+          <p class="zh">$v\ll c$ 时 $\gamma\approx1+\tfrac12v^2/c^2$，故 $E_k\approx\tfrac12mv^2$——回到牛顿力学。</p></div>
+        <div class="mini"><h4><span class="en">Why $v&lt;c$ always</span><span class="zh">为何永远 $v&lt;c$</span></h4>
+          <p class="en">As $v\to c$, $\gamma\to\infty$: energy and momentum diverge, so no massive particle can reach or exceed $c$.</p>
+          <p class="zh">$v\to c$ 时 $\gamma\to\infty$：能量与动量发散，任何有质量粒子都无法达到或超过 $c$。</p></div>
+      </div>
+    </section>
+
+    <!-- LAB 1 -->
+    <section class="lab" id="lab1">
+      <div class="labhead">
+        <div class="labnum">01</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Light clock &amp; Lorentz factor</span><span class="zh">互动实验 · 光钟与洛伦兹因子</span></div>
+          <h3><span class="en">Watch the photon path stretch — the diagonal is $\gamma$ times the vertical</span><span class="zh">看光子路径被拉长——斜线是竖直的 $\gamma$ 倍</span></h3>
+          <p><span class="en">In the clock's rest frame (dashed) the photon goes straight up and down. In the lab frame it travels diagonally, so one "tick" takes longer by $\gamma$.</span><span class="zh">在钟的静止系（虚线）里光子垂直往返；在地面系里它走斜线，所以一个「滴答」耗时变为 $\gamma$ 倍。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv1"></canvas>
+          <div class="overlay"><span class="badge amber" id="b1beta">β = 0.60c</span><span class="badge green" id="b1g">γ = 1.250</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$\beta=v/c$</label><input id="l1b" type="range" min="0" max="0.99" step="0.01" value="0.6"><span class="v" id="l1bv">0.60</span></div>
+        <button type="button" class="lbtn amber" id="l1play">❚❚ Pause</button>
+        <button type="button" class="lbtn ghost" id="l1reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$\beta=v/c$</div><div class="rv" id="l1r1">0.600</div></div>
+        <div class="ro accent"><div class="rl">$\gamma=1/\sqrt{1-\beta^2}$</div><div class="rv" id="l1r2">1.250</div></div>
+        <div class="ro"><div class="rl">$\Delta t/\Delta t_0=\gamma$</div><div class="rv" id="l1r3">1.25×</div></div>
+        <div class="ro"><div class="rl">$L/L_0=1/\gamma$</div><div class="rv" id="l1r4">0.800</div></div>
+      </div>
+    </section>
+
+    <!-- LAB 2 -->
+    <section class="lab" id="lab2">
+      <div class="labhead">
+        <div class="labnum">02</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Spacetime diagram</span><span class="zh">互动实验 · 时空图</span></div>
+          <h3><span class="en">Two events simultaneous in S are not simultaneous in S′</span><span class="zh">在 S 系同时的两事件，在 S′ 系不同时</span></h3>
+          <p><span class="en">Events A and B happen at the same time $t=0$ in frame S. Tilt the moving frame S′ with $\beta$ and watch its "now" line rotate.</span><span class="zh">事件 A、B 在 S 系中同时发生（$t=0$）。拖动 $\beta$ 让 S′ 系倾斜，看它的「现在」线如何转动。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv2"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge" id="b2lab">frame S′ moving at +β</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$\beta=v/c$</label><input id="l2b" type="range" min="0" max="0.8" step="0.01" value="0.4"><span class="v" id="l2bv">0.40</span></div>
+        <button type="button" class="lbtn ghost" id="l2reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$\gamma$</div><div class="rv" id="l2g">1.091</div></div>
+        <div class="ro"><div class="rl">$\Delta t$ <span class="en">in S</span><span class="zh">（S 系）</span></div><div class="rv">0.00 <small>m/c</small></div></div>
+        <div class="ro accent"><div class="rl">$\Delta t'=\gamma(\Delta t-\beta\Delta x/c)$</div><div class="rv" id="l2dt">−0.87 <small>m/c</small></div></div>
+        <div class="ro"><div class="rl">$\Delta x'=\gamma\Delta x$</div><div class="rv" id="l2dx">2.18 <small>m</small></div></div>
+      </div>
+    </section>
+
+    <!-- LAB 3 -->
+    <section class="lab" id="lab3">
+      <div class="labhead">
+        <div class="labnum">03</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Energy vs speed</span><span class="zh">互动实验 · 能量随速度</span></div>
+          <h3><span class="en">Why nothing with mass can reach $c$</span><span class="zh">为什么有质量的物体永远达不到 $c$</span></h3>
+          <p><span class="en">The relativistic curve leaves the classical parabola behind and shoots to infinity near $\beta=1$.</span><span class="zh">相对论曲线把经典抛物线甩在身后，并在 $\beta=1$ 附近冲向无穷大。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv3"></canvas>
+          <div class="overlay"><span class="badge amber" id="b3b">β = 0.900</span><span class="badge green" id="b3e">KE = 3.07 MeV</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$\beta=v/c$</label><input id="l3b" type="range" min="0" max="0.999" step="0.001" value="0.9"><span class="v" id="l3bv">0.900</span></div>
+        <div class="ctl"><label><span class="en">particle</span><span class="zh">粒子</span></label><select id="l3p"><option value="0.511">electron 0.511 MeV</option><option value="938.3">proton 938 MeV</option><option value="3727">alpha 3727 MeV</option></select></div>
+        <button type="button" class="lbtn ghost" id="l3reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$\gamma$</div><div class="rv" id="l3g">2.294</div></div>
+        <div class="ro"><div class="rl">$E_k=(\gamma-1)mc^2$</div><div class="rv" id="l3ke">1.16 <small>MeV</small></div></div>
+        <div class="ro"><div class="rl">$E=\gamma mc^2$</div><div class="rv" id="l3E">2.05 <small>MeV</small></div></div>
+        <div class="ro accent"><div class="rl">$pc=\gamma\beta mc^2$</div><div class="rv" id="l3pc">1.79 <small>MeV</small></div></div>
+      </div>
+    </section>
+
+    <section class="lab" id="lab4">
+      <div class="labhead">
+        <div class="labnum">04</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Muon lifetime: time dilation you can count</span><span class="zh">互动实验 · μ 子寿命：数得出来的时间膨胀</span></div>
+          <h3><span class="en">Send a muon beam down from altitude $h$ — how many survive to sea level?</span><span class="zh">从高度 $h$ 射下一束 μ 子——有多少能活着到达海平面？</span></h3>
+          <p><span class="en">Muons are created at altitude $h$ with proper lifetime $\tau_0=2.2\ \mu$s. In the Earth frame their lifetime is $\gamma\tau_0$, so they travel $\gamma\times(0.66\ \text{km})$ at $0.999c$ — far enough to reach the ground. Without dilation almost none would.</span><span class="zh">μ 子在高度 $h$ 产生，固有寿命 $\tau_0=2.2\ \mu$s。在地球参考系寿命为 $\gamma\tau_0$，以 $0.999c$ 可飞 $\gamma\times0.66$ km——足以到达地面；若不考虑膨胀几乎全军覆没。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv4"></canvas>
+          <div class="overlay"><span class="badge amber" id="b4b">β = 0.990c</span><span class="badge green" id="b4g">γ = 7.09</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$h$ / km</label><input id="l4h" type="range" min="2" max="15" step="0.5" value="10"><span class="v" id="l4hv">10.0</span></div>
+        <div class="ctl"><label>$\beta=v/c$</label><input id="l4b" type="range" min="0.90" max="0.999" step="0.001" value="0.990"><span class="v" id="l4bv">0.990</span></div>
+        <button type="button" class="lbtn amber" id="l4run">▶ <span class="en">Send beam</span><span class="zh">发射 μ 子束</span></button>
+        <button type="button" class="lbtn ghost" id="l4reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">$\gamma$</span><span class="zh">洛伦兹因子 $\gamma$</span></div><div class="rv" id="l4G">7.09</div></div>
+        <div class="ro"><div class="rl"><span class="en">Earth-frame lifetime $\gamma\tau_0$</span><span class="zh">地面系寿命 $\gamma\tau_0$</span></div><div class="rv" id="l4tl">15.6 <small>µs</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Mean range $\beta c\gamma\tau_0$</span><span class="zh">平均射程 $\beta c\gamma\tau_0$</span></div><div class="rv" id="l4L">4.66 <small>km</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">Survival to ground</span><span class="zh">到达地面比例</span></div><div class="rv" id="l4S">11.7 <small>%</small></div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> with random decay, the fraction surviving distance $h$ is $e^{-h/\beta c\gamma\tau_0}$. At $h=10$ km and $\beta=0.990$ the classical range $\beta c\tau_0=0.66$ km would predict $e^{-15.2}\approx2.5\times10^{-7}$ — essentially zero — yet about 1 in 9 arrives. <b>Try:</b> raise $\beta$ to 0.999 and watch $\gamma$, the range and the survival fraction jump.</span><span class="zh"><b>实验逻辑：</b>随机衰变下，飞过 $h$ 仍存活的比例为 $e^{-h/\beta c\gamma\tau_0}$。$h=10$ km、$\beta=0.990$ 时，经典射程 $\beta c\tau_0=0.66$ km 预言 $e^{-15.2}\approx2.5\times10^{-7}$（几乎为零），实际约九分之一能到达。<b>试试：</b>把 $\beta$ 调到 0.999，看 $\gamma$、射程与存活率一起跃升。</span></div>
+    </section>
+
+    <section class="card" id="derive">
+      <div class="k"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></div>
+      <h2><span class="en">Light clock → time dilation, length contraction and $E=\gamma mc^2$</span><span class="zh">光钟 → 时间膨胀、长度收缩与 $E=\gamma mc^2$</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Derivation, line by line</span><span class="zh">逐步推导</span></h4><ol><li><span class="en">Proper time $\Delta t_0$: light bounces between mirrors distance $d$ apart, $\Delta t_0=2d/c$.</span><span class="zh">固有时间 $\Delta t_0$：光在两镜间往返，$\Delta t_0=2d/c$。</span></li><li><span class="en">If the clock moves at $v$, the same two events are seen by a stationary observer along a longer path $2\sqrt{d^2+(v\Delta t/2)^2}=c\Delta t$.</span><span class="zh">若光钟以 $v$ 运动，静止观察者看到光走更长路径 $2\sqrt{d^2+(v\Delta t/2)^2}=c\Delta t$。</span></li><li><span class="en">Squaring and solving: $\Delta t=\Delta t_0/\sqrt{1-v^2/c^2}=\gamma\Delta t_0$ with $\gamma=1/\sqrt{1-v^2/c^2}$.</span><span class="zh">平方解得 $\Delta t=\gamma\Delta t_0$，$\gamma=1/\sqrt{1-v^2/c^2}$。</span></li><li><span class="en">Length contraction follows from timing a moving rod: $L=L_0/\gamma$; relativistic energy is $E=\gamma mc^2$, rest energy $E_0=mc^2$, kinetic energy $(\gamma-1)mc^2$.</span><span class="zh">测运动杆长度得 $L=L_0/\gamma$；相对论能量 $E=\gamma mc^2$，静能 $E_0=mc^2$，动能 $(\gamma-1)mc^2$。</span></li></ol></div>
+        <div class="mini"><h4><span class="en">Using the formulas &amp; avoiding slips</span><span class="zh">公式用法与易错点</span></h4><ul><li><span class="en">Proper time is measured by the clock <em>present at both events</em>; proper length by an observer <em>at rest with the object</em>.</span><span class="zh">固有时间由<em>同时经过两事件</em>的钟测量；固有长度由<em>相对物体静止</em>的观察者测量。</span></li><li><span class="en">Time dilation: $\Delta t\ge\Delta t_0$; length contraction: $L\le L_0$; $\gamma\ge1$ and $\gamma\to1$ as $v\ll c$.</span><span class="zh">时间膨胀 $\Delta t\ge\Delta t_0$；长度收缩 $L\le L_0$；$\gamma\ge1$，$v\ll c$ 时 $\gamma\to1$。</span></li><li><span class="en">At $v=0.8c$, $\gamma=1/\sqrt{1-0.64}=1.67$; at $v=0$, $\gamma=1$. Never set $\gamma=v/c$.</span><span class="zh">$v=0.8c$ 时 $\gamma=1/\sqrt{0.36}=1.67$；$v=0$ 时 $\gamma=1$。不要把 $\gamma$ 写成 $v/c$。</span></li><li><span class="en">A relativistic particle's $E$ includes rest energy; in $E^2=p^2c^2+m^2c^4$ and $E=\gamma mc^2$, $pc$ has units J when $p$ in kg m s⁻¹.</span><span class="zh">相对论粒子能量含静能；$E^2=p^2c^2+m^2c^4$，$E=\gamma mc^2$，$p$ 用 kg m s⁻¹ 时 $pc$ 为 J。</span></li></ul></div>
+      </div>
+      <div class="eq"><span>$$\gamma=\frac{1}{\sqrt{1-v^2/c^2}},\quad \Delta t=\gamma\Delta t_0,\quad L=\frac{L_0}{\gamma},\quad E=\gamma mc^2,\quad E_k=(\gamma-1)mc^2,\quad E^2=p^2c^2+m^2c^4$$</span><span class="tag">derivation chain</span></div>
+      <p><span class="en">Two quick checks — cover the answer, solve, then compare.</span><span class="zh">两道即时自检——先遮住答案自己算，再对照。</span></p>
+      <div class="qlist"><div class="q"><div class="qhead"><span class="qno">C1</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A spaceship passes Earth at $v=0.80c$. Its rest length is 100 m and a clock on board ticks 1.0 s between beeps. Find its length and the time between beeps measured on Earth.</span><span class="zh">飞船以 $v=0.80c$ 掠过地球，静止长 100 m，船上钟两次鸣响间隔 1.0 s。求地球测得长度与时间间隔。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$\gamma=1.67$; $L=100/1.67=60$ m; $\Delta t=1.67(1.0)=1.67$ s.</span><span class="zh">$\gamma=1.67$；$L=60$ m；$\Delta t=1.67$ s。</span></p></div></details></div><div class="q"><div class="qhead"><span class="qno">C2</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">Find the total energy and kinetic energy of an electron moving at $0.60c$ ($m_ec^2=0.511$ MeV).</span><span class="zh">求以 $0.60c$ 运动的电子的总能量与动能（$m_ec^2=0.511$ MeV）。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$\gamma=1/\sqrt{1-0.36}=1.25$; $E=1.25(0.511)=0.639$ MeV; $E_k=E-mc^2=0.128$ MeV.</span><span class="zh">$\gamma=1.25$；$E=0.639$ MeV；$E_k=0.128$ MeV。</span></p></div></details></div></div>
+    </section>
+
+        <section class="card bookex" id="bookex">
+      <div class="k"><span class="en">Allum · Worked examples</span><span class="zh">教材例题</span></div>
+      <h2><span class="en">The book's own worked examples</span><span class="zh">书中例题原解</span></h2>
+      <p><span class="en">Selected HL worked examples from <em>Physics for the IB Diploma</em> (Allum, 3rd ed.) — how Galilean relativity fails, Lorentz-transforming and event, and the symmetry of time dilation.</span><span class="zh">《Physics for the IB Diploma》（Allum，第 3 版）本节 HL 精选例题——伽利略相对论的局限、事件的洛伦兹变换、时间膨胀的对称性。</span></p>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example A5.3</span><span class="bexpage">p. 146</span></div>
+        <div class="bexq">
+          <p><span class="en">In deep space, rocket A leaves a space-station with a constant velocity of $300$ m s⁻¹. At the same time rocket B travels in the same direction with a constant velocity of $200$ m s⁻¹.</span><span class="zh">深空中飞船 A 以 $300$ m s⁻¹ 的恒定速度离开空间站；同时飞船 B 沿同方向以 $200$ m s⁻¹ 匀速飞行。</span></p>
+          <p><span class="en"><b>a</b> Calculate the distance between rocket A and the space-station after one hour. <b>b</b> According to an observer in rocket B, what is the distance to rocket A after one hour? <b>c</b> In rocket B's reference frame, determine how fast an observer would measure the speed of rocket A.</span><span class="zh"><b>a</b> 求一小时后飞船 A 与空间站的距离。<b>b</b> 在飞船 B 中的观察者看，一小时后 A 距 B 多远？<b>c</b> 在 B 参考系中，观察者测得 A 的速率是多少？</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $x=ut$ where $t=1\times60\times60=3600$ s: $x=300\times3600=1.08\times10^6$ m</p>
+          <p><span class="part">b</span> $x'=x-vt=1.08\times10^6-(200\times3600)=3.6\times10^5$ m</p>
+          <p><span class="part">c</span> $u'=u-v=300-200=100$ m s⁻¹</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">These are Galilean transformations: $x'=x-vt$, $u'=u-v$. They work for everyday speeds, but fail for light — which is the door into special relativity.</span><span class="zh">这是伽利略变换：$x'=x-vt$、$u'=u-v$。日常速度成立，但对光失效——这是通向狭义相对论的门。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example A5.6</span><span class="bexpage">p. 152</span></div>
+        <div class="bexq">
+          <p><span class="en">One observer records an event at $x=250$ m and $t=1.7\times10^{-6}$ s. Determine the coordinates of this event as recorded by a second observer travelling at $0.75c$ to the right according to the first observer. Assume the frames of reference were coincident at $t=0$.</span><span class="zh">一观察者记录某事件发生于 $x=250$ m、$t=1.7\times10^{-6}$ s。求相对第一观察者以 $0.75c$ 向右运动的第二观察者所记录的事件坐标。设 $t=0$ 时两参考系原点重合。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p>$\gamma=\dfrac{1}{\sqrt{1-\dfrac{v^2}{c^2}}}=\dfrac{1}{\sqrt{1-0.75^2}}=1.51$</p>
+          <p>$x'=\gamma(x-vt)=1.51\times(250-[0.75\times(3.00\times10^8)]\times1.7\times10^{-6})=-200$ m</p>
+          <p>$t'=\gamma\left(t-\dfrac{vx}{c^2}\right)=1.51\times\left(1.7\times10^{-6}-\dfrac{0.75\times(3.00\times10^8)\times250}{(3.00\times10^8)^2}\right)=1.6\times10^{-6}$ s</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Transformation of an <em>event</em> needs both equations: space and time mix through $vt$ and $vx/c^2$. Negative $x'$ simply means the event lies behind the moving origin.</span><span class="zh">变换一个<em>事件</em>要同时用两式：空间与时间通过 $vt$ 和 $vx/c^2$ 混合。$x'$ 为负只表示事件落在运动原点后方。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example A5.10</span><span class="bexpage">p. 159</span></div>
+        <div class="bexq">
+          <p><span class="en">Imagine that a rocket is travelling at $2.0\times10^8$ m s⁻¹ away from Earth. <b>a</b> The rocket carries a clock which ticks once every second. Calculate the time interval between ticks of the clock as observed on Earth. <b>b</b> How would your answer change if the clock was on Earth and observed from the rocket?</span><span class="zh">火箭以 $2.0\times10^8$ m s⁻¹ 远离地球。<b>a</b> 火箭上的钟每秒滴答一次，求地球上观测到的两次滴答时间间隔。<b>b</b> 若钟在地球上、从火箭观测，答案如何变化？</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $\Delta t'=\gamma\Delta t$, with $\gamma=\dfrac{1}{\sqrt{1-\dfrac{v^2}{c^2}}}=1.7$</p>
+          <p>$\Delta t'=\gamma\Delta t=1.7\times1.0=1.7$ s</p>
+          <p><span class="en">So $1.0$ s on the rocket corresponds to $1.7$ s on Earth.</span><span class="zh">火箭上的 $1.0$ s 对应地球上的 $1.7$ s。</span></p>
+          <p><span class="part">b</span> <span class="en">The situation is symmetrical: $1.0$ s on Earth corresponds to $1.7$ s on the rocket.</span><span class="zh">情形是对称的：地球上的 $1.0$ s 对应火箭上的 $1.7$ s。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Proper time $\Delta t_0$ is measured in the frame where the two events happen at the <em>same place</em> — here the rocket clock. Every other frame measures $\gamma\Delta t_0 > \Delta t_0$. No frame is privileged: each sees the other's clock slow.</span><span class="zh">固有时间 $\Delta t_0$ 是在两事件发生于<em>同一地点</em>的参考系中测得——本题是火箭上的钟。其他参考系都测得 $\gamma\Delta t_0 > \Delta t_0$。没有哪个参考系特殊：双方都看对方的钟变慢。</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="exam">
+      <div class="k"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></div>
+      <h2><span class="en">Relativity on IB papers</span><span class="zh">IB 相对论题得分要点</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Say / write exactly</span><span class="zh">必须写出的点</span></h4>
+          <ol>
+            <li class="en">"Proper time is measured in the frame where the two events occur at the same place."</li>
+            <li class="en">"The speed of light is the same in all inertial frames."</li>
+            <li class="en">"Simultaneity is relative: events simultaneous in one frame may not be in another."</li>
+            <li class="en">"Total energy includes rest energy $mc^2$; kinetic energy is $(\gamma-1)mc^2$."</li>
+          </ol>
+          <ol class="zh">
+            <li>「本征时间是在两事件发生于同一地点的参考系中测得的。」</li>
+            <li>「光速在所有惯性系中相同。」</li>
+            <li>「同时性是相对的：在一个系同时的事件在另一系未必同时。」</li>
+            <li>「总能量包含静能 $mc^2$；动能是 $(\gamma-1)mc^2$。」</li>
+          </ol></div>
+        <div class="mini"><h4><span class="en">Traps</span><span class="zh">陷阱</span></h4>
+          <ol>
+            <li class="en">Multiplying by $\gamma$ when you should divide (watch whether the given time is proper).</li>
+            <li class="en">Using $E_k=\tfrac12mv^2$ for electrons at MeV energies.</li>
+            <li class="en">Saying the muon "feels" time dilation — it is the comparison of frames, not a biological effect.</li>
+            <li class="en">Forgetting $1\ \mathrm{eV}=1.6\times10^{-19}$ J or $c^2=9\times10^{16}$ m² s⁻².</li>
+            <li class="en">Claiming lengths perpendicular to motion contract too.</li>
+          </ol>
+          <ol class="zh">
+            <li>该除 $\gamma$ 时却乘了 $\gamma$（先判断所给时间是否本征）。</li>
+            <li>对 MeV 量级电子仍用 $E_k=\tfrac12mv^2$。</li>
+            <li>说 μ 子「感觉到」时间膨胀——这是参考系比较，不是生理效应。</li>
+            <li>忘记 $1\ \mathrm{eV}=1.6\times10^{-19}$ J 或 $c^2=9\times10^{16}$ m² s⁻²。</li>
+            <li>认为垂直于运动方向的长度也会收缩。</li>
+          </ol></div>
+      </div>
+      <div class="eq"><span>$$\beta=\frac vc,\qquad \gamma=\frac{1}{\sqrt{1-\beta^2}},\qquad \Delta t=\gamma\Delta t_0,\qquad L=\frac{L_0}{\gamma},\qquad E_k=(\gamma-1)mc^2$$</span><span class="tag">formula bank</span></div>
+    </section>
+
+    <section class="card" id="practice">
+      <div class="k"><span class="en">Practice</span><span class="zh">仿真练习</span></div>
+      <h2><span class="en">Six HL exam-style questions with full solutions</span><span class="zh">六道 HL 仿真题（含完整解答与评分点）</span></h2>
+      <div class="qlist">
+        <div class="q">
+          <div class="qhead"><span class="qno">Q1</span><span class="qtag">MCQ · 1 mark</span><span class="qtag ao">AO1</span></div>
+          <div class="qtext">
+            <p class="en">A spaceship passes Earth at 0.80c. What is the Lorentz factor $\gamma$?</p>
+            <p class="zh">飞船以 0.80c 掠过地球，洛伦兹因子 $\gamma$ 是多少？</p>
+            <ul class="choices"><li><b>A</b> 1.25</li><li><b>B</b> 1.67</li><li><b>C</b> 2.00</li><li><b>D</b> 5.00</li></ul>
+          </div>
+          <details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary>
+            <div class="solbody"><p><span class="ansline">Ans B</span></p>
+              <p class="en">$\gamma=1/\sqrt{1-0.8^2}=1/\sqrt{0.36}=1/0.6=1.667$.</p>
+              <p class="zh">$\gamma=1/\sqrt{1-0.64}=1/0.6=1.67$。</p></div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q2</span><span class="qtag">Time dilation · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A muon created in the upper atmosphere travels at 0.98c relative to Earth. Its proper lifetime is 2.2 μs. (a) Calculate its lifetime as measured on Earth. (b) Determine the distance it travels in the Earth frame.</p>
+            <p class="zh">高层大气产生的 μ 子相对地球以 0.98c 运动，本征寿命 2.2 μs。(a) 求地球测得的寿命；(b) 求它在地球参考系中飞行的距离。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $\gamma=1/\sqrt{1-0.98^2}=5.03$; $\Delta t=5.03(2.2)=11.1\ \mu$s.</p>
+              <p class="en">(b) $d=v\Delta t=0.98(3.00\times10^8)(11.1\times10^{-6})=3.26\times10^3$ m ≈ 3.3 km.</p>
+              <p class="zh">(a) $\gamma=5.03$，$\Delta t=5.03\times2.2=11.1\ \mu$s。</p>
+              <p class="zh">(b) $d=0.98\times3.00\times10^8\times11.1\times10^{-6}=3.26\times10^3$ m ≈ 3.3 km。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q3</span><span class="qtag">Length contraction · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A rocket has proper length 120 m. It flies past Earth at 0.60c along the direction of its length. (a) Determine its length measured by an Earth observer. (b) The rocket pilot measures the distance from Earth to the Moon as 360 km. Calculate the proper Earth–Moon distance.</p>
+            <p class="zh">火箭本征长度 120 m，以 0.60c 沿长度方向掠过地球。(a) 求地球观察者测得的火箭长度；(b) 火箭驾驶员测得地球到月球距离为 360 km，求地月本征距离。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $\gamma=1.25$; $L=L_0/\gamma=120/1.25=96$ m.</p>
+              <p class="en">(b) For the pilot the Earth–Moon distance is contracted (the Moon moves at 0.60c relative to the rocket), so $L_0=\gamma L=1.25(360)=450$ km.</p>
+              <p class="zh">(a) $\gamma=1.25$，$L=120/1.25=96$ m。</p>
+              <p class="zh">(b) 对驾驶员而言地月距离是收缩后的，故 $L_0=1.25\times360=450$ km。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q4</span><span class="qtag">Spacetime · 4 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext">
+            <p class="en">In frame S, event A occurs at $x=-1.0$ m, $t=0$ and event B at $x=+1.0$ m, $t=0$. Frame S′ moves at 0.60c in the +x direction relative to S. Determine the time interval $\Delta t'=t'_B-t'_A$ in S′ and state which event occurs first in S′.</p>
+            <p class="zh">在 S 系中，事件 A 位于 $x=-1.0$ m、$t=0$，事件 B 位于 $x=+1.0$ m、$t=0$。S′ 相对 S 以 0.60c 沿 +x 运动。求 S′ 系中时间间隔 $\Delta t'=t'_B-t'_A$，并指出哪个事件先发生。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">$\Delta t'=\gamma(\Delta t-\beta\Delta x/c)=1.25(0-0.60(2.0)/3.00\times10^8)=-5.0\times10^{-9}$ s.</p>
+              <p class="en">$\Delta t'&lt;0$ means $t'_B&lt;t'_A$: event B occurs before event A in S′ — simultaneity is not absolute.</p>
+              <p class="zh">$\Delta t'=\gamma(0-\beta\Delta x/c)=1.25(-0.60\times2.0/3.00\times10^8)=-5.0\times10^{-9}$ s。</p>
+              <p class="zh">$\Delta t'&lt;0$ 说明 $t'_B&lt;t'_A$：在 S′ 中事件 B 先发生——同时性是相对的。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q5</span><span class="qtag">Relativistic energy · 5 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">An electron (rest energy 0.511 MeV) is accelerated to 0.95c. Determine (a) its kinetic energy in MeV, (b) its total energy, (c) its momentum $pc$ in MeV.</p>
+            <p class="zh">电子（静能 0.511 MeV）被加速到 0.95c。求 (a) 动能（MeV）；(b) 总能量；(c) 动量 $pc$（MeV）。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $\gamma=1/\sqrt{1-0.95^2}=3.203$; $E_k=(\gamma-1)mc^2=2.203(0.511)=1.13$ MeV.</p>
+              <p class="en">(b) $E=\gamma mc^2=3.203(0.511)=1.64$ MeV.</p>
+              <p class="en">(c) $pc=\gamma\beta mc^2=3.203(0.95)(0.511)=1.55$ MeV (check: $\sqrt{1.64^2-0.511^2}=1.56$).</p>
+              <p class="zh">(a) $\gamma=3.203$，$E_k=2.203\times0.511=1.13$ MeV；(b) $E=1.64$ MeV；(c) $pc=1.55$ MeV（校验 $\sqrt{1.64^2-0.511^2}=1.56$）。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q6</span><span class="qtag">Explain · 4 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext">
+            <p class="en">A student says: "If I travel at 0.9c away from Earth for 1 year of my own time, I will be moving faster than light relative to Earth." Use the postulates of special relativity to explain what is wrong with this statement.</p>
+            <p class="zh">某学生说：「如果我以 0.9c 离开地球飞行 1 年（我自己的时间），那我相对地球就超过光速了。」用狭义相对论公设指出这句话错在哪里。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">The speed of light in vacuum is $c$ in every inertial frame. Adding velocities classically ($u'=u+v$) is not valid; relativistic velocity addition always gives a result below $c$. The student's 1 year is proper time; an Earth observer measures $\Delta t=\gamma(1\ \mathrm{yr})=2.29$ yr, so the Earth-frame distance travelled is $0.9c\times2.29\ \mathrm{yr}\approx2.06$ light-years, and the speed measured by Earth is still 0.9c &lt; c. No object with mass can reach c because $\gamma\to\infty$ would require infinite energy.</p>
+              <p class="zh">真空中光速在所有惯性系中都是 $c$。经典速度叠加 $u'=u+v$ 不成立；相对论速度叠加结果永远小于 $c$。学生说的 1 年是本征时间，地球测得 $\Delta t=\gamma(1\ \mathrm{yr})=2.29$ yr，地球系中飞行距离约 $0.9c\times2.29\ \mathrm{yr}=2.06$ 光年，地球测得其速度仍是 0.9c &lt; c。有质量的物体无法达到 c，因为那需要无穷大的能量（$\gamma\to\infty$）。</p>
+            </div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="pastpapers">
+      <div class="k"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></div>
+      <h2><span class="en">Real IB questions on relativity (HL)</span><span class="zh">相对论真题（HL）</span></h2>
+      <p class="en">New-syllabus questions from the 2025–2026 papers. Click a row to preview the original question-paper PDF right here (full-screen viewer, with a new-tab link inside).</p>
+      <p class="zh">取自 2025–2026 新大纲试卷，点击任意一行即在页面内全屏预览原卷 PDF（查看器右上角也可新标签打开）。</p>
+      <div class="pplist">
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ2 · Q9</span><span class="mk">1 mark</span><span class="ans">Ans B</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">9. An external observer sees spaceship X, travelling at 0.80c, approach and overtake another spaceship Y, travelling at 0.60c. Which line is correct?…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q10</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">10. An observer X measures the proper time interval between events P and Q. What must be true about this scenario? A. Observer X is at rest. B.…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A HL TZ1 · Q8</span><span class="mk">1 mark</span><span class="ans">Ans D</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">8. A muon of proper lifetime t is produced in the high atmosphere and travels towards Earth at a relativistic speed v. What is the distance travelled…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A HL TZ1 · Q9</span><span class="mk">1 mark</span><span class="ans">Ans D</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">9. The space–time diagram shows coordinate axes of inertial reference frames S (x , ct ) and S′(x′ , ct ′). Event X occurs at t = 1 s according to…</span></a>
+<a class="pp" href="../papers/2026-05_P2_HL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P2 HL TZ2 · Q5</span><span class="mk">6 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">5. Events A and B are shown in a space–time diagram drawn for a frame of reference F. Events A and B are 4 km apart, as measured in F. ct / km 3 B 2…</span></a>
+<a class="pp" href="../papers/2025-05_P2_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2025-05</span><span class="code">P2 HL TZ3 · Q2</span><span class="mk">5 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">2. The spacetime diagram shows the x, ct axes for an observer on the ground. The ct ′ axis for a passenger on a train moving relative to the observer…</span></a>
+      </div>
+    </section>
+
+    <nav class="pagenav" id="pagenav"><!-- PAGENAV:START -->
+<a class="pv" href="a4-rigid-body-mechanics.html"><small>← Previous · 上一节</small><span class="en">§A.4 Rigid body mechanics</span><span class="zh">§A.4 刚体力学</span></a>
+<a class="pv home" href="../index.html">Contents · 目录</a>
+<a class="pv next" href="b1-thermal-energy-transfers.html"><small>Next · 下一节 →</small><span class="en">§B.1 Thermal energy transfers</span><span class="zh">§B.1 热能传递</span></a>
+<!-- PAGENAV:END --></nav>
+  </main>
+</div>
+
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../assets/ibphys.js"></script>
+<script>
+IBPInitTopic();
+
+/* ===== LAB 1 · Light clock & gamma ===== */
+(function(){
+  var cv=document.getElementById('cv1'), $=function(id){return document.getElementById(id)};
+  var bEl=$('l1b');
+  var W=820, H=420;
+  var st={phase:0, playing:true, raf:0, last:0};
+  function gamma(b){return 1/Math.sqrt(1-b*b);}
+  function update(){
+    var b=+bEl.value, g=gamma(b);
+    $('l1bv').textContent=b.toFixed(2);
+    $('l1r1').textContent=b.toFixed(3);
+    $('l1r2').textContent=g.toFixed(3);
+    $('l1r3').textContent=g.toFixed(2)+'×';
+    $('l1r4').textContent=(1/g).toFixed(3);
+    $('b1beta').textContent='β = '+b.toFixed(2)+'c';
+    $('b1g').textContent='γ = '+g.toFixed(3);
+    $('l1play').textContent = st.playing ? '❚❚ '+IBP.t('Pause','暂停') : '▶ '+IBP.t('Play','播放');
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var b=+bEl.value, g=gamma(b);
+    var ox=110, plateW=360, topY=98, botY=282, h=botY-topY;
+    // clock plates
+    for(var i=0;i<2;i++){
+      var py=i?botY:topY;
+      var gr=c.createLinearGradient(ox,py,ox+plateW,py); gr.addColorStop(0,'rgba(148,163,184,.25)'); gr.addColorStop(.5,'rgba(226,232,240,.65)'); gr.addColorStop(1,'rgba(148,163,184,.25)');
+      c.fillStyle=gr; c.beginPath(); c.roundRect(ox,py-6,plateW,12,6); c.fill();
+      // tick mirror surface
+      c.strokeStyle='rgba(56,189,248,.55)'; c.lineWidth=2; c.beginPath(); c.moveTo(ox+6, py+(i? -6:6)); c.lineTo(ox+plateW-6, py+(i?-6:6)); c.stroke();
+    }
+    IBP.label(c,IBP.t('top mirror','上反射镜'),ox+plateW+8,topY,{color:'#94a3b8',size:11});
+    IBP.label(c,IBP.t('bottom mirror','下反射镜'),ox+plateW+8,botY,{color:'#94a3b8',size:11});
+    // rest path (vertical dashed)
+    var restX=ox+44;
+    c.save(); c.setLineDash([5,5]); c.strokeStyle='rgba(226,232,240,.32)'; c.lineWidth=1.6; c.beginPath(); c.moveTo(restX,botY-6); c.lineTo(restX,topY+6); c.stroke(); c.restore();
+    IBP.label(c,IBP.t('rest frame: vertical, Δt₀','静止系：竖直，Δt₀'),restX-6,topY-26,{color:'#94a3b8',size:11});
+    // moving path: each half trip shifts by dx = b*g*h (pt)
+    var dx=b*g*h;
+    var maxSeg=Math.floor((plateW-80)/Math.max(dx,0.001));
+    // find current segment; wrap horizontally within plates
+    var segLen=Math.hypot(dx,h);
+    var totalSegs=2*Math.max(1, Math.min(maxSeg, 7));
+    var pos=(st.phase%totalSegs), seg=Math.floor(pos), f=pos-seg;
+    // determine x start of each vertex: x_k = restX + (k+1)*dx*(if moving) : zigzag between bottom/top
+    // clamp: compute path vertices
+    var pts=[]; var x=restX;
+    var maxX=ox+plateW-34;
+    var nVert=0;
+    while(x<=maxX && nVert<30){ pts.push({x:x, y: (nVert%2===0)?botY-6:topY+6}); x+=dx; nVert++; }
+    if(pts.length<2){ pts=[{x:restX,y:botY-6},{x:restX+Math.max(4,dx),y:topY+6}]; }
+    // draw full moving path to current
+    c.strokeStyle='rgba(251,191,36,.35)'; c.lineWidth=1.6; c.beginPath();
+    for(var i=0;i<pts.length;i++){ if(i===0)c.moveTo(pts[i].x,pts[i].y); else c.lineTo(pts[i].x,pts[i].y); } c.stroke();
+    // highlight current pulse
+    var segIdx=Math.floor(st.phase)%(pts.length-1);
+    var fseg=st.phase-Math.floor(st.phase);
+    var A=pts[segIdx], B=pts[segIdx+1];
+    var phx=A.x+(B.x-A.x)*fseg, phy=A.y+(B.y-A.y)*fseg;
+    c.strokeStyle='#fbbf24'; c.lineWidth=3; c.beginPath(); c.moveTo(pts[0].x,pts[0].y);
+    for(var i=1;i<=segIdx;i++) c.lineTo(pts[i].x,pts[i].y);
+    c.lineTo(phx,phy); c.stroke();
+    // photon glow
+    c.fillStyle='rgba(251,191,36,.25)'; c.beginPath(); c.arc(phx,phy,13,0,6.3); c.fill();
+    c.fillStyle='#fde68a'; c.beginPath(); c.arc(phx,phy,6.5,0,6.3); c.fill();
+    // right panel: length contraction bars
+    var px=560;
+    c.fillStyle='rgba(255,255,255,.03)'; c.strokeStyle='rgba(148,163,184,.2)'; c.beginPath(); c.roundRect(px-22,62,238,270,14); c.fill(); c.stroke();
+    c.fillStyle='#e2e8f0'; c.font='700 12.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top'; c.fillText(IBP.t('Length contraction','长度收缩'), px, 74);
+    var barW=190;
+    c.fillStyle='#94a3b8'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.fillText('L₀ = 1.00', px, 110);
+    c.fillStyle='rgba(56,189,248,.85)'; c.beginPath(); c.roundRect(px,128,barW,14,6); c.fill();
+    c.fillStyle='#94a3b8'; c.fillText('L = L₀/γ = '+(1/g).toFixed(3), px, 164);
+    c.fillStyle='rgba(251,191,36,.85)'; c.beginPath(); c.roundRect(px,182,Math.max(3,barW/g),14,6); c.fill();
+    // gamma curve mini
+    var gx0=px+12, gy0=386, gx1=px+196, gy1=236;
+    c.strokeStyle='rgba(226,232,240,.45)'; c.lineWidth=1.4; c.beginPath(); c.moveTo(gx0,gy1); c.lineTo(gx0,gy0); c.lineTo(gx1,gy0); c.stroke();
+    c.fillStyle='#8ea0bd'; c.textAlign='right'; c.textBaseline='middle'; c.font='10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.fillText('γ', gx0-4, gy1); c.textAlign='center'; c.textBaseline='top'; c.fillText('β', gx1, gy0+4);
+    c.strokeStyle='#6ee7b7'; c.lineWidth=2.2; c.beginPath();
+    for(var k=0;k<=80;k++){ var bb=0.98*k/80, gg=1/Math.sqrt(1-bb*bb); var yy=gy0-(Math.min(gg,5)-1)/4*(gy0-gy1); var xx=gx0+bb*(gx1-gx0); if(k===0)c.moveTo(xx,yy); else c.lineTo(xx,yy); } c.stroke();
+    var mxx=gx0+b*(gx1-gx0), myy=gy0-(Math.min(g,5)-1)/4*(gy0-gy1);
+    c.fillStyle='#fde68a'; c.beginPath(); c.arc(mxx,Math.max(gy1,myy),4.5,0,6.3); c.fill();
+    // bottom note
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText(IBP.t('Moving clock frame (lab view): the photon path is diagonal, length γ×h, so one tick lasts γ× longer.','运动钟（地面视角）：光子走斜线，长度为 γ×h，因此一个滴答耗时变为 γ 倍。'), 62, H-26);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(ts){
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    if(st.playing){
+      var b=+bEl.value; st.phase+=dt*(0.5+0.9*(1-b)); // cycles per second
+      redraw();
+    }
+    st.raf=requestAnimationFrame(tick);
+  }
+  $('l1play').addEventListener('click',function(){st.playing=!st.playing; st.last=0; update();});
+  bEl.addEventListener('input',function(){update(); redraw();});
+  $('l1reset').addEventListener('click',function(){bEl.value=0.6; st.phase=0; st.playing=true; update(); redraw();});
+  IBP.onLang(function(){update(); redraw();});
+  update();
+  st.raf=requestAnimationFrame(tick);
+})();
+
+/* ===== LAB 2 · Spacetime diagram ===== */
+(function(){
+  var cv=document.getElementById('cv2'), $=function(id){return document.getElementById(id)};
+  var bEl=$('l2b');
+  var W=820, H=430, CX=410, CY=218, SC=82;
+  function P(){return {b:+bEl.value};}
+  function update(){
+    var b=+bEl.value, g=1/Math.sqrt(1-b*b);
+    $('l2bv').textContent=b.toFixed(2);
+    $('l2g').textContent=g.toFixed(3);
+    $('l2dt').innerHTML=(-g*b*2).toFixed(2)+' <small>m/c</small>';
+    $('l2dx').innerHTML=(g*2).toFixed(2)+' <small>m</small>';
+    $('b2lab').textContent='frame S′ moving at +'+b.toFixed(2)+'c';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var b=+bEl.value, g=1/Math.sqrt(1-b*b);
+    // grid axes
+    c.strokeStyle='rgba(148,163,184,.16)'; c.lineWidth=1;
+    for(var k=-4;k<=4;k++){
+      c.beginPath(); c.moveTo(CX+k*SC,CY-190); c.lineTo(CX+k*SC,CY+190); c.moveTo(CX-390,CY-k*SC); c.lineTo(CX+390,CY-k*SC); c.stroke();
+    }
+    c.strokeStyle='rgba(226,232,240,.55)'; c.lineWidth=1.8; c.beginPath(); c.moveTo(CX-370,CY); c.lineTo(CX+370,CY); c.moveTo(CX,CY+190); c.lineTo(CX,CY-190); c.stroke();
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='top';
+    c.fillText('x / m', CX+368, CY+8); c.textAlign='left'; c.fillText('ct / m', CX+8, CY-188);
+    // light cone
+    c.save(); c.setLineDash([6,6]); c.strokeStyle='rgba(251,191,36,.55)'; c.lineWidth=1.6;
+    c.beginPath(); c.moveTo(CX-160,CY+160); c.lineTo(CX+160,CY-160); c.moveTo(CX-160,CY-160); c.lineTo(CX+160,CY+160); c.stroke(); c.restore();
+    c.fillStyle='rgba(251,191,36,.8)'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='middle';
+    c.fillText('ct = x (light)', CX+112, CY-132);
+    // S' axes: ct' axis direction (b,1), x' axis direction (1,b)
+    function lineDir(dx,dy,len,color,width){
+      var n=Math.hypot(dx,dy); dx/=n; dy/=n;
+      c.strokeStyle=color; c.lineWidth=width; c.beginPath(); c.moveTo(CX-dx*len,CY+dy*len); c.lineTo(CX+dx*len,CY-dy*len); c.stroke();
+    }
+    lineDir(b, 1, 190, '#38bdf8', 2.4);
+    lineDir(1, b, 360, '#38bdf8', 2.4);
+    c.fillStyle='#7dd3fc'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText("ct′", CX+b*120+8, CY-120+6);
+    c.textAlign='left'; c.textBaseline='top'; c.fillText("x′", CX+300, CY-b*300+8);
+    // events A(-1,0) B(+1,0)
+    function ev(x,label,color){
+      var px=CX+x*SC, py=CY;
+      c.fillStyle='rgba(255,255,255,.1)'; c.beginPath(); c.arc(px,py,13,0,6.3); c.fill();
+      c.fillStyle=color; c.beginPath(); c.arc(px,py,6,0,6.3); c.fill();
+      c.fillStyle=color; c.font='700 13px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='bottom';
+      c.fillText(label, px, py-16);
+    }
+    ev(-1,'A','#fbbf24'); ev(1,'B','#fbbf24');
+    // simultaneity line in S' through A? show S' slices through origin-ish for each event: draw line of ct'=const through A and B with slope b in (x,ct): ct - ctA = b (x - xA). For A: t'=γ(0 - b*(-1)) = γb → line passes through A with slope b. Same for B: shifted.
+    // Instead draw the x' axis (ct'=0) plus a parallel line through the origin? We show S′ "now" line through A:
+    c.save(); c.setLineDash([3,4]); c.strokeStyle='rgba(56,189,248,.65)'; c.lineWidth=1.4;
+    // S' simultaneous line through A: ct = b*(x - (-1)) = b(x+1) → in screen: dx=1 -> dy=-b
+    var ax=CX-SC, ay=CY;
+    c.beginPath(); c.moveTo(ax-120, ay + b*120); c.lineTo(ax+150, ay - b*150); c.stroke();
+    // through B: parallel line offset: t'_B = -γb ; on axis: passes B with same slope? yes line ct - b x = constant -> ct = b(x-1)
+    var bx=CX+SC, by=CY;
+    c.beginPath(); c.moveTo(bx-150, by - b*(-150)*0 - b*(-150)); // ct = b(x - 1): screen dy = -b*dx
+    // simpler: draw using param
+    c.beginPath(); c.moveTo(bx-120, by + b*120); c.lineTo(bx+150, by - b*150); c.stroke();
+    c.restore();
+    // label
+    c.fillStyle='#7dd3fc'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+    c.fillText(IBP.t('dashed = S′ «now» slices through A and B (different slices!)','虚线 = 过 A、B 的 S′「现在」切片（不是同一条！）'), 54, H-30);
+    // legend
+    c.fillStyle='#94a3b8'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+    c.fillText('Δt′ = −γβΔx/c = '+(-g*b*2).toFixed(2)+' m/c', 56, 30);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  bEl.addEventListener('input',function(){update(); redraw();});
+  $('l2reset').addEventListener('click',function(){bEl.value=0.4; update(); redraw();});
+  IBP.onLang(function(){update(); redraw();});
+  update();
+})();
+
+/* ===== LAB 3 · Energy vs speed ===== */
+(function(){
+  var cv=document.getElementById('cv3'), $=function(id){return document.getElementById(id)};
+  var bEl=$('l3b'), pEl=$('l3p');
+  var W=820, H=420;
+  function P(){return {b:+bEl.value, mc2:+pEl.value};}
+  function update(){
+    var q=P(), b=q.b, g=1/Math.sqrt(1-b*b), mc2=q.mc2;
+    $('l3bv').textContent=b.toFixed(3);
+    $('l3g').textContent=g.toFixed(3);
+    $('l3ke').innerHTML=((g-1)*mc2).toFixed(2)+' <small>MeV</small>';
+    $('l3E').innerHTML=(g*mc2).toFixed(1)+' <small>MeV</small>';
+    $('l3pc').innerHTML=(g*b*mc2).toFixed(1)+' <small>MeV</small>';
+    $('b3b').textContent='β = '+b.toFixed(3);
+    $('b3e').textContent='KE = '+((g-1)*mc2).toFixed(2)+' MeV';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=P(), b=q.b, g=1/Math.sqrt(1-b*b);
+    var gx0=80, gx1=760, gy0=356, gy1=54, ymax=4;
+    var mx=function(bb){return gx0+bb*(gx1-gx0);};
+    var my=function(y){return gy0-Math.min(y,ymax)/ymax*(gy0-gy1);};
+    // grid
+    c.font='11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+    for(var k=0;k<=8;k++){
+      var xx=mx(k/8); c.strokeStyle='rgba(148,163,184,.10)'; c.beginPath(); c.moveTo(xx,gy1); c.lineTo(xx,gy0); c.stroke();
+      c.fillStyle='#8ea0bd'; c.textAlign='center'; c.textBaseline='top'; c.fillText((k/8).toFixed(2), xx, gy0+8);
+    }
+    for(var yy=0; yy<=ymax; yy+=1){
+      var py=my(yy); c.strokeStyle='rgba(148,163,184,.10)'; c.beginPath(); c.moveTo(gx0,py); c.lineTo(gx1,py); c.stroke();
+      c.fillStyle='#8ea0bd'; c.textAlign='right'; c.textBaseline='middle'; c.fillText(yy+'', gx0-8, py);
+    }
+    c.strokeStyle='rgba(226,232,240,.5)'; c.lineWidth=1.5; c.beginPath(); c.moveTo(gx0,gy1); c.lineTo(gx0,gy0); c.lineTo(gx1,gy0); c.stroke();
+    c.fillStyle='#8ea0bd'; c.textAlign='right'; c.textBaseline='bottom'; c.fillText('β = v/c', gx1, gy0+26);
+    c.save(); c.translate(24,(gy0+gy1)/2); c.rotate(-Math.PI/2); c.textAlign='center'; c.textBaseline='middle'; c.fillText(IBP.t('kinetic energy / mc²','动能 / mc²'),0,0); c.restore();
+    // classical 1/2 beta^2
+    c.save(); c.setLineDash([6,5]); c.strokeStyle='#38bdf8'; c.lineWidth=2.2; c.beginPath();
+    for(var i=0;i<=100;i++){ var bb=i/100; var y=0.5*bb*bb; var px=mx(bb), py=my(y); if(i===0)c.moveTo(px,py); else c.lineTo(px,py); } c.stroke(); c.restore();
+    // relativistic gamma-1
+    c.strokeStyle='#fbbf24'; c.lineWidth=3; c.beginPath();
+    var started=false;
+    for(var i=0;i<=1000;i++){
+      var bb=0.999*i/1000, gg=1/Math.sqrt(1-bb*bb), y=gg-1;
+      if(y>ymax){break;}
+      var px=mx(bb), py=my(y);
+      if(!started){c.moveTo(px,py); started=true;} else c.lineTo(px,py);
+    }
+    c.stroke();
+    // asymptote at beta=1
+    c.save(); c.setLineDash([3,4]); c.strokeStyle='rgba(251,113,133,.6)'; c.beginPath(); c.moveTo(gx1,gy1); c.lineTo(gx1,gy0); c.stroke(); c.restore();
+    c.fillStyle='#fb7185'; c.textAlign='right'; c.textBaseline='top'; c.fillText('β = 1  (v = c)', gx1-6, gy1+4);
+    // labels
+    c.fillStyle='#fde68a'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='middle';
+    c.fillText(IBP.t('relativistic: (γ−1)mc²','相对论：(γ−1)mc²'), mx(0.45), my(1.25));
+    c.fillStyle='#7dd3fc'; c.fillText(IBP.t('classical: ½mv²','经典：½mv²'), mx(0.55), my(0.16));
+    // marker
+    var yNow=Math.min(ymax,g-1), px=mx(b), py=my(yNow);
+    c.save(); c.setLineDash([4,4]); c.strokeStyle='rgba(226,232,240,.4)'; c.beginPath(); c.moveTo(px,gy0); c.lineTo(px,py); c.lineTo(gx0,py); c.stroke(); c.restore();
+    c.fillStyle='rgba(251,191,36,.25)'; c.beginPath(); c.arc(px,py,12,0,6.3); c.fill();
+    c.fillStyle='#fde68a'; c.beginPath(); c.arc(px,py,5.5,0,6.3); c.fill();
+    // small note
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText(IBP.t('At low β the amber and blue curves overlap: Newton works. Near β = 1 the amber curve blows up.','低速时两条曲线重合：牛顿力学有效；β 接近 1 时相对论曲线陡增。'), 62, H-24);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  [bEl,pEl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});el.addEventListener('change',function(){update(); redraw();});});
+  $('l3reset').addEventListener('click',function(){bEl.value=0.9; pEl.value='0.511'; update(); redraw();});
+  IBP.onLang(function(){update(); redraw();});
+  update();
+})();
+
+/* ============================================================
+   LAB 4 · Muon lifetime — time dilation experiment
+   ============================================================ */
+(function(){
+  var cv=document.getElementById('cv4'), $=function(id){return document.getElementById(id)};
+  var hEl=$('l4h'), bEl=$('l4b'), W=820, H=455;
+  var C=0.299792458, TAU0=2.2; // km per µs? c=0.2998 km/µs, tau in µs -> cτ0=0.6595 km
+  var NMU=240;
+  var st={mu:null, playing:false, raf:0, last:0, tMax:0, t:0, arrived:0, decayed:0};
+  function P(){
+    var h=+hEl.value, b=+bEl.value;
+    var g=1/Math.sqrt(1-b*b);
+    var tauLab=g*TAU0, L=b*C*tauLab; // km
+    var surv=Math.exp(-h/L)*100, cl=Math.exp(-h/(b*C*TAU0))*100;
+    return {h:h, b:b, g:g, tauLab:tauLab, L:L, surv:surv, classical:cl};
+  }
+  function makeMu(p){
+    var arr=[];
+    for(var i=0;i<NMU;i++){
+      // exponential proper lifetime (µs)
+      var tau=-TAU0*Math.log(Math.random()||1e-9);
+      // lab-frame lifetime and distance before decay
+      var dl=p.b*C*p.g*tau; // km
+      arr.push({d:dl, x:48+Math.random()*130, decayed:dl<p.h, ang:Math.random()*Math.PI*2, sp:2+Math.random()*3});
+    }
+    return arr;
+  }
+  function update(){
+    var p=P();
+    $('l4hv').textContent=p.h.toFixed(1); $('l4bv').textContent=p.b.toFixed(3);
+    $('l4G').textContent=p.g.toFixed(2);
+    $('l4tl').innerHTML=p.tauLab.toFixed(1)+' <small>µs</small>';
+    $('l4L').innerHTML=p.L.toFixed(2)+' <small>km</small>';
+    $('l4S').innerHTML=p.surv.toFixed(1)+' <small>%</small>';
+    $('b4b').textContent='β = '+p.b.toFixed(3)+'c';
+    $('b4g').textContent='γ = '+p.g.toFixed(2);
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var p=P();
+    // ---- atmosphere column (left)
+    var ax=64, aw=150, ay=56, ah=330; // altitude axis box
+    c.fillStyle='rgba(56,189,248,.07)'; c.beginPath(); c.roundRect(ax-12,ay-18,aw+62,ah+52,14); c.fill();
+    // gradient sky
+    var sky=c.createLinearGradient(0,ay,0,ay+ah);
+    sky.addColorStop(0,'rgba(30,58,138,.45)'); sky.addColorStop(.7,'rgba(14,116,144,.25)'); sky.addColorStop(1,'rgba(6,78,59,.25)');
+    c.fillStyle=sky; c.fillRect(ax,ay,aw,ah);
+    // ground
+    c.fillStyle='rgba(52,211,153,.55)'; c.fillRect(ax,ay+ah,aw,12);
+    c.fillStyle='#6ee7b7'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+    c.fillText(IBP.t('sea level','海平面')+' · 0 km', ax, ay+ah+16);
+    function Y(km){return ay+ah-(ah-6)*km/p.h;}
+    // altitude ticks
+    c.strokeStyle='rgba(148,163,184,.3)'; c.lineWidth=1;
+    var step=p.h>8?2:1;
+    for(var k=0;k<=p.h+0.001;k+=step){
+      var yy=Y(k);
+      c.beginPath(); c.moveTo(ax-6,yy); c.lineTo(ax,yy); c.stroke();
+      c.fillStyle='#94a3b8'; c.font='600 10px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+      c.fillText(k.toFixed(0)+' km', ax-9, yy);
+    }
+    // source
+    c.fillStyle='#fbbf24'; c.beginPath(); c.arc(ax+aw/2, ay+8, 4.2, 0, 6.3); c.fill();
+    c.fillStyle='#fde68a'; c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+    c.fillText(IBP.t('muon source at h = ','μ 子源 h = ')+p.h.toFixed(1)+' km', ax+aw/2, ay+14);
+    // muons
+    if(st.mu){
+      var tFall=p.h/(p.b*C); // µs for the beam to reach the ground
+      var frac=Math.min(1, st.t/tFall);
+      var dpos=frac*p.h;
+      var arrived=0;
+      st.mu.forEach(function(m){
+        if(m.d>=p.h && frac>=1){ arrived++; }
+        if(m.d<=dpos){
+          // flash just after the decay point passes
+          var since=(dpos-m.d)/(0.05*p.h);
+          if(since<1 && frac<1){
+            c.fillStyle='rgba(251,113,133,'+(0.55*(1-since)).toFixed(3)+')';
+            c.beginPath(); c.arc(m.x, Y(m.d), 5+9*(1-since), 0, 6.3); c.fill();
+          }
+          return;
+        }
+        var y=Y(dpos);
+        c.fillStyle='#fde68a'; c.beginPath(); c.arc(m.x, y, 2.2, 0, 6.3); c.fill();
+        c.strokeStyle='rgba(253,230,138,.35)'; c.lineWidth=1;
+        c.beginPath(); c.moveTo(m.x,y); c.lineTo(m.x,y+7); c.stroke();
+      });
+      if(frac>=1){
+        c.fillStyle='#6ee7b7'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle';
+        c.fillText(IBP.t('arrived: ','到达：')+arrived+' / '+NMU, ax+aw/2, ay+ah/2);
+      }
+    }
+    // ---- graph: survival vs altitude (right)
+    var gx=330, gy=80, gw=430, gh=250;
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    function X(km){return gx+gw*km/15;} function Ys(f){return gy+gh-gh*Math.min(1,f);}
+    for(var j=1;j<=4;j++){ var yy3=Ys(j*0.25); c.strokeStyle='rgba(148,163,184,.12)'; c.beginPath(); c.moveTo(gx,yy3); c.lineTo(gx+gw,yy3); c.stroke(); }
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText(IBP.t('fraction surviving','存活比例'), gx+6, gy-8);
+    c.textAlign='right'; c.fillText(IBP.t('altitude','高度')+' / km', gx+gw, gy+gh+18);
+    function curve(b,color,dash){
+      var g=1/Math.sqrt(1-b*b), L=b*C*g*TAU0;
+      c.strokeStyle=color; c.lineWidth=2.1; c.setLineDash(dash||[]);
+      c.beginPath();
+      for(var km=0;km<=15;km+=0.25){
+        var f=Math.exp(-km/L);
+        if(km===0) c.moveTo(X(km),Ys(f)); else c.lineTo(X(km),Ys(f));
+      }
+      c.stroke(); c.setLineDash([]);
+    }
+    curve(p.b,'rgba(251,191,36,.95)');
+    // classical curve for same beta
+    var Lc=p.b*C*TAU0;
+    c.strokeStyle='rgba(251,113,133,.8)'; c.lineWidth=1.6; c.setLineDash([5,4]);
+    c.beginPath();
+    for(var km2=0;km2<=15;km2+=0.25){
+      var f2=Math.exp(-km2/Lc); if(km2===0) c.moveTo(X(km2),Ys(f2)); else c.lineTo(X(km2),Ys(f2));
+    }
+    c.stroke(); c.setLineDash([]);
+    // marker at h
+    c.fillStyle='#38bdf8'; c.beginPath(); c.arc(X(p.h),Ys(p.surv/100),5,0,6.3); c.fill();
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1; c.setLineDash([3,3]);
+    c.beginPath(); c.moveTo(X(p.h),Ys(p.surv/100)); c.lineTo(X(p.h),gy+gh); c.stroke(); c.setLineDash([]);
+    // legend
+    c.fillStyle='#fde68a'; c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+    c.fillText(IBP.t('— with time dilation (γτ₀)','— 计入时间膨胀（γτ₀）'), gx+14, gy+12);
+    c.fillStyle='#fda4af'; c.fillText(IBP.t('- - classical (τ₀)','- - 经典（τ₀）'), gx+14, gy+28);
+    c.fillStyle='#7dd3fc'; c.fillText(IBP.t('● set altitude h','● 当前高度 h'), gx+14, gy+44);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function stop(){ st.playing=false; cancelAnimationFrame(st.raf); $('l4run').innerHTML='▶ <span class="en">Send beam</span><span class="zh">发射 μ 子束</span>'; }
+  function loop(ts){
+    if(!st.playing) return;
+    if(!st.last) st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts; st.t+=dt;
+    if(st.t>=st.tFall){ st.t=st.tFall; stop(); redraw(); return; }
+    redraw(); st.raf=requestAnimationFrame(loop);
+  }
+  $('l4run').addEventListener('click',function(){
+    if(st.playing) return;
+    var p=P(); st.mu=makeMu(p); st.tFall=2.8; st.t=0;
+    st.playing=true; st.last=0;
+    $('l4run').innerHTML='❚❚ <span class="en">Running…</span><span class="zh">运行中…</span>';
+    redraw(); st.raf=requestAnimationFrame(loop);
+  });
+  $('l4reset').addEventListener('click',function(){ stop(); st.mu=null; st.t=0; redraw(); });
+  [hEl,bEl].forEach(function(el){ el.addEventListener('input',function(){ stop(); st.mu=null; st.t=0; update(); redraw(); }); });
+  IBP.onLang(function(){ update(); redraw(); });
+  update(); redraw();
+})();
+</script>
+</body>
+</html>

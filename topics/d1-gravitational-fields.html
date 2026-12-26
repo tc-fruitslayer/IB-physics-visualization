@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="D">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>§D.1 Gravitational fields · 引力场 | IB DP Physics · Visual Lab</title>
+<script>(function(){try{var l=localStorage.getItem('ibphys_lang_v1');if(l==='zh'||l==='en')document.documentElement.setAttribute('data-lang',l);}catch(e){}})();</script>
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/ibphys.css">
+</head>
+<body data-theme="D">
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../index.html"><span class="logo">φ</span><span><span class="bname">IB DP Physics · Visual Lab</span><br><span class="bsub">Theme D · Fields</span></span></a>
+    <div class="crumb"><span class="sep">/</span><span>Theme D</span><span class="sep">/</span><b>§D.1</b><span class="en">Gravitational fields</span><span class="zh">引力场</span></div>
+    <div class="spacer"></div>
+    <a class="backlink" href="../index.html">← <span class="en">Contents</span><span class="zh">目录</span></a>
+    <div class="langswitch" role="group" aria-label="Language"><button type="button" data-lang-btn="en" aria-pressed="true">EN</button><button type="button" data-lang-btn="zh" aria-pressed="false">中文</button></div>
+  </div>
+</header>
+<div class="page">
+  <aside class="sidebar"><div class="sidebox">
+    <div class="sidelabel"><span class="en">On this page</span><span class="zh">本页目录</span></div>
+    <a href="#comic"><span class="en">0 · Concept comic</span><span class="zh">0 · 概念漫画</span></a>
+    <a href="#laws"><span class="en">1 · Newton &amp; Kepler</span><span class="zh">1 · 牛顿与开普勒</span></a>
+    <a href="#field"><span class="en">2 · Field strength &amp; lines</span><span class="zh">2 · 场强与场线</span></a>
+    <a href="#potential"><span class="en">3 · Potential &amp; energy well</span><span class="zh">3 · 引力势与势阱</span></a>
+    <a href="#orbits"><span class="en">4 · Orbits &amp; escape</span><span class="zh">4 · 轨道与逃逸</span></a>
+    <a href="#lab1"><span class="en">Lab 1 · Orbit explorer</span><span class="zh">实验 1 · 轨道探索器</span></a>
+    <a href="#lab2"><span class="en">Lab 2 · Escape energy well</span><span class="zh">实验 2 · 逃逸能量井</span></a>
+    <a href="#lab3"><span class="en">Lab 3 · Field & potential map</span><span class="zh">实验 3 · 引力场与引力势图</span></a>
+    <a href="#lab4"><span class="en">Lab 4 · Kepler's third law orbits</span><span class="zh">实验 4 · 开普勒第三定律轨道</span></a>
+    <a href="#derive"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></a>
+      <a href="#bookex"><span class="en">Book worked examples</span><span class="zh">教材例题精解</span></a>
+      <a href="#exam"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></a>
+    <a href="#practice"><span class="en">Practice questions</span><span class="zh">仿真练习</span></a>
+    <a href="#pastpapers"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></a>
+    <div class="sidefoot"><span class="en">Book §D.1 · pp. 411–441<br>2 interactive labs · 6 exam-style questions</span><span class="zh">教材 §D.1 · 第 411–441 页<br>2 个互动实验 · 6 道仿真考题</span></div>
+  </div></aside>
+
+  <main class="maincol">
+    <section class="thero">
+      <div class="kicker"><span class="chip acc">D.1</span><span class="chip">SL + HL</span><span class="en">Mass tells spacetime where to curve</span><span class="zh">质量决定时空如何弯曲</span></div>
+      <h1><span class="en">Gravitational fields</span><span class="zh">引力场</span></h1>
+      <p class="tlead"><span class="en">From a falling apple to a moon in orbit, one inverse-square law runs the Solar System. Fields, potential wells and orbital energy explain why planets keep their moons and why escaping a planet takes a specific speed.</span><span class="zh">从落下的苹果到绕行的月球，一条平方反比定律统治着太阳系。场、势阱与轨道能量解释了行星为何留得住卫星，也解释了逃离一颗行星需要多大的速度。</span></p>
+      <div class="tmeta"><span><i></i><span class="en">Book pp. 411–441</span><span class="zh">教材 p.411–441</span></span><span><i></i><span class="en">4 labs</span><span class="zh">4 个实验</span></span><span><i></i><span class="en">6 practice questions</span><span class="zh">6 道练习</span></span><span><i></i><span class="en">2025 syllabus</span><span class="zh">2025 新大纲</span></span></div>
+    </section>
+
+    <section class="card" id="comic">
+      <div class="k"><span class="en">00 · Concept comic</span><span class="zh">00 · 概念漫画</span></div>
+      <h2><span class="en">Gravity in four frames</span><span class="zh">四格看懂引力</span></h2>
+      <div class="comic">
+        <div class="cgrid">
+          <div class="panel"><span class="num">1</span>
+            <svg viewBox="0 0 200 156" role="img" aria-label="Apple falls toward Earth">
+              <rect width="200" height="156" fill="#e0f2fe"/>
+              <circle cx="100" cy="42" r="20" fill="#38bdf8" opacity=".35"/>
+              <path d="M68 52 C80 26 120 26 132 52" fill="#16a34a" opacity=".45"/>
+              <circle cx="48" cy="98" r="25" fill="#ef4444" stroke="#7f1d1d" stroke-width="2.5"/>
+              <path d="M48 73 q2 -10 -6 -14" class="ink"/>
+              <ellipse cx="58" cy="82" rx="9" ry="5" fill="#22c55e" stroke="#14532d" stroke-width="1.8" transform="rotate(-25 58 82)"/>
+              <circle cx="140" cy="42" r="10" fill="#facc15" stroke="#7c2d12" stroke-width="2"/>
+              <text x="104" y="122" class="lab" fill="#7c2d12">F = GMm / r²</text>
+              <text x="18" y="140" class="lab" fill="#334155">1 · Every mass attracts.</text>
+            </svg></div>
+          <div class="panel"><span class="num">2</span>
+            <svg viewBox="0 0 200 156" role="img" aria-label="Inverse square field lines">
+              <rect width="200" height="156" fill="#fff7ed"/>
+              <circle cx="100" cy="122" r="24" fill="#f97316" stroke="#7c2d12" stroke-width="2.5"/>
+              <g stroke="#ea580c" stroke-width="2" stroke-linecap="round">
+                <path d="M100 92 V18"/><path d="M78 96 L40 30"/><path d="M122 96 L160 30"/>
+                <path d="M72 106 L22 78"/><path d="M128 106 L178 78"/>
+              </g>
+              <g fill="#ea580c"><circle cx="100" cy="44" r="3"/><circle cx="62" cy="56" r="3"/><circle cx="138" cy="56" r="3"/><circle cx="45" cy="74" r="3"/><circle cx="155" cy="74" r="3"/></g>
+              <text x="16" y="24" class="lab" fill="#9a3412">g = GM / r²</text>
+              <text x="18" y="146" class="lab" fill="#334155">2 · Field lines show direction.</text>
+            </svg></div>
+          <div class="panel"><span class="num">3</span>
+            <svg viewBox="0 0 200 156" role="img" aria-label="Satellite in circular orbit">
+              <rect width="200" height="156" fill="#eef2ff"/>
+              <circle cx="100" cy="80" r="26" fill="#3b82f6" stroke="#1e3a8a" stroke-width="2.5"/>
+              <ellipse cx="100" cy="80" rx="76" ry="54" class="ink" stroke-dasharray="6 6" stroke="#6366f1" fill="none"/>
+              <g transform="translate(165 61) rotate(28)">
+                <rect x="-11" y="-7" width="22" height="14" rx="3" fill="#fbbf24" stroke="#78350f" stroke-width="2"/>
+                <rect x="-26" y="-3" width="14" height="6" fill="#60a5fa" stroke="#1e3a8a" stroke-width="1.5"/>
+              </g>
+              <path d="M168 68 l14 7 -14 4" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="14" y="26" class="lab" fill="#3730a3">v = √(GM/r)</text>
+              <text x="18" y="146" class="lab" fill="#334155">3 · Gravity is the centripetal force.</text>
+            </svg></div>
+          <div class="panel"><span class="num">4</span>
+            <svg viewBox="0 0 200 156" role="img" aria-label="Potential well and escape">
+              <rect width="200" height="156" fill="#fef2f2"/>
+              <path d="M14 24 C58 26 70 116 100 116 C130 116 142 26 186 24" fill="none" stroke="#1f2937" stroke-width="3"/>
+              <path d="M14 24 C58 26 70 116 100 116 C130 116 142 26 186 24 L186 142 L14 142 Z" fill="#fecaca" opacity=".45"/>
+              <circle cx="100" cy="110" r="7" fill="#e11d48" stroke="#7f1d1d" stroke-width="2"/>
+              <line x1="18" y1="78" x2="182" y2="78" stroke="#0f766e" stroke-width="2" stroke-dasharray="5 4"/>
+              <path d="M164 78 l0 -12 M157 70 l7 -7 7 7" class="ink" stroke="#0f766e" stroke-width="2"/>
+              <text x="14" y="22" class="lab" fill="#7f1d1d">E = −GMm/2r</text>
+              <text x="18" y="146" class="lab" fill="#334155">4 · Bound in the well — or escape.</text>
+            </svg></div>
+        </div>
+        <div class="cbar"><span class="ctitle"><span class="en">Gravity · from force to field to energy well</span><span class="zh">引力 · 从力到场再到势阱</span></span>
+          <span class="ccap"><span class="en">Every mass creates a field; a second mass feels a force. Orbiting is falling sideways fast enough. Total energy decides whether a probe stays bound or leaves forever.</span><span class="zh">每个质量都产生场，另一个质量在其中受力。绕行就是足够快地「侧向下落」。总能量决定探测器是被束缚还是永远离开。</span></span></div>
+      </div>
+    </section>
+
+    <section class="card" id="laws">
+      <div class="k"><span class="en">01 · Newton &amp; Kepler</span><span class="zh">01 · 牛顿与开普勒</span></div>
+      <h2><span class="en">An inverse-square law for every pair of masses</span><span class="zh">任意两质量间的平方反比定律</span></h2>
+      <p class="en">Newton's universal law of gravitation: every point mass attracts every other with a force along the line joining them. Spherically symmetric bodies behave as if all their mass were at the centre (for points outside).</p>
+      <p class="zh">牛顿万有引力定律：任意两质点沿连线相互吸引。球对称物体对球外各点，等效于全部质量集中在球心。</p>
+      <div class="eq"><span>$$F=G\frac{m_1m_2}{r^2},\qquad G=6.67\times10^{-11}\ \text{N m}^2\text{ kg}^{-2}$$</span><span class="tag">universal gravitation</span></div>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Kepler's three laws</span><span class="zh">开普勒三定律</span></h4>
+          <ol>
+            <li class="en"><strong>First / orbit:</strong> planets move on ellipses with the Sun at one focus.</li>
+            <li class="en"><strong>Second / areas:</strong> a line from the Sun sweeps equal areas in equal times — planets move faster near the Sun.</li>
+            <li class="en"><strong>Third / periods:</strong> $T^2\propto r^3$ for satellites orbiting the same central body: $\dfrac{T^2}{r^3}=\dfrac{4\pi^2}{GM}$.</li>
+          </ol>
+          <ol class="zh">
+            <li><strong>第一定律：</strong>行星沿椭圆轨道运行，太阳在一个焦点上。</li>
+            <li><strong>第二定律：</strong>太阳与行星连线在相等时间扫过相等面积——近日点更快。</li>
+            <li><strong>第三定律：</strong>绕同一中心天体，$T^2\propto r^3$：$\dfrac{T^2}{r^3}=\dfrac{4\pi^2}{GM}$。</li>
+          </ol></div>
+        <div class="mini"><h4><span class="en">Using Kepler 3 to "weigh" a planet</span><span class="zh">用开普勒第三定律「称」行星</span></h4>
+          <p class="en">If a moon orbits at radius $r$ with period $T$, the central mass is $M=\dfrac{4\pi^2r^3}{GT^2}$. The moon's own mass cancels — a small moon and a large one at the same radius have the same period.</p>
+          <p class="zh">卫星以半径 $r$、周期 $T$ 绕行，中心天体质量 $M=\dfrac{4\pi^2r^3}{GT^2}$。卫星自身质量约掉——同一半径上大卫星与小卫星周期相同。</p></div>
+      </div>
+      <p class="en"><strong>Gravitational field lines</strong> point in the direction a small mass is pulled. Around a spherical mass they are radial and inward; field lines never cross; closer lines mean a stronger field. Representations are drawn radially inward for gravity — opposite to electric fields around positive charges.</p>
+      <p class="zh"><strong>引力场线</strong>指向小质量受力的方向。球对称质量周围是径向向内；场线不相交；越密表示场越强。引力场线沿半径向内——与正电荷的电场线方向相反。</p>
+    </section>
+
+    <section class="card" id="field">
+      <div class="k"><span class="en">02 · Field strength</span><span class="zh">02 · 引力场强</span></div>
+      <h2><span class="en">Force per unit mass — the local acceleration</span><span class="zh">单位质量所受的力——当地加速度</span></h2>
+      <p class="en">Gravitational field strength $g$ at a point is the force per unit mass on a small test mass placed there. It is a vector pointing toward the mass creating the field; numerically it is the free-fall acceleration.</p>
+      <p class="zh">某点引力场强 $g$ 是放在该点的小检验质量单位质量所受的力。它是矢量，指向产生场的质量；数值上就是当地自由落体加速度。</p>
+      <div class="eq"><span>$$g=\frac{F}{m}=\frac{GM}{r^2}\quad(\text{distance }r\text{ from the centre})$$</span><span class="tag">field strength</span></div>
+      <ul>
+        <li class="en">Inside a uniform spherical planet (HL / extension), $g$ is proportional to $r$ and zero at the centre; outside, it falls as $1/r^2$. At the surface $g=GM/R^2$.</li>
+        <li class="zh">均匀球形行星内部（HL/拓展），$g$ 与 $r$ 成正比，球心为零；外部按 $1/r^2$ 衰减。表面 $g=GM/R^2$。</li>
+        <li class="en">At height $h$ above the surface, use $r=R+h$, <em>not</em> $h$ alone. Doubling the distance from Earth's centre ($r=2R$) quarters $g$: $g\approx2.45$ m s⁻².</li>
+        <li class="zh">表面上方高度 $h$ 处用 $r=R+h$，<em>不是</em> 只用 $h$。到地心距离加倍（$r=2R$）时 $g$ 变为四分之一：约 $2.45$ m s⁻²。</li>
+        <li class="en">Using $\rho=M/V=\dfrac{M}{\tfrac43\pi R^3}$, surface field is $g=\tfrac43\pi G\rho R$: at equal density, a bigger planet has larger surface gravity.</li>
+        <li class="zh">由密度 $\rho=M/V=\dfrac{M}{\tfrac43\pi R^3}$，表面场强 $g=\tfrac43\pi G\rho R$：密度相同，行星越大表面重力越大。</li>
+      </ul>
+      <div class="callout"><b><span class="en">Field ↔ potential gradient (HL)</span><span class="zh">场强 ↔ 势梯度（HL）</span></b>
+        <span class="en"> $g=-\dfrac{\Delta V_g}{\Delta r}$: field strength is the negative gradient of gravitational potential. On a $V_g$–$r$ graph, the gradient of the tangent gives $-g$; the steeper the slope, the stronger the field.</span>
+        <span class="zh">$g=-\dfrac{\Delta V_g}{\Delta r}$：场强是引力势的负梯度。在 $V_g$–$r$ 图上，切线斜率给出 $-g$；越陡场越强。</span>
+      </div>
+    </section>
+
+    <section class="card" id="potential">
+      <div class="k"><span class="en">03 · Potential &amp; energy well</span><span class="zh">03 · 引力势与势阱</span></div>
+      <h2><span class="en">Zero at infinity, negative everywhere else</span><span class="zh">无穷远处为零，其余处处为负</span></h2>
+      <p class="en">Gravitational potential energy of a system is the work done to assemble it from infinite separation. We choose $E_p=0$ at $r=\infty$. Because gravity is attractive, assembling masses lowers the energy: $E_p$ is negative and becomes more negative as they get closer.</p>
+      <p class="zh">系统引力势能是把各质量从无限远处聚拢过来所做的功。取 $r=\infty$ 处 $E_p=0$。因引力为吸引，聚拢使能量降低：$E_p$ 为负，越近越负。</p>
+      <div class="eq"><span>$$E_p=-G\frac{m_1m_2}{r},\qquad V_g=\frac{E_p}{m}=-G\frac{M}{r},\qquad \Delta W=m\,\Delta V_g$$</span><span class="tag">potential energy &amp; potential</span></div>
+      <ul>
+        <li class="en"><strong>Gravitational potential</strong> $V_g$ is energy per unit mass (J kg⁻¹), a scalar — the same at every point on an <strong>equipotential surface</strong> (concentric spheres around a point mass).</li>
+        <li class="zh"><strong>引力势</strong> $V_g$ 是单位质量势能（J kg⁻¹），标量——在<strong>等势面</strong>（点质量周围的同心球面）上处处相同。</li>
+        <li class="en">Equipotential surfaces are perpendicular to field lines. Moving along an equipotential needs <strong>no work</strong>; moving inward (against the field) needs positive work, increasing $E_p$ toward zero.</li>
+        <li class="zh">等势面垂直于场线。沿等势面移动<strong>不做功</strong>；向内（逆场）移动需做正功，$E_p$ 向零增大。</li>
+        <li class="en">On a $V_g$–$r$ graph, $V_g$ rises from a negative minimum at the surface toward zero at infinity. The well is deepest at the surface — that is the energy needed to escape.</li>
+        <li class="zh">$V_g$–$r$ 图从表面负的最小值向无穷远升至零。势阱在表面最深——就是逃逸所需的能量。</li>
+      </ul>
+      <div class="warnbox"><b><span class="en">Sign discipline:</span><span class="zh">符号纪律：</span></b>
+        <span class="en"> $E_p=-GMm/r$ and $V_g=-GM/r$ already contain the negative sign. Do not write "$E_p=GMm/r$" because "it's attractive" — the force is attractive, the potential energy is negative. Also use $r$ from the centre, in metres, and $m$ in kg.</span>
+        <span class="zh">$E_p=-GMm/r$ 与 $V_g=-GM/r$ 已含负号。不能因「是吸引力」写成 $E_p=GMm/r$——力是吸引的，但势能是负的。距离 $r$ 从球心量起、单位米，质量用 kg。</span>
+      </div>
+    </section>
+
+    <section class="card" id="orbits">
+      <div class="k"><span class="en">04 · Orbits &amp; escape</span><span class="zh">04 · 轨道与逃逸</span></div>
+      <h2><span class="en">Circular orbits, total energy and escape speed</span><span class="zh">圆轨道、总能量与逃逸速度</span></h2>
+      <p class="en">For a satellite in a circular orbit of radius $r$, gravity supplies the centripetal force: $\dfrac{GMm}{r^2}=\dfrac{mv^2}{r}$. Solving:</p>
+      <p class="zh">半径为 $r$ 的圆轨道卫星由引力提供向心力：$\dfrac{GMm}{r^2}=\dfrac{mv^2}{r}$。解得：</p>
+      <div class="eq"><span>$$v=\sqrt{\frac{GM}{r}},\qquad T=\frac{2\pi r}{v}=2\pi\sqrt{\frac{r^3}{GM}},\qquad E_k=\frac{GMm}{2r},\qquad E_p=-\frac{GMm}{r},\qquad E_{\text{tot}}=-\frac{GMm}{2r}$$</span><span class="tag">circular orbit</span></div>
+      <ul>
+        <li class="en">Orbital speed and period depend on $r$ and the central mass $M$ only — <strong>not on the satellite's own mass</strong>.</li>
+        <li class="zh">轨道速度与周期只取决于 $r$ 与中心质量 $M$——<strong>与卫星自身质量无关</strong>。</li>
+        <li class="en">For a bound circular orbit, $E_k=-E_{\text{tot}}=\tfrac12|E_p|$ and $E_p=2E_{\text{tot}}$ (both negative). Total energy is negative: the satellite is trapped in the well.</li>
+        <li class="zh">束缚圆轨道中 $E_k=-E_{\text{tot}}=\tfrac12|E_p|$，$E_p=2E_{\text{tot}}$（均为负）。总能量为负：卫星被困在势阱中。</li>
+        <li class="en"><strong>Escape speed</strong> from radius $r$: enough kinetic energy to reach infinity with zero speed, $E_{\text{tot}}=0$: $v_{\text{esc}}=\sqrt{\dfrac{2GM}{r}}=\sqrt2\,v_{\text{orbit}}$. On Earth's surface $v_{\text{esc}}\approx11.2$ km s⁻¹ (ignoring air resistance/rotation).</li>
+        <li class="zh"><strong>逃逸速度</strong>（从半径 $r$ 出发）：动能恰好够到达无穷远且速率为零，$E_{\text{tot}}=0$：$v_{\text{esc}}=\sqrt{\dfrac{2GM}{r}}=\sqrt2\,v_{\text{orbit}}$。地球表面约 $11.2$ km s⁻¹（忽略空气阻力与自转）。</li>
+        <li class="en">Geostationary satellites orbit above the equator with $T=23$ h 56 min (one sidereal day) so they stay over the same point. $r\approx4.22\times10^7$ m, altitude ≈36 000 km.</li>
+        <li class="zh">地球同步卫星在赤道上空、$T=23$ 时 56 分（一个恒星日），相对地面静止。$r\approx4.22\times10^7$ m，高度约 36 000 km。</li>
+        <li class="en">A small viscous drag removes mechanical energy (air resistance at low orbit) → total energy becomes more negative → orbit radius <strong>decreases</strong>, and speed actually <strong>increases</strong> as it spirals inward.</li>
+        <li class="zh">微小黏滞阻力消耗机械能（低轨大气）→ 总能量更负 → 轨道半径<strong>减小</strong>，螺旋下落时速度反而<strong>增大</strong>。</li>
+      </ul>
+    </section>
+
+    <section class="lab" id="lab1">
+      <div class="labhead"><div class="labnum">01</div><div class="labt">
+        <div class="labk"><span class="en">Interactive Lab · Orbit explorer</span><span class="zh">互动实验 · 轨道探索器</span></div>
+        <h3><span class="en">Change the planet's mass and the orbit radius — watch $v$, $T$ and $g$ respond</span><span class="zh">改变行星质量与轨道半径——观察 $v$、$T$ 与 $g$ 的变化</span></h3>
+        <p><span class="en">Gravity provides the centripetal force: $GMm/r^2=mv^2/r$. The orbit is animated; the marker shows the satellite's current position. Units: $G=6.67\times10^{-11}$ N m² kg⁻².</span><span class="zh">引力提供向心力：$GMm/r^2=mv^2/r$。圆轨道动态演示，标记为卫星当前位置。$G=6.67\times10^{-11}$ N m² kg⁻²。</span></p>
+      </div></div>
+      <div class="stagewrap"><div class="stage"><canvas id="cv1"></canvas>
+        <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b1v">v = 7.55 km s⁻¹</span><span class="badge" id="b1T">T = 97.1 min</span></div>
+      </div></div>
+      <div class="controls">
+        <div class="ctl"><label>$M$ / $10^{24}$ kg</label><input id="l1M" type="range" min="0.5" max="10" step="0.1" value="5.97"><span class="v" id="l1Mv">5.97</span></div>
+        <div class="ctl"><label>$r$ / $10^6$ m</label><input id="l1r" type="range" min="8" max="90" step="1" value="12"><span class="v" id="l1rv">12</span></div>
+        <button type="button" class="lbtn amber" id="l1play">❚❚ Pause</button>
+        <button type="button" class="lbtn ghost" id="l1reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$v=\sqrt{GM/r}$</div><div class="rv" id="l1rvv">7.20 <small>km s⁻¹</small></div></div>
+        <div class="ro"><div class="rl">$T=2\pi\sqrt{r^3/GM}$</div><div class="rv" id="l1rT">99.7 <small>min</small></div></div>
+        <div class="ro"><div class="rl">$g=GM/r^2$</div><div class="rv" id="l1rg">2.69 <small>m s⁻²</small></div></div>
+        <div class="ro accent"><div class="rl">$E_{\text{tot}}$ <span class="en">per kg</span><span class="zh">每 kg</span></div><div class="rv" id="l1rE">−25.9 <small>MJ kg⁻¹</small></div></div>
+      </div>
+      <div class="labnote"><span class="en">Try: increase $r$ → $v$ falls, $T$ rises steeply, $g$ falls as $1/r^2$. Notice $E_{\text{tot}}$ stays negative for every bound orbit.</span><span class="zh">试试：增大 $r$ → $v$ 减小、$T$ 陡增、$g$ 按 $1/r^2$ 减小。注意所有束缚轨道的 $E_{\text{tot}}$ 都为负。</span></div>
+    </section>
+
+    <section class="lab" id="lab2">
+      <div class="labhead"><div class="labnum">02</div><div class="labt">
+        <div class="labk"><span class="en">Interactive Lab · Escape energy well</span><span class="zh">互动实验 · 逃逸能量井</span></div>
+        <h3><span class="en">Launch speed decides the future: bound elliptical orbit, or escape to infinity</span><span class="zh">发射速度决定命运：束缚椭圆轨道，还是逃向无穷远</span></h3>
+        <p><span class="en">The curve is the gravitational potential energy well $E_p(r)=-GMm/r$ for a 1000 kg probe leaving Earth. The horizontal line is total energy $E_{\text{tot}}=E_k+E_p$; green segment = kinetic energy. $E_{\text{tot}}&lt;0$ is bound; $E_{\text{tot}}\ge0$ escapes.</span><span class="zh">曲线为 1000 kg 探测器离开地球的引力势阱 $E_p(r)=-GMm/r$。水平线为总能量 $E_{\text{tot}}=E_k+E_p$；绿色线段为动能。$E_{\text{tot}}&lt;0$ 束缚；$E_{\text{tot}}\ge0$ 逃逸。</span></p>
+      </div></div>
+      <div class="stagewrap"><div class="stage"><canvas id="cv2"></canvas>
+        <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b2v">v = 0.80 v_esc</span><span class="badge green" id="b2st">bound</span></div>
+      </div></div>
+      <div class="controls">
+        <div class="ctl"><label>$v_{\text{launch}}/v_{\text{esc}}$</label><input id="l2vr" type="range" min="0.3" max="1.3" step="0.01" value="0.8"><span class="v" id="l2vrv">0.80</span></div>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$v_{\text{esc}}=\sqrt{2GM/R}$</div><div class="rv" id="l2rve">11.2 <small>km s⁻¹</small></div></div>
+        <div class="ro"><div class="rl">$E_k$</div><div class="rv" id="l2rek">3.98 <small>×10¹⁰ J</small></div></div>
+        <div class="ro"><div class="rl">$E_p$</div><div class="rv" id="l2rep">−6.22 <small>×10¹⁰ J</small></div></div>
+        <div class="ro accent"><div class="rl">$E_{\text{tot}}$</div><div class="rv" id="l2ret">−2.24 <small>×10¹⁰ J</small></div></div>
+      </div>
+      <div class="labnote"><span class="en">Try: $v=v_{\text{esc}}$ exactly → $E_{\text{tot}}=0$, the probe just reaches infinity with zero speed. Slightly less → it reaches a maximum height and falls back.</span><span class="zh">试试：$v=v_{\text{esc}}$ 时 $E_{\text{tot}}=0$，探测器恰好以零速到达无穷远；略小则上升到最大高度后落回。</span></div>
+    </section>
+
+    <section class="lab" id="lab3">
+      <div class="labhead"><div class="labnum">03</div><div class="labt">
+        <div class="labk"><span class="en">Interactive Lab · Field &amp; potential explorer</span><span class="zh">互动实验 · 引力场与引力势探索器</span></div>
+        <h3><span class="en">Send a probe out from a planet — watch $g$ fall as $1/r^2$ and $V$ climb from $-GM/R$ towards zero</span><span class="zh">把探测器从行星旁推远——看 $g$ 按 $1/r^2$ 衰减、$V$ 从 $-GM/R$ 升向零</span></h3>
+        <p><span class="en">Field lines point inwards, always perpendicular to the dashed equipotential surfaces. Move the probe (or change the planet's mass) and compare the inward field strength $g=GM/r^2$ with the potential $V=-GM/r$. Deeper in the well (closer in) the equipotentials crowd together — that is where the field is strongest.</span><span class="zh">引力场线指向行星、处处垂直于虚线等势面。移动探测器（或改变行星质量），比较向内的场强 $g=GM/r^2$ 与引力势 $V=-GM/r$。越靠近行星势阱越深、等势面越密——那里场最强。</span></p>
+      </div></div>
+      <div class="stagewrap"><div class="stage"><canvas id="cv3"></canvas>
+        <div class="overlay"><span class="badge amber" id="b3g">g = 9.81 N kg⁻¹</span><span class="badge green" id="b3V">V = −62.6 MJ kg⁻¹</span></div>
+      </div></div>
+      <div class="controls">
+        <div class="ctl"><label>$M$ / $M_E$</label><input id="l3M" type="range" min="0.2" max="4" step="0.1" value="1"><span class="v" id="l3Mv">1.0</span></div>
+        <div class="ctl"><label>$r$ / $R_E$</label><input id="l3r" type="range" min="1.05" max="6" step="0.05" value="1.6"><span class="v" id="l3rv">1.60</span></div>
+        <button type="button" class="lbtn ghost" id="l3earth">Earth</button>
+        <button type="button" class="lbtn ghost" id="l3far">Far orbit $r=6R_E$</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$g=GM/r^2$</div><div class="rv" id="l3rg">3.83 <small>N kg⁻¹</small></div></div>
+        <div class="ro"><div class="rl">$V=-GM/r$</div><div class="rv" id="l3rV">−39.1 <small>MJ kg⁻¹</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">$g$ vs surface $g_0$</span><span class="zh">$g$ 与表面 $g_0$ 之比</span></div><div class="rv" id="l3rgg">0.39×</div></div>
+        <div class="ro accent"><div class="rl">$v_{\text{esc}}=\sqrt{2GM/r}$</div><div class="rv" id="l3rve">8.85 <small>km s⁻¹</small></div></div>
+      </div>
+      <div class="labnote"><span class="en">Try: double $M$ → $g$ doubles and $|V|$ doubles; double $r$ → $g$ drops to $1/4$ while $|V|$ only halves. That is the difference between an inverse-square field and a $1/r$ potential. Escape speed at radius $r$ is $\sqrt{2GM/r}$, independent of the probe's mass.</span><span class="zh">试试：$M$ 加倍 → $g$ 与 $|V|$ 都加倍；$r$ 加倍 → $g$ 降为 $1/4$，而 $|V|$ 只减半——这就是平方反比场与 $1/r$ 势的区别。半径 $r$ 处的逃逸速率为 $\sqrt{2GM/r}$，与探测器质量无关。</span></div>
+    </section>
+
+    <section class="lab" id="lab4">
+      <div class="labhead">
+        <div class="labnum">04</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Required practical: Kepler's third law from satellite orbits</span><span class="zh">互动实验 · 必做实验：由卫星轨道数据验证开普勒第三定律</span></div>
+          <h3><span class="en">Track four orbits: plot $T^2$ against $r^3$, slope $4\pi^2/GM$</span><span class="zh">跟踪四条轨道：作 $T^2$–$r^3$ 图，斜率 $4\pi^2/GM$</span></h3>
+          <p><span class="en">For any satellite $GMm/r^2=mr(2\pi/T)^2$ gives $T^2=\dfrac{4\pi^2}{GM}r^3$. Record several orbit radii and periods, fit a straight line through the origin, and read off $GM$ — then weigh the Earth.</span><span class="zh">对任一卫星，由 $GMm/r^2=mr(2\pi/T)^2$ 得 $T^2=\dfrac{4\pi^2}{GM}r^3$。记录几组轨道半径与周期，拟合过原点直线，读出 $GM$——进而「称」地球。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv4"></canvas>
+          <div class="overlay"><span class="badge amber" id="b4GMtrue">GM set = 3.99×10¹⁴</span><span class="badge green" id="b4Mfit">M from slope</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$r$ / 10⁶ m</label><input id="l4r" type="range" min="6.8" max="42" step="0.2" value="20"><span class="v" id="l4rv">20.0</span></div>
+        <button type="button" class="lbtn amber" id="l4rec">● <span class="en">Record $(r,T)$</span><span class="zh">记录 $(r,T)$</span></button>
+        <button type="button" class="lbtn ghost" id="l4clear">Clear</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">Orbital speed $v=\sqrt{GM/r}$</span><span class="zh">轨道速率 $v=\sqrt{GM/r}$</span></div><div class="rv" id="l4v">4.47 <small>km s⁻¹</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Period $T=2\pi r/v$</span><span class="zh">周期 $T=2\pi r/v$</span></div><div class="rv" id="l4T">7.02 <small>h</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">$r^3$</span><span class="zh">$r^3$</span></div><div class="rv" id="l4r3">8.0 <small>×10²¹ m³</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">$M$ from slope $4\pi^2/(G\times\text{slope})$</span><span class="zh">$M$ from slope $4\pi^2/(G\times$斜率$)$</span></div><div class="rv" id="l4M">— </div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> $GM=3.99\times10^{14}$ m³ s⁻², $G=6.67\times10^{-11}$ N m² kg⁻² → $M_E=5.98\times10^{24}$ kg. <b>Do it yourself:</b> record $r=7.0, 12, 22, 42 \times10^6$ m (low Earth orbit → geostationary); plot $T^2$ (s²) against $r^3$ (m³). The gradient should be $4\pi^2/GM\approx9.90\times10^{-14}$ s² m⁻³, giving $M\approx6.0\times10^{24}$ kg.</span><span class="zh"><b>实验逻辑：</b>$GM=3.99\times10^{14}$ m³ s⁻²、$G=6.67\times10^{-11}$ N m² kg⁻² → $M_E=5.98\times10^{24}$ kg。<b>自己动手：</b>记录 $r=7.0、12、22、42\times10^6$ m（近地轨道→地球同步）；作 $T^2$（s²）–$r^3$（m³）图，斜率应为 $4\pi^2/GM\approx9.90\times10^{-14}$ s² m⁻³，得 $M\approx6.0\times10^{24}$ kg。</span></div>
+    </section>
+
+    <section class="card" id="derive">
+      <div class="k"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></div>
+      <h2><span class="en">Orbit speed, Kepler's third law, potential well and escape speed</span><span class="zh">轨道速度、开普勒第三定律、势阱与逃逸速度</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Derivation, line by line</span><span class="zh">逐步推导</span></h4><ol><li><span class="en">Field strength: $g=F/m=GM/r²$ from $F=GMm/r²$; outside a sphere use $r$ from its centre.</span><span class="zh">场强：由 $F=GMm/r²$ 得 $g=F/m=GM/r²$；球外 $r$ 从球心量起。</span></li><li><span class="en">Circular orbit: gravity is the centripetal force, $GMm/r²=mv²/r$ → $v=√(GM/r)$.</span><span class="zh">圆轨道：引力充当向心力 $GMm/r²=mv²/r$ → $v=√(GM/r)$。</span></li><li><span class="en">Period: $T=2πr/v=2π√(r³/GM)$; square it → $T²/r³=4π²/GM$ (Kepler 3).</span><span class="zh">周期：$T=2πr/v=2π√(r³/GM)$；平方得 $T²/r³=4π²/GM$（开普勒第三定律）。</span></li><li><span class="en">Potential: work per unit mass bringing from ∞ to $r$ is $V_g=-GM/r$; $E_p=-GMm/r$; with $E_k=GMm/2r$, $E_{\rm tot}=-GMm/2r$; escape needs $E_{\rm tot}=0$ → $v_{\rm esc}=√(2GM/r)$.</span><span class="zh">引力势：把单位质量从 ∞ 移到 $r$ 所做功 $V_g=-GM/r$；$E_p=-GMm/r$；与 $E_k=GMm/2r$ 相加 $E_{\rm tot}=-GMm/2r$；逃逸需 $E_{\rm tot}=0$ → $v_{\rm esc}=√(2GM/r)$。</span></li></ol></div>
+        <div class="mini"><h4><span class="en">Using the formulas &amp; avoiding slips</span><span class="zh">公式用法与易错点</span></h4><ul><li><span class="en">Distance is always centre-to-centre: for a surface height $h$, use $r=R+h$.</span><span class="zh">距离总是中心到中心：表面高度 $h$ 用 $r=R+h$。</span></li><li><span class="en">Bound orbits have negative total energy; $E_k=-E_{\rm tot}$ and $E_p=2E_{\rm tot}$ for a circle.</span><span class="zh">束缚轨道总能量为负；圆轨道 $E_k=-E_{\rm tot}$、$E_p=2E_{\rm tot}$。</span></li><li><span class="en">Satellite mass cancels from $v$ and $T$ — do not substitute $m$ of the satellite into Kepler's $T²/r³$ unless solving for it.</span><span class="zh">$v$ 与 $T$ 中卫星质量约掉——开普勒 $T²/r³$ 里 $M$ 是中心天体质量。</span></li><li><span class="en">For observations use $T²\propto r³$ as a ratio: $(T_2/T_1)²=(r_2/r_1)³$.</span><span class="zh">比值法：$(T_2/T_1)²=(r_2/r_1)³$。</span></li></ul></div>
+      </div>
+      <div class="eq"><span>$$g=\frac{GM}{r^2},\quad v=\sqrt{\frac{GM}{r}},\quad T=2\pi\sqrt{\frac{r^3}{GM}},\quad V_g=-\frac{GM}{r},\quad E_{\rm tot}=-\frac{GMm}{2r},\quad v_{\rm esc}=\sqrt{\frac{2GM}{r}}$$</span><span class="tag">derivation chain</span></div>
+      <p><span class="en">Two quick checks — cover the answer, solve, then compare.</span><span class="zh">两道即时自检——先遮住答案自己算，再对照。</span></p>
+      <div class="qlist"><div class="q"><div class="qhead"><span class="qno">C1</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A satellite orbits at $r=6.77\times10^6$ m around Earth ($GM=3.99\times10^{14}$ m³ s⁻²). Find $g$, $v$ and $T$.</span><span class="zh">卫星在 $r=6.77\times10^6$ m 处绕地球运行（$GM=3.99\times10^{14}$ m³ s⁻²）。求 $g$、$v$、$T$。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$g=3.99\times10^{14}/(6.77\times10^6)^2=8.70$ m s⁻²; $v=\sqrt{GM/r}=7.68\times10^3$ m s⁻¹; $T=2\pi r/v=5540$ s ≈ 92.3 min.</span><span class="zh">$g=8.70$ m s⁻²；$v=7.68\times10^3$ m s⁻¹；$T=5540$ s ≈ 92.3 min。</span></p></div></details></div><div class="q"><div class="qhead"><span class="qno">C2</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A geostationary satellite has $r=4.22\times10^7$ m and $T=8.617\times10^4$ s. Estimate Earth's mass.</span><span class="zh">地球同步卫星 $r=4.22\times10^7$ m、$T=8.617\times10^4$ s，估算地球质量。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$M=4\pi^2r^3/(GT^2)=4\pi^2(4.22\times10^7)^3/(6.67\times10^{-11}(8.617\times10^4)^2)=5.97\times10^{24}$ kg.</span><span class="zh">$M=5.97\times10^{24}$ kg。</span></p></div></details></div></div>
+    </section>
+
+        <section class="card bookex" id="bookex">
+      <div class="k"><span class="en">Allum · Worked examples</span><span class="zh">教材例题</span></div>
+      <h2><span class="en">The book's own worked examples</span><span class="zh">书中例题原解</span></h2>
+      <p><span class="en">Selected HL worked examples from <em>Physics for the IB Diploma</em> (Allum, 3rd ed.), kept in the book's order, data and method — the Moon's orbit, gravitational potential, a satellite's potential and work in a change of orbit, and the energies of a Mars orbiter.</span><span class="zh">《Physics for the IB Diploma》（Allum，第 3 版）本节 HL 精选例题，保留原书顺序、数据与解法——月的轨道、引力势、卫星的势与变轨做功、火星轨道器能量。</span></p>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example D1.2</span><span class="bexpage">p. 415</span></div>
+        <div class="bexq">
+          <p><span class="en">The average distance between the Earth and the Moon is $384\,000$ km and the Moon takes $27.3$ days to orbit the Earth. <b>a</b> Calculate the average orbital speed of the Moon. Assume that its orbit is circular. <b>b</b> Determine the centripetal acceleration of the Moon towards the Earth. <b>c</b> Compare your answer for <b>b</b> to $g/60^2$, with $g=9.81$ m s⁻². Comment on the difference.</span><span class="zh">地月平均距离 $384\,000$ km，月球绕地周期 $27.3$ 天。<b>a</b> 设圆轨道，求月球平均轨道速率。<b>b</b> 求月球向心加速度。<b>c</b> 与 $g/60^2$（$g=9.81$ m s⁻²）比较并评论。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $v=\dfrac{2\pi r}{T}=\dfrac{2\times\pi\times3.84\times10^8}{(27.3\times24\times3600)}=1.02\times10^3$ m s⁻¹ <span class="en">(1022.90… seen on calculator display)</span><span class="zh">（计算器显示 1022.90…）</span></p>
+          <p><span class="part">b</span> $a=\dfrac{v^2}{r}=\dfrac{(1.0229\times10^3)^2}{3.84\times10^8}=2.725\times10^{-3}$ m s⁻²</p>
+          <p><span class="part">c</span> $\dfrac{9.81}{60^2}=2.725\times10^{-3}$ m s⁻²</p>
+          <p><span class="en">The two answers are the same. This is very good evidence that gravitational accelerations (and forces) are represented by inverse square laws.</span><span class="zh">两者相同。这很好地证明了引力加速度（与引力）遵循平方反比律。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Convert km → m and days → s. The Moon is 60 Earth radii away, so $g$ at its orbit should be $g/60^2$ — Newton's "moon test".</span><span class="zh">km→m、天→s。月球距离约 60 个地球半径，故轨道处 $g$ 应为 $g/60^2$——牛顿的「月—地检验」。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example D1.10</span><span class="bexpage">p. 430</span></div>
+        <div class="bexq">
+          <p><span class="en">Use the equation above to confirm that the gravitational potential energy of $1.0$ kg on the Earth's surface is $-6.3\times10^7$ J (as stated previously). Mass of Earth $=6.0\times10^{24}$ kg. Radius of Earth $=6.4\times10^6$ m.</span><span class="zh">用公式验证地球表面 $1.0$ kg 的引力势能为 $-6.3\times10^7$ J（如前所述）。地球质量 $6.0\times10^{24}$ kg，半径 $6.4\times10^6$ m。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p>$E_p=-G\dfrac{m_1m_2}{r}=-\dfrac{(6.67\times10^{-11})\times(6.0\times10^{24})\times1.0}{6.4\times10^6}$</p>
+          <p>$=-6.3\times10^7$ J</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">$E_p=-GMm/r$ with $r$ from the <em>centre</em> of the Earth (the surface radius here). The negative sign is the zero-at-infinity convention; near the surface $\Delta E_p\approx mg\Delta h$ still works for small changes.</span><span class="zh">$E_p=-GMm/r$ 中 $r$ 从地心量起（此处为地表半径）。负号来自「无穷远为零」的约定；近地面小位移仍可用 $\Delta E_p\approx mg\Delta h$。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example D1.12</span><span class="bexpage">p. 435</span></div>
+        <div class="bexq">
+          <p><span class="en">A satellite of mass $850$ kg is in an orbit $7.9\times10^6$ m from the centre of the Earth. <b>a</b> Calculate the gravitational potential in this orbit. <b>b</b> The satellite is to be moved to an orbit where the gravitational potential is $-5.40\times10^7$ J kg⁻¹. State whether this is a higher, or lower, orbit. <b>c</b> Calculate the work done in this change of orbit.</span><span class="zh">质量 $850$ kg 的卫星在距地心 $7.9\times10^6$ m 的轨道。<b>a</b> 求该处引力势。<b>b</b> 要移到引力势为 $-5.40\times10^7$ J kg⁻¹ 的轨道，是更高还是更低的轨道？<b>c</b> 求该变轨过程所做的功。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $V_g=-G\dfrac{M}{r}=-\dfrac{(6.67\times10^{-11})\times(6.0\times10^{24})}{7.9\times10^6}=-5.1\times10^7$ J kg⁻¹ <span class="en">(5.0658… × 10⁷ seen on calculator display)</span><span class="zh">（计算器显示 5.0658…×10⁷）</span></p>
+          <p><span class="part">b</span> <span class="en">The potential is lower in the new orbit (greater negative value), so it must be a lower orbit. See Figure D1.33.</span><span class="zh">新轨道势更低（负值更大），所以是更低的轨道（图 D1.33）。</span></p>
+          <p><span class="part">c</span> $W=m\Delta V_g=(850\times((-5.40\times10^7)-(-5.07\times10^7)))=-2.8\times10^9$ J</p>
+          <p><span class="en">The satellite will have to "lose" this amount of gravitational potential energy to be in the lower orbit.</span><span class="zh">卫星要进入更低轨道，必须「失去」这么多引力势能。</span></p>
+          <p><span class="en">Note that the answer to <b>c</b> is not dependent on the path taken between the two orbits.</span><span class="zh">注意 <b>c</b> 的答案与两轨道间的路径无关。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Work done by gravity $=m\Delta V_g$ depends only on the endpoint potentials — potential is a scalar field. More negative $V_g$ = closer to the planet (lower orbit).</span><span class="zh">引力做功 $=m\Delta V_g$ 只取决于两端势——势是标量场。$V_g$ 越负 = 离行星越近（轨道越低）。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example D1.17</span><span class="bexpage">p. 440</span></div>
+        <div class="bexq">
+          <p><span class="en">A $500$ kg satellite is orbiting at a height of $300$ km above the surface of the planet Mars. Mass of Mars $=6.4\times10^{23}$ kg. Radius of Mars $=3.4\times10^6$ m. Determine the satellite's: <b>a</b> gravitational potential energy <b>b</b> kinetic energy <b>c</b> total energy.</span><span class="zh">$500$ kg 卫星在火星表面以上 $300$ km 轨道运行。火星质量 $6.4\times10^{23}$ kg，半径 $3.4\times10^6$ m。求卫星的：<b>a</b> 引力势能 <b>b</b> 动能 <b>c</b> 总能量。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $E_p=-G\dfrac{Mm}{r}=-\dfrac{(6.67\times10^{-11})\times(6.4\times10^{23})\times500}{3.4\times10^6}=-6.3\times10^9$ J</p>
+          <p><span class="part">b</span> $E_k=\tfrac12\dfrac{GMm}{r}=+3.1\times10^9$ J</p>
+          <p><span class="part">c</span> $E_T=-\tfrac12\dfrac{GMm}{r}=-3.1\times10^9$ J</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Orbital mechanics in one line: $E_k=-E_p/2=-E_T$ and $E_T=-GMm/2r$. <em>Book note:</em> the printed solution substitutes $r=3.4\times10^6$ m (no $+300$ km); with the 300 km height, $r=3.7\times10^6$ m gives $E_p\approx-5.8\times10^9$ J, $E_k\approx2.9\times10^9$ J, $E_T\approx-2.9\times10^9$ J. We keep the book's figures and flag the slip.</span><span class="zh">轨道题一行搞定：$E_k=-E_p/2=-E_T$，$E_T=-GMm/2r$。<em>原书注：</em>印出的解答代入 $r=3.4\times10^6$ m（未加 300 km）；若加 300 km，$r=3.7\times10^6$ m，得 $E_p\approx-5.8\times10^9$ J、$E_k\approx2.9\times10^9$ J、$E_T\approx-2.9\times10^9$ J。此处保留原书数字并注明。</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="exam">
+      <div class="k"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></div>
+      <h2><span class="en">Gravitation mark-scheme habits</span><span class="zh">引力题得分习惯</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Do</span><span class="zh">应该</span></h4><ol>
+          <li class="en">Measure $r$ from the centre: for a surface or height $h$, use $R+h$.</li>
+          <li class="en">Use $g=GM/r^2$, not $F=mg$ mixed with $GMm/r^2$ without cancelling $m$.</li>
+          <li class="en">Write $E_p=-GMm/r$ with the minus sign and $E=0$ at infinity.</li>
+          <li class="en">For circular orbits, derive $v=\sqrt{GM/r}$ from equating gravitational and centripetal force.</li>
+          <li class="en">For escape, set $E_k+E_p=0$ and solve for $v$.</li>
+        </ol>
+        <ol class="zh"><li>$r$ 从球心量起：表面或高度 $h$ 处用 $R+h$。</li><li>用 $g=GM/r^2$，不要忘了在 $GMm/r^2=mg$ 里约去 $m$。</li><li>写 $E_p=-GMm/r$ 带负号，取无穷远 $E=0$。</li><li>圆轨道由引力＝向心力推出 $v=\sqrt{GM/r}$。</li><li>逃逸令 $E_k+E_p=0$ 解 $v$。</li></ol></div>
+        <div class="mini"><h4><span class="en">Traps</span><span class="zh">陷阱</span></h4><ol>
+          <li class="en">Forgetting to convert km → m, hours → s, or $10^{24}$ kg.</li>
+          <li class="en">Thinking a heavier satellite orbits slower (mass cancels).</li>
+          <li class="en">Saying gravity is zero in orbit — it is not; it is the centripetal force.</li>
+          <li class="en">Using $T^2/r^3=4\pi^2/GM$ with $M$ = satellite mass instead of central mass.</li>
+          <li class="en">Adding $E_k+E_p$ with wrong signs ($E_{\text{tot}}=-GMm/2r$, not $+$).</li>
+        </ol>
+        <ol class="zh"><li>忘了 km→m、小时→秒或 $10^{24}$ kg。</li><li>以为更重的卫星绕得更慢（质量约掉）。</li><li>说轨道上重力为零——并非如此，重力正是向心力。</li><li>$T^2/r^3=4\pi^2/GM$ 中 $M$ 写成卫星质量。</li><li>$E_k+E_p$ 符号错（$E_{\text{tot}}=-GMm/2r$，不是正的）。</li></ol></div>
+      </div>
+      <div class="eq"><span>$$F=\frac{Gm_1m_2}{r^2},\quad g=\frac{GM}{r^2},\quad V_g=-\frac{GM}{r},\quad E_p=-\frac{GMm}{r},\quad v=\sqrt{\frac{GM}{r}},\quad E_{\text{tot}}=-\frac{GMm}{2r},\quad v_{\text{esc}}=\sqrt{\frac{2GM}{r}},\quad \frac{T^2}{r^3}=\frac{4\pi^2}{GM}$$</span><span class="tag">formula bank</span></div>
+    </section>
+
+    <section class="card" id="practice">
+      <div class="k"><span class="en">Practice</span><span class="zh">仿真练习</span></div>
+      <h2><span class="en">Six exam-style questions with full solutions</span><span class="zh">六道仿真题（含完整解答与评分点）</span></h2>
+      <div class="qlist">
+        <div class="q"><div class="qhead"><span class="qno">Q1</span><span class="qtag">MCQ · 1 mark</span><span class="qtag ao">AO1</span></div>
+          <div class="qtext"><p class="en">Earth's mass is $5.97\times10^{24}$ kg and radius $6.37\times10^6$ m. What is the gravitational field strength at a height equal to Earth's radius above the surface?</p><p class="zh">地球质量 $5.97\times10^{24}$ kg、半径 $6.37\times10^6$ m。地表上方高度等于地球半径处的引力场强是多少？</p>
+          <ul class="choices"><li><b>A</b> 9.81 m s⁻²</li><li><b>B</b> 4.90 m s⁻²</li><li><b>C</b> 2.45 m s⁻²</li><li><b>D</b> 1.09 m s⁻²</li></ul></div>
+          <details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans C</span></p><p class="en">$r=R+h=2R$; $g=g_{\text{surface}}/4=9.81/4=2.45$ m s⁻².</p><p class="zh">$r=2R$；$g=9.81/4=2.45$ m s⁻²。</p></div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q2</span><span class="qtag">Orbit · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">A satellite orbits Earth in a circular orbit of radius $7.00\times10^6$ m. $GM_{\text{Earth}}=3.99\times10^{14}$ m³ s⁻². Calculate (a) its orbital speed, (b) its period in minutes, (c) the gravitational field strength at that orbit.</p><p class="zh">卫星在半径 $7.00\times10^6$ m 的圆轨道绕地球运行，$GM=3.99\times10^{14}$ m³ s⁻²。求 (a) 轨道速度；(b) 周期（分钟）；(c) 该轨道处的引力场强。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $v=\sqrt{GM/r}=\sqrt{3.99\times10^{14}/7.00\times10^6}=7.55\times10^3$ m s⁻¹ [2].</p>
+            <p class="en">(b) $T=2\pi r/v=2\pi(7.00\times10^6)/(7.55\times10^3)=5825$ s $=97.1$ min [1].</p>
+            <p class="en">(c) $g=GM/r^2=3.99\times10^{14}/(7.00\times10^6)^2=8.14$ m s⁻² [1].</p>
+            <p class="zh">(a) $v=7.55\times10^3$ m s⁻¹；(b) $T=5825$ s $=97.1$ min；(c) $g=8.14$ m s⁻²。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q3</span><span class="qtag">Kepler 3 · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">A moon orbits a planet in a circular orbit of radius $3.80\times10^8$ m with period $2.36\times10^6$ s. (a) Calculate the mass of the planet. (b) Another moon orbits at twice the radius. Determine its period.</p><p class="zh">一卫星以半径 $3.80\times10^8$ m、周期 $2.36\times10^6$ s 绕行星做圆轨道运动。(a) 求行星质量；(b) 另一卫星轨道半径为其两倍，求其周期。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $M=\dfrac{4\pi^2r^3}{GT^2}=\dfrac{4\pi^2(3.80\times10^8)^3}{(6.67\times10^{-11})(2.36\times10^6)^2}=5.83\times10^{24}$ kg [2–3].</p>
+            <p class="en">(b) $T^2\propto r^3$ → $T_2=T_1\,2^{3/2}=2.83\,T_1=6.67\times10^6$ s [1].</p>
+            <p class="zh">(a) $M=5.83\times10^{24}$ kg；(b) $T_2=T_1\,2^{3/2}=6.67\times10^6$ s。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q4</span><span class="qtag">Escape · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">The Moon has mass $7.35\times10^{22}$ kg and radius $1.74\times10^6$ m. (a) Calculate the escape speed from its surface. (b) An object is launched at half this speed. Explain, with energy, what happens to it.</p><p class="zh">月球质量 $7.35\times10^{22}$ kg、半径 $1.74\times10^6$ m。(a) 求表面逃逸速度；(b) 物体以该速度的一半发射，用能量解释其运动。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $v_{\text{esc}}=\sqrt{2GM/R}=\sqrt{2(6.67\times10^{-11})(7.35\times10^{22})/(1.74\times10^6)}=2.37\times10^3$ m s⁻¹ [2–3].</p>
+            <p class="en">(b) $E_k\propto v^2$ → at $v/2$, $E_k=\tfrac14$ of escape energy, so $E_{\text{tot}}&lt;0$; the object rises to a finite maximum height then falls back (bound orbit/arc) [1–2].</p>
+            <p class="zh">(a) $v_{\text{esc}}=2.37\times10^3$ m s⁻¹；(b) $E_k$ 只有逃逸能量的 $1/4$，$E_{\text{tot}}&lt;0$，上升到有限高度后落回。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q5</span><span class="qtag">Potential · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">At Earth's surface ($R=6.37\times10^6$ m, $M=5.97\times10^{24}$ kg), calculate (a) the gravitational potential, (b) the potential energy of a 500 kg satellite at the surface, (c) the minimum energy needed to move that satellite to a very large distance (to infinity).</p><p class="zh">在地球表面（$R=6.37\times10^6$ m，$M=5.97\times10^{24}$ kg），求 (a) 引力势；(b) 500 kg 卫星在地表的势能；(c) 把它移到无穷远所需的最小能量。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $V_g=-GM/R=-(6.67\times10^{-11})(5.97\times10^{24})/(6.37\times10^6)=-6.25\times10^7$ J kg⁻¹ [1–2].</p>
+            <p class="en">(b) $E_p=mV_g=500(-6.25\times10^7)=-3.13\times10^{10}$ J [1].</p>
+            <p class="en">(c) Minimum energy $=0-E_p=+3.13\times10^{10}$ J [1].</p>
+            <p class="zh">(a) $V_g=-6.25\times10^7$ J kg⁻¹；(b) $E_p=-3.13\times10^{10}$ J；(c) $E_{\min}=+3.13\times10^{10}$ J。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q6</span><span class="qtag">Explain · 4 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext"><p class="en">Astronauts on a space station in low Earth orbit appear to float. Explain why this does not mean there is no gravity there, and state what actually happens to the station and astronauts.</p><p class="zh">低地球轨道空间站上的航天员看起来漂浮。解释为什么这并不意味着没有引力，并说明空间站与航天员实际在做什么运动。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">At low-orbit altitude $g=GM/r^2$ is still about 8–9 m s⁻², almost as strong as at the surface [1–2]. The station and astronauts are both in free fall toward Earth, but with enough tangential speed that they fall around the curve of Earth in a circular orbit [1]. Both accelerate together at $g$, so there is no contact force/pressing between astronaut and floor — this "apparent weightlessness" does not mean gravity is absent [1].</p>
+            <p class="zh">低轨高度的 $g=GM/r^2$ 仍有约 8–9 m s⁻²，几乎与地面一样强。空间站与航天员同时向地球自由下落，但切向速度足够大，使其沿地球曲率绕行。两者以相同加速度一起运动，人与地板间没有接触压力——这种「表观失重」不代表引力消失。</p>
+          </div></details></div>
+      </div>
+    </section>
+
+    <section class="card" id="pastpapers">
+      <div class="k"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></div>
+      <h2><span class="en">Real IB questions on gravitational fields</span><span class="zh">引力场真题</span></h2>
+      <p class="en">New-syllabus questions from the 2025–2026 papers. Click a row to preview the original question-paper PDF right here (full-screen viewer, with a new-tab link inside).</p>
+      <p class="zh">取自 2025–2026 新大纲试卷，点击任意一行即在页面内全屏预览原卷 PDF（查看器右上角也可新标签打开）。</p>
+      <div class="pplist"><a class="pp" href="../papers/2026-05_P1A_HL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ2 · Q24</span><span class="mk">1 mark</span><span class="ans">Ans D</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">24. A spaceship is approaching a planet. Which graph correctly represents the variation of the attractive force F with distance d as measured to the…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q25</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">25. A planet has two moons, X and Y, orbiting it in circular orbits. Moon X has a mass m and an orbital radius R. Moon Y has mass 2m and orbital…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q26</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">26. A spherical planet of radius R has a satellite of mass m that orbits it a distance 2R from its centre with kinetic energy K. What is the escape…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_SL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A SL TZ3 · Q17</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">17. A planet has the same average density as Earth but half the radius of Earth. What is the acceleration of free fall on the surface of the planet?…</span></a>
+<a class="pp" href="../papers/2025-11_P2_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P2 HL TZ1 · Q5</span><span class="mk">5 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">5. A moon M orbits a planet P. The graph shows the variation of the gravitational potential Vg with distance r. The graph is drawn between the…</span></a>
+<a class="pp" href="../papers/2026-05_P2_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P2 HL TZ3 · Q9</span><span class="mk">20 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">9. (a) A projectile is launched from the surface of this planet with speed 1.40 × 10³ m s⁻¹. diagram not to scale 1.40 × 10³ m s⁻¹ projectile planet…</span></a></div>
+      <p class="pastnote"><span class="en">Tip: for graphs of $g$, $V_g$ or $F$ against $r$, check whether the axis is distance from the <em>surface</em> or the <em>centre</em> before using inverse-square.</span><span class="zh">提示：看 $g$、$V_g$、$F$ 随 $r$ 的图像时，先确认横轴是从<em>表面</em>还是<em>球心</em>量起。</span></p>
+    </section>
+
+    <section class="lab" id="lab3d">
+  <div class="labhead"><div class="labnum">3D</div><div class="labt">
+    <div class="labk"><span class="en">3D Interactive Lab · Gravitational field around a planet</span><span class="zh">3D 互动实验 · 行星周围的引力场</span></div>
+    <h3><span class="en">Drag to rotate the 3D field: g = GM/r² points inward, V = −GM/r rises toward zero</span><span class="zh">拖动旋转三维场：g = GM/r² 指向球心，V = −GM/r 向零升高</span></h3>
+    <p><span class="en">A shell of radius r is drawn around a planet of radius R. Arrows on the shell show the gravitational field g = GM/r² (inward, length ∝ 1/r²). Slide r or M and watch the field weaken and the potential rise. Drag to orbit, scroll to zoom, double-click to reset.</span><span class="zh">在半径 R 的行星外画半径 r 的球面，球面上的箭头表示引力场 g = GM/r²（指向球心，长度 ∝ 1/r²）。拖动 r 或 M，看场变弱、势升高。拖拽旋转、滚轮缩放、双击复位。</span></p>
+  </div></div>
+  <div class="stagewrap"><div class="stage"><canvas id="kib1" style="width:100%;height:400px;display:block"></canvas></div></div>
+  <div class="controls">
+    <div class="ctl"><label><span class="en">Planet mass M / M⊕</span><span class="zh">行星质量 M / M⊕</span></label><input id="kib1m" type="range" min="0.2" max="4" step="0.1" value="1"><span class="v" id="kib1mv">1.0</span></div>
+    <div class="ctl"><label><span class="en">Shell radius r / R⊕</span><span class="zh">球面半径 r / R⊕</span></label><input id="kib1r" type="range" min="1.2" max="4" step="0.05" value="1.8"><span class="v" id="kib1rv">1.80</span></div>
+    <button type="button" class="lbtn ghost" id="kib1reset">Reset</button>
+  </div>
+  <div class="readout">
+    <div class="ro"><div class="rl">g = GM/r²</div><div class="rv" id="kib1g">—</div></div>
+    <div class="ro accent"><div class="rl">V = −GM/r</div><div class="rv" id="kib1v">—</div></div>
+  </div>
+  <div class="labnote"><span class="en">Try: double r → g falls to 1/4, but V only rises to 1/2 of its value. Field is the gradient of potential: g = −dV/dr.</span><span class="zh">试试：r 翻倍 → g 降为 1/4，而 V 只升到原来的一半。场是势的梯度：g = −dV/dr。</span></div>
+  <script src="../assets/k3d.js"></script>
+  <script>
+  (function(){
+    var cv=document.getElementById('kib1');
+    var k=K3D(cv,{az:0.75,el:0.32,dist:6.8});
+    var mS=document.getElementById('kib1m'), rS=document.getElementById('kib1r');
+    var mV=document.getElementById('kib1mv'), rV=document.getElementById('kib1rv');
+    var gO=document.getElementById('kib1g'), vO=document.getElementById('kib1v');
+    var GM=3.986e14, RE=6.371e6;
+    var DIRS=(function(){var a=[],n=26;for(var i=0;i<n;i++){var y=1-2*(i+0.5)/n,rr=Math.sqrt(1-y*y),th=i*2.39996;a.push([rr*Math.cos(th),y,rr*Math.sin(th)]);}return a;})();
+    k.onDraw(function(t,dt){
+      var M=parseFloat(mS.value), r=parseFloat(rS.value);
+      var R=1.0, Rr=r*R;
+      var g=GM*M/Math.pow(Rr*RE,2), V=-GM*M/(Rr*RE);
+      k.begin();
+      // planet
+      k.sphere([0,0,0],0.55,'#38bdf8',{stroke:'#0369a1'});
+      // shell wireframe
+      var i,j;
+      for(j=1;j<=5;j++){
+        var lat=-Math.PI/2+j*Math.PI/6, rr=Math.cos(lat)*Rr, yy=Math.sin(lat)*Rr, prev=null;
+        for(i=0;i<=40;i++){var a=i/40*2*Math.PI; var p=[rr*Math.cos(a),yy,rr*Math.sin(a)]; if(prev) k.line(prev,p,'#c7d2fe',1.1); prev=p;}
+      }
+      for(j=0;j<8;j++){
+        var lon=j*Math.PI/8, prev2=null;
+        for(i=0;i<=40;i++){var a2=i/40*2*Math.PI; var p2=[Rr*Math.cos(a2)*Math.cos(lon),Rr*Math.sin(a2),Rr*Math.cos(a2)*Math.sin(lon)]; if(prev2) k.line(prev2,p2,'#c7d2fe',1.0); prev2=p2;}
+      }
+      // inward arrows (length ∝ 1/r², normalized to r=1.2)
+      var len=Math.max(0.08,Math.min(0.85,0.62*Math.pow(1.2/Rr,2)));
+      for(i=0;i<DIRS.length;i++){
+        var d=DIRS[i], p0=[d[0]*Rr,d[1]*Rr,d[2]*Rr];
+        var pul=0.9+0.1*Math.sin(t*2+i*0.6);
+        var p1=[d[0]*(Rr-len*pul),d[1]*(Rr-len*pul),d[2]*(Rr-len*pul)];
+        k.arrow(p0,p1,'#4f46e5',1.7,7);
+      }
+      k.pill(12,12,360,28,'g = GM/r² = '+g.toFixed(2)+' N kg⁻¹   (指向球心)');
+      k.pill(12,46,360,28,'V = −GM/r = '+(V/1e6).toFixed(2)+' MJ kg⁻¹');
+      k.end();
+      gO.innerHTML=g.toFixed(2)+' <small>N kg⁻¹</small>';
+      vO.innerHTML=(V/1e6).toFixed(2)+' <small>MJ kg⁻¹</small>';
+    });
+    function upd(){mV.textContent=parseFloat(mS.value).toFixed(1);rV.textContent=parseFloat(rS.value).toFixed(2);k.redraw();}
+    mS.addEventListener('input',upd); rS.addEventListener('input',upd);
+    document.getElementById('kib1reset').addEventListener('click',function(){k.reset();});
+    upd(); k.play();
+  })();
+  </script>
+</section>
+
+    <nav class="pagenav" id="pagenav"><!-- PAGENAV:START -->
+<a class="pv" href="c5-doppler-effect.html"><small>← Previous · 上一节</small><span class="en">§C.5 Doppler effect</span><span class="zh">§C.5 多普勒效应</span></a>
+<a class="pv home" href="../index.html">Contents · 目录</a>
+<a class="pv next" href="d2-electric-and-magnetic-fields.html"><small>Next · 下一节 →</small><span class="en">§D.2 Electric and magnetic fields</span><span class="zh">§D.2 电场与磁场</span></a>
+<!-- PAGENAV:END --></nav>
+  </main>
+</div>
+
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../assets/ibphys.js"></script>
+<script>
+IBPInitTopic();
+
+/* ===== LAB 1 · Orbit explorer ===== */
+(function(){
+  var cv=document.getElementById('cv1'), $=function(id){return document.getElementById(id)};
+  var MEl=$('l1M'), rEl=$('l1r'), playBtn=$('l1play'), resetBtn=$('l1reset');
+  var W=820, H=430, G=6.673e-11;
+  var st={ang:-Math.PI/2, playing:true, last:0};
+  function P(){return {M:+MEl.value*1e24, r:+rEl.value*1e6};}
+  function calc(){
+    var p=P(), GM=G*p.M, v=Math.sqrt(GM/p.r), T=2*Math.PI*p.r/v, g=GM/(p.r*p.r), Et=-GM/(2*p.r);
+    return {p:p, GM:GM, v:v, T:T, g:g, Et:Et};
+  }
+  function update(){
+    var q=calc(), p=q.p;
+    $('l1Mv').textContent=(p.M/1e24).toFixed(2);
+    $('l1rv').textContent=(p.r/1e6).toFixed(0);
+    $('l1rvv').innerHTML=(q.v/1000).toFixed(2)+' <small>km s⁻¹</small>';
+    $('l1rT').innerHTML=(q.T/60).toFixed(1)+' <small>min</small>';
+    $('l1rg').innerHTML=q.g.toFixed(2)+' <small>m s⁻²</small>';
+    $('l1rE').innerHTML=(q.Et/1e6).toFixed(1)+' <small>MJ kg⁻¹</small>';
+    $('b1v').textContent='v = '+(q.v/1000).toFixed(2)+' km s⁻¹';
+    $('b1T').textContent='T = '+(q.T/60).toFixed(1)+' min';
+    playBtn.textContent=st.playing?'❚❚ '+IBP.t('Pause','暂停'):'▶ '+IBP.t('Play','播放');
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc(), p=q.p, cx=410, cy=215;
+    var rPx=36+(p.r/1e6-8)/(90-8)*148;
+    var pr=14+Math.pow(p.M/1e24,0.33)*10;
+    // orbit
+    c.strokeStyle='rgba(251,191,36,.4)'; c.lineWidth=1.7; c.setLineDash([6,7]);
+    c.beginPath(); c.arc(cx,cy,rPx,0,6.3); c.stroke(); c.setLineDash([]);
+    // planet
+    var grad=c.createRadialGradient(cx-pr*0.35,cy-pr*0.4,pr*0.1,cx,cy,pr);
+    grad.addColorStop(0,'#93c5fd'); grad.addColorStop(0.55,'#3b82f6'); grad.addColorStop(1,'#1e3a8a');
+    c.fillStyle=grad; c.beginPath(); c.arc(cx,cy,pr,0,6.3); c.fill();
+    c.strokeStyle='rgba(255,255,255,.25)'; c.lineWidth=1.2; c.stroke();
+    // satellite
+    var sx=cx+rPx*Math.cos(st.ang), sy=cy+rPx*Math.sin(st.ang);
+    var tx=-Math.sin(st.ang), ty=Math.cos(st.ang);
+    // velocity vector
+    var vl=42;
+    IBP.arrow(c, sx, sy, sx+tx*vl, sy+ty*vl, '#34d399', 2.6, 9);
+    IBP.label(c, 'v', sx+tx*(vl+14), sy+ty*(vl+14), {color:'#6ee7b7', size:12, align:'center', weight:700});
+    // gravity vector toward planet
+    var nx=(cx-sx)/rPx, ny=(cy-sy)/rPx;
+    IBP.arrow(c, sx, sy, sx+nx*34, sy+ny*34, '#fb7185', 2.4, 8);
+    IBP.label(c, 'F_g', sx+nx*42, sy+ny*42, {color:'#fda4af', size:11.5, align:'center'});
+    // satellite body
+    c.save(); c.translate(sx,sy);
+    c.fillStyle='#fbbf24'; c.strokeStyle='#78350f'; c.lineWidth=1.6;
+    c.beginPath(); c.roundRect(-7,-5,14,10,3); c.fill(); c.stroke();
+    c.fillStyle='#38bdf8'; c.fillRect(-18,-3,10,6); c.fillRect(8,-3,10,6);
+    c.restore();
+    // radius line
+    c.strokeStyle='rgba(226,232,240,.35)'; c.lineWidth=1.2; c.setLineDash([4,4]);
+    c.beginPath(); c.moveTo(cx,cy); c.lineTo(sx,sy); c.stroke(); c.setLineDash([]);
+    IBP.label(c, 'r = '+(p.r/1e6).toFixed(0)+'×10⁶ m', (cx+sx)/2+8, (cy+sy)/2-10, {color:'#cbd5e1', size:11.5});
+    // labels
+    IBP.label(c, IBP.t('planet mass M = ','行星质量 M = ')+(p.M/1e24).toFixed(2)+' × 10²⁴ kg', 56, 44, {color:'#fde68a', size:12});
+    IBP.label(c, IBP.t('Gravity is the centripetal force','引力充当向心力'), 56, H-40, {color:'#cbd5e1', size:12});
+    IBP.label(c, 'v = √(GM/r)   T = 2π√(r³/GM)', W-54, 44, {color:'#cbd5e1', size:12, align:'right'});
+    // period/energy note
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('E_total = −GMm/2r  (negative → bound)', 56, H-22);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function loop(ts){
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    if(st.playing){
+      var q=calc(), omega=q.v/q.p.r;
+      st.ang += omega*dt*0.28;
+      redraw();
+    }
+    requestAnimationFrame(loop);
+  }
+  [MEl,rEl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});});
+  playBtn.addEventListener('click',function(){st.playing=!st.playing; st.last=0; update();});
+  resetBtn.addEventListener('click',function(){MEl.value=5.97; rEl.value=12; st.ang=-Math.PI/2; st.playing=true; update(); redraw();});
+  IBP.onLang(function(){update(); redraw();});
+  update(); requestAnimationFrame(loop);
+})();
+
+/* ===== LAB 2 · Escape energy well ===== */
+(function(){
+  var cv=document.getElementById('cv2'), $=function(id){return document.getElementById(id)};
+  var vrEl=$('l2vr');
+  var W=820, H=420, G=6.673e-11, ME=5.97e24, RE=6.371e6, m=1000;
+  var GM=G*ME, vesc=Math.sqrt(2*GM/RE), EpSurf=-GM*m/RE;
+  function P(){return {vr:+vrEl.value};}
+  function calc(){
+    var p=P(), v=p.vr*vesc, Ek=0.5*m*v*v, Ep=EpSurf, Et=Ek+Ep;
+    var rmax;
+    if(Et<0) rmax=-GM*m/Et; else rmax=null;
+    return {p:p, v:v, Ek:Ek, Ep:Ep, Et:Et, rmax:rmax};
+  }
+  function update(){
+    var q=calc(), p=q.p;
+    $('l2vrv').textContent=p.vr.toFixed(2);
+    $('l2rve').innerHTML=(vesc/1000).toFixed(2)+' <small>km s⁻¹</small>';
+    $('l2rek').innerHTML=(q.Ek/1e10).toFixed(2)+' <small>×10¹⁰ J</small>';
+    $('l2rep').innerHTML=(q.Ep/1e10).toFixed(2)+' <small>×10¹⁰ J</small>';
+    $('l2ret').innerHTML=(q.Et/1e10).toFixed(2)+' <small>×10¹⁰ J</small>';
+    $('b2v').textContent='v = '+p.vr.toFixed(2)+' v_esc';
+    var bound=q.Et<0;
+    $('b2st').textContent=bound?IBP.t('bound — falls back','束缚——会落回'):(Math.abs(q.Et)<1e7?IBP.t('marginal escape','恰好逃逸'):IBP.t('escapes to infinity','逃向无穷远'));
+    $('b2st').className='badge '+(bound?'amber':'green');
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc(), p=q.p;
+    var x0=90, x1=760, yBase=290, yTop=50;
+    var rmin=RE, rmaxView=8*RE;
+    function X(r){ return x0 + Math.pow(r/rmaxView,0.42)*(x1-x0); }
+    // energy scale: Ep surf = -6.22e10; Ek max at 1.3^2 * escape = 1.69*|Ep| = 1.05e11. total line range
+    var Emax=1.05e11, Emin=-6.6e10;
+    function Y(E){ return yTop + (Emax-E)/(Emax-Emin)*(yBase-yTop); }
+    // well area
+    c.beginPath();
+    for(var i=0;i<=240;i++){
+      var u=i/240, r=rmin*Math.pow(rmaxView/rmin,u), E=-GM*m/r;
+      var xx=X(r), yy=Y(Math.max(E,Emin));
+      if(i===0) c.moveTo(xx,yy); else c.lineTo(xx,yy);
+    }
+    var xxEnd=X(rmaxView), yyEnd=Y(0);
+    c.lineTo(xxEnd,yBase); c.lineTo(x0,yBase); c.closePath();
+    var g1=c.createLinearGradient(0,60,0,yBase); g1.addColorStop(0,'rgba(251,191,36,.05)'); g1.addColorStop(1,'rgba(251,113,133,.28)');
+    c.fillStyle=g1; c.fill();
+    // zero line
+    c.strokeStyle='rgba(148,163,184,.45)'; c.lineWidth=1.2; c.setLineDash([5,5]);
+    c.beginPath(); c.moveTo(x0,Y(0)); c.lineTo(x1,Y(0)); c.stroke(); c.setLineDash([]);
+    IBP.label(c, 'E = 0  (infinity)', x1, Y(0)-10, {color:'#94a3b8', size:11, align:'right'});
+    // well curve
+    c.strokeStyle='#fb7185'; c.lineWidth=3; c.beginPath();
+    for(var i=0;i<=240;i++){
+      var u=i/240, r=rmin*Math.pow(rmaxView/rmin,u), E=-GM*m/r;
+      var xx=X(r), yy=Y(Math.max(E,Emin));
+      if(i===0) c.moveTo(xx,yy); else c.lineTo(xx,yy);
+    }
+    c.stroke();
+    // total energy line
+    var yEt=Y(q.Et);
+    c.strokeStyle='#fbbf24'; c.lineWidth=2.4;
+    c.beginPath(); c.moveTo(x0,yEt); c.lineTo(x1,yEt); c.stroke();
+    IBP.label(c, 'E_tot = '+(q.Et/1e10).toFixed(2)+'×10¹⁰ J', x1-4, yEt-12, {color:'#fde68a', size:12, align:'right'});
+    // kinetic segment at surface: from Ep (well curve at R) to Et
+    var yEp=Y(q.Ep), xSurf=X(RE);
+    c.strokeStyle='#34d399'; c.lineWidth=8; c.lineCap='round';
+    c.beginPath(); c.moveTo(xSurf,yEp+3); c.lineTo(xSurf,Math.max(yEt,yTop+10)); c.stroke(); c.lineCap='butt';
+    // surface marker
+    c.strokeStyle='rgba(226,232,240,.4)'; c.lineWidth=1.2; c.setLineDash([3,4]);
+    c.beginPath(); c.moveTo(xSurf,yTop); c.lineTo(xSurf,yBase); c.stroke(); c.setLineDash([]);
+    IBP.label(c, IBP.t('surface R','地表 R'), xSurf, yBase+20, {color:'#cbd5e1', size:11.5, align:'center'});
+    // probe on well at R
+    c.fillStyle='#f8fafc'; c.beginPath(); c.arc(xSurf,yEp,5.5,0,6.3); c.fill();
+    // right text block
+    var bx=560, by=78;
+    IBP.label(c, 'E_k = '+(q.Ek/1e10).toFixed(2)+'×10¹⁰ J', bx, by, {color:'#6ee7b7', size:13});
+    IBP.label(c, 'E_p = '+(q.Ep/1e10).toFixed(2)+'×10¹⁰ J', bx, by+24, {color:'#fda4af', size:13});
+    IBP.label(c, 'E_tot = '+(q.Et/1e10).toFixed(2)+'×10¹⁰ J', bx, by+48, {color:'#fde68a', size:13});
+    if(q.Et<0 && q.rmax){
+      var xr=X(Math.min(q.rmax,rmaxView));
+      c.strokeStyle='rgba(52,211,153,.65)'; c.lineWidth=1.4; c.setLineDash([4,4]);
+      c.beginPath(); c.moveTo(xr,yTop); c.lineTo(xr,yBase); c.stroke(); c.setLineDash([]);
+      IBP.label(c, 'turning point r_max = '+(q.rmax/RE).toFixed(1)+' R', Math.min(xr+8,x1-4), by+78, {color:'#6ee7b7', size:11.5, align:xr>620?'right':'left'});
+    } else {
+      IBP.label(c, IBP.t('no turning point — escapes','无折返点——逃逸'), bx, by+78, {color:'#6ee7b7', size:12});
+    }
+    // axes
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('r / R_E  (log scale: 1 → 8)', x0, yBase+44);
+    c.fillText('energy / J', 56, yTop-16);
+    c.textAlign='right';
+    c.fillStyle='#cbd5e1'; c.fillText('probe m = 1000 kg   v_esc = 11.2 km s⁻¹', x1, H-18);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  vrEl.addEventListener('input',function(){update(); redraw();});
+  IBP.onLang(function(){update(); redraw();});
+  update(); redraw();
+})();
+
+/* ============================================================
+   LAB 4 · Satellite orbits — Kepler's third law experiment
+   ============================================================ */
+(function(){
+  var cv=document.getElementById('cv4'), $=function(id){return document.getElementById(id)};
+  var rEl=$('l4r'), W=820, H=455;
+  var GM=3.99e14, G=6.67e-11;
+  var runs=[];
+  function sim(rm){
+    var r=rm*1e6, v=Math.sqrt(GM/r), T=2*Math.PI*r/v;
+    return {rm:rm, r:r, v:v, T:T, T2:T*T, r3:r*r*r};
+  }
+  function fit(){
+    if(runs.length<2) return null;
+    var sxx=0,sxy=0;
+    runs.forEach(function(o){ sxx+=o.r3*o.r3; sxy+=o.r3*o.T2; });
+    return sxx?sxy/sxx:null;
+  }
+  function update(){
+    var q=sim(+rEl.value), sl=fit();
+    $('l4rv').textContent=(+rEl.value).toFixed(1);
+    $('l4v').innerHTML=(q.v/1000).toFixed(2)+' <small>km s⁻¹</small>';
+    $('l4T').innerHTML=(q.T/3600).toFixed(2)+' <small>h</small>';
+    $('l4r3').innerHTML=(q.r3/1e21).toFixed(2)+' <small>×10²¹ m³</small>';
+    if(sl){ var M=4*Math.PI*Math.PI/(G*sl); $('l4M').innerHTML=(M/1e24).toFixed(2)+' <small>×10²⁴ kg</small>'; $('b4Mfit').textContent='M = '+(M/1e24).toFixed(2)+'×10²⁴ kg'; }
+    else { $('l4M').innerHTML='— '; $('b4Mfit').textContent='record orbits'; }
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=sim(+rEl.value), sl=fit();
+    // ---- Earth + orbit (left)
+    var ex=176, ey=224, R=34;
+    var maxR=42e6, pxR=34+ (q.r/1e6-6.8)/(42-6.8)*150; // visual orbit radius
+    // orbit ellipse (draw as ellipse to hint perspective)
+    c.strokeStyle='rgba(148,163,184,.45)'; c.lineWidth=1.6; c.setLineDash([6,5]);
+    c.beginPath(); c.ellipse(ex,ey,pxR,pxR*0.52,0,0,6.3); c.stroke(); c.setLineDash([]);
+    // Earth
+    var eg=c.createRadialGradient(ex-10,ey-10,4,ex,ey,R);
+    eg.addColorStop(0,'#60a5fa'); eg.addColorStop(.6,'#2563eb'); eg.addColorStop(1,'#1e3a8a');
+    c.fillStyle=eg; c.beginPath(); c.arc(ex,ey,R,0,6.3); c.fill();
+    c.strokeStyle='rgba(191,219,254,.5)'; c.lineWidth=1.4; c.stroke();
+    // continents hint
+    c.fillStyle='rgba(52,211,153,.45)';
+    c.beginPath(); c.ellipse(ex-8,ey-6,11,7,0.6,0,6.3); c.fill();
+    c.beginPath(); c.ellipse(ex+10,ey+8,8,5,-0.4,0,6.3); c.fill();
+    c.fillStyle='#bfdbfe'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+    c.fillText('Earth', ex, ey+R+6);
+    // satellite moving along ellipse
+    var ang=st.ang;
+    var sx=ex+pxR*Math.cos(ang), sy=ey+pxR*0.52*Math.sin(ang);
+    c.strokeStyle='rgba(125,211,252,.35)'; c.lineWidth=1; c.setLineDash([3,4]);
+    c.beginPath(); c.moveTo(ex,ey); c.lineTo(sx,sy); c.stroke(); c.setLineDash([]);
+    c.fillStyle='#fbbf24'; c.beginPath(); c.arc(sx,sy,5,0,6.3); c.fill();
+    c.strokeStyle='#7dd3fc'; c.lineWidth=1.4; c.beginPath(); c.arc(sx,sy,8.5,0,6.3); c.stroke();
+    c.fillStyle='#fde68a'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='middle';
+    c.fillText('r = '+q.rm.toFixed(1)+' × 10⁶ m', sx+12, sy-10);
+    c.fillStyle='#e0f2fe'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='bottom';
+    c.fillText('v = '+(q.v/1000).toFixed(2)+' km s⁻¹   ·   T = '+(q.T/3600).toFixed(2)+' h', ex, 388);
+    // ---- graph T² vs r³ (right)
+    var gx=400, gy=78, gw=372, gh=282;
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    var r3max=7.6e22, T2max=8.5e10;
+    function X(x){return gx+gw*x/r3max;} function Y(y){return gy+gh-(gh-8)*y/T2max;}
+    for(var j=1;j<=4;j++){
+      c.strokeStyle='rgba(148,163,184,.12)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(gx,Y(j*T2max/4)); c.lineTo(gx+gw,Y(j*T2max/4)); c.stroke();
+      c.beginPath(); c.moveTo(X(j*r3max/4),gy); c.lineTo(X(j*r3max/4),gy+gh); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+      c.fillText((j*T2max/4/1e10).toFixed(1), gx-5, Y(j*T2max/4));
+      c.textAlign='center'; c.textBaseline='top';
+      c.fillText((j*r3max/4/1e21).toFixed(0), X(j*r3max/4), gy+gh+4);
+    }
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('T² / 10¹⁰ s²', gx+6, gy-6);
+    c.textAlign='right'; c.textBaseline='top'; c.fillText('r³ / 10²¹ m³', gx+gw, gy+gh+20);
+    if(sl){
+      var M=4*Math.PI*Math.PI/(G*sl);
+      var xEnd=Math.min(r3max, T2max/sl);
+      c.strokeStyle='rgba(251,191,36,.95)'; c.lineWidth=2.2;
+      c.beginPath(); c.moveTo(X(0),Y(0)); c.lineTo(X(xEnd),Y(sl*xEnd)); c.stroke();
+      c.fillStyle='#fde68a'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+      c.fillText('slope = 4π²/GM → M = '+(M/1e24).toFixed(2)+'×10²⁴ kg', gx+12, gy+10);
+    }
+    runs.forEach(function(o){
+      c.fillStyle='#38bdf8'; c.beginPath(); c.arc(X(o.r3),Y(o.T2),4.4,0,6.3); c.fill();
+      c.strokeStyle='rgba(15,23,42,.6)'; c.lineWidth=1; c.stroke();
+    });
+    var lx=X(q.r3), ly=Y(q.T2);
+    c.strokeStyle='rgba(255,255,255,.8)'; c.lineWidth=1.3;
+    c.beginPath(); c.moveTo(lx-7,ly); c.lineTo(lx+7,ly); c.moveTo(lx,ly-7); c.lineTo(lx,ly+7); c.stroke();
+  }
+  var st={ang:0, last:0, raf:0};
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(ts){
+    if(!st.last) st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    var q=sim(+rEl.value);
+    st.ang+=dt*2*Math.PI/(q.T/3600*0.35); // sped-up orbit
+    redraw(); st.raf=requestAnimationFrame(tick);
+  }
+  $('l4rec').addEventListener('click',function(){
+    var q=sim(+rEl.value);
+    if(!runs.some(function(o){return Math.abs(o.rm-q.rm)<1e-6;})) runs.push(q);
+    update(); redraw();
+  });
+  $('l4clear').addEventListener('click',function(){ runs=[]; update(); redraw(); });
+  rEl.addEventListener('input',function(){ update(); redraw(); });
+  IBP.onLang(function(){ update(); redraw(); });
+  [7.0,12,22,42].forEach(function(rm){ runs.push(sim(rm)); });
+  update(); redraw(); st.raf=requestAnimationFrame(tick);
+})();
+
+/* LAB 3 · Field & potential explorer (g = GM/r², V = -GM/r) */
+(function(){
+  var cv=document.getElementById('cv3'), $=function(id){return document.getElementById(id)};
+  var mEl=$('l3M'), rEl=$('l3r'), W=820, H=455;
+  var G=6.67e-11, ME=5.97e24, RE=6.371e6;
+  function sim(M, r){
+    var GM=G*M*ME, rr=r*RE;
+    var g=GM/(rr*rr), V=-GM/rr, ve=Math.sqrt(2*GM/rr);
+    return {M:M, r:r, GM:GM, rr:rr, g:g, V:V, g0:G*M*ME/(RE*RE), ve:ve};
+  }
+  function update(){
+    var q=sim(+mEl.value, +rEl.value);
+    $('l3Mv').textContent=(+mEl.value).toFixed(1);
+    $('l3rv').textContent=(+rEl.value).toFixed(2);
+    $('l3rg').innerHTML=q.g.toFixed(2)+' <small>N kg⁻¹</small>';
+    $('l3rV').innerHTML=(q.V/1e6).toFixed(1).replace('-','−')+' <small>MJ kg⁻¹</small>';
+    $('l3rgg').textContent=(q.g/q.g0).toFixed(3)+'×';
+    $('l3rve').innerHTML=(q.ve/1000).toFixed(2)+' <small>km s⁻¹</small>';
+    $('b3g').textContent='g = '+q.g.toFixed(2)+' N kg⁻¹';
+    $('b3V').textContent='V = '+(q.V/1e6).toFixed(1).replace('-','−')+' MJ kg⁻¹';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=sim(+mEl.value, +rEl.value);
+    // ---------- left: planet, field lines, equipotentials ----------
+    var px=186, py=226, R0=26;
+    function rad(r){ return 46 + (r-1.05)*(160-46)/4.95; } // 1.05→46px, 6→160px
+    var pr=rad(q.r);
+    // equipotential circles at fixed r values
+    [1.25,1.6,2.1,2.8,3.8,5.2].forEach(function(rr,idx){
+      var rp=rad(rr);
+      c.strokeStyle='rgba(148,163,184,.34)'; c.lineWidth=1.1; c.setLineDash([4,5]);
+      c.beginPath(); c.arc(px,py,rp,0,6.3); c.stroke(); c.setLineDash([]);
+      if(idx<2) return;
+      var ang=[2.25,1.95,1.7,1.45,1.2,0.95][idx];
+      var lxp=px+(rp+4)*Math.cos(ang), lyp=py+(rp+4)*Math.sin(ang);
+      var Vv=-G*q.M*ME/(rr*RE)/1e6;
+      IBP.label(c, Vv.toFixed(1).replace('-','−'), lxp, lyp, {align:'center', color:'#94a3b8', size:9.5});
+    });
+    // field lines (inward arrows)
+    for(var k=0;k<16;k++){
+      var th=k*Math.PI/8 + 0.19;
+      if(Math.abs(Math.cos(th))<0.18 || Math.abs(Math.sin(th))<0.18) continue;
+      var r1=rad(1.08), r2=rad(5.8);
+      var x1=px+r1*Math.cos(th), y1=py+r1*Math.sin(th);
+      var x2=px+r2*Math.cos(th), y2=py+r2*Math.sin(th);
+      c.strokeStyle='rgba(125,211,252,.22)'; c.lineWidth=1.1;
+      c.beginPath(); c.moveTo(x1,y1); c.lineTo(x2,y2); c.stroke();
+      [1.55,2.6,4.2].forEach(function(rr){
+        var rf=rad(rr), mx=px+rf*Math.cos(th), my=py+rf*Math.sin(th);
+        var ux=-Math.cos(th), uy=-Math.sin(th);
+        IBP.arrow(c, mx-ux*5, my-uy*5, mx+ux*5, my+uy*5, 'rgba(125,211,252,.65)', 1.4, 6);
+      });
+    }
+    // planet
+    var eg=c.createRadialGradient(px-10,py-12,4,px,py,R0);
+    eg.addColorStop(0,'#93c5fd'); eg.addColorStop(.55,'#3b82f6'); eg.addColorStop(1,'#1e3a8a');
+    c.fillStyle=eg; c.beginPath(); c.arc(px,py,R0,0,6.3); c.fill();
+    c.strokeStyle='rgba(191,219,254,.5)'; c.lineWidth=1.4; c.stroke();
+    c.fillStyle='rgba(52,211,153,.4)';
+    c.beginPath(); c.ellipse(px-6,py-5,9,6,0.6,0,6.3); c.fill();
+    c.beginPath(); c.ellipse(px+8,py+7,7,4.5,-0.4,0,6.3); c.fill();
+    // radius R_E marker
+    IBP.label(c, 'R_E', px, py-R0-9, {align:'center', color:'#93c5fd', size:9.5});
+    // probe at r
+    var ang=-0.45;
+    var sx=px+pr*Math.cos(ang), sy=py+pr*Math.sin(ang);
+    c.strokeStyle='rgba(148,163,184,.35)'; c.lineWidth=1; c.setLineDash([3,4]);
+    c.beginPath(); c.moveTo(px,py); c.lineTo(sx,sy); c.stroke(); c.setLineDash([]);
+    IBP.label(c, 'r = '+q.r.toFixed(2)+' R_E', sx+12, sy-16, {color:'#cbd5e1', size:11});
+    // g arrow (inward), length scaled by g^0.33 and capped by the gap to the surface
+    var ux=-Math.cos(ang), uy=-Math.sin(ang);
+    var len=Math.min(16+40*Math.pow(q.g/60,0.33), Math.max(10, pr-R0-5));
+    IBP.arrow(c, sx, sy, sx+ux*len, sy+uy*len, '#fbbf24', 2.4, 9);
+    // probe body
+    c.fillStyle='#f8fafc'; c.beginPath(); c.arc(sx,sy,6,0,6.3); c.fill();
+    c.strokeStyle='#0f172a'; c.lineWidth=1.2; c.stroke();
+    IBP.label(c, 'g', sx+ux*len*0.55 - uy*11, sy+uy*len*0.55 + ux*11, {align:'center', color:'#fde68a', size:12, weight:700});
+    IBP.label(c, IBP.t('field lines ⊥ equipotentials','场线 ⊥ 等势面'), 24, 430, {color:'#64748b', size:10.5});
+
+    // ---------- right: V(r) graph ----------
+    var gx=468, gy=70, gw=322, gh=284;
+    var Vmax=-(G*ME/RE)/1e6; // -62.6 MJ/kg for 1 M_E
+    var ymin=Vmax*q.M;
+    function X(r){return gx+gw*(r-1)/5;} function Y(V){return gy + gh*V/ymin;} // V negative, ymin negative → up positive
+    c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    // grid + ticks
+    for(var j=1;j<=4;j++){
+      var gg=1+j; // r grid at 2..5
+      c.strokeStyle='rgba(148,163,184,.12)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(X(gg),gy); c.lineTo(X(gg),gy+gh); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+      c.fillText(gg+'', X(gg), gy+gh+4);
+      c.beginPath(); c.moveTo(gx,Y(ymin*j/4)); c.lineTo(gx+gw,Y(ymin*j/4)); c.stroke();
+      c.textAlign='right'; c.textBaseline='middle';
+      c.fillText((ymin*j/4).toFixed(0).replace('-','−'), gx-6, Y(ymin*j/4));
+    }
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('V / MJ kg⁻¹', gx+2, gy-6);
+    c.textAlign='right'; c.textBaseline='top'; c.fillText('r / R_E', gx+gw, gy+gh+20);
+    // zero axis (V=0 at top)
+    c.strokeStyle='rgba(148,163,184,.4)'; c.lineWidth=1; c.setLineDash([3,4]);
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx+gw,gy); c.stroke(); c.setLineDash([]);
+    // curve V(r)
+    c.strokeStyle='#34d399'; c.lineWidth=2.2; c.beginPath();
+    for(var r=1.05;r<=6.001;r+=0.05){
+      var Vv=-G*q.M*ME/(r*RE)/1e6;
+      if(r===1.05) c.moveTo(X(r),Y(Vv)); else c.lineTo(X(r),Y(Vv));
+    }
+    c.stroke();
+    // probe dot
+    var vpx=X(q.r), vpy=Y(q.V/1e6);
+    c.strokeStyle='rgba(148,163,184,.4)'; c.lineWidth=1; c.setLineDash([3,4]);
+    c.beginPath(); c.moveTo(vpx,vpy); c.lineTo(vpx,gy+gh); c.moveTo(vpx,vpy); c.lineTo(gx,vpy); c.stroke(); c.setLineDash([]);
+    c.fillStyle='#fbbf24'; c.beginPath(); c.arc(vpx,vpy,5,0,6.3); c.fill();
+    c.strokeStyle='#0f172a'; c.lineWidth=1.2; c.stroke();
+    IBP.label(c, 'V = '+(q.V/1e6).toFixed(1).replace('-','−')+' MJ kg⁻¹', gx+gw-8, gy+gh-24, {align:'right', color:'#a7f3d0', size:11.5, weight:700});
+    IBP.label(c, IBP.t('V → 0 as r → ∞ (zero at infinity)','r → ∞ 时 V → 0（无穷远为零）'), gx+gw-8, gy+gh-8, {align:'right', color:'#64748b', size:9.5});
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  mEl.addEventListener('input',function(){ update(); redraw(); });
+  rEl.addEventListener('input',function(){ update(); redraw(); });
+  $('l3earth').addEventListener('click',function(){ mEl.value=1; rEl.value=1.05; update(); redraw(); });
+  $('l3far').addEventListener('click',function(){ mEl.value=1; rEl.value=6; update(); redraw(); });
+  IBP.onLang(function(){ update(); redraw(); });
+  update(); redraw();
+})();
+</script>
+</body>
+</html>

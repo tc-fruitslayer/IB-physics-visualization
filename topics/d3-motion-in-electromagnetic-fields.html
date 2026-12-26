@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="D">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>§D.3 Motion in electromagnetic fields · 电磁场中的运动 | IB DP Physics · Visual Lab</title>
+<script>(function(){try{var l=localStorage.getItem('ibphys_lang_v1');if(l==='zh'||l==='en')document.documentElement.setAttribute('data-lang',l);}catch(e){}})();</script>
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/ibphys.css">
+</head>
+<body data-theme="D">
+<header class="topbar"><div class="inner">
+  <a class="brand" href="../index.html"><span class="logo">φ</span><span><span class="bname">IB DP Physics · Visual Lab</span><br><span class="bsub">Theme D · Fields</span></span></a>
+  <div class="crumb"><span class="sep">/</span><span>Theme D</span><span class="sep">/</span><b>§D.3</b><span class="en">Motion in electromagnetic fields</span><span class="zh">电磁场中的运动</span></div>
+  <div class="spacer"></div><a class="backlink" href="../index.html">← <span class="en">Contents</span><span class="zh">目录</span></a>
+  <div class="langswitch" role="group" aria-label="Language"><button type="button" data-lang-btn="en" aria-pressed="true">EN</button><button type="button" data-lang-btn="zh" aria-pressed="false">中文</button></div>
+</div></header>
+<div class="page">
+  <aside class="sidebar"><div class="sidebox">
+    <div class="sidelabel"><span class="en">On this page</span><span class="zh">本页目录</span></div>
+    <a href="#efield"><span class="en">1 · In a uniform electric field</span><span class="zh">1 · 匀强电场中</span></a>
+    <a href="#bfield"><span class="en">2 · In a uniform magnetic field</span><span class="zh">2 · 匀强磁场中</span></a>
+    <a href="#crossed"><span class="en">3 · Crossed fields &amp; selector</span><span class="zh">3 · 正交场与速度选择器</span></a>
+    <a href="#wires"><span class="en">4 · Forces between parallel wires</span><span class="zh">4 · 平行导线间的力</span></a>
+    <a href="#lab1"><span class="en">Lab 1 · Electron gun &amp; plates</span><span class="zh">实验 1 · 电子束与偏转板</span></a>
+    <a href="#lab2"><span class="en">Lab 2 · Circular motion in B</span><span class="zh">实验 2 · 磁场中的圆周运动</span></a>
+    <a href="#lab3"><span class="en">Lab 3 · Velocity selector</span><span class="zh">实验 3 · 速度选择器</span></a>
+    <a href="#lab4"><span class="en">Lab 4 · e/m fine-beam tube</span><span class="zh">实验 4 · 细束管测 e/m</span></a>
+    <a href="#derive"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></a>
+      <a href="#bookex"><span class="en">Book worked examples</span><span class="zh">教材例题精解</span></a>
+      <a href="#exam"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></a>
+    <a href="#practice"><span class="en">Practice questions</span><span class="zh">仿真练习</span></a>
+    <a href="#pastpapers"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></a>
+    <div class="sidefoot"><span class="en">Book §D.3 · pp. 471–486<br>4 interactive labs · 7 exam-style questions</span><span class="zh">教材 §D.3 · 第 471–486 页<br>4 个互动实验 · 7 道仿真考题</span></div>
+  </div></aside>
+
+  <main class="maincol">
+    <section class="thero">
+      <div class="kicker"><span class="chip acc">D.3</span><span class="chip">SL + HL</span><span class="en">Steer the beam</span><span class="zh">操控一束带电粒子</span></div>
+      <h1><span class="en">Motion in electromagnetic fields</span><span class="zh">电磁场中的运动</span></h1>
+      <p class="tlead"><span class="en">An electric field accelerates and bends a charge into a parabola; a magnetic field turns it into a circle, but never changes its speed. Combine the two and you can select particles by velocity — the design behind old TVs, mass spectrometers and particle accelerators.</span><span class="zh">电场使电荷加速并偏成抛物线；磁场让电荷做圆周运动，却从不改变速率。两者叠加可按速度筛选粒子——老式电视、质谱仪与粒子加速器的设计基础。</span></p>
+      <div class="tmeta"><span><i></i><span class="en">Book pp. 471–486</span><span class="zh">教材 p.471–486</span></span><span><i></i><span class="en">4 labs</span><span class="zh">4 个实验</span></span><span><i></i><span class="en">6 practice questions</span><span class="zh">6 道练习</span></span><span><i></i><span class="en">2025 syllabus</span><span class="zh">2025 新大纲</span></span></div>
+    </section>
+
+    <section class="card" id="efield">
+      <div class="k"><span class="en">01 · In a uniform electric field</span><span class="zh">01 · 匀强电场中</span></div>
+      <h2><span class="en">Projectile motion with $a=qE/m$</span><span class="zh">加速度 $a=qE/m$ 的「抛体运动」</span></h2>
+      <p class="en">Between parallel plates the field is uniform, $E=V/d$. A charge $q$ feels a constant force $F=qE$ along the field (opposite for negative charges) and no force along the plates, so if it enters perpendicular to the field it follows a <strong>parabolic path</strong> — exactly like a projectile under gravity with $g\to a=qE/m$.</p>
+      <p class="zh">平行板间为匀强电场 $E=V/d$。电荷 $q$ 受恒定力 $F=qE$（负电荷反向），沿板方向无力；若垂直于场方向射入，轨迹为<strong>抛物线</strong>——与重力下抛体运动相同，只是 $g\to a=qE/m$。</p>
+      <div class="eq"><span>$$E=\frac Vd,\qquad a=\frac{qE}{m}=\frac{qV}{md},\qquad t=\frac{L}{v_0},\qquad y=\tfrac12 at^2,\qquad v_y=at,\qquad \Delta E_k=qV$$</span><span class="tag">electric deflection</span></div>
+      <ul>
+        <li class="en">The horizontal ($v_0$) and vertical motions are independent. Exit velocity $v=\sqrt{v_0^2+v_y^2}$; angle $\tan\theta=v_y/v_0$.</li>
+        <li class="zh">水平（$v_0$）与竖直运动互不影响。出射速度 $v=\sqrt{v_0^2+v_y^2}$，偏角 $\tan\theta=v_y/v_0$。</li>
+        <li class="en">An accelerated charge from rest through potential difference $V$ gains kinetic energy $qV=\tfrac12mv^2$ → $v=\sqrt{2qV/m}$. An electron volt (eV): energy gained by $e$ through 1 V = $1.60\times10^{-19}$ J.</li>
+        <li class="zh">电荷从静止经电势差 $V$ 加速获动能 $qV=\tfrac12mv^2$ → $v=\sqrt{2qV/m}$。电子伏特（eV）：$e$ 经 1 V 获得的能量 $=1.60\times10^{-19}$ J。</li>
+        <li class="en">A charge entering parallel to the field is decelerated or accelerated in a straight line; if the field reverses it turns back (like vertical throw).</li>
+        <li class="zh">电荷平行场方向射入时做直线加速/减速；若被反向则掉头（类似竖直上抛）。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="bfield">
+      <div class="k"><span class="en">02 · In a uniform magnetic field</span><span class="zh">02 · 匀强磁场中</span></div>
+      <h2><span class="en">Perpendicular force → circle at constant speed</span><span class="zh">力垂直于速度 → 匀速圆周</span></h2>
+      <p class="en">A charge moving with velocity $v$ at angle $\theta$ to a magnetic field $B$ feels $F=qvB\sin\theta$, always perpendicular to both $v$ and $B$. When $v\perp B$, the force is wholly centripetal and the charge moves in a <strong>circle at constant speed</strong> (the force does no work).</p>
+      <p class="zh">电荷以速度 $v$ 与磁场 $B$ 成 $\theta$ 角运动时受力 $F=qvB\sin\theta$，总垂直于 $v$ 与 $B$。当 $v\perp B$ 时力完全充当向心力，电荷<strong>以恒定速率做圆周运动</strong>（磁场力不做功）。</p>
+      <div class="eq"><span>$$qvB=\frac{mv^2}{r}\;\Rightarrow\; r=\frac{mv}{qB},\qquad T=\frac{2\pi r}{v}=\frac{2\pi m}{qB},\qquad \omega=\frac{qB}{m}$$</span><span class="tag">cyclotron motion</span></div>
+      <ul>
+        <li class="en"><strong>Radius</strong> is proportional to momentum $mv$ and inversely proportional to $B$ and $q$. <strong>Period</strong> depends only on $m/(qB)$ — <strong>independent of speed and radius</strong>: a faster particle makes a bigger circle but takes the same time per turn (basis of the cyclotron).</li>
+        <li class="zh"><strong>半径</strong>与动量 $mv$ 成正比，与 $B$、$q$ 成反比。<strong>周期</strong>只依赖 $m/(qB)$——<strong>与速度、半径无关</strong>：更快粒子画更大的圆，但每圈时间相同（回旋加速器原理）。</li>
+        <li class="en">Direction: for a positive charge use Fleming's left-hand rule (field = first finger, velocity = second finger, force = thumb); for an electron reverse the force. Circular motion sense follows from $F\perp v$.</li>
+        <li class="zh">方向：正电荷用左手定则（磁场＝食指，速度＝中指，力＝拇指）；电子反向。由 $F\perp v$ 确定圆周绕向。</li>
+        <li class="en">If $v$ has a component along $B$, that component is unaffected → <strong>helical</strong> path around field lines (HL/extension). Uncharged particles and charges at rest feel no force.</li>
+        <li class="zh">若 $v$ 有沿 $B$ 的分量，该分量不受影响 → 绕磁感线的<strong>螺旋线</strong>（HL/拓展）。不带电粒子或静止电荷不受力。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="crossed">
+      <div class="k"><span class="en">03 · Crossed fields &amp; velocity selector</span><span class="zh">03 · 正交场与速度选择器</span></div>
+      <h2><span class="en">Balanced forces pick one speed</span><span class="zh">受力平衡只放行一个速度</span></h2>
+      <p class="en">Suppose $E$ and $B$ are perpendicular to each other and to the particle's velocity. The electric force $qE$ and magnetic force $qvB$ act in opposite directions. They balance when:</p>
+      <p class="zh">设 $E$ 与 $B$ 相互垂直，且都垂直于粒子速度。电场力 $qE$ 与磁场力 $qvB$ 反向。平衡条件：</p>
+      <div class="eq"><span>$$qE=qvB\;\Rightarrow\; v=\frac EB\quad(\text{undeflected, independent of }q\text{ and }m)$$</span><span class="tag">velocity selector</span></div>
+      <ul>
+        <li class="en">Faster particles ($v&gt;E/B$) feel too much magnetic force and curve one way; slower ones ($v&lt;E/B$) are pushed the other way by the electric force. Only $v=E/B$ passes straight.</li>
+        <li class="zh">速度较大者（$v&gt;E/B$）磁场力过大偏向一侧；较慢者（$v&lt;E/B$）被电场力推向另一侧。只有 $v=E/B$ 直穿。</li>
+        <li class="en">This is the front end of a <strong>mass spectrometer</strong>: a beam is first selected by velocity, then enters a uniform magnetic field where each ion curves with radius $r=mv/(qB)$ — ions of different mass (isotopes) land at different positions, so $m/q$ is measured.</li>
+        <li class="zh">这是<strong>质谱仪</strong>的前级：先按速度选束，再进入匀强磁场，各离子以半径 $r=mv/(qB)$ 偏转——不同质量（同位素）落在不同位置，从而测出 $m/q$。</li>
+        <li class="en">In a <strong>Hall probe</strong> (HL/extension), a current in a slice in a perpendicular magnetic field develops a transverse voltage because charge carriers are pushed sideways; the sign of the Hall voltage reveals the carrier sign.</li>
+        <li class="zh">在<strong>霍尔探头</strong>（HL/拓展）中，垂直磁场中的通电薄片两侧出现横向电压，因为载流子被推向一侧；霍尔电压的正负显示载流子符号。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="wires">
+      <div class="k"><span class="en">04 · Forces between parallel wires</span><span class="zh">04 · 平行导线间的力</span></div>
+      <h2><span class="en">Each wire sits in the other's magnetic field</span><span class="zh">每根导线都在对方的磁场中</span></h2>
+      <p class="en">A long straight wire carrying $I_1$ produces $B_1=\mu_0I_1/(2\pi r)$ at the position of a parallel wire distance $r$ away. That wire ($I_2$, length $L$) feels $F=B_1I_2L$, so the force per unit length is:</p>
+      <p class="zh">长直导线 $I_1$ 在相距 $r$ 的平行导线处产生 $B_1=\mu_0I_1/(2\pi r)$；该导线（$I_2$，长 $L$）受力 $F=B_1I_2L$，故单位长度受力：</p>
+      <div class="eq"><span>$$\frac FL=\frac{\mu_0I_1I_2}{2\pi r},\qquad \mu_0=4\pi\times10^{-7}\ \text{T m A}^{-1}$$</span><span class="tag">parallel wires</span></div>
+      <ul>
+        <li class="en"><strong>Same direction currents attract</strong>; <strong>opposite directions repel</strong>. (Opposite to what many guess — use the right-hand rule twice.)</li>
+        <li class="zh"><strong>同向电流相吸</strong>；<strong>反向电流相斥</strong>。（与直觉相反——右手定则用两次。）</li>
+        <li class="en">This is the original definition of the ampere: two long parallel wires 1 m apart in vacuum carrying 1 A each attract with $2\times10^{-7}$ N per metre.</li>
+        <li class="zh">这是安培的原始定义：真空中相距 1 m 的两根无限长平行导线各通 1 A，每米吸引 $2\times10^{-7}$ N。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="comic">
+      <div class="k"><span class="en">05 · Concept comic</span><span class="zh">05 · 概念漫画</span></div>
+      <h2><span class="en">Three ways to bend a beam</span><span class="zh">三种弯折粒子束的方式</span></h2>
+      <div class="comic"><div class="cgrid">
+        <div class="panel"><span class="num">1</span><svg viewBox="0 0 200 156" role="img" aria-label="Electron parabola between plates">
+          <rect width="200" height="156" fill="#fff7ed"/>
+          <rect x="24" y="26" width="152" height="9" fill="#f59e0b" stroke="#78350f" stroke-width="2"/>
+          <rect x="24" y="121" width="152" height="9" fill="#3b82f6" stroke="#1e3a8a" stroke-width="2"/>
+          <g stroke="#94a3b8" stroke-width="1.2"><path d="M50 35 V121 M78 35 V121 M106 35 V121 M134 35 V121 M162 35 V121"/></g>
+          <path d="M14 78 H68 C100 78 126 96 158 114" fill="none" stroke="#e11d48" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="158" cy="114" r="5" fill="#e11d48" stroke="#7f1d1d" stroke-width="1.8"/>
+          <text x="16" y="22" class="lab" fill="#7c2d12">E down → e⁻ bends up?</text>
+          <text x="16" y="148" class="lab" fill="#334155">1 · E field: parabola.</text>
+        </svg></div>
+        <div class="panel"><span class="num">2</span><svg viewBox="0 0 200 156" role="img" aria-label="Charge circles in magnetic field into page">
+          <rect width="200" height="156" fill="#eff6ff"/>
+          <g fill="#1d4ed8" font-size="13" font-weight="700"><text x="30" y="34">×</text><text x="70" y="30">×</text><text x="114" y="32">×</text><text x="152" y="36">×</text><text x="34" y="88">×</text><text x="168" y="92">×</text><text x="40" y="142">×</text><text x="96" y="140">×</text><text x="150" y="142">×</text></g>
+          <circle cx="100" cy="84" r="34" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 5"/>
+          <circle cx="134" cy="84" r="6" fill="#e11d48" stroke="#7f1d1d" stroke-width="1.8"/>
+          <path d="M134 84 l0 -26" stroke="#16a34a" stroke-width="2.4"/><path d="M134 58 l-5 8 h10 z" fill="#16a34a"/>
+          <path d="M134 84 l-20 0" stroke="#f59e0b" stroke-width="2.4"/><path d="M114 84 l8 -5 v10 z" fill="#f59e0b"/>
+          <text x="14" y="26" class="lab" fill="#1e3a8a">r = mv/qB</text>
+          <text x="16" y="148" class="lab" fill="#334155">2 · B field: circle, same speed.</text>
+        </svg></div>
+        <div class="panel"><span class="num">3</span><svg viewBox="0 0 200 156" role="img" aria-label="Velocity selector straight beam">
+          <rect width="200" height="156" fill="#f0fdf4"/>
+          <rect x="40" y="22" width="110" height="8" fill="#f59e0b" stroke="#78350f" stroke-width="1.8"/>
+          <rect x="40" y="118" width="110" height="8" fill="#3b82f6" stroke="#1e3a8a" stroke-width="1.8"/>
+          <g fill="#1d4ed8" font-size="12" font-weight="700"><text x="52" y="58">×</text><text x="82" y="54">×</text><text x="112" y="56">×</text><text x="136" y="60">×</text><text x="60" y="96">×</text><text x="92" y="100">×</text><text x="124" y="98">×</text></g>
+          <path d="M10 74 H186" stroke="#16a34a" stroke-width="3" marker-end="url(#a3)"/>
+          <circle cx="102" cy="74" r="5" fill="#16a34a"/>
+          <text x="12" y="18" class="lab" fill="#166534">v = E/B</text>
+          <text x="16" y="148" class="lab" fill="#334155">3 · Crossed fields: only one speed straight.</text>
+        </svg></div>
+        <div class="panel"><span class="num">4</span><svg viewBox="0 0 200 156" role="img" aria-label="Parallel wires attract">
+          <rect width="200" height="156" fill="#faf5ff"/>
+          <circle cx="62" cy="78" r="17" fill="#fbbf24" stroke="#78350f" stroke-width="2.2"/><path d="M56 78 h12 M62 72 v12" stroke="#78350f" stroke-width="2.4"/>
+          <circle cx="138" cy="78" r="17" fill="#fbbf24" stroke="#78350f" stroke-width="2.2"/><path d="M132 78 h12 M138 72 v12" stroke="#78350f" stroke-width="2.4"/>
+          <path d="M88 78 h22 M104 72 l7 6 -7 6" fill="none" stroke="#7c3aed" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M112 98 H90 M96 92 l-7 6 7 6" fill="none" stroke="#7c3aed" stroke-width="2.4" stroke-linecap="round"/>
+          <text x="14" y="26" class="lab" fill="#5b21b6">I₁ →   I₂ →</text>
+          <text x="16" y="148" class="lab" fill="#334155">4 · Same-direction currents attract.</text>
+        </svg></div>
+      </div>
+      <div class="cbar"><span class="ctitle"><span class="en">E bends by force, B bends by turning</span><span class="zh">电场靠力偏折，磁场靠转向</span></span><span class="ccap"><span class="en">Electric force can change speed and direction; magnetic force is always perpendicular to velocity, so it only turns — the speed and kinetic energy stay constant. Balance both to select a velocity.</span><span class="zh">电场力可改变速率与方向；磁场力始终垂直于速度，只改变方向——速率与动能不变。让两者平衡即可筛选速度。</span></span></div>
+      </div>
+    </section>
+
+    <section class="lab" id="lab1">
+      <div class="labhead"><div class="labnum">01</div><div class="labt">
+        <div class="labk"><span class="en">Interactive Lab · Electron beam between plates</span><span class="zh">互动实验 · 平行板间的电子束</span></div>
+        <h3><span class="en">Tune voltage, plate gap and entry speed — the beam bends into a parabola and may hit the plate</span><span class="zh">调电压、板间距与入射速度——看电子束弯成抛物线，甚至撞板</span></h3>
+        <p><span class="en">Electron enters midway between parallel plates of length $L=0.080$ m with horizontal speed $v_0$. Field $E=V/d$ points down, so the electron (negative) is pushed <strong>up</strong>. Readout shows $E$, acceleration $a=eE/m_e$, transit time $t=L/v_0$ and vertical deflection $y$.</span><span class="zh">电子以水平速度 $v_0$ 从长 $L=0.080$ m 的平行板正中央射入。电场向下，电子（负电）向<strong>上</strong>偏转。读数显示 $E$、加速度 $a=eE/m_e$、渡越时间 $t=L/v_0$ 与竖直偏移 $y$。</span></p>
+      </div></div>
+      <div class="stagewrap"><div class="stage"><canvas id="cv1"></canvas>
+        <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b1y">y = 6.6 mm</span><span class="badge green" id="b1ok">clears plates</span></div>
+      </div></div>
+      <div class="controls">
+        <div class="ctl"><label>$V$ / V</label><input id="l1V" type="range" min="20" max="300" step="5" value="120"><span class="v" id="l1Vv">120</span></div>
+        <div class="ctl"><label>$d$ / mm</label><input id="l1d" type="range" min="10" max="60" step="1" value="30"><span class="v" id="l1dv">30</span></div>
+        <div class="ctl"><label>$v_0$ / $10^7$ m s⁻¹</label><input id="l1v" type="range" min="0.5" max="3.0" step="0.05" value="2.0"><span class="v" id="l1vv">2.00</span></div>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$E=V/d$</div><div class="rv" id="l1rE">4.00×10³ <small>V m⁻¹</small></div></div>
+        <div class="ro"><div class="rl">$a=eE/m_e$</div><div class="rv" id="l1ra">7.03×10¹⁴ <small>m s⁻²</small></div></div>
+        <div class="ro"><div class="rl">$t=L/v_0$</div><div class="rv" id="l1rt">4.00 <small>ns</small></div></div>
+        <div class="ro accent"><div class="rl">$y=\tfrac12at^2$</div><div class="rv" id="l1ry">5.63 <small>mm</small></div></div>
+      </div>
+      <div class="labnote"><span class="en">$e=1.60\times10^{-19}$ C, $m_e=9.11\times10^{-31}$ kg. Double $V$ → double deflection; double $v_0$ → quarter deflection (beam spends less time in the field).</span><span class="zh">$e=1.60\times10^{-19}$ C，$m_e=9.11\times10^{-31}$ kg。$V$ 翻倍 → 偏转翻倍；$v_0$ 翻倍 → 偏转变为四分之一（在板间时间更短）。</span></div>
+    </section>
+
+    <section class="lab" id="lab2">
+      <div class="labhead"><div class="labnum">02</div><div class="labt">
+        <div class="labk"><span class="en">Interactive Lab · Circular motion in a magnetic field</span><span class="zh">互动实验 · 磁场中的圆周运动</span></div>
+        <h3><span class="en">Change $B$, speed $v$ and particle — radius follows momentum, period refuses to change with speed</span><span class="zh">改变 $B$、速度 $v$ 与粒子种类——半径随动量变，周期却与速度无关</span></h3>
+        <p><span class="en">Field points into the page (×). For a positive charge the force is centripetal; the orbit is animated. $B$: 0.05–1.0 T, $v$: 1–20 ×10⁶ m s⁻¹; electron, proton or alpha (q=+2e, m≈4u).</span><span class="zh">磁场垂直纸面向里（×）。正电荷受向心力；轨道动态演示。$B$：0.05–1.0 T，$v$：1–20 ×10⁶ m s⁻¹；电子、质子或 α 粒子（q=+2e，m≈4u）。</span></p>
+      </div></div>
+      <div class="stagewrap"><div class="stage"><canvas id="cv2"></canvas>
+        <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b2r">r = 0.43 mm</span><span class="badge" id="b2T">T = 1.79×10⁻¹⁰ s</span></div>
+      </div></div>
+      <div class="controls">
+        <div class="ctl"><label>$B$ / T</label><input id="l2B" type="range" min="0.05" max="1.0" step="0.05" value="0.20"><span class="v" id="l2Bv">0.20</span></div>
+        <div class="ctl"><label>$v$ / $10^6$ m s⁻¹</label><input id="l2v" type="range" min="1" max="20" step="0.5" value="8"><span class="v" id="l2vv">8.0</span></div>
+        <div class="ctl"><label><span class="en">particle</span><span class="zh">粒子</span></label><select id="l2p"><option value="e">Electron e⁻</option><option value="p">Proton p⁺</option><option value="a">Alpha α (⁴He²⁺)</option></select></div>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$r=mv/qB$</div><div class="rv" id="l2rr">0.23 <small>mm</small></div></div>
+        <div class="ro"><div class="rl">$T=2\pi m/qB$</div><div class="rv" id="l2rT">1.79×10⁻¹⁰ <small>s</small></div></div>
+        <div class="ro"><div class="rl">$f=1/T$</div><div class="rv" id="l2rf">5.60×10⁹ <small>Hz</small></div></div>
+        <div class="ro accent"><div class="rl">$m/q$</div><div class="rv" id="l2rmq">5.69×10⁻¹² <small>kg C⁻¹</small></div></div>
+      </div>
+      <div class="labnote"><span class="en">Key check: change $v$ and watch $r$ grow while $T$ stays fixed. Electron orbits are far too small to draw to scale — the canvas auto-zooms and prints the true radius.</span><span class="zh">关键验证：改变 $v$，$r$ 增大而 $T$ 不变。电子轨道太小无法按真实比例画——画布自动缩放并显示真实半径。</span></div>
+    </section>
+
+    <section class="lab" id="lab3">
+      <div class="labhead"><div class="labnum">03</div><div class="labt">
+        <div class="labk"><span class="en">Interactive Lab · Velocity selector (crossed E and B)</span><span class="zh">互动实验 · 速度选择器（正交电磁场）</span></div>
+        <h3><span class="en">Aim a charged particle through crossed fields — only $v=E/B$ goes straight through the slit</span><span class="zh">让带电粒子穿过正交电磁场——只有 $v=E/B$ 能笔直通过狭缝</span></h3>
+        <p><span class="en">A positively charged particle travels right between plates with $E$ downwards and $B$ into the page (×). The electric force is downwards, the magnetic force $qvB$ is upwards: total $F=q(vB-E)$. Set $v$ equal to $E/B$ and the forces cancel — a straight path. Too fast → magnetic force wins (bends up); too slow → electric force wins (bends down). This is the front end of a mass spectrometer.</span><span class="zh">带正电粒子向右穿过极板间：$E$ 向下、$B$ 垂直纸面向里（×）。电场力向下，磁场力 $qvB$ 向上：合力 $F=q(vB-E)$。当 $v=E/B$ 时两力抵消——直线通过。速度偏大 → 磁场力占优（向上弯）；偏小 → 电场力占优（向下弯）。这是质谱仪的前端。</span></p>
+      </div></div>
+      <div class="stagewrap"><div class="stage"><canvas id="cv3"></canvas>
+        <div class="overlay"><span class="badge amber" id="b3v">v = 0.50×10⁶ m s⁻¹</span><span class="badge green" id="b3sel">E/B = 0.50×10⁶ m s⁻¹</span></div>
+      </div></div>
+      <div class="controls">
+        <div class="ctl"><label>$E$ / kV m⁻¹</label><input id="l3E" type="range" min="5" max="40" step="1" value="20"><span class="v" id="l3Ev">20</span></div>
+        <div class="ctl"><label>$B$ / mT</label><input id="l3B" type="range" min="10" max="80" step="1" value="40"><span class="v" id="l3Bv">40</span></div>
+        <div class="ctl"><label>$v$ / $10^6$ m s⁻¹</label><input id="l3v" type="range" min="0.1" max="2" step="0.05" value="0.5"><span class="v" id="l3vv">0.50</span></div>
+        <button type="button" class="lbtn ghost" id="l3tune">Auto-tune $v=E/B$</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$E/B$</div><div class="rv" id="l3rsel">0.50 <small>×10⁶ m s⁻¹</small></div></div>
+        <div class="ro"><div class="rl">$F_E=qE$ <span class="en">per unit $q$</span><span class="zh">（每单位电荷）</span></div><div class="rv" id="l3rFE">20.0 <small>kV m⁻¹</small></div></div>
+        <div class="ro"><div class="rl">$F_B=qvB$ <span class="en">per unit $q$</span><span class="zh">（每单位电荷）</span></div><div class="rv" id="l3rFB">20.0 <small>kV m⁻¹</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">Deflection</span><span class="zh">偏转</span></div><div class="rv" id="l3rdef">straight</div></div>
+      </div>
+      <div class="labnote"><span class="en">Try: leave $E=20$ kV m⁻¹, $B=40$ mT so $E/B=0.50\times10^6$ m s⁻¹, then raise $v$ to $0.75\times10^6$ → $vB$ beats $E$ and the beam lifts. Change $B$ or $E$ and the "window" speed shifts: the selector picks $v=E/B$ regardless of the particle's charge or mass (for a positive ion; reverse both fields for a negative charge).</span><span class="zh">试试：取 $E=20$ kV m⁻¹、$B=40$ mT，则 $E/B=0.50\times10^6$ m s⁻¹；再把 $v$ 提高到 $0.75\times10^6$ → $vB$ 胜过 $E$，束流上偏。改变 $B$ 或 $E$ 会移动「窗口」速度：选择器只挑 $v=E/B$，与粒子电荷、质量无关（正离子；负电荷需同时反向两场）。</span></div>
+    </section>
+
+    <section class="lab" id="lab4">
+      <div class="labhead">
+        <div class="labnum">04</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Required practical: $e/m$ in a fine-beam tube</span><span class="zh">互动实验 · 必做实验：细束管测电子荷质比 $e/m$</span></div>
+          <h3><span class="en">Change the accelerating voltage, record the ring radius — plot $r$ against $v$, gradient $=m/(eB)$, then $e/m=\frac{1}{B\cdot\text{gradient}}$</span><span class="zh">改变加速电压，记录圆环半径——作 $r$–$v$ 图，斜率 $=m/(eB)$，则 $e/m=\frac{1}{B\cdot\text{斜率}}$</span></h3>
+          <p><span class="en">Electrons accelerated through $V$ enter a uniform field $B$ (out of the page) and follow a circle of radius $r=\dfrac{mv}{eB}$ with $v=\sqrt{2eV/m}$. For fixed $B$, $r/v=m/(eB)$ is constant, so a plot of $r$ against $v$ is a straight line through the origin. Fit its gradient and take $e/m=1/(B\cdot\text{gradient})$ — the classic fine-beam tube determination.</span><span class="zh">电子经电压 $V$ 加速后进入匀强磁场 $B$（垂直纸面向外），做半径 $r=\dfrac{mv}{eB}$ 的圆周运动，$v=\sqrt{2eV/m}$。固定 $B$ 时 $r/v=m/(eB)$ 为常数，故 $r$–$v$ 图为过原点直线。拟合斜率并由 $e/m=1/(B\cdot\text{斜率})$ 求荷质比——经典的细束管实验。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv4"></canvas>
+          <div class="overlay"><span class="badge amber" id="b4r">r = 4.58 cm</span><span class="badge green" id="b4qm">e/m = 1.76×10¹¹ C kg⁻¹</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$V$ / V</label><input id="l4V" type="range" min="500" max="5000" step="100" value="2000"><span class="v" id="l4Vv">2000</span></div>
+        <div class="ctl"><label>$B$ / mT</label><input id="l4B" type="range" min="2" max="8" step="0.2" value="3.3"><span class="v" id="l4Bv">3.3</span></div>
+        <button type="button" class="lbtn amber" id="l4rec">● <span class="en">Record $(v,r)$</span><span class="zh">记录 $(v,r)$</span></button>
+        <button type="button" class="lbtn ghost" id="l4clear">Clear</button>
+        <button type="button" class="lbtn ghost" id="l4book">B = 3.3 mT (book)</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">Speed $v=\sqrt{2eV/m}$</span><span class="zh">速率 $v=\sqrt{2eV/m}$</span></div><div class="rv" id="l4rv">2.65 <small>×10⁷ m s⁻¹</small></div></div>
+        <div class="ro"><div class="rl">$r=mv/(eB)$</div><div class="rv" id="l4rr">4.58 <small>cm</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Gradient $r/v$</span><span class="zh">斜率 $r/v$</span></div><div class="rv" id="l4rsl">— </div></div>
+        <div class="ro accent"><div class="rl"><span class="en">$e/m$ from gradient</span><span class="zh">由斜率求 $e/m$</span></div><div class="rv" id="l4rqm">— </div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> $r=\dfrac{mv}{eB}=\dfrac{1}{B}\dfrac{m}{e}v$; at fixed $B$ the gradient of $r$–$v$ is $m/(eB)$ in seconds, independent of $V$. <b>Do it yourself:</b> set $B=3.3$ mT and record $V=1000,2000,3000,4000,5000$ V (clear after changing $B$). Fit the gradient, compute $e/m=1/(B\times\text{gradient})$ and compare with $1.76\times10^{11}$ C kg⁻¹. Doubling $V$ raises $v$ by $\sqrt2$ and $r$ by $\sqrt2$ — but the slope stays the same. Increasing $B$ steepens the ring curve and flattens the $r$–$v$ gradient.</span><span class="zh"><b>实验逻辑：</b>$r=\dfrac{mv}{eB}=\dfrac{1}{B}\dfrac{m}{e}v$；固定 $B$ 时 $r$–$v$ 斜率为 $m/(eB)$（单位秒），与 $V$ 无关。<b>自己动手：</b>取 $B=3.3$ mT，记录 $V=1000、2000、3000、4000、5000$ V（换 $B$ 后先 Clear）。拟合斜率，算 $e/m=1/(B\times\text{斜率})$，与 $1.76\times10^{11}$ C kg⁻¹ 比较。$V$ 加倍则 $v$ 增 $\sqrt2$ 倍、$r$ 增 $\sqrt2$ 倍，但斜率不变；增大 $B$ 使圆环更紧、$r$–$v$ 斜率更小。</span></div>
+    </section>
+
+    <section class="card" id="derive">
+      <div class="k"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></div>
+      <h2><span class="en">From force to trajectory: parabola in $E$, circle in $B$, straight in crossed fields</span><span class="zh">从力到轨迹：电场抛物线、磁场圆周、正交场直线</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Derivation, line by line</span><span class="zh">逐步推导</span></h4><ol><li><span class="en">In uniform $E$: $F=qE$ is constant, so $a=qE/m$. Split into $v_0$ along plates and acceleration across: $t=L/v_0$, $y=\tfrac12(qE/m)t²$.</span><span class="zh">匀强 $E$：$F=qE$ 恒定，$a=qE/m$。分解为沿板 $v_0$ 与跨板加速：$t=L/v_0$，$y=\tfrac12(qE/m)t²$。</span></li><li><span class="en">In $B$ perpendicular to $v$: $F=qvB$ is always ⊥ $v$, so it does no work; acting as centripetal force: $qvB=mv²/r$ → $r=mv/(qB)$.</span><span class="zh">$B$⊥$v$ 时：$F=qvB$ 始终 ⊥ $v$，不做功；充当向心力 $qvB=mv²/r$ → $r=mv/(qB)$。</span></li><li><span class="en">Period: $T=2πr/v=2πm/(qB)$ — $v$ cancels, so faster particles make bigger circles in the same time.</span><span class="zh">周期：$T=2πr/v=2πm/(qB)$——$v$ 约掉，更快粒子画更大圆但周期相同。</span></li><li><span class="en">Crossed fields: opposite forces balance when $qE=qvB$ → $v=E/B$, independent of $q,m$; this selects a speed for a mass spectrometer.</span><span class="zh">正交场：$qE=qvB$ 时反向力平衡 → $v=E/B$，与 $q$、$m$ 无关；为质谱仪选速。</span></li></ol></div>
+        <div class="mini"><h4><span class="en">Using the formulas &amp; avoiding slips</span><span class="zh">公式用法与易错点</span></h4><ul><li><span class="en">A charge accelerated from rest through $V$: $qV=\tfrac12mv²$ → $v=\sqrt{2qV/m}$; use this before entering $B$.</span><span class="zh">电荷经 $V$ 加速：$qV=\tfrac12mv²$ → $v=\sqrt{2qV/m}$，进入 $B$ 前先算它。</span></li><li><span class="en">Electron $q=-e$ bends opposite to a positive charge in the same $E$; $m_e=9.11\times10^{-31}$ kg vs $m_p=1.67\times10^{-27}$ kg.</span><span class="zh">同一 $E$ 中电子 $q=-e$ 偏转方向与正电荷相反；$m_e=9.11\times10^{-31}$、$m_p=1.67\times10^{-27}$ kg。</span></li><li><span class="en">$B$ cannot change speed or kinetic energy; if $v\parallel B$, $F=0$ and the charge travels straight.</span><span class="zh">$B$ 不改变速率与动能；$v\parallel B$ 时 $F=0$ 直行。</span></li><li><span class="en">Parallel wires: $F/L=\mu_0I_1I_2/(2πr)$; same-direction currents attract, opposite repel.</span><span class="zh">平行导线：$F/L=\mu_0I_1I_2/(2πr)$；同向相吸、反向相斥。</span></li></ul></div>
+      </div>
+      <div class="eq"><span>$$a=\frac{qE}{m},\quad y=\tfrac12at^2,\quad v=\sqrt{\frac{2qV}{m}},\quad r=\frac{mv}{qB},\quad T=\frac{2\pi m}{qB},\quad v=\frac EB,\quad \frac FL=\frac{\mu_0I_1I_2}{2\pi r}$$</span><span class="tag">derivation chain</span></div>
+      <p><span class="en">Two quick checks — cover the answer, solve, then compare.</span><span class="zh">两道即时自检——先遮住答案自己算，再对照。</span></p>
+      <div class="qlist"><div class="q"><div class="qhead"><span class="qno">C1</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">An electron is accelerated through 2000 V, then enters a 0.10 T field perpendicular to $v$. Find its speed, orbit radius and period.</span><span class="zh">电子经 2000 V 加速后垂直进入 0.10 T 磁场。求速度、半径与周期。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$v=\sqrt{2eV/m_e}=\sqrt{2(1.60\times10^{-19})(2000)/9.11\times10^{-31}}=2.65\times10^7$ m s⁻¹; $r=m_ev/eB=1.51\times10^{-3}$ m; $T=2πm_e/eB=3.57\times10^{-10}$ s.</span><span class="zh">$v=2.65\times10^7$ m s⁻¹；$r=1.51\times10^{-3}$ m；$T=3.57\times10^{-10}$ s。</span></p></div></details></div><div class="q"><div class="qhead"><span class="qno">C2</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A velocity selector has $E=1.5\times10^4$ V m⁻¹ and $B=0.060$ T perpendicular. Find the undeflected speed and describe what happens to a particle of the same charge moving faster.</span><span class="zh">速度选择器 $E=1.5\times10^4$ V m⁻¹、$B=0.060$ T。求不偏转速度，并说明同种电荷更快时如何。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$v=E/B=1.5\times10^4/0.060=2.5\times10^5$ m s⁻¹; if faster, $qvB>qE$, magnetic force dominates so it curves toward the magnetic-force side.</span><span class="zh">$v=2.5\times10^5$ m s⁻¹；更快时 $qvB>qE$，磁场力占优，向磁场力一侧弯曲。</span></p></div></details></div></div>
+    </section>
+
+    <section class="card bookex" id="bookex">
+      <div class="k"><span class="en">Allum · Worked examples</span><span class="zh">教材例题</span></div>
+      <h2><span class="en">The book's own worked examples</span><span class="zh">书中例题原解</span></h2>
+      <p><span class="en">Selected five of the eight worked examples in <em>Physics for the IB Diploma</em> (Allum, 3rd ed.), kept in the book's order, data and method — an electron accelerated between plates, deflection in a uniform field (projectile analogue), the school fine-beam tube crossed with a magnetic field, a velocity selector, and measuring $B$ with a current-carrying wire on a top-pan balance.</span><span class="zh">《Physics for the IB Diploma》（Allum，第 3 版）本节 8 道例题中精选 5 道，保留原书顺序、数据与解法——电子在极板间加速、匀强电场中的偏转（类抛体）、细束管电子在磁场中的圆周运动、速度选择器、以及用天平测通电导线受的磁场力求 $B$。</span></p>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example D3.1</span><span class="bexpage">p. 472</span></div>
+        <div class="bexq">
+          <p><span class="en">An electron is very close to the negatively charged plate seen in Figure D3.2. <b>a</b> Determine its speed when it reached the positive plate if there was a p.d. of $2000$ V across the metal plates which were separated by $8.0$ cm. <b>b</b> State any assumptions you made when answering part <b>a</b>.</span><span class="zh">一电子紧靠图 D3.2 中的带负电极板。<b>a</b> 若两板间电势差 $2000$ V、间距 $8.0$ cm，求它到达正极板时的速率。<b>b</b> 写出解答 <b>a</b> 时所做的假设。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $F=\dfrac{Vq}{d}=\dfrac{2000\times(1.60\times10^{-19})}{0.080}=4.0\times10^{-15}$ N</p>
+          <p><span class="en">Then, acceleration can be determined using Newton's second law ($F=ma$):</span><span class="zh">再由牛顿第二定律（$F=ma$）求加速度：</span></p>
+          <p>$a=\dfrac{F}{m}=\dfrac{4.0\times10^{-15}}{9.110\times10^{-31}}=4.4\times10^{15}$ m s⁻²</p>
+          <p><span class="en">Finally, the final speed can be determined from $v^2=u^2+2as$:</span><span class="zh">最后用 $v^2=u^2+2as$ 求末速率：</span></p>
+          <p>$v^2=0^2+(2\times4.4\times10^{15}\times0.080)$</p>
+          <p>$v=2.7\times10^7$ m s⁻¹</p>
+          <p><span class="part">b</span> <span class="en">The calculation has assumed that:</span><span class="zh">计算中假设了：</span></p>
+          <p><span class="en">• the electron started with speed $u=0$</span><span class="zh">• 电子初速率 $u=0$；</span></p>
+          <p><span class="en">• there were no gas molecules between the plates (that would collide with the electrons).</span><span class="zh">• 极板间没有会与电子碰撞的气体分子。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Two routes give the same speed: $v=\sqrt{2as}$ with $a=qE/m$, or energy $qV=\tfrac12mv^2$ (used in D3.5). Note $E=V/d=2.5\times10^4$ V m⁻¹ and the force is toward the positive plate. State assumptions explicitly — examiners award a mark for them.</span><span class="zh">两条路线同速：$v=\sqrt{2as}$ 配 $a=qE/m$，或能量法 $qV=\tfrac12mv^2$（D3.5 用后者）。注意 $E=V/d=2.5\times10^4$ V m⁻¹，电场力指向正极板。假设要明确写出——评分有分。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example D3.2</span><span class="bexpage">p. 472</span></div>
+        <div class="bexq">
+          <p><span class="en">An electron travelling horizontally at a constant speed of $5.5\times10^7$ m s⁻¹ is directed into a uniform electric field of $2.8\times10^4$ N C⁻¹ acting vertically downwards. <b>a</b> Determine the force and acceleration of the electron in the field (magnitude and direction). <b>b</b> If the field extends for a horizontal distance of $10$ cm, determine the time that the electron spends in the field. <b>c</b> Determine the vertical displacement of the electron from its original path as it leaves the field. (Charge on electron is $-1.6\times10^{-19}$ C, mass of electron is $9.110\times10^{-31}$ kg.)</span><span class="zh">一电子以 $5.5\times10^7$ m s⁻¹ 水平匀速射入竖直向下、$2.8\times10^4$ N C⁻¹ 的匀强电场。<b>a</b> 求电子在电场中所受的力与加速度（大小与方向）。<b>b</b> 若电场水平范围为 $10$ cm，求电子在电场中运动的时间。<b>c</b> 求电子离开电场时相对原路径的竖直位移。（电子电荷 $-1.6\times10^{-19}$ C，质量 $9.110\times10^{-31}$ kg。）</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $F=Eq=(2.8\times10^4)(1.60\times10^{-19})=4.5\times10^{-14}$ N upwards</p>
+          <p>$a=\dfrac{F}{m}=\dfrac{4.48\times10^{-14}}{9.110\times10^{-31}}=4.9\times10^{16}$ m s⁻² upwards</p>
+          <p><span class="en">(4.48 × 10⁻¹⁴ N seen on calculator display; 4.9177… × 10¹⁶ seen on calculator display)</span><span class="zh">（计算器显示力 4.48×10⁻¹⁴ N；加速度 4.9177…×10¹⁶）</span></p>
+          <p><span class="part">b</span> <span class="en">Horizontal speed is constant:</span><span class="zh">水平速度不变：</span></p>
+          <p>$v=\dfrac{s}{t}$</p>
+          <p>$5.5\times10^7=\dfrac{0.10}{t}$</p>
+          <p>$t=1.8\times10^{-9}$ s</p>
+          <p><span class="en">(1.81818… × 10⁻⁹ s seen on calculator display)</span><span class="zh">（计算器显示 1.81818…×10⁻⁹ s）</span></p>
+          <p><span class="part">c</span> <span class="en">Using the equation of motion (Topic A.1):</span><span class="zh">用运动学公式（Topic A.1）：</span></p>
+          <p>$s=ut+\tfrac12at^2=0+\left(\tfrac12\times(4.918\times10^{16})\times(1.818\times10^{-9})^2\right)$</p>
+          <p>$=0.081$ m ($8.1$ cm)</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">The electron is negative: force is <em>opposite</em> to $E$, so upward. Treat it like projectile motion — uniform velocity along the field's perpendicular (horizontal), constant acceleration along the field. Only two significant figures are justified by $2.8\times10^4$ and $5.5\times10^7$.</span><span class="zh">电子带负电：受力与 $E$ <em>反向</em>，故向上。按抛体运动处理——垂直于场方向匀速，沿场方向匀加速。由 $2.8\times10^4$ 与 $5.5\times10^7$ 知结果只保留两位有效数字。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example D3.5</span><span class="bexpage">p. 477</span></div>
+        <div class="bexq">
+          <p><span class="en">The electrons moving in the circular path seen in Figure D3.8 had been accelerated from rest by a voltage of $5000$ V. <b>a</b> Determine their maximum energy in: <b>i</b> electronvolts <b>ii</b> joules. <b>b</b> Calculate their maximum speed. <b>c</b> If the strength of the magnetic field was $0.0033$ T, what was the radius of the electrons' path?</span><span class="zh">图 D3.8 中做圆周运动的电子由 $5000$ V 电压从静止加速。求：<b>a</b> 电子的最大能量：<b>i</b> 电子伏；<b>ii</b> 焦耳；<b>b</b> 最大速率；<b>c</b> 若磁感应强度为 $0.0033$ T，电子轨道半径是多少？</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> <b>i</b> $5000$ eV</p>
+          <p><b>ii</b> $qV=(1.60\times10^{-19})\times5000=8.00\times10^{-16}$ J</p>
+          <p><span class="part">b</span> $qV=\tfrac12mv^2$</p>
+          <p>$8.00\times10^{-16}=\tfrac12\times(9.110\times10^{-31})\times v^2$</p>
+          <p>$v=4.19\times10^7$ m s⁻¹</p>
+          <p><span class="part">c</span> $r=\dfrac{mv}{qB}=\dfrac{(9.110\times10^{-31})\times(4.19\times10^7)}{((1.60\times10^{-19})\times0.0033)}=0.072$ m ($7.2$ cm)</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">An electron accelerated through $V$ has $E_k=eV$ whatever the plate separation: "$5000$ eV" is the shortcut, $8.00\times10^{-16}$ J is the SI value. Then $v=\sqrt{2eV/m}$ and the field only steers: $r=mv/(qB)$. This is the standard fine-beam tube calculation.</span><span class="zh">电子经电压 $V$ 加速，无论板距多大都有 $E_k=eV$：「$5000$ eV」是捷径，$8.00\times10^{-16}$ J 是国际单位值。再求 $v=\sqrt{2eV/m}$；磁场只负责转向：$r=mv/(qB)$。这是细束管的标准计算。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example D3.6</span><span class="bexpage">p. 480</span></div>
+        <div class="bexq">
+          <p><span class="en">An electron with a velocity of $5.9\times10^6$ m s⁻¹ is passing between parallel metal plates which are separated by $10$ cm. A uniform magnetic field of $42$ mT is acting perpendicular to both the plates and the velocity of the electrons. <b>a</b> Determine what p.d. across the plates will keep the electrons travelling in a straight line. <b>b</b> If the direction of the electric field is downwards and the electrons are moving to the right, calculate the necessary direction of the magnetic field.</span><span class="zh">电子以 $5.9\times10^6$ m s⁻¹ 的速率穿过相距 $10$ cm 的平行金属板，匀强磁场 $42$ mT 垂直于极板且垂直于电子速度。<b>a</b> 求使电子沿直线运动的板间电势差。<b>b</b> 若电场竖直向下、电子向右运动，求所需磁场方向。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $v=\dfrac{E}{B}$</p>
+          <p>$5.9\times10^6=\dfrac{E}{42\times10^{-3}}$</p>
+          <p>$E=2.5\times10^5$ N C⁻¹ (or V m⁻¹)</p>
+          <p><span class="en">Then, since for a parallel plate arrangement $E=\dfrac{V}{d}$</span><span class="zh">对平行板 $E=\dfrac{V}{d}$：</span></p>
+          <p>$V=Ed=2.5\times10^5\times0.10=2.5\times10^4$ V</p>
+          <p><span class="part">b</span> <span class="en">The conventional current is to the left and electric force on a negatively charged electron is in the opposite direction to the electric field: upwards. The magnetic force must be downwards. Using the left-hand rule, the magnetic field must be directed towards the observer.</span><span class="zh">常规电流向左，带负电电子所受电场力与电场反向：向上。故磁场力必须向下。由左手定则，磁场方向指向观察者。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Balanced electric and magnetic forces on a charge moving perpendicular to both: $qE=qvB\Rightarrow v=E/B$. Then $V=Ed$ converts the field to the plate p.d. For direction: find the electric force first (opposite to $E$ for an electron), require $F_B$ opposite it, then use the left-hand rule for a current in the direction of electron motion's opposite.</span><span class="zh">电荷垂直于正交电磁场运动且受力平衡：$qE=qvB\Rightarrow v=E/B$。再用 $V=Ed$ 化成板间电压。方向：先求电场力（电子与 $E$ 反向），要求 $F_B$ 与之反向，再用左手定则（电流方向与电子运动相反）。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example D3.7</span><span class="bexpage">p. 483</span></div>
+        <div class="bexq">
+          <p><span class="en">In Figure D3.17, a measured current is flowing in a wire across a small, uniform magnetic field. <b>a</b> State the direction in which the magnetic force is acting on the wire. <b>b</b> In which direction is the force acting on the balance? <b>c</b> When the current is flowing, the balance indicates that there is an extra mass of $4.20\times10^{-2}$ g on the balance. Calculate the extra downwards force. <b>d</b> If the current is $1.64$ A and the length of the field is $8.13$ cm, determine the strength of the magnetic field.</span><span class="zh">图 D3.17 中，导线通过小范围匀强磁场并通有电流。<b>a</b> 指出导线所受磁场力的方向。<b>b</b> 天平所受力的方向？<b>c</b> 通电时天平显示多出 $4.20\times10^{-2}$ g 的质量，求额外向下的力。<b>d</b> 若电流 $1.64$ A、磁场作用长度 $8.13$ cm，求磁感应强度。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> <span class="en">Using the left-hand rule, the force is upwards.</span><span class="zh">由左手定则，力向上。</span></p>
+          <p><span class="part">b</span> <span class="en">Using Newton's third law, the force is downwards.</span><span class="zh">由牛顿第三定律，天平受力向下。</span></p>
+          <p><span class="part">c</span> $F=mg=(4.20\times10^{-2}\times10^{-3})\times9.81=4.12\times10^{-4}$ N</p>
+          <p><span class="part">d</span> <span class="en">Using $F=BIL\sin\theta$, with $\sin\theta=1$, gives:</span><span class="zh">由 $F=BIL\sin\theta$（$\sin\theta=1$）：</span></p>
+          <p>$4.12\times10^{-4}=B\times1.64\times0.0813$</p>
+          <p>$B=3.09\times10^{-3}$ T</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">This is the standard laboratory way to measure $B$: the magnetic force pushes the wire up, so the wire pushes the balance down by $F=BIL$, read as an extra apparent mass $m=F/g$. Convert $4.20\times10^{-2}$ g $=4.20\times10^{-5}$ kg and $8.13$ cm $=0.0813$ m before substituting.</span><span class="zh">这是实验室测 $B$ 的标准方法：磁场力把导线向上推，导线便以 $F=BIL$ 向下压天平，读作额外视质量 $m=F/g$。代入前换算 $4.20\times10^{-2}$ g $=4.20\times10^{-5}$ kg、$8.13$ cm $=0.0813$ m。</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="exam">
+      <div class="k"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></div>
+      <h2><span class="en">Charged-particle mark-scheme habits</span><span class="zh">带电粒子题得分习惯</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Do</span><span class="zh">应该</span></h4><ol>
+          <li class="en">Identify the particle charge and mass: electron $m_e=9.11\times10^{-31}$ kg, proton $m_p=1.67\times10^{-27}$ kg, alpha $q=2e$.</li>
+          <li class="en">For E deflection, split into $x$ (constant $v_0$) and $y$ (constant $a=qE/m$).</li>
+          <li class="en">For B circular motion, state $qvB=mv^2/r$ and solve; check that $v\perp B$.</li>
+          <li class="en">Use the exact formula $v=E/B$ for a velocity selector — no charge or mass.</li>
+          <li class="en">For parallel wires, use $F/L=\mu_0I_1I_2/(2\pi r)$ with $r$ in m.</li>
+        </ol>
+        <ol class="zh"><li>认清电荷与质量：电子 $m_e=9.11\times10^{-31}$ kg，质子 $m_p=1.67\times10^{-27}$ kg，α 粒子 $q=2e$。</li><li>电场偏转分 $x$（匀速 $v_0$）与 $y$（匀加速 $a=qE/m$）。</li><li>磁场圆周先写 $qvB=mv^2/r$ 再解；确认 $v\perp B$。</li><li>速度选择器用 $v=E/B$——与电荷、质量无关。</li><li>平行导线用 $F/L=\mu_0I_1I_2/(2\pi r)$，$r$ 用 m。</li></ol></div>
+        <div class="mini"><h4><span class="en">Traps</span><span class="zh">陷阱</span></h4><ol>
+          <li class="en">Forgetting the electron's negative charge (force opposite E).</li>
+          <li class="en">Using $E=V/d$ with $d$ in mm/cm without converting.</li>
+          <li class="en">Thinking bigger speed means longer period in B (T is speed-independent).</li>
+          <li class="en">Using $F=qvB$ for $v$ parallel to $B$ (force is zero; $\sin\theta$ needed).</li>
+          <li class="en">Saying the magnetic force changes kinetic energy — it does no work.</li>
+          <li class="en">Using $r$ in cm in $F/L$ formula.</li>
+        </ol>
+        <ol class="zh"><li>忘记电子带负电（受力与 E 反向）。</li><li>$E=V/d$ 中 $d$ 用 mm/cm 未换算。</li><li>以为速度越大磁场周期越长（T 与速度无关）。</li><li>$v$ 平行 $B$ 时仍用 $F=qvB$（应为零，需要 $\sin\theta$）。</li><li>说磁场力改变动能——它不做功。</li><li>$F/L$ 公式里 $r$ 用 cm。</li></ol></div>
+      </div>
+      <div class="eq"><span>$$E=\frac Vd,\quad a=\frac{qE}{m},\quad y=\tfrac12at^2,\quad v=\sqrt{\frac{2qV}{m}},\quad F=qvB\sin\theta,\quad r=\frac{mv}{qB},\quad T=\frac{2\pi m}{qB},\quad v=\frac EB,\quad \frac FL=\frac{\mu_0I_1I_2}{2\pi r}$$</span><span class="tag">formula bank</span></div>
+    </section>
+
+    <section class="card" id="practice">
+      <div class="k"><span class="en">Practice</span><span class="zh">仿真练习</span></div>
+      <h2><span class="en">Six exam-style questions with full solutions</span><span class="zh">六道仿真题（含完整解答与评分点）</span></h2>
+      <div class="qlist">
+        <div class="q"><div class="qhead"><span class="qno">Q1</span><span class="qtag">MCQ · 1 mark</span><span class="qtag ao">AO1</span></div>
+          <div class="qtext"><p class="en">An electron moves at $4.0\times10^6$ m s⁻¹ perpendicular to a uniform magnetic field of 0.20 T. What is the radius of its circular path? ($m_e=9.11\times10^{-31}$ kg, $e=1.60\times10^{-19}$ C)</p><p class="zh">电子以 $4.0\times10^6$ m s⁻¹ 垂直进入 0.20 T 匀强磁场，圆周半径是多少？</p>
+          <ul class="choices"><li><b>A</b> 0.057 mm</li><li><b>B</b> 0.11 mm</li><li><b>C</b> 0.23 mm</li><li><b>D</b> 0.46 mm</li></ul></div>
+          <details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans B</span></p><p class="en">$r=\dfrac{m_ev}{eB}=\dfrac{(9.11\times10^{-31})(4.0\times10^6)}{(1.60\times10^{-19})(0.20)}=1.14\times10^{-4}$ m ≈ 0.11 mm.</p><p class="zh">$r=1.14\times10^{-4}$ m ≈ 0.11 mm。</p></div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q2</span><span class="qtag">Proton in B · 5 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">A proton at rest is accelerated through a potential difference of 500 V, then enters a uniform magnetic field of 0.15 T perpendicular to its velocity. ($m_p=1.67\times10^{-27}$ kg, $e=1.60\times10^{-19}$ C) (a) Calculate its speed on entering the field. (b) Calculate the radius of its circular path. (c) Calculate the period of the motion.</p><p class="zh">质子从静止经 500 V 加速后垂直进入 0.15 T 匀强磁场。(a) 求进入磁场时的速度；(b) 求圆轨道半径；(c) 求运动周期。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $eV=\tfrac12m_pv^2$ → $v=\sqrt{2eV/m_p}=\sqrt{2(1.60\times10^{-19})(500)/(1.67\times10^{-27})}=3.10\times10^5$ m s⁻¹ [2].</p>
+            <p class="en">(b) $r=m_pv/eB=(1.67\times10^{-27})(3.10\times10^5)/((1.60\times10^{-19})(0.15))=2.16\times10^{-2}$ m ≈ 2.2 cm [2].</p>
+            <p class="en">(c) $T=2\pi m_p/(eB)=2\pi(1.67\times10^{-27})/((1.60\times10^{-19})(0.15))=4.37\times10^{-7}$ s [1].</p>
+            <p class="zh">(a) $v=3.10\times10^5$ m s⁻¹；(b) $r=2.16\times10^{-2}$ m；(c) $T=4.37\times10^{-7}$ s。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q3</span><span class="qtag">Plates · 5 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">Two parallel plates of length 6.0 cm are separated by 3.0 cm and connected to 250 V. An electron enters midway between the plates with horizontal speed $2.0\times10^7$ m s⁻¹. (a) Calculate the electric field strength. (b) Calculate the vertical deflection as it leaves the plates. (c) Determine whether it hits a plate before leaving.</p><p class="zh">长 6.0 cm 的平行板间距 3.0 cm，接 250 V。电子以 $2.0\times10^7$ m s⁻¹ 水平从两板正中射入。(a) 求场强；(b) 求出射时竖直偏移；(c) 判断出射前是否撞板。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $E=V/d=250/0.030=8.33\times10^3$ V m⁻¹ [1].</p>
+            <p class="en">(b) $a=eE/m_e=(1.60\times10^{-19})(8.33\times10^3)/(9.11\times10^{-31})=1.46\times10^{15}$ m s⁻²; $t=L/v=0.060/(2.0\times10^7)=3.0\times10^{-9}$ s; $y=\tfrac12at^2=6.6\times10^{-3}$ m = 6.6 mm [3].</p>
+            <p class="en">(c) Distance from centre to a plate is $d/2=15$ mm; $6.6&lt;15$ mm, so it clears the plates [1].</p>
+            <p class="zh">(a) $E=8.33\times10^3$ V m⁻¹；(b) $a=1.46\times10^{15}$ m s⁻²，$t=3.0\times10^{-9}$ s，$y=6.6$ mm；(c) $d/2=15$ mm，$6.6&lt;15$ mm，不撞板。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q4</span><span class="qtag">Velocity selector · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">A velocity selector has a uniform electric field of $2.0\times10^4$ V m⁻¹ and a perpendicular magnetic field of 0.050 T, both perpendicular to the initial beam. (a) Calculate the speed of charged particles that pass undeflected. (b) Describe the path of a particle of the same charge moving faster than this speed. (c) Explain why the selected speed is independent of the particle's charge and mass.</p><p class="zh">速度选择器内匀强电场 $2.0\times10^4$ V m⁻¹，垂直磁场 0.050 T，均与入射束垂直。(a) 求不偏转通过的速度；(b) 描述速度更大的同种电荷的轨迹；(c) 解释入选速度为何与电荷、质量无关。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $v=E/B=2.0\times10^4/0.050=4.0\times10^5$ m s⁻¹ [2].</p>
+            <p class="en">(b) $v&gt;E/B$ → $qvB&gt;qE$ → magnetic force dominates; the particle curves toward the magnetic-force side in a circular-ish arc [1].</p>
+            <p class="en">(c) Both forces are proportional to $q$ and cancel in $qE=qvB$, so $v=E/B$ contains neither $q$ nor $m$ [1].</p>
+            <p class="zh">(a) $v=4.0\times10^5$ m s⁻¹；(b) $v$ 更大时磁场力占优，向磁场力一侧弯曲；(c) 两力都与 $q$ 成正比，约去 $q$，故 $v=E/B$ 与 $q$、$m$ 无关。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q5</span><span class="qtag">Parallel wires · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">Two long parallel straight wires are 4.0 cm apart in air and each carries a current of 10 A in the same direction. (a) Calculate the force per metre on each wire. (b) State whether the force is attractive or repulsive. (c) Describe how the force changes if the current in one wire is reversed.</p><p class="zh">两根长直平行导线相距 4.0 cm，各通同向 10 A 电流。(a) 求每根导线每米受力；(b) 判断吸引还是排斥；(c) 若一根导线电流反向，力如何变化？</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $F/L=\mu_0I_1I_2/(2\pi r)=(4\pi\times10^{-7})(10)(10)/(2\pi\times0.040)=5.0\times10^{-4}$ N m⁻¹ [2].</p>
+            <p class="en">(b) Same direction → attractive [1].</p>
+            <p class="en">(c) Opposite directions → repulsive, same magnitude $5.0\times10^{-4}$ N m⁻¹ [1].</p>
+            <p class="zh">(a) $F/L=5.0\times10^{-4}$ N m⁻¹；(b) 同向 → 吸引；(c) 反向 → 排斥，大小不变。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q6</span><span class="qtag">Explain · 4 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext"><p class="en">A proton enters a uniform magnetic field at right angles and moves in a circle at constant speed. Explain why the speed remains constant, why the path is circular, and why doubling the speed does not change the time for one revolution.</p><p class="zh">质子垂直进入匀强磁场后做匀速圆周运动。解释为什么速率不变、为什么轨迹是圆，以及为什么速度翻倍不改变转一圈的时间。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">The magnetic force $F=qvB$ is always perpendicular to $v$; work $W=Fd\cos90^\circ=0$, so kinetic energy and speed stay constant [1–2].</p>
+            <p class="en">The force is perpendicular to the velocity at every instant and has constant magnitude $qvB$, so it acts as a centripetal force $mv^2/r$, producing a circular path [1].</p>
+            <p class="en">$T=2\pi m/(qB)$ contains no $v$: doubling $v$ doubles $r$ in the same proportion ($r=mv/qB$), so the larger circumference is covered at proportionally higher speed and $T$ is unchanged [1–2].</p>
+            <p class="zh">磁场力 $F=qvB$ 始终垂直于 $v$，做功为零，动能与速率不变。力始终垂直速度且大小恒定，充当向心力 $mv^2/r$，轨迹为圆。$T=2\pi m/qB$ 不含 $v$：速度翻倍时 $r$ 同比例翻倍，更大的周长以更高速度通过，周期不变。</p>
+          </div></details></div>
+      </div>
+    </section>
+
+    <section class="card" id="pastpapers">
+      <div class="k"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></div>
+      <h2><span class="en">Real IB questions on motion in EM fields</span><span class="zh">电磁场中的运动真题</span></h2>
+      <p class="en">New-syllabus questions from the 2025–2026 papers. Click a row to preview the original question-paper PDF right here (full-screen viewer, with a new-tab link inside).</p>
+      <p class="zh">取自 2025–2026 新大纲试卷，点击任意一行即在页面内全屏预览原卷 PDF（查看器右上角也可新标签打开）。</p>
+      <div class="pplist"><a class="pp" href="../papers/2026-05_P1A_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ3 · Q28</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">28. Three paths are: I. a straight line II. a parabola III. a circle What are possible paths for an electron in a uniform electric field in a vacuum?…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A HL TZ1 · Q27</span><span class="mk">1 mark</span><span class="ans">Ans B</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">27. Two points R and S are in a uniform electric field of strength E, directed vertically downwards. The horizontal distance from R to S is ∆ x, and…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A HL TZ1 · Q28</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">28. An electron moves with speed v in a region of a uniform magnetic field of strength B. The path of the electron is a circle of radius R. The graph…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A HL TZ3 · Q31</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">31. An electron with speed v enters the region between two charged parallel plates midway between the plates, as shown. The potential difference…</span></a>
+<a class="pp" href="../papers/2026-05_P2_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P2 HL TZ1 · Q7</span><span class="mk">8 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">7. An electron is moving in a uniform magnetic field of strength B. The path of the electron is a circle of radius R. The diagram shows the path of…</span></a>
+<a class="pp" href="../papers/2026-05_P2_SL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P2 SL TZ2 · Q5</span><span class="mk">5 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">5. A proton of velocity v, enters a region of magnetic field B = 0.14 T perpendicular to v and directed into the page so that the proton follows a…</span></a></div>
+      <p class="pastnote"><span class="en">Tip: when a question asks for the path, state both the shape (parabola/circle) and the reason (constant force vs perpendicular force).</span><span class="zh">提示：问轨迹时要同时写形状（抛物线/圆）与原因（恒力 vs 垂直力）。</span></p>
+    </section>
+
+    <nav class="pagenav" id="pagenav"><!-- PAGENAV:START -->
+<a class="pv" href="d2-electric-and-magnetic-fields.html"><small>← Previous · 上一节</small><span class="en">§D.2 Electric and magnetic fields</span><span class="zh">§D.2 电场与磁场</span></a>
+<a class="pv home" href="../index.html">Contents · 目录</a>
+<a class="pv next" href="d4-induction.html"><small>Next · 下一节 →</small><span class="en">§D.4 Induction</span><span class="zh">§D.4 电磁感应</span></a>
+<!-- PAGENAV:END --></nav>
+  </main>
+</div>
+
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../assets/ibphys.js"></script>
+<script>
+IBPInitTopic();
+
+/* ===== LAB 1 · Electron beam between plates ===== */
+(function(){
+  var cv=document.getElementById('cv1'), $=function(id){return document.getElementById(id)};
+  var VEl=$('l1V'), dEl=$('l1d'), vEl=$('l1v');
+  var W=820, H=430, E_C=1.602e-19, ME=9.109e-31, L=0.080;
+  function P(){return {V:+VEl.value, d:+dEl.value*1e-3, v0:+vEl.value*1e6};}
+  function calc(){
+    var p=P(), E=p.V/p.d, a=E_C*E/ME*1000; // placeholder: use E in V/m * e / m? E is V/m numeric e.g. 4000
+    a=E_C*(p.V/p.d)/ME;
+    var t=L/p.v0, y=0.5*a*t*t, half=p.d/2, hit=y>half;
+    var tHit=hit?Math.sqrt(2*half/a):t;
+    var yExit=0.5*a*Math.min(t,tHit)*Math.min(t,tHit);
+    return {p:p, E:E, a:a, t:t, y:y, half:half, hit:hit, tHit:tHit, yExit:yExit};
+  }
+  function update(){
+    var q=calc(), p=q.p;
+    $('l1Vv').textContent=p.V; $('l1dv').textContent=(p.d*1000).toFixed(0); $('l1vv').textContent=(p.v0/1e7).toFixed(2);
+    $('l1rE').innerHTML=q.E.toExponential(2).replace('e+','×10')+' <small>V m⁻¹</small>';
+    $('l1ra').innerHTML=q.a.toExponential(2).replace('e+','×10')+' <small>m s⁻²</small>';
+    $('l1rt').innerHTML=(q.t*1e9).toFixed(2)+' <small>ns</small>';
+    $('l1ry').innerHTML=(q.y*1000).toFixed(2)+' <small>mm</small>';
+    $('b1y').textContent='y = '+(q.y*1000).toFixed(2)+' mm';
+    $('b1ok').textContent = q.hit ? IBP.t('hits plate!','撞板！') : IBP.t('clears plates','顺利穿出');
+    $('b1ok').className='badge '+(q.hit?'rose':'green');
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc(), p=q.p;
+    var px0=130, px1=690, yc=215, gapPx=176; // plate separation pixels
+    var pyTop=yc-gapPx/2, pyBot=yc+gapPx/2;
+    // plates
+    var gTop=c.createLinearGradient(0,pyTop-14,0,pyTop); gTop.addColorStop(0,'#fde68a'); gTop.addColorStop(1,'#d97706');
+    var gBot=c.createLinearGradient(0,pyBot,0,pyBot+14); gBot.addColorStop(0,'#60a5fa'); gBot.addColorStop(1,'#1d4ed8');
+    c.fillStyle=gTop; c.beginPath(); c.roundRect(px0-18,pyTop-14,px1-px0+36,14,5); c.fill();
+    c.fillStyle=gBot; c.beginPath(); c.roundRect(px0-18,pyBot,px1-px0+36,14,5); c.fill();
+    IBP.label(c, '+  (high V)', px0-22, pyTop-24, {color:'#fde68a',size:12});
+    IBP.label(c, '−  (0 V)', px0-22, pyBot+26, {color:'#93c5fd',size:12});
+    // field lines downward
+    for(var x=160;x<=660;x+=62){
+      if(x>px0+250 && x<px0+340) continue;
+      IBP.arrow(c, x, pyTop+16, x, pyBot-16, 'rgba(148,163,184,.4)', 1.5, 7);
+    }
+    IBP.label(c, 'E', 380, yc+8, {color:'#94a3b8',size:12,align:'center'});
+    // beam: starts at center
+    var t=q.tHit, tmax=q.tHit;
+    var maxX=px0 + (tmax/q.t)*(px1-px0);
+    // path: ypx = yc - (0.5 a t'^2 / (d/2)) * gapPx/2 ... scale: full half gap = y = d/2
+    var pp=Math.max(1,q.t/60); // sample
+    c.strokeStyle='#fb7185'; c.lineWidth=3; c.shadowColor='rgba(251,113,133,.7)'; c.shadowBlur=10;
+    c.beginPath();
+    var lastX=px0, lastY=yc;
+    for(var i=0;i<=80;i++){
+      var frac=i/80, tt=frac*tmax;
+      var yy=0.5*q.a*tt*tt;
+      var ypx=yc - (yy/q.half)*(gapPx/2);
+      if(q.hit && yy>q.half) ypx=pyTop;
+      var xx=px0+frac*(maxX-px0);
+      if(i===0) c.moveTo(xx,ypx); else c.lineTo(xx,ypx);
+      lastX=xx; lastY=ypx;
+    }
+    c.stroke(); c.shadowBlur=0;
+    // source at left
+    c.fillStyle='#fbbf24'; c.beginPath(); c.arc(px0-34,yc,8,0,6.3); c.fill();
+    IBP.label(c, 'e⁻  v₀', px0-46, yc-24, {color:'#fde68a',size:12,align:'left'});
+    // electron at current pos: if hit, at last point; else at exit
+    if(q.hit){ c.fillStyle='#fef2f2'; c.beginPath(); c.arc(lastX,lastY,5,0,6.3); c.fill(); c.strokeStyle='#fbbf24'; c.lineWidth=2; c.beginPath(); c.arc(lastX,lastY,10,0,6.3); c.stroke(); }
+    // exit arrow if not hit
+    if(!q.hit){
+      var vy=q.a*q.t;
+      c.strokeStyle='#fbbf24'; c.lineWidth=2.4; c.beginPath(); c.moveTo(lastX,lastY); c.lineTo(lastX+40,lastY); c.stroke();
+      c.beginPath(); c.moveTo(lastX,lastY); c.lineTo(lastX+28,lastY-13); c.stroke();
+      IBP.label(c, 'v', lastX+46, lastY-18, {color:'#fde68a',size:12});
+    }
+    // vertical deflection bracket at exit
+    if(!q.hit){
+      c.strokeStyle='rgba(251,191,36,.8)'; c.lineWidth=1.5;
+      c.beginPath(); c.moveTo(maxX+12,yc); c.lineTo(maxX+12,yc-((q.y/q.half)*(gapPx/2))); c.moveTo(maxX+6,yc); c.lineTo(maxX+18,yc); c.stroke();
+      IBP.label(c, 'y = '+(q.y*1000).toFixed(1)+' mm', maxX+20, yc-8, {color:'#fde68a',size:11.5});
+    }
+    // labels
+    IBP.label(c, 'L = 0.080 m   d = '+(p.d*1000).toFixed(0)+' mm   V = '+p.V+' V', 56, 44, {color:'#cbd5e1',size:12});
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('a = eE/m_e = '+q.a.toExponential(2)+' m s⁻²   y = ½ a (L/v₀)²', 56, H-20);
+    // vertical gap bracket
+    c.strokeStyle='rgba(148,163,184,.6)'; c.lineWidth=1.4;
+    c.beginPath(); c.moveTo(px1+34,pyTop); c.lineTo(px1+34,pyBot); c.moveTo(px1+28,pyTop); c.lineTo(px1+40,pyTop); c.moveTo(px1+28,pyBot); c.lineTo(px1+40,pyBot); c.stroke();
+    IBP.label(c, 'd', px1+44, yc, {color:'#cbd5e1',size:12});
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  [VEl,dEl,vEl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});});
+  IBP.onLang(function(){update(); redraw();});
+  update(); redraw();
+})();
+
+/* ===== LAB 2 · Circular motion in B ===== */
+(function(){
+  var cv=document.getElementById('cv2'), $=function(id){return document.getElementById(id)};
+  var BEl=$('l2B'), vEl=$('l2v'), pEl=$('l2p');
+  var W=820, H=430, E_C=1.602e-19;
+  var PARTS={e:{m:9.109e-31, q:-E_C, name:'e⁻'}, p:{m:1.673e-27, q:E_C, name:'p⁺'}, a:{m:6.645e-27, q:2*E_C, name:'α'}};
+  var st={ang:-Math.PI/2, last:0, playing:true};
+  function P(){var k=pEl.value; return {B:+BEl.value, v:+vEl.value*1e6, k:k, part:PARTS[k]};}
+  function calc(){
+    var p=P(), q=Math.abs(p.part.q), m=p.part.m, r=m*p.v/(q*p.B), T=2*Math.PI*m/(q*p.B), f=1/T, mq=m/q;
+    return {p:p, r:r, T:T, f:f, mq:mq, q:q, m:m};
+  }
+  function update(){
+    var q=calc(), p=q.p;
+    $('l2Bv').textContent=p.B.toFixed(2); $('l2vv').textContent=(p.v/1e6).toFixed(1);
+    $('l2rr').innerHTML=(q.r*1000).toFixed(2)+' <small>mm</small>';
+    $('l2rT').innerHTML=q.T.toExponential(2).replace('e-','×10⁻')+' <small>s</small>';
+    $('l2rf').innerHTML=q.f.toExponential(2).replace('e+','×10')+' <small>Hz</small>';
+    $('l2rmq').innerHTML=q.mq.toExponential(2).replace('e-','×10⁻')+' <small>kg C⁻¹</small>';
+    $('b2r').textContent='r = '+(q.r>=0.01?(q.r*100).toFixed(2)+' cm':(q.r*1000).toFixed(2)+' mm');
+    $('b2T').textContent='T = '+q.T.toExponential(2)+' s';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc(), p=q.p, cx=410, cy=212;
+    // field into page symbols
+    c.fillStyle='rgba(96,165,250,.34)';
+    for(var ix=58;ix<W-40;ix+=54) for(var iy=56;iy<H-42;iy+=48){
+      var xx=ix, yy=iy;
+      c.font='700 13px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle';
+      c.fillText('×', xx, yy);
+    }
+    var rMaxPx=128, rPx=rMaxPx; // fit circle of radius 130
+    // circle path
+    c.strokeStyle='rgba(56,189,248,.35)'; c.lineWidth=1.6; c.setLineDash([6,6]);
+    c.beginPath(); c.arc(cx,cy,rPx,0,6.3); c.stroke(); c.setLineDash([]);
+    // center dot
+    c.fillStyle='rgba(148,163,184,.6)'; c.beginPath(); c.arc(cx,cy,4,0,6.3); c.fill();
+    IBP.label(c, IBP.t('orbit (auto-scaled)','轨道（自动缩放）'), cx, cy+rPx+26, {color:'#94a3b8',size:11.5,align:'center'});
+    // particle
+    var px=cx+rPx*Math.cos(st.ang), py=cy+rPx*Math.sin(st.ang);
+    var tx=-Math.sin(st.ang), ty=Math.cos(st.ang); // ccw tangent in screen
+    // positive charge in B into page: v tangent ccw? Let's check: B into page (-z), v up, q+ => F = q v×B: up × (-z) = ... j × (-k) = -i (left); at top of circle moving left? CCW at top is left, so force to center if center below => F down. Wait at top of circle, CCW tangent is left (-i). v=-i, B=-k, v×B = (-i)×(-k)= i×k = -j (down) yes toward center. So positive q with B into page moves CCW visually? Screen y down; CCW visually corresponds angle decreasing? Our st.ang increases with time using sin/cos y-down => clockwise visually. Need negative for positive q and B into page? Let's test at angle=-π/2 (top, y=cy-r). Tangent for increasing ang in y-down = (-sin a, cos a) = (1,0) right. Positive charge at top moving right with B into page: v=+i, B=-k, v×B = i×(-k)= +j (down, in screen y positive = down). That is toward center (center is below top). So actually positive charge moves right at top = clockwise visually! Wait I said CCW tangent at top is left; in normal y-up, top moving right is clockwise. Screen y-down: top point y=cy-r; moving right is clockwise visually? Clock visual: top moves right. Yes clockwise. So positive with B into page goes clockwise visually; our increasing ang gives tangent at top right -> clockwise. Good, so for q>0 and B into page animate st.ang increasing. For electron q<0 reverse (st.ang decreasing). For B sign? B always into page slider positive. So angular speed sign = sign(q).
+    var dir = p.part.q>0 ? 1 : -1;
+    // velocity arrow
+    var vx=dir*tx, vy=dir*ty;
+    IBP.arrow(c, px, py, px+vx*62, py+vy*62, '#34d399', 2.6, 9);
+    IBP.label(c, 'v', px+vx*74, py+vy*74, {color:'#6ee7b7',size:12,align:'center'});
+    // force toward center
+    var fx=(cx-px)/rPx, fy=(cy-py)/rPx;
+    IBP.arrow(c, px, py, px+fx*54, py+fy*54, '#fb7185', 2.6, 9);
+    IBP.label(c, 'F', px+fx*66, py+fy*66, {color:'#fda4af',size:12,align:'center'});
+    // radius line
+    c.strokeStyle='rgba(226,232,240,.35)'; c.lineWidth=1.2; c.setLineDash([4,4]); c.beginPath(); c.moveTo(cx,cy); c.lineTo(px,py); c.stroke(); c.setLineDash([]);
+    IBP.label(c, 'r', (cx+px)/2-8, (cy+py)/2-8, {color:'#cbd5e1',size:12});
+    // particle body
+    var col = p.part.q>0 ? '#f87171' : '#60a5fa';
+    c.fillStyle=col; c.strokeStyle='#0f172a'; c.lineWidth=2;
+    c.beginPath(); c.arc(px,py,13,0,6.3); c.fill(); c.stroke();
+    c.fillStyle='#fff'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle';
+    c.fillText(p.part.q>0?'+':'−', px, py+1);
+    // labels
+    IBP.label(c, 'B = '+p.B.toFixed(2)+' T  '+IBP.t('(into page ×)','（垂直向里 ×）'), 56, 44, {color:'#cbd5e1',size:12});
+    IBP.label(c, 'particle: '+p.part.name+'   v = '+(p.v/1e6).toFixed(1)+'×10⁶ m s⁻¹', 56, 66, {color:'#cbd5e1',size:11.5});
+    // right panel info
+    var bx=650, by=86;
+    IBP.label(c, 'r = mv/qB', bx, by, {color:'#7dd3fc',size:13});
+    IBP.label(c, 'T = 2πm/qB', bx, by+26, {color:'#fde68a',size:13});
+    IBP.label(c, IBP.t('T independent of v','T 与 v 无关'), bx, by+52, {color:'#6ee7b7',size:11.5});
+    // bottom
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('qvB = mv²/r   '+IBP.t('magnetic force ⊥ v → no work, speed constant','磁场力 ⊥ v → 不做功，速率不变'), 56, H-20);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(ts){
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    if(st.playing){
+      var q=calc(), dir=q.p.part.q>0?1:-1;
+      st.ang += dir*dt*1.25;
+      redraw();
+    }
+    requestAnimationFrame(tick);
+  }
+  [BEl,vEl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});});
+  pEl.addEventListener('change',function(){update(); redraw();});
+  IBP.onLang(function(){update(); redraw();});
+  update(); requestAnimationFrame(tick);
+})();
+
+/* LAB 3 · Velocity selector — crossed electric and magnetic fields */
+(function(){
+  var cv=document.getElementById('cv3'), $=function(id){return document.getElementById(id)};
+  var eEl=$('l3E'), bEl=$('l3B'), vEl=$('l3v'), W=820, H=455;
+  function sim(Ekv, BmT, v6){
+    var E=Ekv*1e3, B=BmT*1e-3, v=v6*1e6;
+    var vsel=E/B;
+    var net=v*B-E; // per unit charge (N/C)
+    return {E:E, B:B, v:v, vsel:vsel, net:net, v6:v6};
+  }
+  function update(){
+    var q=sim(+eEl.value, +bEl.value, +vEl.value);
+    $('l3Ev').textContent=(+eEl.value);
+    $('l3Bv').textContent=(+bEl.value);
+    $('l3vv').textContent=(+vEl.value).toFixed(2);
+    $('l3rsel').innerHTML=(q.vsel/1e6).toFixed(2)+' <small>×10⁶ m s⁻¹</small>';
+    $('l3rFE').innerHTML=(+eEl.value).toFixed(1)+' <small>kV m⁻¹</small>';
+    $('l3rFB').innerHTML=((q.v*q.B)/1e3).toFixed(1)+' <small>kV m⁻¹</small>';
+    var rel=q.net/(q.E||1);
+    var lab;
+    if(Math.abs(rel)<0.02){ lab=IBP.t('straight — selected','直线——通过'); }
+    else if(rel>0){ lab=IBP.t('bends UP (qvB wins)','向上偏（qvB 占优）'); }
+    else { lab=IBP.t('bends DOWN (qE wins)','向下偏（qE 占优）'); }
+    $('l3rdef').textContent=lab;
+    $('b3v').textContent='v = '+(q.v/1e6).toFixed(2)+'×10⁶ m s⁻¹';
+    $('b3sel').textContent='E/B = '+(q.vsel/1e6).toFixed(2)+'×10⁶ m s⁻¹';
+  }
+  function beamPath(q){
+    // returns array of points inside field region: x from x0..x1, y deflection
+    var pts=[];
+    var x0=126, x1=336, yc=226, half=92;
+    var rel=q.net/(q.E||1);
+    var defl=Math.max(-72,Math.min(72, rel*95));
+    for(var i=0;i<=40;i++){
+      var u=i/40;
+      var x=x0+(x1-x0)*u;
+      var y=yc+defl*u*u;
+      pts.push({x:x, y:y});
+    }
+    return {pts:pts, x0:x0, x1:x1, yc:yc, half:half, defl:defl};
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=sim(+eEl.value, +bEl.value, +vEl.value);
+    var bp=beamPath(q);
+    var x0=126, x1=336, yc=226;
+    // plates
+    c.fillStyle='#475569';
+    c.fillRect(x0-8, yc-112, x1-x0+16, 10);
+    c.fillStyle='#94a3b8';
+    c.fillRect(x0-8, yc+102, x1-x0+16, 10);
+    IBP.label(c, '+', x0+12, yc-124, {color:'#fda4af', size:13, weight:700});
+    IBP.label(c, '−', x0+12, yc+122, {color:'#93c5fd', size:14, weight:700});
+    IBP.label(c, IBP.t('plates: E downwards','极板：E 向下'), x0, yc-134, {color:'#f87171', size:10.5});
+    // E field arrows between plates
+    for(var ex=150; ex<=312; ex+=40){
+      for(var ey=yc-78; ey<=yc+74; ey+=38){
+        IBP.arrow(c, ex, ey-8, ex, ey+10, 'rgba(248,113,113,.35)', 1.2, 5);
+      }
+    }
+    // B into page crosses across the whole field
+    for(var bx=140; bx<=324; bx+=26){
+      for(var by=yc-90; by<=yc+96; by+=26){
+        c.strokeStyle='rgba(125,211,252,.30)'; c.lineWidth=1;
+        c.beginPath(); c.moveTo(bx-3,by-3); c.lineTo(bx+3,by+3); c.moveTo(bx+3,by-3); c.lineTo(bx-3,by+3); c.stroke();
+      }
+    }
+    IBP.label(c, 'B ⊗ '+IBP.t('into page','向里'), 24, 58, {color:'#7dd3fc', size:10.5});
+    IBP.label(c, 'E ↓', 24, 76, {color:'#f87171', size:10.5});
+    // incoming beam
+    c.strokeStyle='rgba(251,191,36,.85)'; c.lineWidth=2.4;
+    c.beginPath(); c.moveTo(30, yc); c.lineTo(x0, yc); c.stroke();
+    IBP.arrow(c, x0-24, yc, x0-4, yc, '#fbbf24', 2, 8);
+    IBP.label(c, IBP.t('ion beam +q','正离子束 +q'), 30, yc-16, {color:'#fde68a', size:10.5});
+    // path inside
+    c.strokeStyle='rgba(251,191,36,.9)'; c.lineWidth=2.4; c.beginPath();
+    bp.pts.forEach(function(p,i){ if(i===0) c.moveTo(p.x,p.y); else c.lineTo(p.x,p.y); });
+    c.stroke();
+    // moving charges along path
+    for(var k=0;k<5;k++){
+      var ph=((st.phase*0.5 + k/5)%1);
+      var idx=Math.min(40,Math.floor(ph*40));
+      var p=bp.pts[idx];
+      c.fillStyle='#fde047'; c.beginPath(); c.arc(p.x,p.y,3.6,0,6.3); c.fill();
+    }
+    // exit + slit screen
+    var last=bp.pts[40];
+    var sx=x1+42;
+    c.fillStyle='#1e293b'; c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1.4;
+    c.fillRect(sx, yc-112, 10, 202);
+    // slit at yc (straight path)
+    c.clearRect(sx-1, yc-10, 12, 20);
+    c.fillStyle='#6ee7b7'; c.fillRect(sx-3, yc-10, 16, 4); c.fillRect(sx-3, yc+6, 16, 4);
+    if(Math.abs(q.net/(q.E||1))<0.02){
+      c.strokeStyle='#34d399'; c.lineWidth=2.4; c.beginPath(); c.moveTo(last.x,last.y); c.lineTo(sx, yc); c.stroke();
+      var gx=sx+50;
+      c.fillStyle='#34d399'; c.beginPath(); c.arc(gx, yc, 5, 0, 6.3); c.fill();
+      c.strokeStyle='rgba(52,211,153,.5)'; c.beginPath(); c.arc(gx, yc, 11, 0, 6.3); c.stroke();
+      IBP.label(c, IBP.t('passes → detector','通过 → 探测器'), sx+24, yc+30, {color:'#6ee7b7', size:10});
+    } else {
+      var ey=Math.max(yc-112, Math.min(yc+102, last.y));
+      c.strokeStyle='#f87171'; c.lineWidth=2; c.setLineDash([5,4]);
+      c.beginPath(); c.moveTo(last.x, last.y); c.lineTo(sx, ey); c.stroke(); c.setLineDash([]);
+      c.fillStyle='#f87171'; c.beginPath(); c.arc(sx-2, ey, 4.5, 0, 6.3); c.fill();
+      IBP.label(c, IBP.t('blocked','被挡'), sx+16, ey, {color:'#fca5a5', size:10});
+    }
+    // force balance diagram
+    var fx=560, fy=160;
+    IBP.label(c, IBP.t('forces on each ion (+q)','每个正离子受力（+q）'), fx, 74, {color:'#94a3b8', size:10.5});
+    IBP.arrow(c, fx+110, fy, fx+110, fy+44, '#f87171', 2.2, 8);
+    IBP.label(c, 'F_E = qE', fx+118, fy+40, {color:'#fca5a5', size:11});
+    IBP.arrow(c, fx+110, fy, fx+110, fy-44, '#38bdf8', 2.2, 8);
+    IBP.label(c, 'F_B = qvB', fx+118, fy-40, {color:'#7dd3fc', size:11});
+    c.fillStyle='#f8fafc'; c.beginPath(); c.arc(fx+110, fy, 5, 0, 6.3); c.fill();
+    var rel2=q.net/(q.E||1);
+    var netTxt=Math.abs(rel2)<0.02?IBP.t('F_net = 0 → straight','F_net = 0 → 直线'):(rel2>0?IBP.t('F_net up → bends up','合力向上 → 向上弯'):IBP.t('F_net down → bends down','合力向下 → 向下弯'));
+    IBP.label(c, netTxt, fx+20, fy+128, {color: Math.abs(rel2)<0.02?'#6ee7b7':'#fde68a', size:12, weight:700});
+    // formula panel
+    c.fillStyle='rgba(255,255,255,.045)'; c.strokeStyle='rgba(148,163,184,.18)'; c.lineWidth=1;
+    c.beginPath(); c.roundRect(534, 320, 258, 96, 12); c.fill(); c.stroke();
+    IBP.label(c, IBP.t('balanced: qE = qvB','平衡：qE = qvB'), fx+24, 344, {color:'#cbd5e1', size:11.5});
+    IBP.label(c, '→ v = E/B = '+((q.vsel/1e6).toFixed(2))+' × 10⁶ m s⁻¹', fx+24, 370, {color:'#fde68a', size:12, weight:700});
+    IBP.label(c, 'your beam: '+(q.v/1e6).toFixed(2)+' × 10⁶ m s⁻¹', fx+24, 396, {color: Math.abs(rel2)<0.02?'#6ee7b7':'#94a3b8', size:11});
+  }
+  var st={phase:0};
+  var redraw=IBP.stage(cv,W,H,draw);
+  var last=0;
+  function tick(ts){
+    if(!last) last=ts;
+    var dt=Math.min((ts-last)/1000,0.05); last=ts;
+    st.phase+=dt; redraw();
+    requestAnimationFrame(tick);
+  }
+  $('l3tune').addEventListener('click',function(){
+    var E=(+eEl.value)*1e3, B=(+bEl.value)*1e-3;
+    var v6=Math.max(0.1,Math.min(2,E/B/1e6));
+    vEl.value=Math.round(v6*100)/100;
+    update(); redraw();
+  });
+  [eEl,bEl,vEl].forEach(function(el){ el.addEventListener('input',function(){ update(); redraw(); }); });
+  IBP.onLang(function(){ update(); redraw(); });
+  update(); redraw(); requestAnimationFrame(tick);
+})();
+
+/* LAB 4 · Required practical: e/m in a fine-beam tube (r vs v fit) */
+(function(){
+  var cv=document.getElementById('cv4'), $=function(id){return document.getElementById(id)};
+  var vEl=$('l4V'), bEl=$('l4B'), W=820, H=455;
+  var E=1.60e-19, M=9.110e-31;
+  var runs=[];
+  function sim(V, BmT){
+    var B=BmT*1e-3;
+    var v=Math.sqrt(2*E*V/M);
+    var r=M*v/(E*B);
+    return {V:V, B:B, BmT:BmT, v:v, r:r};
+  }
+  function fit(){
+    if(runs.length<2) return null;
+    var sxx=0, sxy=0;
+    runs.forEach(function(o){ sxx+=o.v*o.v; sxy+=o.v*o.r; });
+    return sxx?sxy/sxx:null;
+  }
+  function update(){
+    var q=sim(+vEl.value, +bEl.value), sl=fit();
+    $('l4Vv').textContent=(+vEl.value);
+    $('l4Bv').textContent=(+bEl.value).toFixed(1);
+    $('l4rv').innerHTML=(q.v/1e7).toFixed(2)+' <small>×10⁷ m s⁻¹</small>';
+    $('l4rr').innerHTML=(q.r*100).toFixed(2)+' <small>cm</small>';
+    if(sl){
+      var qm=1/(q.B*sl);
+      $('l4rsl').innerHTML=(sl/1e-9).toFixed(3)+' <small>×10⁻⁹ s</small>';
+      $('l4rqm').innerHTML=(qm/1e11).toFixed(2)+' <small>×10¹¹ C kg⁻¹</small>';
+      $('b4qm').textContent='e/m = '+(qm/1e11).toFixed(2)+'×10¹¹ C kg⁻¹';
+    } else { $('l4rsl').innerHTML='— '; $('l4rqm').innerHTML='— '; $('b4qm').textContent='record more points'; }
+    $('b4r').textContent='r = '+(q.r*100).toFixed(2)+' cm';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=sim(+vEl.value, +bEl.value), sl=fit();
+    // ---------- left: fine-beam tube ----------
+    var cx=196, cy=224, bulb=132;
+    var g=c.createRadialGradient(cx,cy,20,cx,cy,bulb);
+    g.addColorStop(0,'rgba(30,58,138,.25)'); g.addColorStop(1,'rgba(15,23,42,.9)');
+    c.fillStyle=g; c.beginPath(); c.arc(cx,cy,bulb,0,6.3); c.fill();
+    c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=2; c.beginPath(); c.arc(cx,cy,bulb,0,6.3); c.stroke();
+    // B out of page dots
+    for(var bx=cx-96; bx<=cx+96; bx+=42){
+      for(var by=cy-96; by<=cy+96; by+=42){
+        if(Math.hypot(bx-cx,by-cy)>bulb-16) continue;
+        c.strokeStyle='rgba(125,211,252,.30)'; c.lineWidth=1.2;
+        c.beginPath(); c.arc(bx,by,5,0,6.3); c.stroke();
+        c.fillStyle='rgba(125,211,252,.55)'; c.beginPath(); c.arc(bx,by,1.6,0,6.3); c.fill();
+      }
+    }
+    IBP.label(c, 'B ⊙ '+IBP.t('out of page','向外'), 24, 58, {color:'#7dd3fc', size:10.5});
+    // electron gun (bottom left) + entry
+    var ang0=Math.PI*0.78;
+    c.strokeStyle='rgba(148,163,184,.6)'; c.lineWidth=3;
+    c.beginPath(); c.moveTo(44, 392); c.lineTo(100, 330); c.stroke();
+    IBP.label(c, IBP.t('electron gun','电子枪'), 30, 414, {color:'#94a3b8', size:10});
+    // circular path (scale 0.13 m → 126 px)
+    var pr=126*(q.r/0.13);
+    c.strokeStyle='rgba(125,211,252,.22)'; c.lineWidth=1.2;
+    c.beginPath(); c.arc(cx,cy,pr,0,6.3); c.stroke();
+    // bright glowing ring
+    var pulse=0.75+0.25*Math.sin(st.phase*3);
+    c.strokeStyle='rgba(56,189,248,'+(0.85*pulse)+')'; c.lineWidth=3.2;
+    c.beginPath(); c.arc(cx,cy,pr,0,6.3); c.stroke();
+    var gg=c.createRadialGradient(cx,cy,Math.max(0,pr-8),cx,cy,pr+8);
+    gg.addColorStop(0,'rgba(56,189,248,0)'); gg.addColorStop(.5,'rgba(56,189,248,.28)'); gg.addColorStop(1,'rgba(56,189,248,0)');
+    c.strokeStyle=gg; c.lineWidth=14; c.beginPath(); c.arc(cx,cy,pr,0,6.3); c.stroke();
+    // moving electron dots on ring
+    for(var k=0;k<7;k++){
+      var an=ang0 + ((st.phase*0.9 + k/7)%1)*2*Math.PI;
+      var ex=cx+pr*Math.cos(an), ey=cy+pr*Math.sin(an);
+      c.fillStyle='#e0f2fe'; c.beginPath(); c.arc(ex,ey,3,0,6.3); c.fill();
+    }
+    // radius line + label
+    c.strokeStyle='rgba(226,232,240,.55)'; c.lineWidth=1.1; c.setLineDash([4,4]);
+    c.beginPath(); c.moveTo(cx,cy); c.lineTo(cx+pr*Math.cos(0.55), cy+pr*Math.sin(0.55)); c.stroke(); c.setLineDash([]);
+    IBP.label(c, 'r = '+(q.r*100).toFixed(2)+' cm', cx+pr*Math.cos(0.55)+8, cy+pr*Math.sin(0.55)-6, {color:'#e2e8f0', size:11});
+    // scale bar 2 cm
+    var sb=126*(0.02/0.13);
+    c.strokeStyle='#94a3b8'; c.lineWidth=1.6; c.beginPath(); c.moveTo(28,432); c.lineTo(28+sb,432); c.stroke();
+    c.beginPath(); c.moveTo(28,427); c.lineTo(28,437); c.moveTo(28+sb,427); c.lineTo(28+sb,437); c.stroke();
+    IBP.label(c, '2 cm', 32+sb, 432, {color:'#94a3b8', size:9.5});
+
+    // ---------- right: graph r vs v ----------
+    var gx=470, gy=66, gw=320, gh=292;
+    var vmax=4.6, rmax=12.5; // v in 1e7 m/s, r in cm
+    function X(v){return gx+gw*v/vmax;} function Y(r){return gy+gh-gh*r/rmax;}
+    c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    for(var j=1;j<=4;j++){
+      c.strokeStyle='rgba(148,163,184,.13)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(gx,Y(j*rmax/4)); c.lineTo(gx+gw,Y(j*rmax/4)); c.stroke();
+      c.beginPath(); c.moveTo(X(j*vmax/4),gy); c.lineTo(X(j*vmax/4),gy+gh); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+      c.fillText((j*rmax/4).toFixed(1), gx-6, Y(j*rmax/4));
+      c.textAlign='center'; c.textBaseline='top';
+      c.fillText((j*vmax/4).toFixed(1), X(j*vmax/4), gy+gh+4);
+    }
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('r / cm', gx+4, gy-6);
+    c.textAlign='right'; c.textBaseline='top'; c.fillText('v / 10⁷ m s⁻¹', gx+gw, gy+gh+20);
+    if(sl){
+      var slopeCm=sl*100; // cm per (m/s)
+      var vEnd=Math.min(vmax, rmax/(slopeCm*1e7));
+      c.strokeStyle='rgba(251,191,36,.95)'; c.lineWidth=2.2;
+      c.beginPath(); c.moveTo(X(0),Y(0)); c.lineTo(X(vEnd),Y(slopeCm*vEnd*1e7)); c.stroke();
+      var qm=1/(q.B*sl);
+      c.fillStyle='#fde68a'; c.font='700 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+      c.fillText('gradient = '+(sl/1e-9).toFixed(2)+'×10⁻⁹ s', gx+10, gy+8);
+      c.fillStyle='#a7f3d0';
+      c.fillText('e/m = '+(qm/1e11).toFixed(2)+'×10¹¹ C kg⁻¹', gx+10, gy+24);
+    }
+    runs.forEach(function(o){
+      c.fillStyle='#38bdf8'; c.beginPath(); c.arc(X(o.v/1e7),Y(o.r*100),4.3,0,6.3); c.fill();
+      c.strokeStyle='rgba(15,23,42,.65)'; c.lineWidth=1; c.stroke();
+    });
+    var lx=X(q.v/1e7), ly=Y(q.r*100);
+    c.strokeStyle='rgba(255,255,255,.85)'; c.lineWidth=1.3;
+    c.beginPath(); c.moveTo(lx-7,ly); c.lineTo(lx+7,ly); c.moveTo(lx,ly-7); c.lineTo(lx,ly+7); c.stroke();
+  }
+  var st={phase:0};
+  var redraw=IBP.stage(cv,W,H,draw);
+  var last=0;
+  function tick(ts){
+    if(!last) last=ts;
+    var dt=Math.min((ts-last)/1000,0.05); last=ts;
+    st.phase+=dt; redraw();
+    requestAnimationFrame(tick);
+  }
+  function presets(){
+    var BmT=+bEl.value;
+    var Vs=[1000,2000,3000,4000];
+    if(Math.abs(BmT-3.3)<0.05) Vs.push(5000);
+    return Vs.map(function(V){ return sim(V,BmT); });
+  }
+  $('l4rec').addEventListener('click',function(){
+    var q=sim(+vEl.value, +bEl.value);
+    if(!runs.some(function(o){return Math.abs(o.V-q.V)<1;})) runs.push(q);
+    update(); redraw();
+  });
+  $('l4clear').addEventListener('click',function(){ runs=[]; update(); redraw(); });
+  $('l4book').addEventListener('click',function(){ bEl.value=3.3; runs=presets(); update(); redraw(); });
+  vEl.addEventListener('input',function(){ update(); redraw(); });
+  bEl.addEventListener('input',function(){ runs=[]; update(); redraw(); });
+  IBP.onLang(function(){ update(); redraw(); });
+  runs=presets();
+  update(); redraw(); requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

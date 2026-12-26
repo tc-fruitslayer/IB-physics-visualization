@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="C">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>§C.1 Simple harmonic motion · 简谐运动 | IB DP Physics · Visual Lab</title>
+<script>(function(){try{var l=localStorage.getItem('ibphys_lang_v1');if(l==='zh'||l==='en')document.documentElement.setAttribute('data-lang',l);}catch(e){}})();</script>
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/ibphys.css">
+</head>
+<body data-theme="C">
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../index.html">
+      <span class="logo">φ</span>
+      <span><span class="bname">IB DP Physics · Visual Lab</span><br><span class="bsub">Theme C · Wave behaviour</span></span>
+    </a>
+    <div class="crumb"><span class="sep">/</span><span>Theme C</span><span class="sep">/</span><b>§C.1</b><span class="en">Simple harmonic motion</span><span class="zh">简谐运动</span></div>
+    <div class="spacer"></div>
+    <a class="backlink" href="../index.html">← <span class="en">Contents</span><span class="zh">目录</span></a>
+    <div class="langswitch" role="group" aria-label="Language">
+      <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang-btn="zh" aria-pressed="false">中文</button>
+    </div>
+  </div>
+</header>
+
+<div class="page">
+  <aside class="sidebar">
+    <div class="sidebox">
+      <div class="sidelabel"><span class="en">On this page</span><span class="zh">本页目录</span></div>
+      <a href="#defining"><span class="en">1 · Defining SHM</span><span class="zh">1 · 简谐运动的定义</span></a>
+      <a href="#kinematics"><span class="en">2 · Kinematics &amp; graphs</span><span class="zh">2 · 运动学与图像</span></a>
+      <a href="#oscillators"><span class="en">3 · Spring &amp; pendulum</span><span class="zh">3 · 弹簧与单摆</span></a>
+      <a href="#energy"><span class="en">4 · Energy in SHM</span><span class="zh">4 · 简谐运动的能量</span></a>
+      <a href="#damping"><span class="en">5 · Damping &amp; resonance</span><span class="zh">5 · 阻尼与共振</span></a>
+      <a href="#lab1"><span class="en">Lab 1 · Mass–spring oscillator</span><span class="zh">实验 1 · 弹簧振子</span></a>
+      <a href="#lab2"><span class="en">Lab 2 · Pendulum with damping</span><span class="zh">实验 2 · 阻尼单摆</span></a>
+      <a href="#lab3"><span class="en">Lab 3 · Resonance curve</span><span class="zh">实验 3 · 共振曲线</span></a>
+      <a href="#lab4"><span class="en">Lab 4 · SHM period vs mass</span><span class="zh">实验 4 · 弹簧振子周期–质量</span></a>
+      <a href="#derive"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></a>
+      <a href="#bookex"><span class="en">Book worked examples</span><span class="zh">教材例题精解</span></a>
+      <a href="#exam"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></a>
+      <a href="#practice"><span class="en">Practice questions</span><span class="zh">仿真练习</span></a>
+      <a href="#pastpapers"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></a>
+      <div class="sidefoot">
+        <span class="en">Book §C.1 · pp. 313–334<br>4 interactive labs · 7 exam-style questions</span>
+        <span class="zh">教材 §C.1 · 第 313–334 页<br>4 个互动实验 · 7 道仿真考题</span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="maincol">
+    <section class="thero">
+      <div class="kicker"><span class="chip acc">C.1</span><span class="chip">SL + HL</span><span class="en">The most important oscillation in physics</span><span class="zh">物理学中最重要的振动</span></div>
+      <h1><span class="en">Simple harmonic motion</span><span class="zh">简谐运动</span></h1>
+      <p class="tlead"><span class="en">Whenever a restoring force pulls an object back in proportion to its displacement, it oscillates sinusoidally — springs, pendulums, atoms, stars and circuits all obey the same mathematics.</span><span class="zh">只要回复力与位移成正比地把物体拉回平衡位置，它就会做正弦振动——弹簧、单摆、原子、恒星与电路都服从同一套数学。</span></p>
+      <div class="tmeta">
+        <span><i></i><span class="en">Book pp. 313–334</span><span class="zh">教材 p.313–334</span></span>
+        <span><i></i><span class="en">4 labs</span><span class="zh">4 个实验</span></span>
+        <span><i></i><span class="en">6 practice questions</span><span class="zh">6 道练习</span></span>
+        <span><i></i><span class="en">2025 syllabus</span><span class="zh">2025 新大纲</span></span>
+      </div>
+    </section>
+
+    <section class="card" id="defining">
+      <div class="k"><span class="en">01 · Defining SHM</span><span class="zh">01 · 简谐运动的定义</span></div>
+      <h2><span class="en">A restoring force proportional to displacement</span><span class="zh">与位移成正比的回复力</span></h2>
+      <p class="en">An object executes <strong>simple harmonic motion</strong> when its acceleration is directly proportional to its displacement from the equilibrium position and directed toward that equilibrium:</p>
+      <p class="zh">当物体的加速度与其偏离平衡位置的位移<strong>成正比</strong>且<strong>总指向平衡位置</strong>时，它做<strong>简谐运动</strong>：</p>
+      <div class="eq"><span>$$a=-\omega^2 x,\qquad \omega=2\pi f=\frac{2\pi}{T},\qquad f=\frac1T$$</span><span class="tag">defining condition</span></div>
+      <ul>
+        <li class="en"><strong>Displacement</strong> $x$: from equilibrium, with a sign. <strong>Amplitude</strong> $x_0$: maximum displacement (always positive). <strong>Period</strong> $T$: time for one complete cycle. Frequency $f=1/T$ in hertz.</li>
+        <li class="zh"><strong>位移</strong> $x$：相对平衡位置、带正负号。<strong>振幅</strong> $x_0$：最大位移（取正）。<strong>周期</strong> $T$：一次完整振动的时间。频率 $f=1/T$，单位赫兹。</li>
+        <li class="en">The minus sign is the whole physics: when $x&gt;0$, $a&lt;0$; when $x&lt;0$, $a&gt;0$ — always back toward the centre. At the equilibrium position $x=0$, $a=0$ but speed is maximum — not zero!</li>
+        <li class="zh">负号就是全部物理：$x&gt;0$ 时 $a&lt;0$，$x&lt;0$ 时 $a&gt;0$——永远拉回中心。在平衡位置 $x=0$ 处 $a=0$，但速率最大而不是零！</li>
+      </ul>
+      <div class="callout"><b><span class="en">Is it SHM?</span><span class="zh">是不是简谐运动？</span></b>
+        <span class="en"> Test only one thing: is the acceleration (or net force) proportional to $x$ and opposite in sign? If $a\propto -x$, the motion is SHM; if $a\propto x$ it runs away — unstable equilibrium, not oscillation.</span>
+        <span class="zh">只检验一件事：加速度（或合外力）是否与 $x$ 成正比且反向？$a\propto -x$ 才做简谐运动；$a\propto x$ 会越跑越远——不稳定平衡，不是振动。</span>
+      </div>
+    </section>
+
+    <section class="card" id="kinematics">
+      <div class="k"><span class="en">02 · Kinematics &amp; graphs</span><span class="zh">02 · 运动学与图像</span></div>
+      <h2><span class="en">Cosine x, minus-sine v, minus-cosine a</span><span class="zh">余弦 x，负正弦 v，负余弦 a</span></h2>
+      <p class="en">Starting at maximum displacement at $t=0$ with $x=x_0\cos\omega t$, the velocity and acceleration are:</p>
+      <p class="zh">若 $t=0$ 时位于最大位移处，则 $x=x_0\cos\omega t$，速度与加速度为：</p>
+      <div class="eq"><span>$$x=x_0\cos\omega t,\qquad v=\pm\omega\sqrt{x_0^2-x^2},\quad v_{\max}=\omega x_0,\qquad a=-\omega^2x,\quad a_{\max}=\omega^2x_0$$</span><span class="tag">SHM equations</span></div>
+      <table class="tbl">
+        <thead><tr><th><span class="en">Position</span><span class="zh">位置</span></th><th>$x$</th><th>$v$</th><th>$a$</th><th><span class="en">Energy</span><span class="zh">能量</span></th></tr></thead>
+        <tbody>
+          <tr><td><span class="en">At amplitude</span><span class="zh">端点</span></td><td>$\pm x_0$</td><td>0</td><td>$\mp\omega^2x_0$ (<span class="en">max</span><span class="zh">最大</span>)</td><td>$E_p$ <span class="en">max</span><span class="zh">最大</span>, $E_k=0$</td></tr>
+          <tr><td><span class="en">Equilibrium</span><span class="zh">平衡位置</span></td><td>0</td><td>$\pm\omega x_0$ (<span class="en">max</span><span class="zh">最大</span>)</td><td>0</td><td>$E_k$ <span class="en">max</span><span class="zh">最大</span>, $E_p=0$</td></tr>
+          <tr><td><span class="en">Intermediate</span><span class="zh">中间点</span></td><td>$x$</td><td>$\pm\omega\sqrt{x_0^2-x^2}$</td><td>$-\omega^2x$</td><td><span class="en">shared</span><span class="zh">两者按比例分</span></td></tr>
+        </tbody>
+      </table>
+      <ul>
+        <li class="en">Phase: $v$ leads $x$ by $90^\circ$ (a quarter cycle); $a$ is $180^\circ$ opposite to $x$. The $v$–$t$ graph is the gradient of the $x$–$t$ graph; the $a$–$t$ graph is its gradient.</li>
+        <li class="zh">相位：$v$ 超前 $x$ $90^\circ$（四分之一周期）；$a$ 与 $x$ 反相 $180^\circ$。$v$–$t$ 是 $x$–$t$ 的斜率；$a$–$t$ 是 $v$–$t$ 的斜率。</li>
+        <li class="en">The period of $v(t)$ and $a(t)$ is the same as that of $x(t)$ — only amplitudes and signs differ.</li>
+        <li class="zh">$v(t)$、$a(t)$ 的周期与 $x(t)$ 相同——只有振幅和符号不同。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="oscillators">
+      <div class="k"><span class="en">03 · Spring &amp; pendulum</span><span class="zh">03 · 弹簧与单摆</span></div>
+      <h2><span class="en">Two oscillators you must know by heart</span><span class="zh">必须记熟的两个振子</span></h2>
+      <div class="grid2">
+        <div class="mini">
+          <h4><span class="en">Mass–spring (horizontal or vertical)</span><span class="zh">弹簧振子（水平或竖直）</span></h4>
+          <p class="en">Hooke's law $F=-kx$ gives $a=-\dfrac{k}{m}x$ → $\omega=\sqrt{\dfrac{k}{m}}$, $\;T=2\pi\sqrt{\dfrac{m}{k}}$. Period is independent of amplitude and of $g$; a vertical spring oscillates about the stretched equilibrium with the same period.</p>
+          <p class="zh">胡克定律 $F=-kx$ 得 $a=-\dfrac{k}{m}x$ → $\omega=\sqrt{\dfrac{k}{m}}$，$T=2\pi\sqrt{\dfrac{m}{k}}$。周期与振幅、$g$ 无关；竖直弹簧绕新的平衡位置振动，周期相同。</p>
+        </div>
+        <div class="mini">
+          <h4><span class="en">Simple pendulum (small angle)</span><span class="zh">单摆（小角度）</span></h4>
+          <p class="en">Restoring component $mg\sin\theta\approx mg\theta=mg\dfrac{x}{L}$ → $T=2\pi\sqrt{\dfrac{L}{g}}$. Period depends only on length and $g$, <em>not</em> on mass or (for small angles ≤ ~10°) amplitude.</p>
+          <p class="zh">回复分量 $mg\sin\theta\approx mg\frac{x}{L}$ → $T=2\pi\sqrt{\dfrac{L}{g}}$。周期只取决于摆长与 $g$，与质量、小角（≤ ~10°）振幅<em>无关</em>。</p>
+        </div>
+      </div>
+      <div class="eq"><span>$$T_{\text{spring}}=2\pi\sqrt{\frac{m}{k}},\qquad T_{\text{pendulum}}=2\pi\sqrt{\frac{L}{g}}$$</span><span class="tag">period formulas</span></div>
+      <div class="warnbox"><b><span class="en">Assumptions for the pendulum:</span><span class="zh">单摆公式的前提：</span></b>
+        <span class="en"> small angular amplitude (so $\sin\theta\approx\theta$), negligible mass/air drag, inextensible string, and the bob is a point mass. Large angles increase the period slightly.</span>
+        <span class="zh">小角度（$\sin\theta\approx\theta$）、忽略摆线质量与空气阻力、不可伸长的细线、摆球视为质点。大角度会使周期略增。</span>
+      </div>
+    </section>
+
+    <section class="card" id="energy">
+      <div class="k"><span class="en">04 · Energy in SHM</span><span class="zh">04 · 简谐运动的能量</span></div>
+      <h2><span class="en">Kinetic ↔ potential, total stays constant</span><span class="zh">动能 ↔ 势能，总量恒定</span></h2>
+      <p class="en">For a spring system, elastic potential energy is $E_p=\tfrac12kx^2=\tfrac12m\omega^2x^2$; kinetic energy is $E_k=\tfrac12mv^2=\tfrac12m\omega^2(x_0^2-x^2)$. Their sum is constant:</p>
+      <p class="zh">弹簧系统中弹性势能 $E_p=\tfrac12kx^2=\tfrac12m\omega^2x^2$；动能 $E_k=\tfrac12mv^2=\tfrac12m\omega^2(x_0^2-x^2)$。两者之和恒定：</p>
+      <div class="eq"><span>$$E_k=\tfrac12m\omega^2(x_0^2-x^2),\qquad E_p=\tfrac12m\omega^2x^2,\qquad E=\tfrac12m\omega^2x_0^2=\tfrac12kx_0^2$$</span><span class="tag">SHM energy</span></div>
+      <p class="en">Energy is proportional to the <strong>square of the amplitude</strong> and to the square of frequency. Doubling the amplitude quadruples the energy. In real oscillators damping continuously transfers mechanical energy to thermal energy.</p>
+      <p class="zh">能量与<strong>振幅的平方</strong>及频率的平方成正比。振幅翻倍，能量变为四倍。真实振子中阻尼不断把机械能转化为内能。</p>
+    </section>
+
+    <section class="card" id="damping">
+      <div class="k"><span class="en">05 · Damping &amp; resonance</span><span class="zh">05 · 阻尼与共振</span></div>
+      <h2><span class="en">Forced oscillations and the resonance peak</span><span class="zh">受迫振动与共振峰</span></h2>
+      <p class="en"><strong>Damping</strong> is the gradual loss of energy from an oscillating system due to resistive forces (air drag, friction). Amplitudes decay with time (often exponentially for light damping). Three regimes: <strong>light</strong> (slow decay, many oscillations), <strong>critical</strong> (returns to equilibrium fastest without overshoot — used in car shock absorbers), <strong>overdamped</strong> (returns slowly without oscillating).</p>
+      <p class="zh"><strong>阻尼</strong>是振动系统因阻力（空气阻力、摩擦）逐渐损失能量。振幅随时间衰减（轻阻尼常呈指数衰减）。三种情形：<strong>轻阻尼</strong>（衰减慢、振动多次）、<strong>临界阻尼</strong>（不超调地最快回到平衡——用于汽车减震器）、<strong>过阻尼</strong>（缓慢回到平衡、不振荡）。</p>
+      <p class="en"><strong>Resonance</strong> occurs when a system is driven at its natural frequency: energy transfer per cycle is maximum and the amplitude peaks. Heavier damping lowers and broadens the peak. Resonance is exploited in MRI/MRT, microwave ovens and radio tuning (HL), but avoided in bridges and buildings (soldiers break step, tuned mass dampers).</p>
+      <p class="zh"><strong>共振</strong>发生于驱动力频率等于系统固有频率时：每周期能量传递最大，振幅达峰。阻尼越大，峰越低、越宽。共振被用于核磁共振、微波炉、收音机调谐（HL），但在桥梁与建筑中要避免（士兵便步、调谐质量阻尼器）。</p>
+      <div class="warnbox"><b><span class="en">Resonance ≠ "the bridge collapses":</span><span class="zh">共振 ≠ 「桥一定会塌」：</span></b>
+        <span class="en"> In IB answers say: driving frequency equals natural frequency → maximum energy transferred per cycle → large amplitude; damping (and changing driving frequency) reduces it.</span>
+        <span class="zh">IB 答题要写：驱动频率 = 固有频率 → 每周期能量传递最大 → 振幅很大；增大阻尼（或改变驱动频率）可减小振幅。</span>
+      </div>
+    </section>
+
+    <!-- LAB 1 -->
+    <section class="lab" id="lab1">
+      <div class="labhead">
+        <div class="labnum">01</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Mass–spring oscillator</span><span class="zh">互动实验 · 弹簧振子</span></div>
+          <h3><span class="en">Drag mass and stiffness — watch period, speed and energy follow</span><span class="zh">改变质量与劲度——看周期、速率与能量随之变化</span></h3>
+          <p><span class="en">$T=2\pi\sqrt{m/k}$ does not depend on amplitude. Bars show kinetic and elastic energy swapping while the total stays constant.</span><span class="zh">$T=2\pi\sqrt{m/k}$ 与振幅无关。能量条显示动能与弹性势能互换，总量不变。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv1"></canvas>
+          <div class="overlay"><span class="badge amber" id="b1T">T = 1.26 s</span><span class="badge" id="b1w">ω = 5.00 rad s⁻¹</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$m$ / kg</label><input id="l1m" type="range" min="0.2" max="5" step="0.1" value="1.0"><span class="v" id="l1mv">1.0</span></div>
+        <div class="ctl"><label>$k$ / N m⁻¹</label><input id="l1k" type="range" min="5" max="200" step="5" value="25"><span class="v" id="l1kv">25</span></div>
+        <div class="ctl"><label>$x_0$ / m</label><input id="l1x" type="range" min="0.05" max="0.5" step="0.01" value="0.30"><span class="v" id="l1xv">0.30</span></div>
+        <button type="button" class="lbtn amber" id="l1play">❚❚ Pause</button>
+        <button type="button" class="lbtn ghost" id="l1reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$T=2\pi\sqrt{m/k}$</div><div class="rv" id="l1rT">1.26 <small>s</small></div></div>
+        <div class="ro"><div class="rl">$v_{\max}=\omega x_0$</div><div class="rv" id="l1rv">1.50 <small>m s⁻¹</small></div></div>
+        <div class="ro"><div class="rl">$a_{\max}=\omega^2 x_0$</div><div class="rv" id="l1ra">7.50 <small>m s⁻²</small></div></div>
+        <div class="ro accent"><div class="rl">$E=\tfrac12 kx_0^2$</div><div class="rv" id="l1re">1.13 <small>J</small></div></div>
+      </div>
+    </section>
+
+    <!-- LAB 2 -->
+    <section class="lab" id="lab2">
+      <div class="labhead">
+        <div class="labnum">02</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Pendulum with damping</span><span class="zh">互动实验 · 阻尼单摆</span></div>
+          <h3><span class="en">Length sets the period; damping shrinks the swing</span><span class="zh">摆长决定周期；阻尼让摆幅衰减</span></h3>
+          <p><span class="en">Small-angle pendulum: $T=2\pi\sqrt{L/g}$ independent of mass. Add damping and the amplitude decays exponentially.</span><span class="zh">小角度单摆：$T=2\pi\sqrt{L/g}$ 与质量无关。加阻尼后振幅呈指数衰减。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv2"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b2T">T = 2.01 s</span><span class="badge green" id="b2amp">amp = 15.0°</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$L$ / m</label><input id="l2L" type="range" min="0.2" max="3" step="0.05" value="1.0"><span class="v" id="l2Lv">1.00</span></div>
+        <div class="ctl"><label>$g$ / m s⁻²</label><select id="l2g"><option value="9.81">Earth 9.81</option><option value="1.62">Moon 1.62</option><option value="3.71">Mars 3.71</option></select></div>
+        <div class="ctl"><label><span class="en">damping</span><span class="zh">阻尼</span></label><input id="l2b" type="range" min="0" max="0.25" step="0.01" value="0"><span class="v" id="l2bv">0.00</span></div>
+        <button type="button" class="lbtn amber" id="l2play">❚❚ Pause</button>
+        <button type="button" class="lbtn ghost" id="l2reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$T=2\pi\sqrt{L/g}$</div><div class="rv" id="l2rT">2.01 <small>s</small></div></div>
+        <div class="ro"><div class="rl">$f=1/T$</div><div class="rv" id="l2rf">0.50 <small>Hz</small></div></div>
+        <div class="ro"><div class="rl">$v_{\max}=\omega\theta_0 L$</div><div class="rv" id="l2rv">0.82 <small>m s⁻¹</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">amplitude now</span><span class="zh">当前振幅</span></div><div class="rv" id="l2ra">15.0 <small>°</small></div></div>
+      </div>
+    </section>
+
+    <!-- LAB 3 -->
+    <section class="lab" id="lab3">
+      <div class="labhead">
+        <div class="labnum">03</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Resonance curve</span><span class="zh">互动实验 · 共振曲线</span></div>
+          <h3><span class="en">Drive the system near its natural frequency — the amplitude peaks</span><span class="zh">在固有频率附近驱动——振幅达到峰值</span></h3>
+          <p><span class="en">x-axis: driving frequency $f_d/f_0$; y-axis: steady-state amplitude. Slider sets damping; the marker shows the current driving frequency.</span><span class="zh">横轴：驱动频率比 $f_d/f_0$；纵轴：稳态振幅。滑块调阻尼；标记点表示当前驱动频率。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv3"></canvas>
+          <div class="overlay"><span class="badge amber" id="b3f">f_d/f_0 = 1.00</span><span class="badge" id="b3a">A = 1.00 × A_0</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$f_d/f_0$</label><input id="l3f" type="range" min="0.2" max="2.5" step="0.01" value="1.0"><span class="v" id="l3fv">1.00</span></div>
+        <div class="ctl"><label><span class="en">damping ζ</span><span class="zh">阻尼 ζ</span></label><input id="l3z" type="range" min="0.05" max="0.6" step="0.01" value="0.12"><span class="v" id="l3zv">0.12</span></div>
+        <button type="button" class="lbtn" id="l3auto">Sweep</button>
+        <button type="button" class="lbtn ghost" id="l3reset">Reset</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$f_d/f_0$</div><div class="rv" id="l3rf">1.00</div></div>
+        <div class="ro accent"><div class="rl"><span class="en">amplitude / A₀</span><span class="zh">振幅 / A₀</span></div><div class="rv" id="l3ra">1.00</div></div>
+        <div class="ro"><div class="rl"><span class="en">phase</span><span class="zh">相位</span></div><div class="rv" id="l3ph" style="font-size:12px">in phase</div></div>
+        <div class="ro"><div class="rl"><span class="en">peak ratio</span><span class="zh">峰值大小</span></div><div class="rv" id="l3pk">4.17</div></div>
+      </div>
+    </section>
+
+    <section class="lab" id="lab4">
+      <div class="labhead">
+        <div class="labnum">04</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Required practical: SHM of a mass–spring</span><span class="zh">互动实验 · 必做实验：弹簧振子的简谐运动</span></div>
+          <h3><span class="en">Vary the mass, measure the period, plot $T^2$ against $m$ — slope $4\pi^2/k$</span><span class="zh">改变质量、测周期，作 $T^2$–$m$ 图——斜率 $4\pi^2/k$</span></h3>
+          <p><span class="en">Since $T=2\pi\sqrt{m/k}$, a graph of $T^2$ against $m$ is a straight line through the origin with gradient $4\pi^2/k$. Record several masses, fit the line, then find the spring constant.</span><span class="zh">由 $T=2\pi\sqrt{m/k}$，$T^2$ 对 $m$ 的图像是过原点直线，斜率 $4\pi^2/k$。测几个质量、拟合直线，即得劲度系数。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv4"></canvas>
+          <div class="overlay"><span class="badge amber" id="b4kset">k set = 25.0 N m⁻¹</span><span class="badge green" id="b4kfit">k from slope</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$m$ / g</label><input id="l4m" type="range" min="50" max="500" step="10" value="200"><span class="v" id="l4mv">200</span></div>
+        <button type="button" class="lbtn amber" id="l4rec">● <span class="en">Record $(m,T)$</span><span class="zh">记录 $(m,T)$</span></button>
+        <button type="button" class="lbtn ghost" id="l4clear">Clear</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">Period $T=2\pi\sqrt{m/k}$</span><span class="zh">周期 $T=2\pi\sqrt{m/k}$</span></div><div class="rv" id="l4T">0.562 <small>s</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">$T^2$</span><span class="zh">$T^2$</span></div><div class="rv" id="l4T2">0.316 <small>s²</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">$4\pi^2m$</span><span class="zh">$4\pi^2m$</span></div><div class="rv" id="l4num">7.90 <small>kg</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">$k=4\pi^2/$slope</span><span class="zh">$k=4\pi^2/$斜率</span></div><div class="rv" id="l4kf">— <small>N m⁻¹</small></div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> Hooke's law with $k=25.0$ N m⁻¹. Time $N=10$ oscillations and divide by 10 to reduce timing error (the model here gives the exact period). <b>Do it yourself:</b> record $m=100,200,300,400$ g, plot $T^2$ against $m$ in kg, and check the gradient $4\pi^2/k\approx1.58$ s² kg⁻¹.</span><span class="zh"><b>实验逻辑：</b>劲度系数 $k=25.0$ N m⁻¹。实测时计时 $N=10$ 次全振动再除以 10 以减小误差（此处模型给出精确周期）。<b>自己动手：</b>记录 $m=100,200,300,400$ g，作 $T^2$–$m$（kg）图，检查斜率 $4\pi^2/k\approx1.58$ s² kg⁻¹。</span></div>
+    </section>
+
+    <section class="card" id="derive">
+      <div class="k"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></div>
+      <h2><span class="en">SHM from a rotating vector; period of spring and pendulum; energy</span><span class="zh">从旋转矢量看简谐运动；弹簧与单摆周期；能量</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Derivation, line by line</span><span class="zh">逐步推导</span></h4><ol><li><span class="en">Project a point moving on a circle of radius $x_0$ at angular speed $\omega$ onto a diameter: $x=x_0\cos\omega t$.</span><span class="zh">半径为 $x_0$ 的圆上以角速度 $\omega$ 运动的点投影到直径：$x=x_0\cos\omega t$。</span></li><li><span class="en">Differentiate: $v=-\omega x_0\sin\omega t$; differentiate again: $a=-\omega^2x_0\cos\omega t=-\omega^2x$. Hence SHM means $a\propto-x$.</span><span class="zh">求导：$v=-\omega x_0\sin\omega t$；再求导：$a=-\omega^2x$。故 SHM 即 $a\propto-x$。</span></li><li><span class="en">Energy: $E=\tfrac12kx_0^2$; at displacement $x$, $E_p=\tfrac12kx^2$, so $E_k=E-E_p=\tfrac12k(x_0^2-x^2)$ and $v=\omega\sqrt{x_0^2-x^2}$.</span><span class="zh">能量：$E=\tfrac12kx_0^2$；位移 $x$ 时 $E_p=\tfrac12kx^2$，$E_k=\tfrac12k(x_0^2-x^2)$，$v=\omega\sqrt{x_0^2-x^2}$。</span></li><li><span class="en">Spring: $F=-kx=ma$ → $\omega=\sqrt{k/m}$; pendulum: restoring component $mg\sin\theta\approx mgx/L$ → $\omega=\sqrt{g/L}$.</span><span class="zh">弹簧：$F=-kx=ma$ → $\omega=\sqrt{k/m}$；单摆：回复分量 $mg\sin\theta\approx mgx/L$ → $\omega=\sqrt{g/L}$。</span></li></ol></div>
+        <div class="mini"><h4><span class="en">Using the formulas &amp; avoiding slips</span><span class="zh">公式用法与易错点</span></h4><ul><li><span class="en">Convert $f$ to $\omega=2\pi f=2\pi/T$ before using $v_{\max}=\omega x_0$ or $a_{\max}=\omega^2x_0$.</span><span class="zh">用 $v_{\max}=\omega x_0$ 前先把 $f$ 换成 $\omega=2\pi/T$。</span></li><li><span class="en">At $x=0$ (equilibrium): $v$ max, $a=0$; at $x=\pm x_0$: $v=0$, $a$ max. Never say both are zero.</span><span class="zh">$x=0$：$v$ 最大、$a=0$；$x=\pm x_0$：$v=0$、$a$ 最大。不能说二者都为零。</span></li><li><span class="en">Period is independent of amplitude for spring and small-angle pendulum; doubling $m$ or $L$ makes $T$ ×√2.</span><span class="zh">弹簧与小角单摆周期与振幅无关；$m$ 或 $L$ 翻倍则 $T$ 变 √2 倍。</span></li><li><span class="en">Damping removes energy and shrinks amplitude; resonance occurs when driving frequency $f_d\approx f_0$ and damping sets peak height/width.</span><span class="zh">阻尼消耗能量、振幅衰减；驱动频率 $f_d\approx f_0$ 时共振，阻尼决定峰高与宽度。</span></li></ul></div>
+      </div>
+      <div class="eq"><span>$$x=x_0\cos\omega t,\quad v=\pm\omega\sqrt{x_0^2-x^2},\quad a=-\omega^2x,\quad T_s=2\pi\sqrt{\frac mk},\quad T_p=2\pi\sqrt{\frac Lg},\quad E=\tfrac12kx_0^2$$</span><span class="tag">derivation chain</span></div>
+      <p><span class="en">Two quick checks — cover the answer, solve, then compare.</span><span class="zh">两道即时自检——先遮住答案自己算，再对照。</span></p>
+      <div class="qlist"><div class="q"><div class="qhead"><span class="qno">C1</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A 0.20 kg mass on a spring of $k=80$ N m⁻¹ oscillates with amplitude 0.050 m. Find $T$, $v_{\max}$ and total energy.</span><span class="zh">0.20 kg 质量挂在 $k=80$ N m⁻¹ 弹簧上，振幅 0.050 m。求 $T$、$v_{\max}$ 与总能量。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$\omega=\sqrt{80/0.20}=20$ rad s⁻¹; $T=0.314$ s; $v_{\max}=20(0.050)=1.0$ m s⁻¹; $E=\tfrac12(80)(0.050)^2=0.10$ J.</span><span class="zh">$\omega=20$ rad s⁻¹；$T=0.314$ s；$v_{\max}=1.0$ m s⁻¹；$E=0.10$ J。</span></p></div></details></div><div class="q"><div class="qhead"><span class="qno">C2</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A simple pendulum has length 2.5 m. Find its period on Earth and the length that would give the same period on the Moon ($g_M=1.62$ m s⁻²).</span><span class="zh">长 2.5 m 的单摆，求地球上周期，以及月球上同周期所需摆长（$g_M=1.62$）。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$T=2\pi\sqrt{2.5/9.81}=3.17$ s; $L_M=L(g_M/g_E)=2.5(1.62/9.81)=0.413$ m.</span><span class="zh">$T=3.17$ s；$L_M=2.5(1.62/9.81)=0.413$ m。</span></p></div></details></div></div>
+    </section>
+
+        <section class="card bookex" id="bookex">
+      <div class="k"><span class="en">Allum · Worked examples</span><span class="zh">教材例题</span></div>
+      <h2><span class="en">The book's own worked examples</span><span class="zh">书中例题原解</span></h2>
+      <p><span class="en">Selected worked examples from <em>Physics for the IB Diploma</em> (Allum, 3rd ed.), kept in the book's order, data and method — a mass on a spring, a simple pendulum, and SHM with a phase constant.</span><span class="zh">《Physics for the IB Diploma》（Allum，第 3 版）本节精选例题，保留原书顺序、数据与解法——弹簧振子、单摆、带初相的简谐运动。</span></p>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example C1.2</span><span class="bexpage">p. 320</span></div>
+        <div class="bexq">
+          <p><span class="en">A $200$ g mass was placed on the end of a long spring and increased its length by $5.4$ cm. <b>a</b> Determine the spring constant, $k$, of the spring. <b>b</b> If the mass is displaced a small distance from its equilibrium position and undergoes SHM, calculate the frequency of oscillations. <b>c</b> Suggest a possible reason why oscillations with greater amplitude may not be simple harmonic.</span><span class="zh">把 $200$ g 的重物挂在长弹簧末端，弹簧伸长 $5.4$ cm。<b>a</b> 求劲度系数 $k$。<b>b</b> 若把重物从平衡位置小幅移开后做简谐运动，求振动频率。<b>c</b> 说明振幅较大时可能不是简谐运动的原因。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $F_{\rm H}=-kx$</p>
+          <p>$0.200\times9.8=-k\times(5.4\times10^{-2})$</p>
+          <p>$k=-36$ N m⁻¹ <span class="en">(the negative sign shows that force and displacement are in opposite directions)</span><span class="zh">（负号表示力与位移方向相反）</span></p>
+          <p><span class="part">b</span> $T=2\pi\sqrt{\dfrac{m}{k}}=2\times\pi\times\sqrt{\dfrac{0.200}{36}}=0.47$ s</p>
+          <p>$f=\dfrac1T=\dfrac{1}{0.47}=2.1$ Hz</p>
+          <p><span class="part">c</span> <span class="en">The spring may become overstretched, so that Hooke's law is no longer applicable.</span><span class="zh">弹簧可能被过度拉伸，胡克定律不再适用。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">At equilibrium the spring force balances weight: $mg=kx$; the minus sign is about direction only, so take $k=36$ N m⁻¹. Frequency, not angular frequency: $f=1/T$.</span><span class="zh">平衡时弹力平衡重力：$mg=kx$；负号只表示方向，取 $k=36$ N m⁻¹。求的是频率不是角频率：$f=1/T$。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example C1.3</span><span class="bexpage">p. 322</span></div>
+        <div class="bexq">
+          <p><span class="en">Determine a value for the time period of a simple pendulum of length $85.6$ cm at a location where the gravitational field strength is <b>a</b> $9.81$ N kg⁻¹ <b>b</b> $1.63$ N kg⁻¹ (on the Moon's surface). <b>c</b> This equation predicts that the ratio of the time periods at two different locations is $\sqrt{g_1/g_2}$. Do your answers to <b>a</b> and <b>b</b> confirm that?</span><span class="zh">长 $85.6$ cm 的单摆，在重力场强为 <b>a</b> $9.81$ N kg⁻¹ <b>b</b> $1.63$ N kg⁻¹（月球表面）处，求周期。<b>c</b> 公式预言两地周期之比为 $\sqrt{g_1/g_2}$，你的答案是否吻合？</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $T=2\pi\sqrt{\dfrac{l}{g}}=2\times\pi\times\sqrt{\dfrac{0.856}{9.81}}=1.86$ s</p>
+          <p><span class="part">b</span> $2\times\pi\times\sqrt{\dfrac{0.856}{1.63}}=4.55$ s</p>
+          <p><span class="part">c</span> $\dfrac{T_M}{T_E}=\dfrac{4.55}{1.86}=2.45$; $\sqrt{\dfrac{g_E}{g_M}}=\sqrt{\dfrac{9.81}{1.63}}=2.45$ <span class="en">Yes, the same ratio is confirmed.</span><span class="zh">比值相同，得到验证。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Length in metres ($85.6$ cm $=0.856$ m). $T$ depends only on $l$ and $g$ — not on the bob's mass — and $T\propto1/\sqrt g$, so the ratio check works without any mass.</span><span class="zh">摆长用米（$85.6$ cm $=0.856$ m）。$T$ 只取决于 $l$ 与 $g$，与摆球质量无关，且 $T\propto1/\sqrt g$，故比值检验无需质量。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example C1.6</span><span class="bexpage">p. 332</span></div>
+        <div class="bexq">
+          <p><span class="en">A mass oscillates with SHM of frequency $2.7$ Hz and amplitude $1.7$ cm. If its phase angle is $\pi/2$, calculate: <b>a</b> its displacement after $2.0$ s <b>b</b> its velocity after $3.0$ s <b>c</b> its maximum velocity.</span><span class="zh">质量块做频率 $2.7$ Hz、振幅 $1.7$ cm 的简谐运动，初相 $\pi/2$。求：<b>a</b> $2.0$ s 后的位移 <b>b</b> $3.0$ s 后的速度 <b>c</b> 最大速度。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="en">Remembering that $\omega=2\pi f=2\times\pi\times2.7=5.4\pi$ rad s⁻¹:</span><span class="zh">注意 $\omega=2\pi f=2\times\pi\times2.7=5.4\pi$ rad s⁻¹：</span></p>
+          <p><span class="part">a</span> $x=x_0\sin(\omega t+\phi)=(1.7\times10^{-2})\times\sin\left((5.4\pi\times2.0)+\dfrac{\pi}{2}\right)=-1.4\times10^{-2}$ m</p>
+          <p><span class="en">The negative sign shows that the displacement was in the opposite direction to the displacement just after $t=0$.</span><span class="zh">负号表示该位移与 $t=0$ 刚过时的位移方向相反。</span></p>
+          <p><span class="part">b</span> $v=\omega x_0\cos(\omega t+\phi)=(5.4\pi\times1.7\times10^{-2})\times\cos\left((5.4\pi\times3.0)+\dfrac{\pi}{2}\right)=-0.17$ m s⁻¹</p>
+          <p><span class="en">The negative sign shows that the velocity at $t=3.0$ s was in the opposite direction to the velocity when $t=0$.</span><span class="zh">负号表示 $t=3.0$ s 的速度与 $t=0$ 时方向相反。</span></p>
+          <p><span class="part">c</span> $v_0=\omega x_0=5.4\pi\times(1.7\times10^{-2})=0.29$ m s⁻¹</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Put the calculator in <em>radians</em> and convert amplitude to metres. With a sine form $x=x_0\sin(\omega t+\phi)$, $v=\omega x_0\cos(\omega t+\phi)$; maximum speed $\omega x_0$ occurs at the equilibrium point ($x=0$), independent of where you start timing.</span><span class="zh">计算器用<em>弧度</em>，振幅化为米。用正弦式 $x=x_0\sin(\omega t+\phi)$ 时 $v=\omega x_0\cos(\omega t+\phi)$；最大速度 $\omega x_0$ 出现在平衡位置（$x=0$），与计时起点无关。</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="exam">
+      <div class="k"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></div>
+      <h2><span class="en">SHM mark-scheme habits</span><span class="zh">简谐运动题得分习惯</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Do</span><span class="zh">应该</span></h4>
+          <ol>
+            <li class="en">Check SHM by showing $a\propto -x$ (word + equation), not just "it oscillates".</li>
+            <li class="en">Convert $f$ and $T$ to $\omega=2\pi/T$ before using $v=\omega\sqrt{x_0^2-x^2}$.</li>
+            <li class="en">For "maximum speed" use $v_{\max}=\omega x_0$ at equilibrium; "maximum acceleration" at amplitude.</li>
+            <li class="en">Read $x_0$ and $\omega$ from an $x(t)$ equation $x=A\cos(\omega t+\phi)$.</li>
+          </ol>
+          <ol class="zh">
+            <li>证明简谐运动要写 $a\propto -x$（文字 + 方程），不能只说「它在振动」。</li>
+            <li>用 $v=\omega\sqrt{x_0^2-x^2}$ 前先把 $f$ 或 $T$ 换成 $\omega=2\pi/T$。</li>
+            <li>最大速率 $v_{\max}=\omega x_0$ 在平衡位置；最大加速度在端点。</li>
+            <li>从 $x=A\cos(\omega t+\phi)$ 立即读出 $x_0$ 与 $\omega$。</li>
+          </ol></div>
+        <div class="mini"><h4><span class="en">Traps</span><span class="zh">陷阱</span></h4>
+          <ol>
+            <li class="en">Saying acceleration is zero at maximum displacement (it is maximum!).</li>
+            <li class="en">Thinking period depends on amplitude for a spring or small-angle pendulum.</li>
+            <li class="en">Using $x_0$ in place of $x$ in $a=-\omega^2x$.</li>
+            <li class="en">Mixing degrees and radians in $\cos(\omega t)$; use radians.</li>
+            <li class="en">Forgetting that energy $\propto x_0^2$, not $x_0$.</li>
+          </ol>
+          <ol class="zh">
+            <li>说最大位移处加速度为零（实际最大！）。</li>
+            <li>认为弹簧或小角单摆周期与振幅有关。</li>
+            <li>$a=-\omega^2x$ 中把 $x$ 写成 $x_0$。</li>
+            <li>$\cos(\omega t)$ 中混用度与弧度；必须用弧度。</li>
+            <li>忘记能量 $\propto x_0^2$ 而非 $x_0$。</li>
+          </ol></div>
+      </div>
+      <div class="eq"><span>$$a=-\omega^2x,\quad \omega=\frac{2\pi}{T},\quad x=x_0\cos\omega t,\quad v_{\max}=\omega x_0,\quad a_{\max}=\omega^2x_0,\quad T_s=2\pi\sqrt{\frac mk},\quad T_p=2\pi\sqrt{\frac Lg},\quad E=\tfrac12kx_0^2$$</span><span class="tag">formula bank</span></div>
+    </section>
+
+    <section class="card" id="practice">
+      <div class="k"><span class="en">Practice</span><span class="zh">仿真练习</span></div>
+      <h2><span class="en">Six exam-style questions with full solutions</span><span class="zh">六道仿真题（含完整解答与评分点）</span></h2>
+      <div class="qlist">
+        <div class="q">
+          <div class="qhead"><span class="qno">Q1</span><span class="qtag">MCQ · 1 mark</span><span class="qtag ao">AO1</span></div>
+          <div class="qtext">
+            <p class="en">A body oscillates with SHM of amplitude 0.12 m and period 2.0 s. What is its maximum speed?</p>
+            <p class="zh">物体做简谐运动，振幅 0.12 m、周期 2.0 s，最大速率是多少？</p>
+            <ul class="choices"><li><b>A</b> 0.12 m s⁻¹</li><li><b>B</b> 0.24 m s⁻¹</li><li><b>C</b> 0.38 m s⁻¹</li><li><b>D</b> 0.75 m s⁻¹</li></ul>
+          </div>
+          <details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary>
+            <div class="solbody"><p><span class="ansline">Ans C</span></p>
+              <p class="en">$\omega=2\pi/2.0=\pi$ rad s⁻¹; $v_{\max}=\omega x_0=\pi(0.12)=0.38$ m s⁻¹.</p>
+              <p class="zh">$\omega=\pi$ rad s⁻¹；$v_{\max}=\pi\times0.12=0.38$ m s⁻¹。</p></div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q2</span><span class="qtag">Spring · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A 0.80 kg mass hangs from a spring of spring constant 50 N m⁻¹ and oscillates vertically with amplitude 0.040 m. Calculate (a) the period, (b) the maximum kinetic energy.</p>
+            <p class="zh">0.80 kg 质量挂在劲度系数 50 N m⁻¹ 的弹簧上，竖直振动振幅 0.040 m。求 (a) 周期；(b) 最大动能。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $T=2\pi\sqrt{m/k}=2\pi\sqrt{0.80/50}=0.795$ s.</p>
+              <p class="en">(b) $E_{\max}=\tfrac12 kx_0^2=\tfrac12(50)(0.040)^2=0.040$ J (also $\tfrac12m\omega^2x_0^2$: $\omega=7.91$, $\tfrac12(0.80)(62.5)(0.0016)=0.040$ J).</p>
+              <p class="zh">(a) $T=2\pi\sqrt{0.80/50}=0.795$ s；(b) $E_{\max}=\tfrac12\times50\times0.040^2=0.040$ J。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q3</span><span class="qtag">Pendulum · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A simple pendulum has period 2.4 s on Earth. (a) Calculate its length. (b) The same pendulum is taken to Mars where $g=3.71$ m s⁻². Determine its new period.</p>
+            <p class="zh">单摆在地球上周期 2.4 s。(a) 求摆长；(b) 带到火星（$g=3.71$ m s⁻²），求新周期。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $L=\dfrac{gT^2}{4\pi^2}=\dfrac{9.81(2.4)^2}{4\pi^2}=1.43$ m.</p>
+              <p class="en">(b) $T\propto1/\sqrt g$: $T_M=T_E\sqrt{g_E/g_M}=2.4\sqrt{9.81/3.71}=3.90$ s. (Or recompute $2\pi\sqrt{1.43/3.71}=3.90$ s.)</p>
+              <p class="zh">(a) $L=\dfrac{9.81\times2.4^2}{4\pi^2}=1.43$ m；(b) $T_M=2.4\sqrt{9.81/3.71}=3.90$ s。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q4</span><span class="qtag">SHM equation · 5 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">The displacement of an oscillator is $x=0.060\cos(8\pi t)$ (SI units). Determine (a) the amplitude, (b) the period, (c) the maximum speed, (d) the speed at $x=0.030$ m.</p>
+            <p class="zh">某振子位移 $x=0.060\cos(8\pi t)$（SI 单位）。求 (a) 振幅；(b) 周期；(c) 最大速率；(d) $x=0.030$ m 时的速率。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $x_0=0.060$ m. (b) $\omega=8\pi$ rad s⁻¹ → $T=2\pi/\omega=0.25$ s.</p>
+              <p class="en">(c) $v_{\max}=\omega x_0=8\pi(0.060)=1.51$ m s⁻¹.</p>
+              <p class="en">(d) $v=\omega\sqrt{x_0^2-x^2}=8\pi\sqrt{0.060^2-0.030^2}=8\pi(0.0520)=1.31$ m s⁻¹.</p>
+              <p class="zh">(a) $x_0=0.060$ m；(b) $\omega=8\pi$ → $T=0.25$ s；(c) $v_{\max}=1.51$ m s⁻¹；(d) $v=8\pi\sqrt{0.060^2-0.030^2}=1.31$ m s⁻¹。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q5</span><span class="qtag">Energy · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A 0.25 kg object oscillates with SHM of amplitude 0.080 m and period 1.2 s. (a) Calculate the total energy. (b) Determine the kinetic energy when the displacement is half the amplitude.</p>
+            <p class="zh">0.25 kg 物体做简谐运动，振幅 0.080 m、周期 1.2 s。(a) 求总能量；(b) 求位移为振幅一半时的动能。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $\omega=2\pi/1.2=5.24$ rad s⁻¹; $E=\tfrac12m\omega^2x_0^2=\tfrac12(0.25)(27.4)(0.0064)=0.0219$ J.</p>
+              <p class="en">(b) At $x=x_0/2$, $E_p=E/4$ (since $E_p\propto x^2$), so $E_k=\tfrac34E=0.0164$ J.</p>
+              <p class="zh">(a) $\omega=5.24$ rad s⁻¹，$E=0.0219$ J；(b) $x=x_0/2$ 时 $E_p=E/4$，故 $E_k=3E/4=0.0164$ J。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q6</span><span class="qtag">Explain · 4 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext">
+            <p class="en">A glass tumbler can shatter when a singer holds exactly the note corresponding to the tumbler's natural frequency, but not when she sings other notes at the same loudness. Explain using resonance and damping.</p>
+            <p class="zh">歌手唱到玻璃杯固有频率对应的音高时，杯子可能震碎；同样响度唱别的音高却不会。用共振与阻尼解释。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">When the driving frequency equals the glass's natural frequency of vibration, resonance occurs: energy is transferred to the glass most efficiently each cycle, so the amplitude builds up. The large-amplitude vibration creates strains exceeding the glass's strength, causing fracture. At other frequencies the forced amplitude is much smaller. The glass's light damping makes its resonance peak sharp, so the effect is strongly frequency-selective.</p>
+              <p class="zh">当驱动频率等于玻璃杯固有频率时发生共振：每周期传递给杯子的能量最多，振幅不断增大。大振幅产生的形变超过玻璃强度而破裂。其他频率下受迫振幅小得多。玻璃阻尼很小，共振峰很尖锐，因此效应对频率高度选择。</p>
+            </div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="pastpapers">
+      <div class="k"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></div>
+      <h2><span class="en">Real IB questions on simple harmonic motion</span><span class="zh">简谐运动真题</span></h2>
+      <p class="en">New-syllabus questions from the 2025–2026 papers. Click a row to preview the original question-paper PDF right here (full-screen viewer, with a new-tab link inside).</p>
+      <p class="zh">取自 2025–2026 新大纲试卷，点击任意一行即在页面内全屏预览原卷 PDF（查看器右上角也可新标签打开）。</p>
+      <div class="pplist">
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q18</span><span class="mk">1 mark</span><span class="ans">Ans B</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">18. A simple pendulum of length 10 m is released from rest at time t = 0, at a small angle from the vertical. At what value of t , in seconds, will…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_SL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A SL TZ1 · Q12</span><span class="mk">1 mark</span><span class="ans">Ans B</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">12. A simple pendulum of length 10 m is released from rest at time t = 0, at a small angle from the vertical. At what value of t , in seconds, will…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A HL TZ1 · Q22</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">22. A heavily damped oscillator of natural frequency f0 is driven by a periodic force of frequency f . Which graph shows how the amplitude of the…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_SL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A SL TZ1 · Q16</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">16. A heavily damped oscillator of natural frequency f0 is driven by a periodic force of frequency f . Which graph shows how the amplitude of the…</span></a>
+<a class="pp" href="../papers/2025-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-05</span><span class="code">P1A HL TZ1 · Q17</span><span class="mk">1 mark</span><span class="ans">Ans B</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">17. A mass–spring system oscillates with time period T1 . Another identical spring is connected in parallel with the first spring as shown. The mass…</span></a>
+<a class="pp" href="../papers/2026-05_P2_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P2 HL TZ1 · Q6</span><span class="mk">8 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">6. A loudspeaker oscillates with simple harmonic motion at the end of a spring. spring loudspeaker 0 450 15 7 2 . sin . t (a) Show that (i) [1] (ii)…</span></a>
+<a class="pp" href="../papers/2025-11_P2_SL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P2 SL TZ1 · Q3</span><span class="mk">5 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">3. A student investigates simple harmonic motion with a mass–spring system that oscillates horizontally on a frictionless surface. In a first trial,…</span></a>
+      </div>
+    </section>
+
+    <nav class="pagenav" id="pagenav"><!-- PAGENAV:START -->
+<a class="pv" href="b5-current-and-circuits.html"><small>← Previous · 上一节</small><span class="en">§B.5 Current and circuits</span><span class="zh">§B.5 电流与电路</span></a>
+<a class="pv home" href="../index.html">Contents · 目录</a>
+<a class="pv next" href="c2-wave-model.html"><small>Next · 下一节 →</small><span class="en">§C.2 Wave model</span><span class="zh">§C.2 波模型</span></a>
+<!-- PAGENAV:END --></nav>
+  </main>
+</div>
+
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../assets/ibphys.js"></script>
+<script>
+IBPInitTopic();
+
+/* ===== LAB 1 · Mass-spring oscillator ===== */
+(function(){
+  var cv=document.getElementById('cv1'), $=function(id){return document.getElementById(id)};
+  var mEl=$('l1m'), kEl=$('l1k'), xEl=$('l1x');
+  var W=820, H=430;
+  var st={t:0, playing:true, raf:0, last:0};
+  function P(){return {m:+mEl.value, k:+kEl.value, x0:+xEl.value};}
+  function update(){
+    var p=P(), w=Math.sqrt(p.k/p.m), T=2*Math.PI/w, vm=w*p.x0, am=w*w*p.x0, E=0.5*p.k*p.x0*p.x0;
+    $('l1mv').textContent=p.m.toFixed(1); $('l1kv').textContent=p.k; $('l1xv').textContent=p.x0.toFixed(2);
+    $('l1rT').innerHTML=T.toFixed(2)+' <small>s</small>';
+    $('l1rv').innerHTML=vm.toFixed(2)+' <small>m s⁻¹</small>';
+    $('l1ra').innerHTML=am.toFixed(2)+' <small>m s⁻²</small>';
+    $('l1re').innerHTML=E.toFixed(3)+' <small>J</small>';
+    $('b1T').textContent='T = '+T.toFixed(2)+' s';
+    $('b1w').textContent='ω = '+w.toFixed(2)+' rad s⁻¹';
+    $('l1play').textContent = st.playing ? '❚❚ '+IBP.t('Pause','暂停') : '▶ '+IBP.t('Play','播放');
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var p=P(), w=Math.sqrt(p.k/p.m), x=p.x0*Math.cos(w*st.t), v=-w*p.x0*Math.sin(w*st.t);
+    var ek=0.5*p.m*v*v, ep=0.5*p.k*x*x, E=0.5*p.k*p.x0*p.x0;
+    // ceiling & spring
+    var cx=250, ceil=62, eqY=252, scale=250; // px per m
+    c.fillStyle='rgba(148,163,184,.5)'; c.fillRect(cx-70,ceil-10,140,10);
+    for(var i=-3;i<=3;i++){ c.strokeStyle='rgba(148,163,184,.3)'; c.beginPath(); c.moveTo(cx+i*18,ceil); c.lineTo(cx+i*18-8,ceil+10); c.stroke(); }
+    var massY=eqY+x*scale; // positive x downward
+    var topY=ceil, L=massY-46-topY;
+    // spring zigzag
+    var coils=11;
+    c.strokeStyle='#38bdf8'; c.lineWidth=3; c.lineJoin='round'; c.beginPath(); c.moveTo(cx,topY);
+    for(var k=0;k<=coils*2;k++){ var tt=k/(coils*2); var yy=topY+tt*L; c.lineTo(cx+(k%2===0?-26:26)*(k===0||k===coils*2?0:1), yy); }
+    c.stroke();
+    // mass
+    c.fillStyle='rgba(2,6,23,.35)'; c.beginPath(); c.ellipse(cx,massY+8,42,9,0,0,6.3); c.fill();
+    var gr=c.createLinearGradient(cx-40,massY-40,cx+40,massY); gr.addColorStop(0,'#fbbf24'); gr.addColorStop(1,'#d97706');
+    c.fillStyle=gr; c.beginPath(); c.roundRect(cx-40,massY-40,80,64,10); c.fill();
+    c.fillStyle='#1f1300'; c.font='700 13px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle';
+    c.fillText(p.m.toFixed(1)+' kg',cx,massY-8);
+    // equilibrium line + amplitude bracket
+    c.save(); c.setLineDash([5,5]); c.strokeStyle='rgba(148,163,184,.45)'; c.lineWidth=1.4; c.beginPath(); c.moveTo(cx-100,eqY+20); c.lineTo(cx+110,eqY+20); c.stroke(); c.restore();
+    IBP.label(c,IBP.t('equilibrium','平衡位置'), cx-104, eqY+20, {color:'#94a3b8',size:11,align:'right'});
+    c.strokeStyle='rgba(251,191,36,.55)'; c.beginPath(); c.moveTo(cx+92,eqY+20); c.lineTo(cx+92,eqY+20-p.x0*scale); c.moveTo(cx+86,eqY+20-p.x0*scale); c.lineTo(cx+98,eqY+20-p.x0*scale); c.stroke();
+    IBP.label(c,'x₀ = '+p.x0.toFixed(2)+' m', cx+100, eqY+20-p.x0*scale/2, {color:'#fde68a',size:11.5});
+    // energy bars right
+    var bx=520, bw=250, by=100;
+    c.fillStyle='rgba(255,255,255,.03)'; c.strokeStyle='rgba(148,163,184,.2)'; c.beginPath(); c.roundRect(bx-24,by-26,bw+40,258,14); c.fill(); c.stroke();
+    c.fillStyle='#e2e8f0'; c.font='700 12.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top'; c.fillText(IBP.t('Energy ledger','能量账本'), bx, by-12);
+    function bar(i,label,val,col){
+      var y=by+24+i*68;
+      c.fillStyle=col; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom'; c.fillText(label, bx, y);
+      c.fillStyle='#f8fafc'; c.textAlign='right'; c.fillText(val.toFixed(3)+' J', bx+bw, y);
+      c.fillStyle='rgba(148,163,184,.16)'; c.beginPath(); c.roundRect(bx,y+6,bw,17,6); c.fill();
+      c.fillStyle=col; c.beginPath(); c.roundRect(bx,y+6,Math.max(2,bw*val/(E||1)),17,6); c.fill();
+    }
+    bar(0,'KE',ek,'#38bdf8'); bar(1,'PE (elastic)',ep,'#fbbf24'); bar(2,'Total E',E,'#34d399');
+    // small x-t trace
+    var tx=520, ty=330, tw=250, th=56;
+    c.strokeStyle='rgba(148,163,184,.25)'; c.lineWidth=1; c.strokeRect(tx,ty,tw,th);
+    c.strokeStyle='#7dd3fc'; c.lineWidth=2; c.beginPath();
+    for(var i=0;i<=100;i++){ var tt=st.t- (100-i)*0.06; var xx=tx+i/100*tw; var yy=ty+th/2-Math.cos(w*tt)*p.x0/Math.max(p.x0,0.001)*th*0.4; if(i===0)c.moveTo(xx,yy); else c.lineTo(xx,yy); }
+    c.stroke();
+    IBP.label(c,'x(t)', tx+6, ty+10, {color:'#94a3b8',size:11});
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(ts){
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    if(st.playing){ st.t+=dt; redraw(); }
+    st.raf=requestAnimationFrame(tick);
+  }
+  $('l1play').addEventListener('click',function(){st.playing=!st.playing; st.last=0; update();});
+  $('l1reset').addEventListener('click',function(){st.t=0; st.playing=true; update(); redraw();});
+  [mEl,kEl,xEl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});});
+  IBP.onLang(function(){update(); redraw();});
+  update();
+  st.raf=requestAnimationFrame(tick);
+})();
+
+/* ===== LAB 2 · Pendulum with damping ===== */
+(function(){
+  var cv=document.getElementById('cv2'), $=function(id){return document.getElementById(id)};
+  var LEl=$('l2L'), gEl=$('l2g'), bEl=$('l2b');
+  var W=820, H=430, th0=15*Math.PI/180;
+  var st={t:0, playing:true, raf:0, last:0};
+  function P(){return {L:+LEl.value, g:+gEl.value, b:+bEl.value};}
+  function ampAt(t,p){ return th0*Math.exp(-p.b*Math.sqrt(p.g/p.L)*t*0.5); }
+  function update(){
+    var p=P(), T=2*Math.PI*Math.sqrt(p.L/p.g), f=1/T, w=2*Math.PI/T, vmax=w*th0*p.L;
+    $('l2Lv').textContent=p.L.toFixed(2); $('l2bv').textContent=p.b.toFixed(2);
+    $('l2rT').innerHTML=T.toFixed(2)+' <small>s</small>';
+    $('l2rf').innerHTML=f.toFixed(2)+' <small>Hz</small>';
+    $('l2rv').innerHTML=vmax.toFixed(2)+' <small>m s⁻¹</small>';
+    $('l2ra').innerHTML=(ampAt(st.t,p)*180/Math.PI).toFixed(1)+' <small>°</small>';
+    $('b2T').textContent='T = '+T.toFixed(2)+' s';
+    $('b2amp').textContent='amp = '+(ampAt(st.t,p)*180/Math.PI).toFixed(1)+'°';
+    $('l2play').textContent = st.playing ? '❚❚ '+IBP.t('Pause','暂停') : '▶ '+IBP.t('Play','播放');
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var p=P(), T=2*Math.PI*Math.sqrt(p.L/p.g), w=2*Math.PI/T;
+    var A=ampAt(st.t,p), th=A*Math.cos(w*st.t);
+    var pivot={x:290,y:64}, Lpx=290;
+    // support
+    c.fillStyle='rgba(148,163,184,.5)'; c.fillRect(pivot.x-80,pivot.y-10,160,10);
+    // amplitude envelope (ghost lines)
+    var Apx=Math.min(60, A*Lpx*0.95);
+    c.save(); c.setLineDash([4,5]); c.strokeStyle='rgba(251,191,36,.35)'; c.lineWidth=1.4;
+    c.beginPath(); c.moveTo(pivot.x,pivot.y); c.lineTo(pivot.x-Apx, pivot.y+Lpx); c.moveTo(pivot.x,pivot.y); c.lineTo(pivot.x+Apx, pivot.y+Lpx); c.stroke(); c.restore();
+    // equilibrium vertical
+    c.save(); c.setLineDash([3,4]); c.strokeStyle='rgba(148,163,184,.3)'; c.beginPath(); c.moveTo(pivot.x,pivot.y); c.lineTo(pivot.x,pivot.y+Lpx+20); c.stroke(); c.restore();
+    // string & bob
+    var bx=pivot.x+Lpx*Math.sin(th), by=pivot.y+Lpx*Math.cos(th);
+    c.strokeStyle='rgba(226,232,240,.8)'; c.lineWidth=2.4; c.beginPath(); c.moveTo(pivot.x,pivot.y); c.lineTo(bx,by); c.stroke();
+    c.fillStyle='rgba(56,189,248,.25)'; c.beginPath(); c.arc(bx,by,25,0,6.3); c.fill();
+    var gr=c.createRadialGradient(bx-6,by-6,2,bx,by,18); gr.addColorStop(0,'#7dd3fc'); gr.addColorStop(1,'#0284c7');
+    c.fillStyle=gr; c.beginPath(); c.arc(bx,by,17,0,6.3); c.fill();
+    // angle arc
+    c.strokeStyle='rgba(251,191,36,.7)'; c.lineWidth=1.6; c.beginPath(); c.arc(pivot.x,pivot.y,60,Math.PI/2-th,Math.PI/2); c.stroke();
+    IBP.label(c, (th*180/Math.PI).toFixed(1)+'°', pivot.x+18, pivot.y+92, {color:'#fde68a',size:11.5});
+    // length label
+    IBP.label(c,'L = '+p.L.toFixed(2)+' m', pivot.x-6, pivot.y+Lpx*0.52, {color:'#cbd5e1',size:11.5,align:'right'});
+    // theta-t graph right
+    var gx0=470, gx1=784, gy0=190, gy1=64;
+    c.fillStyle='rgba(255,255,255,.025)'; c.strokeStyle='rgba(148,163,184,.2)'; c.beginPath(); c.roundRect(gx0-18,gy1-22,gx1-gx0+34,gy0-gy1+62,12); c.fill(); c.stroke();
+    c.save(); c.beginPath(); c.rect(gx0,gy1,gx1-gx0,gy0-gy1); c.clip();
+    // centre line
+    c.strokeStyle='rgba(148,163,184,.25)'; c.beginPath(); c.moveTo(gx0,(gy0+gy1)/2); c.lineTo(gx1,(gy0+gy1)/2); c.stroke();
+    var span=4*T;
+    c.strokeStyle='#fbbf24'; c.lineWidth=2.2; c.beginPath();
+    for(var i=0;i<=240;i++){
+      var tt=st.t-span+span*i/240; if(tt<0) continue;
+      var aa=ampAt(tt,p)*Math.cos(w*tt);
+      var xx=gx0+(tt-(st.t-span))/span*(gx1-gx0), yy=(gy0+gy1)/2-aa/th0*(gy0-gy1)*0.42;
+      if(tt<=0) continue;
+      if(i===0) c.moveTo(xx,yy); else c.lineTo(xx,yy);
+    }
+    c.stroke(); c.restore();
+    IBP.label(c,'θ vs t', gx0+4, gy1-12, {color:'#94a3b8',size:11.5});
+    // envelope indicator
+    IBP.label(c, 'damping: '+(p.b===0?IBP.t('none (SHM)','无（简谐）'):'b = '+p.b.toFixed(2)), gx0+4, gy0+22, {color:'#cbd5e1',size:11.5});
+    // bottom note
+    IBP.label(c, IBP.t('T = 2π√(L/g) — independent of mass and (small) amplitude','T = 2π√(L/g)——与质量、小振幅无关'), 60, H-24, {color:'#94a3b8',size:11.5});
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(ts){
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    if(st.playing){ st.t+=dt; update(); redraw(); }
+    st.raf=requestAnimationFrame(tick);
+  }
+  $('l2play').addEventListener('click',function(){st.playing=!st.playing; st.last=0; update();});
+  $('l2reset').addEventListener('click',function(){st.t=0; st.playing=true; update(); redraw();});
+  [LEl,bEl].forEach(function(el){el.addEventListener('input',function(){st.t=0; update(); redraw();});});
+  gEl.addEventListener('change',function(){st.t=0; update(); redraw();});
+  IBP.onLang(function(){update(); redraw();});
+  update();
+  st.raf=requestAnimationFrame(tick);
+})();
+
+/* ===== LAB 3 · Resonance curve ===== */
+(function(){
+  var cv=document.getElementById('cv3'), $=function(id){return document.getElementById(id)};
+  var fEl=$('l3f'), zEl=$('l3z');
+  var W=820, H=420;
+  var st={sweep:false, raf:0, last:0};
+  function P(){return {f:+fEl.value, z:+zEl.value};}
+  // steady-state amplitude for displacement-driven oscillator: A/A0 = 1/sqrt((1-r^2)^2 + (2 z r)^2), normalized to static A0=1
+  function amp(r,z){ return 1/Math.sqrt(Math.pow(1-r*r,2)+Math.pow(2*z*r,2)); }
+  function update(){
+    var p=P(), a=amp(p.f,p.z);
+    var ph = p.f<0.95 ? IBP.t('in phase','同相') : (p.f>1.05 ? IBP.t('opposite phase','反相') : IBP.t('near 90° lag','接近落后 90°'));
+    $('l3fv').textContent=p.f.toFixed(2); $('l3zv').textContent=p.z.toFixed(2);
+    $('l3rf').textContent=p.f.toFixed(2);
+    $('l3ra').textContent=a.toFixed(2);
+    $('l3ph').textContent=ph;
+    $('l3pk').textContent=(1/(2*p.z)).toFixed(2);
+    $('b3f').textContent='f_d/f_0 = '+p.f.toFixed(2);
+    $('b3a').textContent='A = '+a.toFixed(2)+' × A_0';
+    $('l3auto').classList.toggle('on', st.sweep);
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var p=P(), A=amp(p.f,p.z);
+    var gx0=82, gx1=782, gy0=352, gy1=54;
+    var rmin=0.2, rmax=2.5, ymax=Math.max(6, 1/(2*p.z)*1.15);
+    var mx=function(r){return gx0+(r-rmin)/(rmax-rmin)*(gx1-gx0);};
+    var my=function(a){return gy0-Math.min(a,ymax)/ymax*(gy0-gy1);};
+    c.font='11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+    for(var k=0;k<=6;k++){
+      var rr=rmin+(rmax-rmin)*k/6, px=mx(rr);
+      c.strokeStyle='rgba(148,163,184,.10)'; c.beginPath(); c.moveTo(px,gy1); c.lineTo(px,gy0); c.stroke();
+      c.fillStyle='#8ea0bd'; c.textAlign='center'; c.textBaseline='top'; c.fillText(rr.toFixed(1), px, gy0+7);
+    }
+    for(var k=0;k<=5;k++){
+      var aa=ymax*k/5, py=my(aa);
+      c.strokeStyle='rgba(148,163,184,.10)'; c.beginPath(); c.moveTo(gx0,py); c.lineTo(gx1,py); c.stroke();
+      c.fillStyle='#8ea0bd'; c.textAlign='right'; c.textBaseline='middle'; c.fillText(aa.toFixed(1), gx0-8, py);
+    }
+    c.strokeStyle='rgba(226,232,240,.5)'; c.lineWidth=1.5; c.beginPath(); c.moveTo(gx0,gy1); c.lineTo(gx0,gy0); c.lineTo(gx1,gy0); c.stroke();
+    c.fillStyle='#8ea0bd'; c.textAlign='right'; c.textBaseline='bottom'; c.fillText('f_d / f_0', gx1, gy0+24);
+    c.save(); c.translate(22,(gy0+gy1)/2); c.rotate(-Math.PI/2); c.textAlign='center'; c.textBaseline='middle'; c.fillText('amplitude / A₀',0,0); c.restore();
+    // natural frequency line
+    c.save(); c.setLineDash([5,5]); c.strokeStyle='rgba(52,211,153,.55)'; c.beginPath(); c.moveTo(mx(1),gy1); c.lineTo(mx(1),gy0); c.stroke(); c.restore();
+    c.fillStyle='#6ee7b7'; c.textAlign='center'; c.textBaseline='top'; c.fillText('resonance: f_d = f_0', mx(1), gy1+2);
+    // current damping curve
+    c.strokeStyle='#fbbf24'; c.lineWidth=3; c.beginPath();
+    for(var i=0;i<=400;i++){
+      var rr=rmin+(rmax-rmin)*i/400, a=amp(rr,p.z);
+      var X=mx(rr), Y=my(a);
+      if(i===0)c.moveTo(X,Y); else c.lineTo(X,Y);
+    }
+    c.stroke();
+    // area under curve
+    c.beginPath(); c.moveTo(mx(rmin),gy0);
+    for(var i=0;i<=400;i++){ var rr=rmin+(rmax-rmin)*i/400; c.lineTo(mx(rr),my(Math.min(amp(rr,p.z),ymax))); }
+    c.lineTo(mx(rmax),gy0); c.closePath(); c.fillStyle='rgba(251,191,36,.09)'; c.fill();
+    // reference curve for different damping (ghost)
+    var zRef = p.z>0.25? 0.05 : 0.5;
+    c.save(); c.setLineDash([4,5]); c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1.6; c.beginPath();
+    var first=true;
+    for(var i=0;i<=400;i++){
+      var rr=rmin+(rmax-rmin)*i/400, a=amp(rr,zRef);
+      if(a>ymax*1.05){ first=true; continue; }
+      var X=mx(rr), Y=my(a);
+      if(first){c.moveTo(X,Y); first=false;} else c.lineTo(X,Y);
+    }
+    c.stroke(); c.restore();
+    IBP.label(c, zRef<p.z? IBP.t('dashed: lighter damping → taller, sharper peak','虚线：更小阻尼 → 峰更高更尖') : IBP.t('dashed: heavier damping → flatter peak','虚线：更大阻尼 → 峰更矮更宽'), gx1-4, gy0-8, {color:'#94a3b8',size:11,align:'right'});
+    // marker
+    var X=mx(p.f), Y=my(A);
+    c.save(); c.setLineDash([4,4]); c.strokeStyle='rgba(251,191,36,.5)'; c.beginPath(); c.moveTo(X,gy0); c.lineTo(X,Y); c.lineTo(gx0,Y); c.stroke(); c.restore();
+    c.fillStyle='rgba(251,191,36,.25)'; c.beginPath(); c.arc(X,Y,13,0,6.3); c.fill();
+    c.fillStyle='#fde68a'; c.beginPath(); c.arc(X,Y,6,0,6.3); c.fill();
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText(IBP.t('Amplitude peaks when driving frequency = natural frequency; damping lowers and broadens the peak.','驱动频率 = 固有频率时振幅最大；阻尼使峰变矮变宽。'), 62, H-24);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(ts){
+    if(!st.sweep) return;
+    if(!st.last)st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    var f=+fEl.value + dt*0.5;
+    if(f>2.5) f=0.2;
+    fEl.value=f.toFixed(2); update(); redraw();
+    st.raf=requestAnimationFrame(tick);
+  }
+  $('l3auto').addEventListener('click',function(){
+    st.sweep=!st.sweep; st.last=0; update();
+    if(st.sweep) st.raf=requestAnimationFrame(tick);
+  });
+  [fEl,zEl].forEach(function(el){el.addEventListener('input',function(){st.sweep=false; cancelAnimationFrame(st.raf); update(); redraw();});});
+  $('l3reset').addEventListener('click',function(){st.sweep=false; cancelAnimationFrame(st.raf); fEl.value=1.0; zEl.value=0.12; update(); redraw();});
+  IBP.onLang(function(){update(); redraw();});
+  update();
+})();
+
+/* ============================================================
+   LAB 4 · Mass–spring SHM: period vs mass (required practical)
+   ============================================================ */
+(function(){
+  var cv=document.getElementById('cv4'), $=function(id){return document.getElementById(id)};
+  var mEl=$('l4m'), W=820, H=455;
+  var K=25.0;
+  var runs=[];
+  var st={phase:0, last:0, raf:0};
+  function sim(mg){ var m=mg/1000, T=2*Math.PI*Math.sqrt(m/K); return {m:m, mg:mg, T:T, T2:T*T}; }
+  function fit(){
+    if(runs.length<2) return null;
+    var sx=0,sy=0,sxx=0,sxy=0,n=runs.length;
+    runs.forEach(function(o){ sx+=o.m; sy+=o.T2; sxx+=o.m*o.m; sxy+=o.m*o.T2; });
+    var den=n*sxx-sx*sx; if(!den) return null;
+    return (n*sxy-sx*sy)/den;
+  }
+  function update(){
+    var q=sim(+mEl.value), sl=fit();
+    $('l4mv').textContent=(+mEl.value);
+    $('l4T').innerHTML=q.T.toFixed(3)+' <small>s</small>';
+    $('l4T2').innerHTML=q.T2.toFixed(3)+' <small>s²</small>';
+    $('l4num').innerHTML=(4*Math.PI*Math.PI*q.m).toFixed(2)+' <small>kg</small>';
+    if(sl){ var k=4*Math.PI*Math.PI/sl; $('l4kf').innerHTML=k.toFixed(1)+' <small>N m⁻¹</small>'; $('b4kfit').textContent='k = '+k.toFixed(1)+' N m⁻¹'; }
+    else { $('l4kf').innerHTML='— <small>N m⁻¹</small>'; $('b4kfit').textContent='record points'; }
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=sim(+mEl.value), sl=fit();
+    // ---- oscillating mass–spring (left)
+    var sx0=150, top=64, L0=160;
+    // clamp
+    c.fillStyle='rgba(148,163,184,.45)'; c.beginPath(); c.roundRect(sx0-64,top-12,128,14,5); c.fill();
+    c.strokeStyle='rgba(148,163,184,.3)'; c.lineWidth=1;
+    for(var hl=0;hl<7;hl++){ c.beginPath(); c.moveTo(sx0-56+hl*18,top-12); c.lineTo(sx0-66+hl*18,top-22); c.stroke(); }
+    // oscillation y = A sin(omega t), scale 220 px/m, cap 46 px
+    var A=Math.min(0.055, 46/ (220*Math.max(0.5, q.T>0?1:1)) );
+    var ampPx=26; // visible amplitude; actual A shown as label
+    var yDisp=ampPx*Math.sin(2*Math.PI*st.phase);
+    var len=L0+yDisp;
+    // spring zigzag
+    c.strokeStyle='#7dd3fc'; c.lineWidth=2.4; c.lineJoin='round'; c.beginPath();
+    var n=14, y1=top+len, amp=15;
+    c.moveTo(sx0,top+2);
+    for(var i=1;i<=n;i++){
+      var yy=top+2+(y1-top-2)*i/n, dx=(i%2?1:-1)*amp*(i===n?0.3:1);
+      c.lineTo(sx0+dx,yy);
+    }
+    c.lineTo(sx0,y1); c.stroke();
+    // equilibrium marker
+    var yEq=top+L0;
+    c.strokeStyle='rgba(148,163,184,.45)'; c.setLineDash([4,4]); c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(sx0-58,yEq); c.lineTo(sx0+58,yEq); c.stroke(); c.setLineDash([]);
+    c.fillStyle='#94a3b8'; c.font='600 10px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+    c.fillText(IBP.t('equilibrium','平衡位置'), sx0-62, yEq);
+    // mass block
+    var bw=74, bh=52, by=y1;
+    var gg=c.createLinearGradient(sx0-bw/2,by,sx0+bw/2,by+bh);
+    gg.addColorStop(0,'#fbbf24'); gg.addColorStop(1,'#b45309');
+    c.fillStyle='rgba(2,6,23,.4)'; c.beginPath(); c.roundRect(sx0-bw/2+3,by+4,bw,bh,9); c.fill();
+    c.fillStyle=gg; c.beginPath(); c.roundRect(sx0-bw/2,by,bw,bh,9); c.fill();
+    c.fillStyle='#1f1300'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='middle';
+    c.fillText((+mEl.value)+' g', sx0, by+bh/2);
+    // amplitude arrow
+    c.strokeStyle='rgba(251,191,36,.8)'; c.lineWidth=1.5;
+    c.beginPath(); c.moveTo(sx0+56,yEq); c.lineTo(sx0+56,yEq-ampPx); c.stroke();
+    c.beginPath(); c.moveTo(sx0+52,yEq-ampPx+6); c.lineTo(sx0+56,yEq-ampPx); c.lineTo(sx0+60,yEq-ampPx+6); c.stroke();
+    c.fillStyle='#fde68a'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='middle';
+    c.fillText('x₀', sx0+62, yEq-ampPx+4);
+    // period readout below
+    c.fillStyle='#e0f2fe'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+    c.fillText('T = '+q.T.toFixed(3)+' s   ·   f = '+(1/q.T).toFixed(2)+' Hz', sx0, 420);
+    // ---- graph T^2 vs m (right)
+    var gx=370, gy=74, gw=395, gh=290;
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    var mmax=0.55, ymax=0.90;
+    function X(mm){return gx+gw*mm/mmax;} function Y(v){return gy+gh-(gh-8)*v/ymax;}
+    for(var j=1;j<=4;j++){
+      c.strokeStyle='rgba(148,163,184,.12)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(gx,Y(j*ymax/4)); c.lineTo(gx+gw,Y(j*ymax/4)); c.stroke();
+      c.beginPath(); c.moveTo(X(j*mmax/4),gy); c.lineTo(X(j*mmax/4),gy+gh); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+      c.fillText((j*ymax/4).toFixed(2), gx-5, Y(j*ymax/4));
+      c.textAlign='center'; c.textBaseline='top';
+      c.fillText((j*mmax/4).toFixed(2), X(j*mmax/4), gy+gh+4);
+    }
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('T² / s²', gx+6, gy-6);
+    c.textAlign='right'; c.textBaseline='top'; c.fillText('m / kg', gx+gw, gy+gh+20);
+    if(sl){
+      var k=4*Math.PI*Math.PI/sl;
+      var xEnd=Math.min(mmax, ymax/sl);
+      c.strokeStyle='rgba(251,191,36,.95)'; c.lineWidth=2.2;
+      c.beginPath(); c.moveTo(X(0),Y(0)); c.lineTo(X(xEnd),Y(sl*xEnd)); c.stroke();
+      c.fillStyle='#fde68a'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+      c.fillText('slope = 4π²/k → k = '+k.toFixed(1)+' N m⁻¹', gx+12, gy+10);
+    }
+    runs.forEach(function(o){
+      c.fillStyle='#38bdf8'; c.beginPath(); c.arc(X(o.m),Y(o.T2),4.4,0,6.3); c.fill();
+      c.strokeStyle='rgba(15,23,42,.6)'; c.lineWidth=1; c.stroke();
+    });
+    var lx=X(q.m), ly=Y(q.T2);
+    c.strokeStyle='rgba(255,255,255,.8)'; c.lineWidth=1.3;
+    c.beginPath(); c.moveTo(lx-7,ly); c.lineTo(lx+7,ly); c.moveTo(lx,ly-7); c.lineTo(lx,ly+7); c.stroke();
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  function tick(ts){
+    if(!st.last) st.last=ts;
+    var dt=Math.min((ts-st.last)/1000,0.05); st.last=ts;
+    var q=sim(+mEl.value);
+    st.phase+=dt/q.T;
+    redraw(); st.raf=requestAnimationFrame(tick);
+  }
+  $('l4rec').addEventListener('click',function(){
+    var q=sim(+mEl.value);
+    if(!runs.some(function(o){return o.mg===q.mg;})) runs.push(q);
+    update(); redraw();
+  });
+  $('l4clear').addEventListener('click',function(){ runs=[]; update(); redraw(); });
+  mEl.addEventListener('input',function(){ update(); redraw(); });
+  IBP.onLang(function(){ update(); redraw(); });
+  [100,200,300,400].forEach(function(mg){ runs.push(sim(mg)); });
+  update(); redraw(); st.raf=requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

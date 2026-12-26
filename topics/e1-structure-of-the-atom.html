@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="E">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>§E.1 Structure of the atom · 原子结构 | IB DP Physics · Visual Lab</title>
+<script>(function(){try{var l=localStorage.getItem('ibphys_lang_v1');if(l==='zh'||l==='en')document.documentElement.setAttribute('data-lang',l);}catch(e){}})();</script>
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/ibphys.css">
+</head>
+<body data-theme="E">
+<header class="topbar"><div class="inner">
+  <a class="brand" href="../index.html"><span class="logo">φ</span><span><span class="bname">IB DP Physics · Visual Lab</span><br><span class="bsub">Theme E · Nuclear and quantum</span></span></a>
+  <div class="crumb"><span class="sep">/</span><span>Theme E</span><span class="sep">/</span><b>§E.1</b><span class="en">Structure of the atom</span><span class="zh">原子结构</span></div>
+  <div class="spacer"></div><a class="backlink" href="../index.html">← <span class="en">Contents</span><span class="zh">目录</span></a>
+  <div class="langswitch" role="group" aria-label="Language"><button type="button" data-lang-btn="en" aria-pressed="true">EN</button><button type="button" data-lang-btn="zh" aria-pressed="false">中文</button></div>
+</div></header>
+<div class="page">
+  <aside class="sidebar"><div class="sidebox">
+    <div class="sidelabel"><span class="en">On this page</span><span class="zh">本页目录</span></div>
+    <a href="#rutherford"><span class="en">1 · Rutherford's nucleus</span><span class="zh">1 · 卢瑟福的原子核</span></a>
+    <a href="#radius"><span class="en">2 · Nuclear radius</span><span class="zh">2 · 核半径</span></a>
+    <a href="#bohr"><span class="en">3 · Bohr &amp; energy levels</span><span class="zh">3 · 玻尔模型与能级</span></a>
+    <a href="#spectra"><span class="en">4 · Spectra</span><span class="zh">4 · 光谱</span></a>
+    <a href="#lab1"><span class="en">Lab 1 · Hydrogen energy ladder</span><span class="zh">实验 1 · 氢原子能级梯</span></a>
+    <a href="#lab2"><span class="en">Lab 2 · Alpha scattering</span><span class="zh">实验 2 · α 粒子散射</span></a>
+    <a href="#lab3"><span class="en">Lab 3 · Closest approach</span><span class="zh">实验 3 · 卢瑟福最近距离</span></a>
+    <a href="#lab4"><span class="en">Lab 4 · Nuclear radius fit</span><span class="zh">实验 4 · 核半径 R₀ 拟合</span></a>
+    <a href="#derive"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></a>
+      <a href="#bookex"><span class="en">Book worked examples</span><span class="zh">教材例题精解</span></a>
+      <a href="#exam"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></a>
+    <a href="#practice"><span class="en">Practice questions</span><span class="zh">仿真练习</span></a>
+    <a href="#pastpapers"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></a>
+    <div class="sidefoot"><span class="en">Book §E.1 · pp. 507–527<br>4 interactive labs · 7 exam-style questions</span><span class="zh">教材 §E.1 · 第 507–527 页<br>4 个互动实验 · 7 道仿真考题</span></div>
+  </div></aside>
+
+  <main class="maincol">
+    <section class="thero">
+      <div class="kicker"><span class="chip acc">E.1</span><span class="chip">SL + HL</span><span class="en">A nucleus the size of a marble in a cathedral</span><span class="zh">原子核如大教堂里的一粒弹珠</span></div>
+      <h1><span class="en">Structure of the atom</span><span class="zh">原子结构</span></h1>
+      <p class="tlead"><span class="en">Gold-foil scattering revealed a tiny, dense nucleus inside the atom. Bohr then explained the sharp line spectra of hydrogen by allowing only certain electron orbits — quantised energy levels — with photons emitted when an electron drops from one to another.</span><span class="zh">金箔散射揭开了原子内部微小而致密的原子核。玻尔随后用「只允许特定电子轨道」——量子化能级——解释了氢的尖锐线状谱：电子在能级间跃迁时放出光子。</span></p>
+      <div class="tmeta"><span><i></i><span class="en">Book pp. 507–527</span><span class="zh">教材 p.507–527</span></span><span><i></i><span class="en">4 labs</span><span class="zh">4 个实验</span></span><span><i></i><span class="en">6 practice questions</span><span class="zh">6 道练习</span></span><span><i></i><span class="en">2025 syllabus</span><span class="zh">2025 新大纲</span></span></div>
+    </section>
+
+    <section class="card" id="rutherford">
+      <div class="k"><span class="en">01 · Rutherford's nucleus</span><span class="zh">01 · 卢瑟福的原子核</span></div>
+      <h2><span class="en">Most alphas pass straight through — a few bounce back</span><span class="zh">多数 α 直穿——少数被弹回</span></h2>
+      <p class="en">In the Geiger–Marsden experiment, alpha particles were fired at thin gold foil. Most passed through with little or no deflection, but a tiny fraction were deflected through more than 90°. If the atom were a uniform positive sphere (Thomson's "plum pudding"), the electric field would be far too weak to cause this.</p>
+      <p class="zh">盖革–马斯登实验中，α 粒子射向薄金箔：绝大多数几乎不偏转，极少数偏转超过 90°。若原子是均匀带正电的球（汤姆孙「葡萄干布丁」模型），电场太弱，无法造成这种大角偏转。</p>
+      <div class="eq"><span>$$R=R_0A^{1/3},\qquad R_0=1.20\times10^{-15}\ \text{m},\qquad r_{\min}\approx\frac{k(2e)(Ze)}{E_k}\ (\text{head-on})$$</span><span class="tag">nuclear size &amp; closest approach</span></div>
+      <ul>
+        <li class="en"><strong>Conclusions:</strong> the positive charge and nearly all the mass are concentrated in a tiny <strong>nucleus</strong>; the nucleus carries charge $+Ze$; most of an atom is empty space filled only by electrons.</li>
+        <li class="zh"><strong>结论：</strong>正电荷与几乎全部质量集中在很小的<strong>原子核</strong>内；原子核带电荷 $+Ze$；原子内部大部分是空的，只有电子分布在周围。</li>
+        <li class="en">At high alpha energies, experiments show deviations from pure Coulomb (Rutherford) scattering: the alpha gets close enough to feel the short-range attractive <strong>strong nuclear force</strong>, which reduces the deflection or causes absorption/reactions.</li>
+        <li class="zh">α 能量很高时，实验偏离纯库仑（卢瑟福）散射：α 足够靠近核，感受到短程吸引的<strong>强相互作用</strong>，使偏转减小或发生吸收/核反应。</li>
+        <li class="en">In head-on scattering the closest approach $r_{\min}$ is where all initial kinetic energy becomes electric potential energy: $E_k=k(2e)(Ze)/r_{\min}$. For 7.7 MeV alpha on gold, $r_{\min}\approx30$ fm — much larger than the gold nucleus radius (~7 fm), which is how Rutherford bounded the nuclear size.</li>
+        <li class="zh">对心散射时最近距离 $r_{\min}$ 处初始动能全部转化为电势能：$E_k=k(2e)(Ze)/r_{\min}$。7.7 MeV 的 α 对金，$r_{\min}\approx30$ fm——远大于金核半径（约 7 fm），卢瑟福由此给核大小设了上限。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="radius">
+      <div class="k"><span class="en">02 · Nuclear radius &amp; nuclide notation</span><span class="zh">02 · 核半径与核素符号</span></div>
+      <h2><span class="en">$R\propto A^{1/3}$: volume proportional to nucleon number</span><span class="zh">$R\propto A^{1/3}$：体积与核子数成正比</span></h2>
+      <p class="en">Nuclide notation: ${}^{A}_{Z}X$ — $Z$ protons, $N=A-Z$ neutrons, $A$ nucleons. Isotopes have the same $Z$ but different $A$. Nuclear radius from scattering data:</p>
+      <p class="zh">核素符号：${}^{A}_{Z}X$——$Z$ 个质子、$N=A-Z$ 个中子、$A$ 个核子。同位素 $Z$ 相同、$A$ 不同。由散射数据得核半径：</p>
+      <ul>
+        <li class="en">Volume $V=\tfrac43\pi R^3\propto A$: each nucleon occupies the same average volume, so nuclear density $\rho\approx2\times10^{17}$ kg m⁻³ is roughly the same for all nuclei — enormously denser than matter.</li>
+        <li class="zh">体积 $V=\tfrac43\pi R^3\propto A$：每个核子占据相同平均体积，所以所有核的密度 $\rho\approx2\times10^{17}$ kg m⁻³ 大致相同——远大于宏观物质密度。</li>
+        <li class="en">Doubling $A$ multiplies $R$ by $2^{1/3}\approx1.26$; the radius grows slowly with mass number. Units: 1 fm = $10^{-15}$ m.</li>
+        <li class="zh">$A$ 翻倍则 $R$ 乘 $2^{1/3}\approx1.26$；半径随质量数缓慢增长。单位：1 fm = $10^{-15}$ m。</li>
+        <li class="en">Nuclear radius $10^{-15}$ m vs atomic radius $10^{-10}$ m: ratio $10^{-5}$ (nucleus 10⁵ times smaller than atom).</li>
+        <li class="zh">核半径 $10^{-15}$ m 与原子的 $10^{-10}$ m 之比为 $10^{-5}$（核比原子小 10 万倍）。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="bohr">
+      <div class="k"><span class="en">03 · Bohr model &amp; energy levels</span><span class="zh">03 · 玻尔模型与能级</span></div>
+      <h2><span class="en">Only certain orbits; photons carry the gaps</span><span class="zh">只允许特定轨道；光子带走能级差</span></h2>
+      <p class="en">Bohr's model of hydrogen: electrons move in circular orbits held by Coulomb attraction, but only orbits with quantised angular momentum are allowed:</p>
+      <p class="zh">玻尔氢原子模型：电子在库仑引力作用下做圆周轨道运动，但只允许角动量取分立值的轨道：</p>
+      <div class="eq"><span>$$mvr=n\frac{h}{2\pi}\quad(n=1,2,3,\dots),\qquad E_n=-\frac{13.6}{n^2}\ \text{eV},\qquad E_1=-13.6\ \text{eV}$$</span><span class="tag">Bohr model (H)</span></div>
+      <ul>
+        <li class="en">In a <strong>stationary state</strong> an electron in an allowed orbit does <em>not</em> radiate. Energy is emitted/absorbed only in a <strong>transition</strong> between levels:</li>
+        <li class="zh">在<strong>定态</strong>中，处于允许轨道上的电子<em>不</em>辐射。只有发生能级<strong>跃迁</strong>时才吸收或放出能量：</li>
+      </ul>
+      <div class="eq"><span>$$hf=E_{\text{high}}-E_{\text{low}}=\frac{hc}{\lambda}$$</span><span class="tag">photon energy</span></div>
+      <ul>
+        <li class="en"><strong>Ground state</strong> $n=1$: $E=-13.6$ eV. <strong>Ionisation energy</strong> of hydrogen = 13.6 eV (photon must supply at least this to free the electron to $E=0$).</li>
+        <li class="zh"><strong>基态</strong> $n=1$：$E=-13.6$ eV。<strong>氢的电离能</strong> = 13.6 eV（光子至少提供这些能量才能把电子电离到 $E=0$）。</li>
+        <li class="en">Energy levels get closer together and approach 0 eV from below as $n\to\infty$. The gaps $E_n-E_1$ give the Lyman/Balmer/Paschen series; $n=2\to1$ emits 10.2 eV (ultraviolet), $3\to2$ emits 1.89 eV (red Hα 656 nm).</li>
+        <li class="zh">能级间距随 $n$ 增大越来越小，从下方趋于 0 eV。能级差 $E_n-E_1$ 对应赖曼/巴耳末/帕邢线系；$n=2\to1$ 放出 10.2 eV（紫外），$3\to2$ 放出 1.89 eV（红光 Hα 656 nm）。</li>
+        <li class="en">Useful shortcuts: $hc\approx1240$ eV·nm; $\Delta E(\text{eV})=1240/\lambda(\text{nm})$; $f=\Delta E/h$ with $h=6.63\times10^{-34}$ J s and $1\ \text{eV}=1.60\times10^{-19}$ J.</li>
+        <li class="zh">常用换算：$hc\approx1240$ eV·nm；$\Delta E(\text{eV})=1240/\lambda(\text{nm})$；$f=\Delta E/h$，$h=6.63\times10^{-34}$ J s，$1\ \text{eV}=1.60\times10^{-19}$ J。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="spectra">
+      <div class="k"><span class="en">04 · Emission &amp; absorption spectra</span><span class="zh">04 · 发射谱与吸收谱</span></div>
+      <h2><span class="en">Barcodes of the elements</span><span class="zh">元素的「条形码」</span></h2>
+      <table class="tbl">
+        <thead><tr><th><span class="en">Spectrum</span><span class="zh">光谱</span></th><th><span class="en">What is seen</span><span class="zh">看到什么</span></th><th><span class="en">How produced</span><span class="zh">如何产生</span></th></tr></thead>
+        <tbody>
+          <tr><td><span class="en">Emission (line)</span><span class="zh">发射（线状）谱</span></td><td><span class="en">bright lines on dark</span><span class="zh">暗背景上的亮线</span></td><td><span class="en">excited gas at low density: electrons drop down, emitting photons of exact $hf=\Delta E$</span><span class="zh">低密度激发态气体：电子向下跃迁，放出 $hf=\Delta E$ 的光子</span></td></tr>
+          <tr><td><span class="en">Absorption (line)</span><span class="zh">吸收（线状）谱</span></td><td><span class="en">dark lines on continuous rainbow</span><span class="zh">连续彩带上的暗线</span></td><td><span class="en">white light through cool gas: electrons absorb photons matching gaps, then re-emit in all directions</span><span class="zh">白光穿过冷气体：电子吸收恰好等于能级差的光子，再向各方向重发</span></td></tr>
+        </tbody>
+      </table>
+      <ul>
+        <li class="en">The lines appear at the <strong>same wavelengths</strong> in emission and absorption for a given element — each element's energy-level structure is unique, so spectra identify elements in stars and distant galaxies (redshift!).</li>
+        <li class="zh">同一元素的发射线与吸收线在<strong>相同波长</strong>处——每种元素能级结构独一无二，因此光谱可证认恒星与遥远星系中的元素（红移！）。</li>
+        <li class="en">A <strong>continuous spectrum</strong> comes from a dense hot object (filament, hot solid/liquid/gas under pressure) — all wavelengths emitted because atoms interact strongly and levels broaden/overlap. A hot low-density gas gives discrete lines.</li>
+        <li class="zh"><strong>连续谱</strong>来自致密高温物体（灯丝、高温固/液/高压气体）——原子相互作用强、能级展宽重叠，发出所有波长。稀薄高温气体给出分立的线。</li>
+        <li class="en">Franck–Hertz experiment: electrons accelerated through mercury vapour lose energy in discrete 4.9 eV steps — direct evidence for quantised atomic energy levels.</li>
+        <li class="zh">弗兰克–赫兹实验：电子通过汞蒸气时以 4.9 eV 的离散值损失能量——原子能级量子化的直接证据。</li>
+      </ul>
+    </section>
+
+    <section class="card" id="comic">
+      <div class="k"><span class="en">05 · Concept comic</span><span class="zh">05 · 概念漫画</span></div>
+      <h2><span class="en">From gold foil to barcode spectra</span><span class="zh">从金箔到「条形码」光谱</span></h2>
+      <div class="comic"><div class="cgrid">
+        <div class="panel"><span class="num">1</span><svg viewBox="0 0 200 156" role="img" aria-label="Plum pudding model rejected">
+          <rect width="200" height="156" fill="#fff7ed"/>
+          <circle cx="96" cy="76" r="46" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.2"/>
+          <g fill="#ef4444"><circle cx="72" cy="58" r="4"/><circle cx="112" cy="52" r="4"/><circle cx="124" cy="86" r="4"/><circle cx="86" cy="100" r="4"/><circle cx="60" cy="84" r="4"/></g>
+          <g fill="#2563eb"><circle cx="80" cy="70" r="2.6"/><circle cx="108" cy="70" r="2.6"/><circle cx="96" cy="92" r="2.6"/><circle cx="120" cy="66" r="2.6"/></g>
+          <text x="16" y="26" class="lab" fill="#7f1d1d">+ spread out?</text>
+          <text x="16" y="148" class="lab" fill="#334155">1 · Thomson: charge spread thin.</text>
+        </svg></div>
+        <div class="panel"><span class="num">2</span><svg viewBox="0 0 200 156" role="img" aria-label="Alpha scattering">
+          <rect width="200" height="156" fill="#eff6ff"/>
+          <circle cx="100" cy="78" r="7" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+          <g fill="none" stroke-width="2" stroke-linecap="round">
+            <path d="M10 48 H186" stroke="#16a34a"/><path d="M10 62 H186" stroke="#16a34a"/>
+            <path d="M10 94 H62 L76 108 L86 130" stroke="#f59e0b"/>
+            <path d="M10 84 H70 L64 58 L50 38" stroke="#ef4444"/>
+            <path d="M12 104 H64 L52 118 L28 132" stroke="#f59e0b"/>
+          </g>
+          <g fill="#f59e0b"><circle cx="60" cy="40" r="3"/><circle cx="90" cy="126" r="3"/></g>
+          <text x="16" y="26" class="lab" fill="#1e3a8a">few bounce back!</text>
+          <text x="16" y="148" class="lab" fill="#334155">2 · Tiny dense nucleus.</text>
+        </svg></div>
+        <div class="panel"><span class="num">3</span><svg viewBox="0 0 200 156" role="img" aria-label="Energy levels and transition">
+          <rect width="200" height="156" fill="#f0fdf4"/>
+          <g stroke="#1f2937" stroke-width="2.2"><path d="M36 128 H160"/><path d="M50 92 H160"/><path d="M72 68 H160"/><path d="M92 52 H160"/><path d="M108 40 H160"/></g>
+          <text x="18" y="132" class="lab" fill="#334155">n=1</text><text x="30" y="96" class="lab" fill="#334155">2</text><text x="52" y="72" class="lab" fill="#334155">3</text>
+          <path d="M132 68 V86" stroke="#e11d48" stroke-width="2.6"/><path d="M132 90 l-5 -8 h10 z" fill="#e11d48"/>
+          <path d="M132 94 q-20 14 -44 24" fill="none" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="4 4"/>
+          <circle cx="84" cy="120" r="5" fill="#fbbf24" stroke="#92400e" stroke-width="1.8"/>
+          <text x="140" y="104" class="lab" fill="#b91c1c">hf = ΔE</text>
+          <text x="16" y="148" class="lab" fill="#334155">3 · Only certain levels exist.</text>
+        </svg></div>
+        <div class="panel"><span class="num">4</span><svg viewBox="0 0 200 156" role="img" aria-label="Line spectrum">
+          <rect width="200" height="156" fill="#0f172a"/>
+          <g opacity=".9"><rect x="16" y="52" width="26" height="20" fill="#7c3aed"/><rect x="42" y="52" width="26" height="20" fill="#2563eb"/><rect x="68" y="52" width="26" height="20" fill="#06b6d4"/><rect x="94" y="52" width="26" height="20" fill="#16a34a"/><rect x="120" y="52" width="26" height="20" fill="#eab308"/><rect x="146" y="52" width="38" height="20" fill="#dc2626"/></g>
+          <g fill="#0b1220"><rect x="34" y="52" width="4" height="20"/><rect x="76" y="52" width="4" height="20"/><rect x="104" y="52" width="4" height="20"/><rect x="150" y="52" width="5" height="20"/></g>
+          <g stroke="#fbbf24" stroke-width="2"><path d="M36 54 V96 M78 54 V72 M106 54 V112 M153 54 V84"/></g>
+          <g fill="#fde68a" font-size="9" font-weight="600"><text x="26" y="112">410</text><text x="68" y="120">434</text><text x="97" y="128">486</text><text x="143" y="100">656 nm</text></g>
+          <text x="16" y="30" font-size="9" font-weight="700" fill="#cbd5e1">H BALMER — each line = one gap</text>
+          <text x="16" y="148" class="lab" fill="#cbd5e1">4 · Spectrum is a barcode.</text>
+        </svg></div>
+      </div>
+      <div class="cbar"><span class="ctitle"><span class="en">Tiny nucleus, quantised orbits</span><span class="zh">微小原子核，量子化轨道</span></span><span class="ccap"><span class="en">Alpha scattering limits the nucleus to ~10⁻¹⁵ m. Bohr's quantised orbits give discrete energies; jumping between them emits or absorbs a photon at exactly one wavelength, so each element has its own line barcode.</span><span class="zh">α 散射把原子核限制在约 10⁻¹⁵ m。玻尔的量子化轨道给出分立能级；跃迁时放出或吸收单一波长的光子，因此每种元素都有独特的线状光谱「条形码」。</span></span></div>
+      </div>
+    </section>
+
+    <section class="lab" id="lab1">
+      <div class="labhead"><div class="labnum">01</div><div class="labt">
+        <div class="labk"><span class="en">Interactive Lab · Hydrogen energy ladder</span><span class="zh">互动实验 · 氢原子能级梯</span></div>
+        <h3><span class="en">Choose a transition $n_i\to n_f$ — see the photon energy, wavelength and colour</span><span class="zh">选一次跃迁 $n_i\to n_f$——看光子能量、波长与颜色</span></h3>
+        <p><span class="en">$E_n=-13.6/n^2$ eV. Electron drops from upper level to lower → photon emitted with $hf=E_{n_i}-E_{n_f}$. Levels are drawn to scale: the gap $n=1\to2$ is 10.2 eV, while levels near $n=6$ crowd together.</span><span class="zh">$E_n=-13.6/n^2$ eV。电子由高能级落到低能级 → 放出光子 $hf=E_{n_i}-E_{n_f}$。能级按真实比例：$n=1\to2$ 差 10.2 eV，而 $n=6$ 附近能级挤在一起。</span></p>
+      </div></div>
+      <div class="stagewrap"><div class="stage"><canvas id="cv1"></canvas>
+        <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b1lam">λ = 656 nm</span><span class="badge green" id="b1ser">Balmer · visible</span></div>
+      </div></div>
+      <div class="controls">
+        <div class="ctl"><label><span class="en">upper level $n_i$</span><span class="zh">高能级 $n_i$</span></label><input id="l1ni" type="range" min="2" max="6" step="1" value="3"><span class="v" id="l1niv">3</span></div>
+        <div class="ctl"><label><span class="en">lower level $n_f$</span><span class="zh">低能级 $n_f$</span></label><input id="l1nf" type="range" min="1" max="5" step="1" value="2"><span class="v" id="l1nfv">2</span></div>
+        <select id="l1pre" aria-label="preset"><option value="3,2">Hα 3→2 (red)</option><option value="4,2">Hβ 4→2 (cyan)</option><option value="2,1">Lyman 2→1 (UV)</option><option value="4,3">Paschen 4→3 (IR)</option></select>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$\Delta E$</div><div class="rv" id="l1dE">1.89 <small>eV</small></div></div>
+        <div class="ro"><div class="rl">$f=\Delta E/h$</div><div class="rv" id="l1rf">4.57×10¹⁴ <small>Hz</small></div></div>
+        <div class="ro"><div class="rl">$\lambda=hc/\Delta E$</div><div class="rv" id="l1rlam">656 <small>nm</small></div></div>
+        <div class="ro accent"><div class="rl">$E_{n_i}$</div><div class="rv" id="l1rEi">−1.51 <small>eV</small></div></div>
+      </div>
+      <div class="labnote"><span class="en">Transitions to $n=1$: Lyman series (all UV, &lt;122 nm). To $n=2$: Balmer series (visible, 656/486/434/410 nm for 3→2, 4→2, 5→2, 6→2). To $n=3$: Paschen (IR).</span><span class="zh">到 $n=1$：赖曼系（全紫外，&lt;122 nm）；到 $n=2$：巴耳末系（可见，3→2、4→2、5→2、6→2 为 656/486/434/410 nm）；到 $n=3$：帕邢系（红外）。</span></div>
+    </section>
+
+    <section class="lab" id="lab2">
+      <div class="labhead"><div class="labnum">02</div><div class="labt">
+        <div class="labk"><span class="en">Interactive Lab · Alpha scattering</span><span class="zh">互动实验 · α 粒子散射</span></div>
+        <h3><span class="en">Hurl alphas at a nucleus — most barely bend, a few turn right back</span><span class="zh">向原子核发射 α 粒子——多数几乎不偏，少数大幅反弹</span></h3>
+        <p><span class="en">Each beam is aimed with a different impact parameter $b$ at a nucleus of radius $R=1.2A^{1/3}$ fm. Deflection angle from Coulomb repulsion: $\tan(\theta/2)=\dfrac{D}{2b}$, where $D=\dfrac{2Z(1.44)}{E_k}$ fm is the head-on closest approach (alpha charge $+2e$, $E_k$ in MeV).</span><span class="zh">每束 α 以不同瞄准距 $b$ 射向半径 $R=1.2A^{1/3}$ fm 的核。库仑排斥偏转角 $\tan(\theta/2)=\frac{D}{2b}$，其中 $D=\frac{2Z(1.44)}{E_k}$ fm 为对心最近距离（α 电荷 $+2e$，$E_k$ 单位 MeV）。</span></p>
+      </div></div>
+      <div class="stagewrap"><div class="stage"><canvas id="cv2"></canvas>
+        <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b2D">D = 29.5 fm</span><span class="badge green" id="b2big">0% large angle</span></div>
+      </div></div>
+      <div class="controls">
+        <div class="ctl"><label><span class="en">nucleus</span><span class="zh">原子核</span></label><select id="l2el"><option value="2,4">He (Z=2, A=4)</option><option value="13,27">Al (Z=13, A=27)</option><option value="29,64">Cu (Z=29, A=64)</option><option value="79,197" selected>Au (Z=79, A=197)</option></select></div>
+        <div class="ctl"><label>$E_k$ / MeV</label><input id="l2E" type="range" min="4" max="10" step="0.1" value="7.7"><span class="v" id="l2Ev">7.7</span></div>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$D=\dfrac{2Z(1.44)}{E_k}$</div><div class="rv" id="l2rD">29.5 <small>fm</small></div></div>
+        <div class="ro"><div class="rl">$R=1.2A^{1/3}$</div><div class="rv" id="l2rR">7.0 <small>fm</small></div></div>
+        <div class="ro"><div class="rl">$D/R$</div><div class="rv" id="l2ratio">4.2</div></div>
+        <div class="ro accent"><div class="rl">$\theta&gt;90^\circ$ <span class="en">fraction</span><span class="zh">比例</span></div><div class="rv" id="l2rfrac">0.3%</div></div>
+      </div>
+      <div class="labnote"><span class="en">Those passing closest (small $b$) deflect most — the few that would have hit the nucleus head-on come within $D$, which is only a few fm for heavy nuclei. Fraction with $\theta&gt;90^\circ$ is $\approx (D/2)^2/b_{\max}^2$ for a uniform beam out to $b_{\max}=200$ fm.</span><span class="zh">瞄准距越小偏转越大；对心入射者最近距离为 $D$，重核只有几 fm。均匀束（$b_{\max}=200$ fm）中 $\theta&gt;90^\circ$ 的比例约 $(D/2)^2/b_{\max}^2$。</span></div>
+    </section>
+
+    <section class="lab" id="lab3">
+      <div class="labhead"><div class="labnum">03</div><div class="labt">
+        <div class="labk"><span class="en">Interactive Lab · Closest approach (Rutherford scattering)</span><span class="zh">互动实验 · 最近距离（卢瑟福散射）</span></div>
+        <h3><span class="en">Fire an alpha head-on at a nucleus — watch it stop where $E_k=k q_\alpha q_Z/r$, then bounce back</span><span class="zh">让 α 粒子正碰原子核——在 $E_k=k q_\alpha q_Z/r$ 处停下，再被弹回</span></h3>
+        <p><span class="en">As the $\alpha$ particle moves in, kinetic energy is converted to electric potential energy $U(r)=\dfrac{k(2e)(Ze)}{r}$. It stops at the turning point $r_{\min}=\dfrac{k(2e)(Ze)}{E_k}$, then accelerates back. Changing $Z$ or $E_k$ moves the turning point — the curve shows why "closest approach" gives only an upper bound on nuclear size.</span><span class="zh">α 粒子靠近时动能转化为电势能 $U(r)=\dfrac{k(2e)(Ze)}{r}$，在折返点 $r_{\min}=\dfrac{k(2e)(Ze)}{E_k}$ 停下，然后被加速推回。改变 $Z$ 或 $E_k$ 会移动折返点——曲线说明为何「最近距离」只给出核大小的上限。</span></p>
+      </div></div>
+      <div class="stagewrap"><div class="stage"><canvas id="cv3"></canvas>
+        <div class="overlay"><span class="badge amber" id="b3r">r_min = 45 fm</span><span class="badge green" id="b3z">Z = 79</span></div>
+      </div></div>
+      <div class="controls">
+        <div class="ctl"><label>$E_k$ / MeV</label><input id="l3K" type="range" min="1" max="10" step="0.5" value="5"><span class="v" id="l3Kv">5.0</span></div>
+        <div class="ctl"><label>$Z$</label><input id="l3Z" type="range" min="10" max="100" step="1" value="79"><span class="v" id="l3Zv">79</span></div>
+        <button type="button" class="lbtn ghost" id="l3au">Au $Z=79$</button>
+        <button type="button" class="lbtn ghost" id="l3cu">Cu $Z=29$</button>
+        <button type="button" class="lbtn ghost" id="l3al">Al $Z=13$</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$r_{\min}=\frac{k(2e)(Ze)}{E_k}$</div><div class="rv" id="l3rr">45.4 <small>fm</small></div></div>
+        <div class="ro"><div class="rl">$R=R_0A^{1/3}$ <span class="en">typical</span><span class="zh">典型核半径</span></div><div class="rv" id="l3rR">7.0 <small>fm</small></div></div>
+        <div class="ro"><div class="rl">$r_{\min}/R$</div><div class="rv" id="l3rrat">6.5×</div></div>
+        <div class="ro accent"><div class="rl">$E_k$ <span class="en">in joules</span><span class="zh">（焦耳）</span></div><div class="rv" id="l3rJ">8.0×10⁻¹³ <small>J</small></div></div>
+      </div>
+      <div class="labnote"><span class="en">Try: $E_k=5.0$ MeV on gold ($Z=79$) → $r_{\min}=45$ fm, about 6× the gold radius ($7.0$ fm): the alpha never touches the nucleus. Raise $E_k$ to $10$ MeV or switch to Cu ($Z=29$) → $r_{\min}$ halves. Only if $r_{\min}$ approaches $R$ would deviations from Coulomb's law appear — the first evidence for a finite nucleus.</span><span class="zh">试试：金（$Z=79$）上 $E_k=5.0$ MeV → $r_{\min}=45$ fm，约为金核半径（$7.0$ fm）的 6 倍：α 粒子根本碰不到核。把 $E_k$ 提到 $10$ MeV 或改用 Cu（$Z=29$）→ $r_{\min}$ 减半。只有 $r_{\min}$ 接近 $R$ 时才会出现偏离库仑定律的现象——这正是原子核有限大小的最早证据。</span></div>
+    </section>
+
+    <section class="lab" id="lab4">
+      <div class="labhead">
+        <div class="labnum">04</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Required practical: nuclear radius $R=R_0A^{1/3}$</span><span class="zh">互动实验 · 必做实验：核半径 $R=R_0A^{1/3}$</span></div>
+          <h3><span class="en">Record $R$ for several nuclei — plot $R$ against $A^{1/3}$, gradient gives $R_0\approx1.2$ fm and a constant nuclear density</span><span class="zh">记录几个核的 $R$——作 $R$–$A^{1/3}$ 图，斜率给 $R_0\approx1.2$ fm，并得恒定核密度</span></h3>
+          <p><span class="en">Electron-scattering data show every nucleus has radius $R=R_0A^{1/3}$ with $R_0\approx1.2\times10^{-15}$ m. Plot $R$ against $A^{1/3}$: a straight line through the origin whose gradient is $R_0$. Because $R^3\propto A$, the mass $A\,m_u$ divided by the volume $\frac43\pi R^3$ is the same for all nuclei — nuclear matter has a fixed density of about $2.3\times10^{17}$ kg m⁻³, roughly $10^{14}$ times denser than water.</span><span class="zh">电子散射数据表明每个原子核半径 $R=R_0A^{1/3}$，$R_0\approx1.2\times10^{-15}$ m。作 $R$–$A^{1/3}$ 图：过原点的直线，斜率即 $R_0$。由于 $R^3\propto A$，质量 $A\,m_u$ 除以体积 $\frac43\pi R^3$ 对所有核都相同——核物质密度约 $2.3\times10^{17}$ kg m⁻³，约为水的 $10^{14}$ 倍。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv4"></canvas>
+          <div class="overlay"><span class="badge amber" id="b4R">R = 4.71 fm</span><span class="badge green" id="b4rho">ρ = 2.3×10¹⁷ kg m⁻³</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$A$</label><input id="l4A" type="range" min="1" max="238" step="1" value="56"><span class="v" id="l4Av">56</span></div>
+        <button type="button" class="lbtn amber" id="l4rec">● <span class="en">Record $(A^{1/3},R)$</span><span class="zh">记录 $(A^{1/3},R)$</span></button>
+        <button type="button" class="lbtn ghost" id="l4clear">Clear</button>
+        <button type="button" class="lbtn ghost" id="l4au">Au $A=197$</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$A^{1/3}$</div><div class="rv" id="l4rA13">3.83</div></div>
+        <div class="ro"><div class="rl">$R=1.2\,A^{1/3}$</div><div class="rv" id="l4rR">4.59 <small>fm</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">Fitted gradient $R_0$</span><span class="zh">拟合斜率 $R_0$</span></div><div class="rv" id="l4rsl">— </div></div>
+        <div class="ro"><div class="rl"><span class="en">Density $\rho=\frac{A m_u}{\frac43\pi R^3}$</span><span class="zh">密度 $\rho=\frac{A m_u}{\frac43\pi R^3}$</span></div><div class="rv" id="l4rrho">2.3×10¹⁷ <small>kg m⁻³</small></div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> $R=R_0A^{1/3}$ is linear in $A^{1/3}$; the gradient recovers $R_0$ and $R_0^3$ fixes the density $\rho=3m_u/(4\pi R_0^3)$. <b>Do it yourself:</b> record $A=4,\,12,\,27,\,56,\,197$ (He, C, Al, Fe, Au), fit the gradient through the origin and check $R_0\approx1.2$ fm. Then check $\rho$: nearly every point gives $\sim2.3\times10^{17}$ kg m⁻³, which is why the nucleus is usually described as "a tiny region of constant-density nuclear matter".</span><span class="zh"><b>实验逻辑：</b>$R=R_0A^{1/3}$ 对 $A^{1/3}$ 是线性的；由斜率得 $R_0$，再由 $R_0^3$ 得密度 $\rho=3m_u/(4\pi R_0^3)$。<b>自己动手：</b>记录 $A=4、12、27、56、197$（He、C、Al、Fe、Au），过原点拟合斜率，检验 $R_0\approx1.2$ fm；再算 $\rho$：几乎所有点都给出 $\sim2.3\times10^{17}$ kg m⁻³，这就是为什么原子核常被描述为「恒定密度的核物质小团」。</span></div>
+    </section>
+
+    <section class="card" id="derive">
+      <div class="k"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></div>
+      <h2><span class="en">Bohr levels from quantised angular momentum; Rutherford size and spectra</span><span class="zh">从角动量量子化推玻尔能级；卢瑟福尺度与光谱</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Derivation, line by line</span><span class="zh">逐步推导</span></h4><ol><li><span class="en">Coulomb force supplies the orbit: $ke²/r²=mv²/r$ → $E_k=ke²/2r$; $E_p=-ke²/r$, so $E=E_k+E_p=-ke²/2r$.</span><span class="zh">库仑力提供轨道：$ke²/r²=mv²/r$ → $E_k=ke²/2r$；$E_p=-ke²/r$，故 $E=-ke²/2r$。</span></li><li><span class="en">Bohr quantises $mvr=nh/2π$; substituting $r\propto n²$ into $E\propto-1/r$ gives $E_n=-13.6/n²$ eV for hydrogen.</span><span class="zh">玻尔量子化 $mvr=nh/2π$；$r\propto n²$ 代入 $E\propto-1/r$ 得氢原子 $E_n=-13.6/n²$ eV。</span></li><li><span class="en">Transition between levels: $hf=E_i-E_f$; with $hc=1240$ eV nm, $λ=\dfrac{1240}{\Delta E(\text{eV})}$ nm.</span><span class="zh">能级跃迁：$hf=E_i-E_f$；用 $hc=1240$ eV nm，$λ=\dfrac{1240}{\Delta E(\text{eV})}$ nm。</span></li><li><span class="en">Scattering: head-on kinetic energy becomes Coulomb PE, $E_k=k(2e)(Ze)/r_{\min}$; nuclear radius $R=R_0A^{1/3}$, $R_0=1.2$ fm.</span><span class="zh">散射：对心动能变为电势能 $E_k=k(2e)(Ze)/r_{\min}$；核半径 $R=R_0A^{1/3}$，$R_0=1.2$ fm。</span></li></ol></div>
+        <div class="mini"><h4><span class="en">Using the formulas &amp; avoiding slips</span><span class="zh">公式用法与易错点</span></h4><ul><li><span class="en">$E_n=-13.6/n²$ applies to hydrogen (one electron); for He⁺ etc. it is $-13.6Z²/n²$. Multi-electron atoms need other models.</span><span class="zh">$E_n=-13.6/n²$ 只用于氢（单电子）；He⁺ 等为 $-13.6Z²/n²$。多电子原子需其他模型。</span></li><li><span class="en">$n_i>n_f$ emits a photon; $n_i<n_f$ absorbs. Larger jump → larger $ΔE$ → shorter $λ$.</span><span class="zh">$n_i>n_f$ 放出光子；$n_i<n_f$ 吸收。跃迁越大 → $ΔE$ 越大 → $λ$ 越短。</span></li><li><span class="en">Line spectra: same wavelengths in emission (bright on dark) and absorption (dark on continuous) because the level gaps are identical.</span><span class="zh">线状谱：发射（暗底亮线）与吸收（连续背景暗线）波长相同，因能级差相同。</span></li><li><span class="en">Use $A$ = nucleon number in $R=R_0A^{1/3}$; 1 fm $=10^{-15}$ m; convert eV ⇄ J with $1.60\times10^{-19}$.</span><span class="zh">$R=R_0A^{1/3}$ 中 $A$ 是核子数；1 fm $=10^{-15}$ m；eV⇄J 用 $1.60\times10^{-19}$。</span></li></ul></div>
+      </div>
+      <div class="eq"><span>$$E_n=-\frac{13.6}{n^2}\ \text{eV},\quad hf=E_i-E_f=\frac{hc}{\lambda},\quad 1\ \text{eV}=1.60\times10^{-19}\ \text{J},\quad E_k=\frac{k(2e)(Ze)}{r_{\min}},\quad R=R_0A^{1/3}$$</span><span class="tag">derivation chain</span></div>
+      <p><span class="en">Two quick checks — cover the answer, solve, then compare.</span><span class="zh">两道即时自检——先遮住答案自己算，再对照。</span></p>
+      <div class="qlist"><div class="q"><div class="qhead"><span class="qno">C1</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">An electron in hydrogen drops from $n=5$ to $n=2$. Find the photon energy and wavelength.</span><span class="zh">氢原子电子从 $n=5$ 落到 $n=2$。求光子能量与波长。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$ΔE=13.6(1/4-1/25)=2.856$ eV; $λ=1240/2.856=434$ nm (blue-violet Hγ).</span><span class="zh">$ΔE=2.856$ eV；$λ=434$ nm（Hγ，蓝紫）。</span></p></div></details></div><div class="q"><div class="qhead"><span class="qno">C2</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A nucleus has $A=64$. Find its radius and the closest approach of a 6.0 MeV alpha particle to a nucleus with $Z=29$ (use $k(1e)^2=1.44$ MeV fm).</span><span class="zh">核 $A=64$，求半径；6.0 MeV 的 α 粒子对心射向 $Z=29$ 核的最近距离（$k(1e)^2=1.44$ MeV fm）。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$R=1.2(64)^{1/3}=4.8$ fm; $r_{\min}=2(29)(1.44)/6.0=13.9$ fm.</span><span class="zh">$R=4.8$ fm；$r_{\min}=13.9$ fm。</span></p></div></details></div></div>
+    </section>
+
+    <section class="card bookex" id="bookex">
+      <div class="k"><span class="en">Allum · Worked examples</span><span class="zh">教材例题</span></div>
+      <h2><span class="en">The book's own worked examples</span><span class="zh">书中例题原解</span></h2>
+      <p><span class="en">Selected five of the nine worked examples in <em>Physics for the IB Diploma</em> (Allum, 3rd ed.), kept in the book's order, data and method — a microwave photon in J and eV, the lowest hydrogen transition (ultraviolet), the closest approach of a $5.0$ MeV alpha to a gold nucleus, quantised angular momentum, and the Bohr radius of the ground state.</span><span class="zh">《Physics for the IB Diploma》（Allum，第 3 版）本节 9 道例题中精选 5 道，保留原书顺序、数据与解法——微波光子的焦耳与电子伏、氢原子最低跃迁（紫外）、$5.0$ MeV α 粒子与金核的最近距离、角动量量子化、以及基态玻尔半径。</span></p>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example E1.3</span><span class="bexpage">p. 519</span></div>
+        <div class="bexq">
+          <p><span class="en">Calculate the energy carried by one photon of microwaves of wavelength $10$ cm (as might be used in a mobile phone): <b>a</b> in J <b>b</b> in eV.</span><span class="zh">计算波长 $10$ cm 的微波（如手机所用）一个光子携带的能量：<b>a</b> 以 J 计；<b>b</b> 以 eV 计。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $E=\dfrac{hc}{\lambda}=\dfrac{((6.63\times10^{-34})\times(3.00\times10^8))}{0.10}$</p>
+          <p>$=2.0\times10^{-24}$ J</p>
+          <p><span class="en">(1.989 × 10⁻²⁴ seen on calculator display)</span><span class="zh">（计算器显示 1.989×10⁻²⁴）</span></p>
+          <p><span class="part">b</span> $\dfrac{(1.989\times10^{-24})}{(1.60\times10^{-19})}=1.3\times10^{-5}$ eV</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">$E=hc/\lambda$ with $\lambda$ in metres ($10$ cm $=0.10$ m). A microwave photon carries $\sim10^{-5}$ eV — far below visible ($\sim2$ eV) and far too little to ionise or excite atoms, which is why microwaves are non-ionising.</span><span class="zh">$E=hc/\lambda$，$\lambda$ 用米（$10$ cm $=0.10$ m）。微波光子仅约 $10^{-5}$ eV——远低于可见光（约 $2$ eV），不足以电离或激发原子，所以微波是非电离辐射。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example E1.4</span><span class="bexpage">p. 520</span></div>
+        <div class="bexq">
+          <p><span class="en"><b>a</b> Show that the frequency of a photon emitted by a transition in the hydrogen atom between its two lowest energy levels is approximately $2\times10^{15}$ Hz. <b>b</b> State in which part of the electromagnetic spectrum this radiation occurs.</span><span class="zh"><b>a</b> 证明氢原子最低两个能级之间跃迁发出的光子频率约为 $2\times10^{15}$ Hz。<b>b</b> 指出该辐射属于电磁波谱的哪一波段。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> <span class="en">Consider Figure E1.12. The transition is from $-0.54\times10^{-18}$ J down to $-2.18\times10^{-18}$ J $=-1.64\times10^{-18}$ J</span><span class="zh">参看图 E1.12，跃迁从 $-0.54\times10^{-18}$ J 到 $-2.18\times10^{-18}$ J，差 $=-1.64\times10^{-18}$ J。</span></p>
+          <p>$E=hf$</p>
+          <p>$1.64\times10^{-18}=6.63\times10^{-34}\times f$</p>
+          <p>$f=2.5\times10^{15}$ Hz</p>
+          <p><span class="part">b</span> <span class="en">This frequency is in the ultraviolet part of the spectrum.</span><span class="zh">该频率位于光谱的紫外波段。</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">The book's hydrogen levels are $E_n=-2.18\times10^{-18}/n^2$ J, so the two lowest ($n=2,1$) differ by $2.18\times10^{-18}(1-1/4)=1.64\times10^{-18}$ J. $f=\Delta E/h=2.5\times10^{15}$ Hz (the "$\approx2\times10^{15}$ Hz" is a 1-s.f. check), which is UV since it is above $\sim7.5\times10^{14}$ Hz.</span><span class="zh">书中氢能级 $E_n=-2.18\times10^{-18}/n^2$ J，最低两能级（$n=2,1$）差 $2.18\times10^{-18}(1-1/4)=1.64\times10^{-18}$ J。$f=\Delta E/h=2.5\times10^{15}$ Hz（题目「约 $2\times10^{15}$ Hz」是一位有效数字核对），高于约 $7.5\times10^{14}$ Hz，属紫外。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example E1.5</span><span class="bexpage">p. 521</span></div>
+        <div class="bexq">
+          <p><span class="en">Determine the closest distance from a gold nucleus that is possible for an alpha particle with kinetic energy of $5.0$ MeV. Charge on alpha particle $=(2\times1.60\times10^{-19}$ C), charge on gold nucleus $=(79\times1.60\times10^{-19}$ C)</span><span class="zh">求动能 $5.0$ MeV 的 α 粒子与金核的最近距离。α 粒子电荷 $=(2\times1.60\times10^{-19}$ C)，金核电荷 $=(79\times1.60\times10^{-19}$ C)。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="en">Kinetic energy of alpha particle, $E_k=k\dfrac{q_\alpha q_{au}}{r}$</span><span class="zh">α 粒子动能 $E_k=k\dfrac{q_\alpha q_{au}}{r}$</span></p>
+          <p>$(5.0\times10^6)\times(1.60\times10^{-19})=\dfrac{(8.99\times10^9)\times(2\times1.60\times10^{-19})\times(79\times1.60\times10^{-19})}{r}$</p>
+          <p>$r=4.5\times10^{-14}$ m</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Head-on: all kinetic energy becomes electric potential energy at the turning point, $k q_\alpha q_{Au}/r=E_k$. Convert MeV to J with $1\ \text{MeV}=1.60\times10^{-13}$ J (the book writes $5.0\times10^6\times1.60\times10^{-19}$). $r=4.5\times10^{-14}$ m is an upper limit on the nucleus size — the real gold radius is about $0.7\times10^{-14}$ m.</span><span class="zh">正碰：到达折返点时动能全部转化为电势能 $k q_\alpha q_{Au}/r=E_k$。MeV → J 用 $1\ \text{MeV}=1.60\times10^{-13}$ J（书中写作 $5.0\times10^6\times1.60\times10^{-19}$）。$r=4.5\times10^{-14}$ m 只是核大小的上限——金核真实半径约 $0.7\times10^{-14}$ m。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example E1.8</span><span class="bexpage">p. 525</span></div>
+        <div class="bexq">
+          <p><span class="en">Calculate three possible values for the angular momentum of an electron in a hydrogen atom.</span><span class="zh">计算氢原子中电子角动量的三个可能值。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="en">Angular momentum, $L=\dfrac{nh}{2\pi}$</span><span class="zh">角动量 $L=\dfrac{nh}{2\pi}$</span></p>
+          <p><span class="en">For $n=1$, $L=1\times\dfrac{(6.63\times10^{-34})}{(2\times3.14)}=1.06\times10^{-34}$ kg m² s⁻¹</span><span class="zh">$n=1$，$L=1\times\dfrac{(6.63\times10^{-34})}{(2\times3.14)}=1.06\times10^{-34}$ kg m² s⁻¹</span></p>
+          <p><span class="en">For $n=2$, $L=2.11\times10^{-34}$ kg m² s⁻¹</span><span class="zh">$n=2$，$L=2.11\times10^{-34}$ kg m² s⁻¹</span></p>
+          <p><span class="en">For $n=3$, $L=3.17\times10^{-34}$ kg m² s⁻¹</span><span class="zh">$n=3$，$L=3.17\times10^{-34}$ kg m² s⁻¹</span></p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">Bohr's second postulate: $mvr=nh/2\pi$, so $L$ is quantised in units of $h/2\pi=\hbar\approx1.055\times10^{-34}$ J s. Multiply by $n=1,2,3$; the values are spaced equally — a signature of quantum rules rather than continuous classical orbits.</span><span class="zh">玻尔第二假设：$mvr=nh/2\pi$，$L$ 以 $h/2\pi=\hbar\approx1.055\times10^{-34}$ J s 为单位量子化。依次乘 $n=1,2,3$；各值等间隔——这是量子规则而非连续经典轨道的标志。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example E1.9</span><span class="bexpage">p. 526</span></div>
+        <div class="bexq">
+          <p><span class="en">Determine a value for the radius of the electron's orbit when the hydrogen atom is in its ground state ($n=1$).</span><span class="zh">求氢原子处于基态（$n=1$）时电子轨道半径。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p>$r=\dfrac{n^2h^2}{4\pi^2ke^2m}=\dfrac{(1^2\times(6.63\times10^{-34})^2)}{(4\times\pi^2\times(8.99\times10^9)\times(1.60\times10^{-19})^2\times(9.110\times10^{-31}))}$</p>
+          <p>$=5.3\times10^{-11}$ m</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">This comes from combining $mv^2/r=ke^2/r^2$ with $mvr=nh/2\pi$: $r=n^2h^2/(4\pi^2ke^2m)$. Put every quantity in SI units ($k=8.99\times10^9$ N m² C⁻², $m=9.110\times10^{-31}$ kg) — the answer $5.3\times10^{-11}$ m is the Bohr radius, about $10^5$ times larger than the nucleus ($\sim10^{-15}$ m).</span><span class="zh">由 $mv^2/r=ke^2/r^2$ 与 $mvr=nh/2\pi$ 联立得 $r=n^2h^2/(4\pi^2ke^2m)$。全部用国际单位（$k=8.99\times10^9$ N m² C⁻²，$m=9.110\times10^{-31}$ kg），得 $5.3\times10^{-11}$ m，即玻尔半径，比原子核（约 $10^{-15}$ m）大约 $10^5$ 倍。</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="exam">
+      <div class="k"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></div>
+      <h2><span class="en">Atomic-structure mark-scheme habits</span><span class="zh">原子结构题得分习惯</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Do</span><span class="zh">应该</span></h4><ol>
+          <li class="en">Use $\Delta E=13.6\left(\dfrac{1}{n_f^2}-\dfrac{1}{n_i^2}\right)$ eV with $n_i&gt;n_f$; then $\lambda=1240/\Delta E$ nm.</li>
+          <li class="en">Convert eV → J ($\times1.60\times10^{-19}$) before dividing by $h$ for frequency.</li>
+          <li class="en">State that photon energy equals the energy-level difference.</li>
+          <li class="en">For closest approach, equate $E_k$ to electric potential energy: $E_k=k(2e)(Ze)/r$.</li>
+          <li class="en">Use $R=R_0A^{1/3}$ with $A$ = nucleon number and $R_0=1.2$ fm.</li>
+        </ol>
+        <ol class="zh"><li>用 $\Delta E=13.6(\frac{1}{n_f^2}-\frac{1}{n_i^2})$ eV（$n_i&gt;n_f$），再 $\lambda=1240/\Delta E$ nm。</li><li>求频率前 eV → J（$\times1.60\times10^{-19}$）。</li><li>写明光子能量等于能级差。</li><li>最近距离令 $E_k$ = 电势能 $k(2e)(Ze)/r$。</li><li>$R=R_0A^{1/3}$，$A$ 为核子数，$R_0=1.2$ fm。</li></ol></div>
+        <div class="mini"><h4><span class="en">Traps</span><span class="zh">陷阱</span></h4><ol>
+          <li class="en">Using $E_n=-13.6/n^2$ for an atom with more than one electron (works only for H; single-electron ions need $Z^2$).</li>
+          <li class="en">Forgetting energy levels are <em>negative</em>; a transition upward needs absorption.</li>
+          <li class="en">Using $n_i&lt;n_f$ and getting negative $\Delta E$ (swap them).</li>
+          <li class="en">Mixing nm and m in $c=f\lambda$.</li>
+          <li class="en">Thinking line spectra come from electron orbits continuously spiralling (Bohr forbids that).</li>
+          <li class="en">Using $A$ = proton number in nuclear radius.</li>
+        </ol>
+        <ol class="zh"><li>多电子原子也用 $E_n=-13.6/n^2$（仅 H 适用；单电子离子需 $Z^2$）。</li><li>忘记能级为<em>负</em>；向上跃迁需吸收能量。</li><li>$n_i&lt;n_f$ 得负 $\Delta E$（应交换）。</li><li>$c=f\lambda$ 中 nm 与 m 混用。</li><li>以为线状谱是电子连续螺旋下落（玻尔禁止）。</li><li>核半径中把 $A$ 写成质子数。</li></ol></div>
+      </div>
+      <div class="eq"><span>$$E_n=-\frac{13.6}{n^2}\text{ eV},\quad hf=E_2-E_1=\frac{hc}{\lambda},\quad hc\approx1240\text{ eV nm},\quad R=R_0A^{1/3},\quad E_k=k\frac{(2e)(Ze)}{r_{\min}}$$</span><span class="tag">formula bank</span></div>
+    </section>
+
+    <section class="card" id="practice">
+      <div class="k"><span class="en">Practice</span><span class="zh">仿真练习</span></div>
+      <h2><span class="en">Six exam-style questions with full solutions</span><span class="zh">六道仿真题（含完整解答与评分点）</span></h2>
+      <div class="qlist">
+        <div class="q"><div class="qhead"><span class="qno">Q1</span><span class="qtag">MCQ · 1 mark</span><span class="qtag ao">AO1</span></div>
+          <div class="qtext"><p class="en">An electron in a hydrogen atom moves from the $n=3$ level to the $n=2$ level. What is the wavelength of the emitted photon?</p><p class="zh">氢原子中电子从 $n=3$ 能级跃迁到 $n=2$ 能级，放出的光子波长是多少？</p>
+          <ul class="choices"><li><b>A</b> 486 nm</li><li><b>B</b> 656 nm</li><li><b>C</b> 122 nm</li><li><b>D</b> 1875 nm</li></ul></div>
+          <details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans B</span></p><p class="en">$\Delta E=13.6(1/2^2-1/3^2)=1.89$ eV; $\lambda=1240/1.89=656$ nm (red Hα).</p><p class="zh">$\Delta E=1.89$ eV；$\lambda=1240/1.89=656$ nm。</p></div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q2</span><span class="qtag">Transitions · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">For the hydrogen atom, calculate (a) the energy required to excite an electron from the ground state to $n=2$, (b) the wavelength of the photon that would be absorbed, (c) the ionisation energy of hydrogen in joules.</p><p class="zh">对氢原子，求 (a) 电子从基态激发到 $n=2$ 所需能量；(b) 被吸收光子的波长；(c) 氢的电离能（J）。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $\Delta E=13.6(1-1/4)=10.2$ eV [1].</p>
+            <p class="en">(b) $\lambda=1240/10.2=121.6$ nm ≈ 122 nm (ultraviolet) [1–2].</p>
+            <p class="en">(c) $13.6\times1.60\times10^{-19}=2.18\times10^{-18}$ J [1].</p>
+            <p class="zh">(a) $\Delta E=10.2$ eV；(b) $\lambda=122$ nm（紫外）；(c) $E=2.18\times10^{-18}$ J。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q3</span><span class="qtag">Photon frequency · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">A hydrogen atom makes a transition from $n=4$ to $n=2$. Calculate (a) the photon energy in eV, (b) its wavelength in nm, (c) its frequency in Hz. ($h=6.63\times10^{-34}$ J s)</p><p class="zh">氢原子从 $n=4$ 跃迁到 $n=2$。求 (a) 光子能量（eV）；(b) 波长（nm）；(c) 频率（Hz）。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $\Delta E=13.6(1/4-1/16)=2.55$ eV [1–2].</p>
+            <p class="en">(b) $\lambda=1240/2.55=486$ nm [1].</p>
+            <p class="en">(c) $f=\Delta E/h=(2.55\times1.60\times10^{-19})/(6.63\times10^{-34})=6.15\times10^{14}$ Hz [1].</p>
+            <p class="zh">(a) $\Delta E=2.55$ eV；(b) $\lambda=486$ nm；(c) $f=6.15\times10^{14}$ Hz。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q4</span><span class="qtag">Closest approach · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">Alpha particles of kinetic energy 7.7 MeV are fired head-on at gold nuclei ($Z=79$). Take $k(1e)^2=1.44$ MeV fm. (a) Calculate the distance of closest approach. (b) Compare it with the gold nuclear radius $R=1.2(197)^{1/3}$ fm and comment on what this shows.</p><p class="zh">动能 7.7 MeV 的 α 粒子对心射向金核（$Z=79$）。取 $k(1e)^2=1.44$ MeV fm。(a) 求最近距离；(b) 与金核半径 $R=1.2(197)^{1/3}$ fm 比较，说明其含义。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $r_{\min}=k(2e)(Ze)/E_k=2(79)(1.44)/7.7=29.5$ fm [2–3].</p>
+            <p class="en">(b) $R=1.2(197)^{1/3}=7.0$ fm, so $r_{\min}\approx4.2R$; the alpha turns back before reaching the nucleus, so this experiment only sets an upper limit $R&lt;30$ fm; the nucleus is much smaller than the atom [1–2].</p>
+            <p class="zh">(a) $r_{\min}=29.5$ fm；(b) $R=7.0$ fm，$r_{\min}\approx4.2R$；α 在到达核前就折返，实验只给出上限 $R&lt;30$ fm；核远小于原子。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q5</span><span class="qtag">Nuclear radius · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext"><p class="en">The nucleon number of a uranium nucleus is 238. Taking $R_0=1.20\times10^{-15}$ m, calculate (a) its nuclear radius, (b) the ratio of the radius of a uranium nucleus to that of a helium nucleus ($A=4$). (c) Explain why nuclear density is roughly independent of $A$.</p><p class="zh">铀核核子数 238，$R_0=1.20\times10^{-15}$ m。求 (a) 核半径；(b) 铀核与氦核（$A=4$）半径之比；(c) 解释为什么核密度与 $A$ 大致无关。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">(a) $R=R_0A^{1/3}=1.20\times10^{-15}\times238^{1/3}=7.44\times10^{-15}$ m ≈ 7.4 fm [1–2].</p>
+            <p class="en">(b) Ratio $=(238/4)^{1/3}=(59.5)^{1/3}=3.9$ [1].</p>
+            <p class="en">(c) $V\propto R^3\propto A$, while mass $\propto A$, so $\rho=M/V$ is the same for all nuclei (nuclear matter behaves as incompressible) [1].</p>
+            <p class="zh">(a) $R=7.44\times10^{-15}$ m；(b) 比值 $=(238/4)^{1/3}=3.9$；(c) $V\propto R^3\propto A$，质量 $\propto A$，故 $\rho=M/V$ 对所有核相同。</p>
+          </div></details></div>
+        <div class="q"><div class="qhead"><span class="qno">Q6</span><span class="qtag">Explain · 4 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext"><p class="en">Explain why hydrogen has a line emission spectrum rather than a continuous one, and why the absorption spectrum of hydrogen shows dark lines at exactly the same wavelengths as its emission lines.</p><p class="zh">解释为什么氢产生线状发射谱而不是连续谱，以及为什么氢的吸收谱暗线与发射谱亮线恰好在相同波长处。</p></div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary><div class="solbody">
+            <p class="en">Electrons in hydrogen can occupy only discrete energy levels (Bohr orbits) [1]. When an electron drops from a higher to a lower level, it emits a photon with energy equal to the level difference $hf=E_2-E_1$; only those discrete energies are possible, so the spectrum is a set of sharp lines, not continuous [1–2].</p>
+            <p class="en">When white light passes through cool hydrogen, an electron absorbs a photon only if its energy matches a gap between occupied levels; these resonant absorptions remove the same wavelengths that would be emitted by downward transitions, producing dark lines at the same wavelengths [1].</p>
+            <p class="zh">氢电子只能处于分立能级（玻尔轨道）。电子由高能级落至低能级时放出能量等于能级差 $hf=E_2-E_1$ 的光子；只有那些分立能量可能，所以是尖锐线状谱而非连续谱。白光穿过冷氢气时，电子只有在光子能量恰等于能级间隔时才吸收；这些共振吸收去掉的波长正与向下跃迁发射的相同，所以暗线出现在同一波长。</p>
+          </div></details></div>
+      </div>
+    </section>
+
+    <section class="card" id="pastpapers">
+      <div class="k"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></div>
+      <h2><span class="en">Real IB questions on atomic structure</span><span class="zh">原子结构真题</span></h2>
+      <p class="en">New-syllabus questions from the 2025–2026 papers. Click a row to preview the original question-paper PDF right here (full-screen viewer, with a new-tab link inside).</p>
+      <p class="zh">取自 2025–2026 新大纲试卷，点击任意一行即在页面内全屏预览原卷 PDF（查看器右上角也可新标签打开）。</p>
+      <div class="pplist"><a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q32</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">32. The diagram shows three energy levels of an atom. E2 E1 E0 The photons emitted in transitions between these levels have energies of e1, e2 and…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q33</span><span class="mk">1 mark</span><span class="ans">Ans D</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">33. An electron inside a hydrogen-like atom absorbs a photon of energy 54 eV to make a transition from the n = 1 to the n = 2 state. The energy…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A HL TZ3 · Q34</span><span class="mk">1 mark</span><span class="ans">Ans D</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">34. For which of the following atoms would the Bohr model apply, if one electron was removed from the atom? A. 11 22Na B. 3 5Li C. 92 235U D. 2 4He…</span></a>
+<a class="pp" href="../papers/2025-11_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P1A HL TZ1 · Q33</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">33. Some energy levels for a hydrogen atom are shown. diagram not to scale n = 3 n = 2 X Y n = 1 What is energy absorbed in transition X energy…</span></a>
+<a class="pp" href="../papers/2025-11_P2_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P2 HL TZ3 · Q1</span><span class="mk">4 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">1. The diagram shows the three lowest energy levels of the hydrogen atom. The energy of each level is indicated. diagram not to scale −1.51 eV −3.40…</span></a>
+<a class="pp" href="../papers/2026-05_P2_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P2 HL TZ1 · Q3</span><span class="mk">5 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">3. (a) Explain, with reference to energy levels, the formation of the absorption spectrum of a gas. [3] The diagram shows some of the energy levels…</span></a></div>
+      <p class="pastnote"><span class="en">Tip: an "energy level diagram" question usually wants a wavelength, frequency or series name — write the energy difference first, then convert once.</span><span class="zh">提示：能级图题通常要波长、频率或线系名——先写能级差，再一步换算。</span></p>
+    </section>
+
+    <nav class="pagenav" id="pagenav"><!-- PAGENAV:START -->
+<a class="pv" href="d4-induction.html"><small>← Previous · 上一节</small><span class="en">§D.4 Induction</span><span class="zh">§D.4 电磁感应</span></a>
+<a class="pv home" href="../index.html">Contents · 目录</a>
+<a class="pv next" href="e2-quantum-physics.html"><small>Next · 下一节 →</small><span class="en">§E.2 Quantum physics</span><span class="zh">§E.2 量子物理</span></a>
+<!-- PAGENAV:END --></nav>
+  </main>
+</div>
+
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../assets/ibphys.js"></script>
+<script>
+IBPInitTopic();
+
+/* ===== LAB 1 · Hydrogen energy ladder ===== */
+(function(){
+  var cv=document.getElementById('cv1'), $=function(id){return document.getElementById(id)};
+  var niEl=$('l1ni'), nfEl=$('l1nf'), preEl=$('l1pre');
+  var W=820, H=420;
+  function toRGB(wl){
+    var r=0,g=0,b=0;
+    if(wl<380||wl>750) return null;
+    if(wl<440){r=-(wl-440)/60; b=1;}
+    else if(wl<490){g=(wl-440)/50; b=1;}
+    else if(wl<510){g=1; b=-(wl-510)/20;}
+    else if(wl<580){r=(wl-510)/70; g=1;}
+    else if(wl<645){r=1; g=-(wl-645)/65;}
+    else {r=1; g=0;}
+    function f(x){return Math.round(255*Math.max(0,Math.min(1,x)));}
+    return 'rgb('+f(r)+','+f(g)+','+f(b)+')';
+  }
+  function P(){return {ni:+niEl.value, nf:+nfEl.value};}
+  function calc(){
+    var p=P(), ni=Math.max(p.ni, p.nf+1), nf=p.nf;
+    var Eni=-13.6/(ni*ni), Enf=-13.6/(nf*nf), dE=Enf-Eni;
+    var f=dE*1.602e-19/6.626e-34, lam=1240/dE;
+    return {p:p, ni:ni, nf:nf, Eni:Eni, Enf:Enf, dE:dE, f:f, lam:lam};
+  }
+  function series(nf){ return nf===1?['Lyman','ultraviolet','紫外']:nf===2?['Balmer','visible','可见光']:nf===3?['Paschen','infrared','红外']:['higher series','infrared','红外']; }
+  function update(){
+    var q=calc(), p=q.p;
+    // enforce ni > nf by adjusting
+    if(p.ni<=p.nf){ nfEl.value=Math.max(1,p.ni-1); q=calc(); }
+    $('l1niv').textContent=q.ni; $('l1nfv').textContent=q.nf;
+    $('l1dE').innerHTML=q.dE.toFixed(2)+' <small>eV</small>';
+    $('l1rf').innerHTML=q.f.toExponential(2).replace('e+','×10')+' <small>Hz</small>';
+    $('l1rlam').innerHTML=(q.lam>=1000?q.lam.toFixed(0):q.lam.toFixed(1))+' <small>nm</small>';
+    $('l1rEi').innerHTML=q.Eni.toFixed(2).replace('-','−')+' <small>eV</small>';
+    $('b1lam').textContent='λ = '+(q.lam>=1000?q.lam.toFixed(0):q.lam.toFixed(1))+' nm';
+    var s=series(q.nf);
+    $('b1ser').textContent=IBP.t(s[0]+' · '+s[1], s[0]+' · '+s[2]);
+    $('b1ser').className='badge '+(toRGB(q.lam)?'green':'amber');
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc();
+    var x0=90, x1=520, yBase=352, yTop=56;
+    function Y(E){ var frac=(E+13.6)/13.6; return yBase - frac*(yBase-yTop); }
+    // levels n=1..6 + continuum
+    for(var n=1;n<=7;n++){
+      var E=-13.6/(n*n), y=Y(E), isSel=(n===q.ni||n===q.nf);
+      c.strokeStyle=isSel?'#fbbf24':'rgba(148,163,184,.45)'; c.lineWidth=isSel?3:1.6;
+      c.beginPath(); c.moveTo(x0,y); c.lineTo(x1,y); c.stroke();
+      if(n<=4){
+        c.fillStyle=isSel?'#fde68a':'#94a3b8'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+        c.fillText('n='+n, x0-10, y);
+      }
+      if(n<=3){
+        c.textAlign='left'; c.fillStyle=isSel?'#fde68a':'#64748b'; c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+        c.fillText(E.toFixed(2)+(n===1?' eV':''), x1+10, y);
+      }
+    }
+    // continuum line
+    c.strokeStyle='rgba(251,113,133,.5)'; c.setLineDash([6,5]); c.lineWidth=1.4; c.beginPath(); c.moveTo(x0,Y(0)); c.lineTo(x1,Y(0)); c.stroke(); c.setLineDash([]);
+    IBP.label(c, 'E = 0  (ionised)', x1+10, Y(0), {color:'#fda4af',size:11});
+    // transition arrow
+    var yI=Y(q.Eni), yF=Y(q.Enf), xa=330;
+    c.strokeStyle='#38bdf8'; c.lineWidth=3; c.beginPath(); c.moveTo(xa,yI); c.lineTo(xa,yF); c.stroke();
+    IBP.arrow(c, xa,yF+10, xa,yF, '#38bdf8', 3, 10);
+    IBP.label(c, 'n='+q.ni+' → n='+q.nf, xa+14, (yI+yF)/2, {color:'#7dd3fc',size:12,weight:700});
+    // electron on upper level
+    c.fillStyle='#fbbf24'; c.beginPath(); c.arc(xa,yI,7,0,6.3); c.fill();
+    c.strokeStyle='#92400e'; c.lineWidth=2; c.stroke();
+    // right: emitted photon & spectrum
+    var cw=toRGB(q.lam);
+    var px=610, py=150;
+    // wave squiggle coloured
+    c.strokeStyle=cw||'#cbd5e1'; c.lineWidth=3; c.beginPath();
+    for(var i=0;i<=60;i++){
+      var u=i/60, xx=px+u*150, yy=py+Math.sin(u*Math.PI*2*(4+q.lam/220))*12;
+      if(i===0) c.moveTo(xx,yy); else c.lineTo(xx,yy);
+    }
+    c.stroke();
+    IBP.label(c, IBP.t('emitted photon','放出光子'), px+75, py-30, {color:'#fde68a',size:12,align:'center'});
+    IBP.label(c, 'hf = ΔE = '+q.dE.toFixed(2)+' eV', px+75, py+34, {color:'#e2e8f0',size:12,align:'center'});
+    // spectrum strip 380-750 nm
+    var sx0=580, sx1=764, sy=258, sh=46;
+    for(var px2=0;px2<sx1-sx0;px2++){
+      var wl=380+px2/(sx1-sx0)*(750-380), cc=toRGB(wl);
+      c.fillStyle=cc||'#334155'; c.fillRect(sx0+px2,sy,1,sh);
+    }
+    c.strokeStyle='rgba(226,232,240,.5)'; c.lineWidth=1.4; c.strokeRect(sx0,sy,sx1-sx0,sh);
+    IBP.label(c, IBP.t('visible spectrum','可见光谱')+'  380–750 nm', sx0, sy-18, {color:'#94a3b8',size:11});
+    if(q.lam>=380 && q.lam<=750){
+      var mx=sx0+(q.lam-380)/370*(sx1-sx0);
+      c.strokeStyle='#fff'; c.lineWidth=2; c.beginPath(); c.moveTo(mx,sy-6); c.lineTo(mx,sy+sh+6); c.stroke();
+      IBP.label(c, q.lam.toFixed(0)+' nm', Math.min(sx1-10,Math.max(sx0+10,mx)), sy+sh+22, {color:'#fde68a',size:11.5,align:'center'});
+    } else {
+      IBP.label(c, q.lam<380?IBP.t('λ < 380 nm — outside visible (UV)','λ < 380 nm——可见之外（紫外）'):IBP.t('λ > 750 nm — outside visible (IR)','λ > 750 nm——可见之外（红外）'), sx0, sy+sh+22, {color:'#fda4af',size:11.5});
+    }
+    // wavelength readout
+    IBP.label(c, 'λ = '+(q.lam>=1000?q.lam.toFixed(0):q.lam.toFixed(1))+' nm', px+75, py+62, {color:'#fde68a',size:13,weight:700,align:'center'});
+    // left bottom
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('E_n = −13.6/n² eV    ΔE = E_nf − E_ni    λ = hc/ΔE', 56, H-20);
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  [niEl,nfEl].forEach(function(el){el.addEventListener('input',function(){update(); redraw();});});
+  preEl.addEventListener('change',function(){var v=preEl.value.split(','); niEl.value=v[0]; nfEl.value=v[1]; update(); redraw();});
+  IBP.onLang(function(){update(); redraw();});
+  update(); redraw();
+})();
+
+/* ===== LAB 2 · Alpha scattering ===== */
+(function(){
+  var cv=document.getElementById('cv2'), $=function(id){return document.getElementById(id)};
+  var elEl=$('l2el'), EEl=$('l2E');
+  var W=820, H=430;
+  function P(){var v=elEl.value.split(','); return {Z:+v[0], A:+v[1], E:+EEl.value};}
+  function calc(){
+    var p=P(), D=2*p.Z*1.44/p.E, R=1.2*Math.cbrt(p.A);
+    var bmax=200, frac=Math.min(1, Math.pow(D/2/bmax,2)); // fraction theta>90 (approx for uniform beam)
+    return {p:p, D:D, R:R, frac:frac};
+  }
+  function update(){
+    var q=calc(), p=q.p;
+    $('l2Ev').textContent=p.E.toFixed(1);
+    $('l2rD').innerHTML=q.D.toFixed(1)+' <small>fm</small>';
+    $('l2rR').innerHTML=q.R.toFixed(1)+' <small>fm</small>';
+    $('l2ratio').textContent=(q.D/q.R).toFixed(1);
+    $('l2rfrac').textContent=(q.frac*100).toFixed(q.frac<0.01?3:2)+'%';
+    $('b2D').textContent='D = '+q.D.toFixed(1)+' fm';
+    $('b2big').textContent=(q.frac*100).toFixed(2)+'% large angle';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc(), p=q.p, cx=410, cy=218, scale=1.02; // px per fm
+    // nucleus
+    var rpx=Math.max(5,q.R*scale);
+    var ng=c.createRadialGradient(cx-2,cy-2,1,cx,cy,rpx);
+    ng.addColorStop(0,'#fca5a5'); ng.addColorStop(0.5,'#dc2626'); ng.addColorStop(1,'#7f1d1d');
+    c.fillStyle=ng; c.beginPath(); c.arc(cx,cy,rpx,0,6.3); c.fill();
+    c.strokeStyle='rgba(254,202,202,.6)'; c.lineWidth=1.2; c.stroke();
+    // glow
+    c.fillStyle='rgba(239,68,68,.10)'; c.beginPath(); c.arc(cx,cy,rpx*2.4,0,6.3); c.fill();
+    IBP.label(c, 'nucleus  R = '+q.R.toFixed(1)+' fm', cx, cy-rpx-22, {color:'#fecaca',size:11.5,align:'center'});
+    // beam lines with different impact parameters
+    var bs=[-160,-130,-105,-84,-66,-50,-36,-24,-14,-7,0,7,14,24,36,50,66,84,105,130,160];
+    for(var i=0;i<bs.length;i++){
+      var b=bs[i], by=cy+b*scale, th;
+      if(Math.abs(b)<0.05) th=Math.PI; else th=2*Math.atan(q.D/(2*Math.abs(b)));
+      var deg=th*180/Math.PI;
+      var big=deg>90;
+      var col=big?'#fb7185':(deg>15?'#fbbf24':'rgba(52,211,153,.85)');
+      c.strokeStyle=col; c.lineWidth=big?2.2:1.5;
+      var turnX=cx-4;
+      // incoming from left edge to near nucleus
+      c.beginPath(); c.moveTo(40,by); c.lineTo(turnX,by); c.stroke();
+      // outgoing: if b=0 bounce straight back left
+      if(Math.abs(b)<0.05){
+        c.beginPath(); c.moveTo(turnX,by); c.lineTo(92,by+6); c.stroke();
+        IBP.arrow(c, 112,by+4, 62,by+5.5, col, 1.8, 7);
+      } else {
+        var sign=b>0?1:-1; // below nucleus deflects further down
+        var ang=sign*th; // screen y positive down
+        var L2=150;
+        var ex=turnX+L2*Math.cos(ang), ey=by+L2*Math.sin(ang);
+        c.beginPath(); c.moveTo(turnX,by); c.quadraticCurveTo(cx-3,by+sign*Math.min(18,Math.abs(by-cy)*0.15), ex,ey); c.stroke();
+        // arrow at end
+        var ux=Math.cos(ang), uy=Math.sin(ang);
+        IBP.arrow(c, ex-ux*12, ey-uy*12, ex, ey, col, 1.6, 6);
+      }
+    }
+    // incidence label
+    IBP.label(c, IBP.t('alpha beam  (E_k = ','α 粒子束（E_k = ')+p.E.toFixed(1)+' MeV)', 46, 52, {color:'#cbd5e1',size:12});
+    // D scale bracket
+    var dx=cx+110;
+    c.strokeStyle='rgba(251,191,36,.7)'; c.lineWidth=1.4;
+    c.beginPath(); c.moveTo(dx,cy-q.D*scale); c.lineTo(dx,cy); c.moveTo(dx-5,cy-q.D*scale); c.lineTo(dx+5,cy-q.D*scale); c.stroke();
+    IBP.label(c, 'D = '+q.D.toFixed(1)+' fm', dx+8, cy-q.D*scale/2, {color:'#fde68a',size:11.5});
+    IBP.label(c, IBP.t('green: barely deflected   amber: moderate   red: > 90°','绿：几乎不偏  琥珀：中等偏转  红：> 90°'), 46, H-40, {color:'#94a3b8',size:11.5});
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  [elEl].forEach(function(el){el.addEventListener('change',function(){update(); redraw();});});
+  EEl.addEventListener('input',function(){update(); redraw();});
+  IBP.onLang(function(){update(); redraw();});
+  update(); redraw();
+})();
+
+/* LAB 3 · Closest approach of an alpha particle to a nucleus */
+(function(){
+  var cv=document.getElementById('cv3'), $=function(id){return document.getElementById(id)};
+  var kEl=$('l3K'), zEl=$('l3Z'), W=820, H=455;
+  var KCONST=8.99e9, E=1.60e-19;
+  function sim(KMeV, Z, A){
+    var Ek=KMeV*1e6*E; // J
+    var rmin=KCONST*2*Z*E*E/Ek; // m
+    var R=1.2e-15*Math.pow(A,1/3);
+    return {K:KMeV, Z:Z, A:A, Ek:Ek, rmin:rmin, R:R};
+  }
+  var AMAP={79:197,29:63,13:27};
+  function atomZ(Z){ return {79:'Au',29:'Cu',13:'Al'}[Z]||('Z='+Z); }
+  function update(){
+    var Z=+zEl.value, A=AMAP[Z]||Math.round(2.2*Z+ Math.max(0,Z-20)*0.6);
+    var q=sim(+kEl.value, Z, A);
+    $('l3Kv').textContent=(+kEl.value).toFixed(1);
+    $('l3Zv').textContent=Z;
+    $('l3rr').innerHTML=(q.rmin*1e15).toFixed(1)+' <small>fm</small>';
+    $('l3rR').innerHTML=(q.R*1e15).toFixed(1)+' <small>fm</small>';
+    $('l3rrat').textContent=(q.rmin/q.R).toFixed(1)+'×';
+    $('l3rJ').innerHTML=(q.Ek).toExponential(1).replace('e-','×10⁻').replace('e+','×10')+' <small>J</small>';
+    $('b3r').textContent='r_min = '+(q.rmin*1e15).toFixed(1)+' fm';
+    $('b3z').textContent=atomZ(Z)+' Z = '+Z;
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var Z=+zEl.value, A=AMAP[Z]||Math.round(2.2*Z);
+    var q=sim(+kEl.value, Z, A);
+    var rminFm=q.rmin*1e15, RFm=q.R*1e15;
+    // ---------- left: approaching alpha ----------
+    var nx=196, ny=218;
+    var xmax=Math.max(120, Math.ceil(rminFm*1.35/20)*20);
+    function px(rfm){ return 30 + (rfm/xmax)*300; } // 30..330 px
+    // nucleus
+    var nr=Math.max(7, 54*RFm/xmax*1.6);
+    var ng=c.createRadialGradient(nx-nr*0.3,ny-nr*0.3,2,nx,ny,nr);
+    ng.addColorStop(0,'#fca5a5'); ng.addColorStop(.5,'#dc2626'); ng.addColorStop(1,'#7f1d1d');
+    c.fillStyle=ng; c.beginPath(); c.arc(nx,ny,nr,0,6.3); c.fill();
+    c.strokeStyle='rgba(254,202,202,.5)'; c.lineWidth=1.2; c.stroke();
+    IBP.label(c, IBP.t('nucleus +Ze','原子核 +Ze'), nx+nr+8, ny+3, {align:'left', color:'#fca5a5', size:10.5});
+    // axis line from nucleus to left
+    c.strokeStyle='rgba(148,163,184,.35)'; c.lineWidth=1; c.setLineDash([3,4]);
+    c.beginPath(); c.moveTo(nx,ny); c.lineTo(30,ny); c.stroke(); c.setLineDash([]);
+    // alpha position animation: moves in to rmin then back
+    var phase=st.phase;
+    var u=0.5-0.5*Math.cos(phase*1.6); // 0..1..0
+    var rpos=rminFm+(xmax*0.72-rminFm)*u;
+    var ax=px(rpos), ay=ny;
+    // trail
+    c.strokeStyle='rgba(125,211,252,.35)'; c.lineWidth=2;
+    c.beginPath(); c.moveTo(px(xmax*0.72), ny); c.lineTo(ax, ny); c.stroke();
+    // alpha particle (2p + 2n cluster)
+    c.fillStyle='#38bdf8'; c.beginPath(); c.arc(ax-3,ay-2,5,0,6.3); c.fill();
+    c.fillStyle='#7dd3fc'; c.beginPath(); c.arc(ax+3,ay+2,5,0,6.3); c.fill();
+    c.fillStyle='#fbbf24'; c.beginPath(); c.arc(ax-2,ay+3,4.2,0,6.3); c.fill();
+    c.fillStyle='#f472b6'; c.beginPath(); c.arc(ax+3,ay-3,4.2,0,6.3); c.fill();
+    IBP.label(c, 'α  (2e)', ax, ny-22, {align:'center', color:'#bae6fd', size:10.5});
+    // r_min marker
+    var rpx=px(rminFm);
+    c.strokeStyle='rgba(251,191,36,.7)'; c.lineWidth=1.2; c.setLineDash([3,3]);
+    c.beginPath(); c.moveTo(rpx, ny-36); c.lineTo(rpx, ny+36); c.stroke(); c.setLineDash([]);
+    IBP.label(c, 'r_min = '+rminFm.toFixed(1)+' fm', rpx+6, ny+44, {color:'#fde68a', size:10.5});
+    // distance arrow
+    IBP.arrow(c, nx, ny+28, ax, ny+28, 'rgba(148,163,184,.7)', 1.4, 6);
+    IBP.arrow(c, ax, ny+28, nx, ny+28, 'rgba(148,163,184,.7)', 1.4, 6);
+    IBP.label(c, IBP.t('head-on path','正碰路径'), 30, 54, {color:'#94a3b8', size:10.5});
+
+    // ---------- right: U(r) curve ----------
+    var gx=462, gy=66, gw=326, gh=290;
+    function UMeV(rfm){ // potential energy MeV at separation r fm
+      return KCONST*2*Z*E*E/(rfm*1e-15)/1e6/E;
+    }
+    var rmaxG=Math.max(80, Math.ceil(rminFm*1.6/20)*20);
+    var umax=Math.max(8, Math.ceil(UMeV(Math.max(10,rminG_min(rminFm)))/2)*2);
+    function rminG_min(rm){ return Math.max(8, Math.min(20, rm*0.45)); }
+    var uMin=UMeV(rminG_min(rminFm));
+    umax=Math.max(q.K*1.6, Math.ceil(uMin/2)*2+2);
+    function X(r){return gx+gw*r/rmaxG;} function Y(u){return gy+gh-gh*Math.min(1.05,u/umax);}
+    c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    for(var j=1;j<=4;j++){
+      c.strokeStyle='rgba(148,163,184,.12)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(gx,Y(j*umax/4)); c.lineTo(gx+gw,Y(j*umax/4)); c.stroke();
+      c.beginPath(); c.moveTo(X(j*rmaxG/4),gy); c.lineTo(X(j*rmaxG/4),gy+gh); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+      c.fillText((j*umax/4).toFixed(1), gx-6, Y(j*umax/4));
+      c.textAlign='center'; c.textBaseline='top';
+      c.fillText((j*rmaxG/4).toFixed(0), X(j*rmaxG/4), gy+gh+4);
+    }
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('U / MeV', gx+4, gy-6);
+    c.textAlign='right'; c.textBaseline='top'; c.fillText('r / fm', gx+gw, gy+gh+20);
+    // curve
+    c.strokeStyle='#38bdf8'; c.lineWidth=2.2; c.beginPath();
+    var r0=rminG_min(rminFm);
+    for(var r=r0; r<=rmaxG; r+=rmaxG/300){
+      var u=UMeV(r);
+      if(u>umax) continue;
+      if(r===r0) c.moveTo(X(r),Y(u)); else c.lineTo(X(r),Y(u));
+    }
+    c.stroke();
+    // E_k horizontal
+    c.strokeStyle='#fbbf24'; c.lineWidth=1.6; c.setLineDash([6,4]);
+    c.beginPath(); c.moveTo(gx,Y(q.K)); c.lineTo(gx+gw,Y(q.K)); c.stroke();
+    c.setLineDash([]);
+    IBP.label(c, 'E_k = '+q.K.toFixed(1)+' MeV', gx+gw-6, Y(q.K)-10, {align:'right', color:'#fde68a', size:10.5});
+    // r_min dot
+    var xr=X(rminFm), yr=Y(q.K);
+    c.fillStyle='#34d399'; c.beginPath(); c.arc(xr,yr,5,0,6.3); c.fill();
+    c.strokeStyle='rgba(15,23,42,.6)'; c.lineWidth=1.2; c.stroke();
+    c.strokeStyle='rgba(52,211,153,.5)'; c.setLineDash([3,4]); c.lineWidth=1.1;
+    c.beginPath(); c.moveTo(xr,yr); c.lineTo(xr,gy+gh); c.stroke(); c.setLineDash([]);
+    IBP.label(c, 'r_min', xr+6, yr-12, {color:'#6ee7b7', size:10.5});
+    // R nucleus marker
+    var xN=X(RFm);
+    c.fillStyle='rgba(248,113,113,.35)'; c.fillRect(gx, gy+gh-4, xN-gx, 4);
+    IBP.label(c, IBP.t('nucleus radius R','核半径 R'), gx+4, gy+gh-22, {color:'#fca5a5', size:9.5});
+  }
+  var st={phase:0};
+  var redraw=IBP.stage(cv,W,H,draw);
+  var last=0;
+  function tick(ts){
+    if(!last) last=ts;
+    var dt=Math.min((ts-last)/1000,0.05); last=ts;
+    st.phase+=dt; redraw();
+    requestAnimationFrame(tick);
+  }
+  function setZ(Z){ zEl.value=Z; update(); redraw(); }
+  $('l3au').addEventListener('click',function(){ setZ(79); });
+  $('l3cu').addEventListener('click',function(){ setZ(29); });
+  $('l3al').addEventListener('click',function(){ setZ(13); });
+  [kEl,zEl].forEach(function(el){ el.addEventListener('input',function(){ update(); redraw(); }); });
+  IBP.onLang(function(){ update(); redraw(); });
+  update(); redraw(); requestAnimationFrame(tick);
+})();
+
+/* LAB 4 · Required practical: nuclear radius R = R0 A^(1/3), gradient R0 */
+(function(){
+  var cv=document.getElementById('cv4'), $=function(id){return document.getElementById(id)};
+  var aEl=$('l4A'), W=820, H=455;
+  var R0=1.2; // fm
+  var MU=1.66e-27;
+  var runs=[];
+  function sim(A){
+    var a13=Math.pow(A,1/3);
+    var R=R0*a13; // fm
+    var vol=4/3*Math.PI*Math.pow(R*1e-15,3);
+    var rho=A*MU/vol;
+    return {A:A, a13:a13, R:R, rho:rho};
+  }
+  function fit(){
+    if(runs.length<2) return null;
+    var sxx=0, sxy=0;
+    runs.forEach(function(o){ sxx+=o.a13*o.a13; sxy+=o.a13*o.R; });
+    return sxx?sxy/sxx:null;
+  }
+  function update(){
+    var q=sim(+aEl.value), sl=fit();
+    $('l4Av').textContent=(+aEl.value);
+    $('l4rA13').textContent=q.a13.toFixed(2);
+    $('l4rR').innerHTML=q.R.toFixed(2)+' <small>fm</small>';
+    $('l4rsl').innerHTML=(sl?sl.toFixed(3)+' <small>fm</small>':'— ');
+    $('l4rrho').innerHTML='2.3×10¹⁷ <small>kg m⁻³</small>';
+    $('b4R').textContent='R = '+q.R.toFixed(2)+' fm';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=sim(+aEl.value), sl=fit();
+    // ---------- left: nucleus as packed nucleons ----------
+    var cx=150, cy=216;
+    var pr=Math.max(14, Math.min(92, 26*Math.pow(q.A/56,1/3)*1.25));
+    var glow=c.createRadialGradient(cx,cy,pr*0.4,cx,cy,pr*1.8);
+    glow.addColorStop(0,'rgba(248,113,113,.20)'); glow.addColorStop(1,'rgba(248,113,113,0)');
+    c.fillStyle=glow; c.beginPath(); c.arc(cx,cy,pr*1.8,0,6.3); c.fill();
+    // cluster of nucleons (deterministic packing)
+    var nDraw=Math.min(q.A, 70);
+    var placed=[];
+    for(var i=0;i<nDraw;i++){
+      // golden-angle spiral inside radius pr-6
+      var ang=i*2.39996, rr=(pr-7)*Math.sqrt((i+0.5)/nDraw);
+      var x=cx+rr*Math.cos(ang+st.phase*0.4), y=cy+rr*Math.sin(ang+st.phase*0.4);
+      var proton=(i%9)<4;
+      c.fillStyle=proton?'#ef4444':'#3b82f6';
+      c.beginPath(); c.arc(x,y,5.2,0,6.3); c.fill();
+      c.strokeStyle='rgba(15,23,42,.45)'; c.lineWidth=1; c.stroke();
+      placed.push([x,y]);
+    }
+    c.strokeStyle='rgba(226,232,240,.45)'; c.lineWidth=1.4;
+    c.beginPath(); c.arc(cx,cy,pr,0,6.3); c.stroke();
+    IBP.label(c, 'A = '+q.A+' '+IBP.t('nucleons','个核子'), cx, 58, {align:'center', color:'#e2e8f0', size:11.5});
+    IBP.label(c, 'R = '+q.R.toFixed(2)+' fm', cx, 362, {align:'center', color:'#fde68a', size:12.5, weight:700});
+    IBP.label(c, IBP.t('protons red · neutrons blue','质子红 · 中子蓝'), cx, 382, {align:'center', color:'#94a3b8', size:9.5});
+    // radius line
+    c.strokeStyle='rgba(226,232,240,.65)'; c.lineWidth=1.2; c.setLineDash([4,3]);
+    c.beginPath(); c.moveTo(cx,cy); c.lineTo(cx+pr*Math.cos(-0.5), cy+pr*Math.sin(-0.5)); c.stroke(); c.setLineDash([]);
+    IBP.label(c, 'R', cx+pr*Math.cos(-0.5)+8, cy+pr*Math.sin(-0.5)-8, {color:'#e2e8f0', size:11, weight:700});
+
+    // ---------- right: R vs A^(1/3) ----------
+    var gx=420, gy=66, gw=366, gh=292;
+    var xmax=6.4, ymax=8.2;
+    function X(x){return gx+gw*x/xmax;} function Y(y){return gy+gh-gh*y/ymax;}
+    c.strokeStyle='rgba(148,163,184,.55)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    for(var j=1;j<=4;j++){
+      c.strokeStyle='rgba(148,163,184,.13)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(gx,Y(j*ymax/4)); c.lineTo(gx+gw,Y(j*ymax/4)); c.stroke();
+      c.beginPath(); c.moveTo(X(j*xmax/4),gy); c.lineTo(X(j*xmax/4),gy+gh); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+      c.fillText((j*ymax/4).toFixed(1), gx-6, Y(j*ymax/4));
+      c.textAlign='center'; c.textBaseline='top';
+      c.fillText((j*xmax/4).toFixed(1), X(j*xmax/4), gy+gh+4);
+    }
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('R / fm', gx+4, gy-6);
+    c.textAlign='right'; c.textBaseline='top'; c.fillText('A^(1/3)', gx+gw, gy+gh+20);
+    if(sl){
+      var xe=Math.min(xmax, ymax/sl);
+      c.strokeStyle='rgba(251,191,36,.95)'; c.lineWidth=2.2;
+      c.beginPath(); c.moveTo(X(0),Y(0)); c.lineTo(X(xe),Y(sl*xe)); c.stroke();
+      c.fillStyle='#fde68a'; c.font='700 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+      c.fillText('gradient = '+sl.toFixed(2)+' fm = R₀', gx+10, gy+10);
+      c.fillStyle='#a7f3d0';
+      c.fillText('ρ = 3m_u/(4πR₀³) = 2.3×10¹⁷ kg m⁻³', gx+10, gy+27);
+    }
+    runs.forEach(function(o){
+      c.fillStyle='#38bdf8'; c.beginPath(); c.arc(X(o.a13),Y(o.R),4.3,0,6.3); c.fill();
+      c.strokeStyle='rgba(15,23,42,.65)'; c.lineWidth=1; c.stroke();
+    });
+    var lx=X(q.a13), ly=Y(q.R);
+    c.strokeStyle='rgba(255,255,255,.85)'; c.lineWidth=1.3;
+    c.beginPath(); c.moveTo(lx-7,ly); c.lineTo(lx+7,ly); c.moveTo(lx,ly-7); c.lineTo(lx,ly+7); c.stroke();
+  }
+  var st={phase:0};
+  var redraw=IBP.stage(cv,W,H,draw);
+  var last=0;
+  function tick(ts){
+    if(!last) last=ts;
+    var dt=Math.min((ts-last)/1000,0.05); last=ts;
+    st.phase+=dt; redraw();
+    requestAnimationFrame(tick);
+  }
+  function presets(){ return [4,12,27,56,197].map(function(A){ return sim(A); }); }
+  $('l4rec').addEventListener('click',function(){
+    var q=sim(+aEl.value);
+    if(!runs.some(function(o){return o.A===q.A;})) runs.push(q);
+    update(); redraw();
+  });
+  $('l4clear').addEventListener('click',function(){ runs=[]; update(); redraw(); });
+  $('l4au').addEventListener('click',function(){ aEl.value=197; update(); redraw(); });
+  aEl.addEventListener('input',function(){ update(); redraw(); });
+  IBP.onLang(function(){ update(); redraw(); });
+  runs=presets();
+  update(); redraw(); requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

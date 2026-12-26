@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="C">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>§C.3 Wave phenomena · 波的现象 | IB DP Physics · Visual Lab</title>
+<script>(function(){try{var l=localStorage.getItem('ibphys_lang_v1');if(l==='zh'||l==='en')document.documentElement.setAttribute('data-lang',l);}catch(e){}})();</script>
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/ibphys.css">
+</head>
+<body data-theme="C">
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../index.html">
+      <span class="logo">φ</span>
+      <span><span class="bname">IB DP Physics · Visual Lab</span><br><span class="bsub">Theme C · Wave behaviour</span></span>
+    </a>
+    <div class="crumb"><span class="sep">/</span><span>Theme C</span><span class="sep">/</span><b>§C.3</b><span class="en">Wave phenomena</span><span class="zh">波的现象</span></div>
+    <div class="spacer"></div>
+    <a class="backlink" href="../index.html">← <span class="en">Contents</span><span class="zh">目录</span></a>
+    <div class="langswitch" role="group" aria-label="Language">
+      <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang-btn="zh" aria-pressed="false">中文</button>
+    </div>
+  </div>
+</header>
+
+<div class="page">
+  <aside class="sidebar">
+    <div class="sidebox">
+      <div class="sidelabel"><span class="en">On this page</span><span class="zh">本页目录</span></div>
+      <a href="#wavefronts"><span class="en">1 · Wavefronts &amp; rays</span><span class="zh">1 · 波前与射线</span></a>
+      <a href="#refraction"><span class="en">2 · Refraction &amp; TIR</span><span class="zh">2 · 折射与全反射</span></a>
+      <a href="#diffraction"><span class="en">3 · Diffraction &amp; superposition</span><span class="zh">3 · 衍射与叠加</span></a>
+      <a href="#interference"><span class="en">4 · Interference &amp; gratings</span><span class="zh">4 · 干涉与光栅</span></a>
+      <a href="#lab1"><span class="en">Lab 1 · Refraction &amp; TIR</span><span class="zh">实验 1 · 折射与全反射</span></a>
+      <a href="#lab2"><span class="en">Lab 2 · Young's double slit</span><span class="zh">实验 2 · 杨氏双缝</span></a>
+      <a href="#lab3"><span class="en">Lab 3 · Diffraction grating</span><span class="zh">实验 3 · 衍射光栅</span></a>
+      <a href="#lab4"><span class="en">Lab 4 · Single-slit diffraction</span><span class="zh">实验 4 · 单缝衍射</span></a>
+      <a href="#derive"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></a>
+      <a href="#bookex"><span class="en">Book worked examples</span><span class="zh">教材例题精解</span></a>
+      <a href="#exam"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></a>
+      <a href="#practice"><span class="en">Practice questions</span><span class="zh">仿真练习</span></a>
+      <a href="#pastpapers"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></a>
+      <div class="sidefoot">
+        <span class="en">Book §C.3 · pp. 350–382<br>4 interactive labs · 7 exam-style questions</span>
+        <span class="zh">教材 §C.3 · 第 350–382 页<br>4 个互动实验 · 7 道仿真考题</span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="maincol">
+    <section class="thero">
+      <div class="kicker"><span class="chip acc">C.3</span><span class="chip">SL + HL</span><span class="en">One wave, five behaviours</span><span class="zh">一列波，五种行为</span></div>
+      <h1><span class="en">Wave phenomena</span><span class="zh">波的现象</span></h1>
+      <p class="tlead"><span class="en">At a boundary a wave reflects, refracts or is transmitted; through a gap it diffracts; when two waves meet they superpose and interfere. These five behaviours explain rainbows, optical fibres, CD colours and why soap bubbles shine.</span><span class="zh">波在边界处反射、折射或透射；穿过狭缝会衍射；两列波相遇则叠加与干涉。这五种行为解释了彩虹、光纤、CD 的彩色反光与肥皂泡的虹彩。</span></p>
+      <div class="tmeta">
+        <span><i></i><span class="en">Book pp. 350–382</span><span class="zh">教材 p.350–382</span></span>
+        <span><i></i><span class="en">4 labs</span><span class="zh">4 个实验</span></span>
+        <span><i></i><span class="en">6 practice questions</span><span class="zh">6 道练习</span></span>
+        <span><i></i><span class="en">2025 syllabus</span><span class="zh">2025 新大纲</span></span>
+      </div>
+    </section>
+
+    <section class="card" id="wavefronts">
+      <div class="k"><span class="en">01 · Wavefronts &amp; rays</span><span class="zh">01 · 波前与射线</span></div>
+      <h2><span class="en">Drawing waves on paper</span><span class="zh">把波画在纸上</span></h2>
+      <p class="en">A <strong>wavefront</strong> is a line joining neighbouring points moving <em>in phase</em> (for example adjacent crests). Neighbouring wavefronts are one wavelength $\lambda$ apart. A <strong>ray</strong> shows the direction in which wavefronts move and energy is transferred; <strong>rays are always perpendicular to wavefronts</strong>.</p>
+      <p class="zh"><strong>波前</strong>是连接相邻同相点（例如相邻波峰）的线，相邻波前间距为一个波长 $\lambda$。<strong>射线</strong>表示波前前进、能量传递的方向；<strong>射线始终垂直于波前</strong>。</p>
+      <div class="grid2">
+        <div class="mini">
+          <h4><span class="en">Circular / spherical wavefronts</span><span class="zh">圆形 / 球面波前</span></h4>
+          <p class="en">A point source in a ripple tank (2D) makes circles; in 3D, spheres. Rays are radial, spreading in all directions. Wave speed is constant in a uniform medium, so circles expand equally.</p>
+          <p class="zh">水波槽中的点波源（二维）产生圆；三维中产生球面。射线沿半径向外。均匀介质中波速恒定，圆均匀扩大。</p>
+        </div>
+        <div class="mini">
+          <h4><span class="en">Plane wavefronts</span><span class="zh">平面波前</span></h4>
+          <p class="en">A long straight bar in a ripple tank makes parallel straight wavefronts. Far from a source, or for a very distant source such as the Sun, spherical wavefronts are almost flat — <em>plane waves</em> with parallel rays.</p>
+          <p class="zh">水波槽中长直木条产生平行直波前。远离波源，或太阳这类极远波源，球面波前几乎变平——<em>平面波</em>，射线平行。</p>
+        </div>
+      </div>
+      <p class="en">At a boundary between two media, a wave can be <strong>transmitted</strong> (travels on through the new medium, often with some <strong>absorption</strong> — energy converted to thermal energy), <strong>reflected</strong> (sent back into the first medium) or both. The fraction depends on the media and the angle.</p>
+      <p class="zh">在两种介质的界面，波可以<strong>透射</strong>（进入新介质继续传播，常伴随<strong>吸收</strong>——能量转为内能）、<strong>反射</strong>（返回第一种介质），或两者同时发生。比例取决于介质与入射角。</p>
+      <div class="callout"><b><span class="en">Ray diagram rule</span><span class="zh">光路图规则</span></b>
+        <span class="en"> Always draw and measure angles <em>from the normal</em> (the perpendicular to the boundary), never from the boundary itself. The incident ray, reflected ray, refracted ray and the normal all lie in one plane.</span>
+        <span class="zh">角度一律<em>从法线</em>（垂直界面的线）量起，不能从界面量。入射、反射、折射光线与法线共面。</span>
+      </div>
+    </section>
+
+    <section class="card" id="refraction">
+      <div class="k"><span class="en">02 · Refraction &amp; total internal reflection</span><span class="zh">02 · 折射与全反射</span></div>
+      <h2><span class="en">Why a straw looks bent — and when light cannot escape</span><span class="zh">吸管为何看起来弯了——以及光何时逃不出去</span></h2>
+      <p class="en">Light travels more slowly in a denser optical medium. The <strong>refractive index</strong> $n$ (absolute, relative to vacuum) measures how much slower:</p>
+      <p class="zh">光在光密介质中传播更慢。<strong>折射率</strong> $n$（相对真空的绝对折射率）衡量慢了多少：</p>
+      <div class="eq"><span>$$n=\frac{c}{v},\qquad n_1\sin\theta_1=n_2\sin\theta_2,\qquad \frac{n_1}{n_2}=\frac{\sin\theta_2}{\sin\theta_1}=\frac{v_2}{v_1}$$</span><span class="tag">Snell's law</span></div>
+      <ul>
+        <li class="en">Light entering a <strong>denser</strong> medium ($n_2&gt;n_1$) bends <strong>toward the normal</strong> ($\theta_2&lt;\theta_1$); entering a less dense medium it bends <strong>away</strong>.</li>
+        <li class="zh">光进入<strong>光密</strong>介质（$n_2&gt;n_1$）时<strong>靠近法线</strong>偏折（$\theta_2&lt;\theta_1$）；进入光疏介质时<strong>远离</strong>法线。</li>
+        <li class="en"><strong>Frequency stays constant</strong> across a boundary (it is set by the source). Since $v=f\lambda$, the <strong>wavelength and speed change</strong>: $\lambda_2=\lambda_1\,\dfrac{n_1}{n_2}$, $v_2=v_1\,\dfrac{n_1}{n_2}$.</li>
+        <li class="zh"><strong>频率跨界面不变</strong>（由波源决定）。由 $v=f\lambda$，<strong>波长与波速改变</strong>：$\lambda_2=\lambda_1\dfrac{n_1}{n_2}$，$v_2=v_1\dfrac{n_1}{n_2}$。</li>
+      </ul>
+      <p class="en"><strong>Total internal reflection (TIR)</strong> happens only when light travels from a <em>denser to a less dense</em> medium ($n_1&gt;n_2$) and the angle of incidence <em>exceeds</em> the critical angle $\theta_c$. At $\theta_c$ the refracted ray grazes along the boundary ($\theta_2=90^\circ$):</p>
+      <p class="zh"><strong>全反射（TIR）</strong>只发生在光从<em>光密射向光疏</em>介质（$n_1&gt;n_2$）且入射角<em>大于</em>临界角 $\theta_c$ 时。在 $\theta_c$ 处折射光沿界面掠射（$\theta_2=90^\circ$）：</p>
+      <div class="eq"><span>$$\sin\theta_c=\frac{n_2}{n_1}\quad(n_1>n_2)$$</span><span class="tag">critical angle</span></div>
+      <div class="warnbox"><b><span class="en">Three conditions for TIR:</span><span class="zh">全反射的三个条件：</span></b>
+        <span class="en"> (1) light is in the optically denser medium, (2) it meets a boundary with a less dense medium, (3) the angle of incidence is greater than $\theta_c$. Both conditions (1) and (3) are needed — a ray at $50^\circ$ in glass→air reflects totally, but $50^\circ$ in air→glass just refracts.</span>
+        <span class="zh">(1) 光在光密介质中；(2) 到达光疏介质界面；(3) 入射角大于 $\theta_c$。条件 (1) 与 (3) 缺一不可——玻璃→空气 $50^\circ$ 全反射，但空气→玻璃 $50^\circ$ 只是折射。</span>
+      </div>
+      <p class="en">Applications: optical fibres (light bounces by TIR along the core, even around bends), 45° prisms in binoculars and periscopes, diamond sparkle (small $\theta_c\approx24.4^\circ$ plus strong dispersion), and mirages (hot air has lower $n$).</p>
+      <p class="zh">应用：光纤（光在纤芯内靠全反射一路反弹，转弯也不漏）、双筒望远镜与潜望镜中的 45° 棱镜、钻石的火彩（$\theta_c\approx24.4^\circ$ 很小且色散强）、海市蜃楼（热空气折射率较低）。</p>
+    </section>
+
+    <section class="card" id="diffraction">
+      <div class="k"><span class="en">03 · Diffraction &amp; superposition</span><span class="zh">03 · 衍射与叠加</span></div>
+      <h2><span class="en">Spreading through gaps, adding where waves meet</span><span class="zh">过缝扩散，相遇相加</span></h2>
+      <p class="en"><strong>Diffraction</strong> is the spreading of waves as they pass an obstacle or an aperture. It is <strong>most pronounced when the aperture width $b$ is comparable to (or smaller than) the wavelength $\lambda$</strong>; for $b\gg\lambda$ the wave travels almost straight on with little spreading. This is why sound (λ ≈ 1 m) bends around doors while light (λ ≈ 500 nm) casts sharp shadows — and why bass notes diffract more than treble.</p>
+      <p class="zh"><strong>衍射</strong>是波绕过障碍物或穿过狭缝时的扩散。<strong>当缝宽 $b$ 与波长 $\lambda$ 可比（或更小）时最显著</strong>；$b\gg\lambda$ 时几乎沿直线传播。所以声波（λ ≈ 1 m）能绕过门，而光（λ ≈ 500 nm）投下清晰影子——低音也比高音更容易绕过障碍。</p>
+      <p class="en">For monochromatic light through a single slit, the first minimum (dark fringe) lies at angle $\theta$ where:</p>
+      <p class="zh">单色光通过单缝时，第一个极小（暗纹）所在角 $\theta$ 满足：</p>
+      <div class="eq"><span>$$\theta\approx\frac{\lambda}{b}\quad(\text{first minimum of single-slit pattern}),\qquad \text{HL note: } b\sin\theta=\lambda$$</span><span class="tag">single-slit minimum</span></div>
+      <p class="en">The pattern is a broad central maximum (twice as wide as the side maxima) with rapidly fading side maxima. Wider slit → narrower pattern; longer wavelength → wider pattern.</p>
+      <p class="zh">图样是宽大的中央极大（宽度为两侧极大之两倍），两侧极大迅速减弱。缝越宽 → 图样越窄；波长越长 → 图样越宽。</p>
+      <p class="en"><strong>Principle of superposition:</strong> when two or more waves meet at a point, the resultant displacement is the <strong>vector sum</strong> of their individual displacements. After passing through each other, waves continue unchanged.</p>
+      <p class="zh"><strong>叠加原理：</strong>几列波在一点相遇时，合位移等于各列波位移的<strong>矢量和</strong>。相遇后各波仍按原样继续传播。</p>
+      <div class="eq"><span>$$\Delta x=n\lambda\;\Rightarrow\;\text{constructive},\qquad \Delta x=\left(n+\tfrac12\right)\lambda\;\Rightarrow\;\text{destructive}\qquad(n=0,1,2,\dots)$$</span><span class="tag">path difference condition</span></div>
+      <p class="en">Two sources produce a <em>stable</em> interference pattern only if they are <strong>coherent</strong>: same frequency (and same wavelength) and a constant phase difference. Two separate lamps are not coherent — their phases vary randomly, so the pattern shifts billions of times per second and averages out.</p>
+      <p class="zh">两个波源要产生<em>稳定</em>的干涉图样，必须<strong>相干</strong>：频率（波长）相同且相位差恒定。两盏独立的灯不相干——相位随机变化，图样每秒晃动亿万次，平均后消失。</p>
+    </section>
+
+    <section class="card" id="interference">
+      <div class="k"><span class="en">04 · Interference, double slit &amp; gratings</span><span class="zh">04 · 干涉、双缝与光栅</span></div>
+      <h2><span class="en">From two slits to a spectrum</span><span class="zh">从双缝到光谱</span></h2>
+      <p class="en"><strong>Young's double slit.</strong> Light of wavelength $\lambda$ passes two slits separated by $d$ and falls on a screen a distance $D$ away. Bright fringes occur where the path difference from the two slits is $n\lambda$. For $d\ll D$ and small angles:</p>
+      <p class="zh"><strong>杨氏双缝。</strong>波长 $\lambda$ 的光通过相距 $d$ 的双缝，落在距离 $D$ 的屏上。两缝光程差为 $n\lambda$ 处出现亮纹。当 $d\ll D$ 且角度很小时：</p>
+      <div class="eq"><span>$$s=\frac{\lambda D}{d}\quad\text{(fringe separation)},\qquad \Delta x=d\sin\theta\approx d\,\frac{y}{D}$$</span><span class="tag">double slit</span></div>
+      <p class="en">Here $s$ is the spacing between <em>adjacent</em> bright fringes (or adjacent dark fringes). The central fringe is bright because $\Delta x=0$. The double-slit bright fringes are modulated by the single-slit diffraction envelope (which sets the overall width of the pattern). Red light gives wider fringes than blue; larger $d$ gives narrower fringes.</p>
+      <p class="zh">$s$ 是<em>相邻</em>亮纹（或相邻暗纹）间距。中央为亮纹（$\Delta x=0$）。双缝亮纹受单缝衍射包络调制（包络决定整个图样的宽度）。红光条纹比蓝光宽；$d$ 越大条纹越窄。</p>
+      <p class="en"><strong>Diffraction grating.</strong> Many equally spaced slits ($N$ lines per metre or per mm) produce very sharp, bright maxima (orders $n$) at angles $\theta_n$ given by:</p>
+      <p class="zh"><strong>衍射光栅。</strong>大量等距狭缝（每米或每毫米 $N$ 条刻线）产生非常细锐明亮的极大（级次 $n$），角位置满足：</p>
+      <div class="eq"><span>$$d\sin\theta_n=n\lambda,\qquad d=\frac{1}{N}\qquad(n=0,1,2,\dots)$$</span><span class="tag">grating equation</span></div>
+      <ul>
+        <li class="en">$n=0$ is the central (zero-order) maximum, undeviated for all wavelengths. Higher orders are deviated more; larger $\lambda$ → larger $\theta$, so white light splits into a spectrum in each order.</li>
+        <li class="zh">$n=0$ 是中央（零级）极大，所有波长都不偏折。级次越高偏折越大；$\lambda$ 越大 $\theta$ 越大，所以白光在每一级都展开成光谱。</li>
+        <li class="en">The maximum possible order satisfies $\sin\theta_n\le1$, i.e. $n\le d/\lambda$. If $n\lambda/d&gt;1$ that order does not exist.</li>
+        <li class="zh">最高可能级次满足 $\sin\theta_n\le1$，即 $n\le d/\lambda$。若 $n\lambda/d&gt;1$，该级不存在。</li>
+        <li class="en">Compared with a double slit, a grating has many more slits → maxima are much <strong>narrower and brighter</strong>, and the pattern is sharper, so gratings are used in spectrometers to measure wavelength precisely.</li>
+        <li class="zh">与双缝相比，光栅狭缝多得多 → 极大<strong>更细更亮</strong>、图样更锐利，因此用于光谱仪精确测波长。</li>
+      </ul>
+      <div class="callout"><b><span class="en">One formula, three tools</span><span class="zh">一套公式，三件工具</span></b>
+        <span class="en"> Double slit: $s=\lambda D/d$ (fringe spacing). Grating: $d\sin\theta=n\lambda$ (order angles). Single slit: $\theta\approx\lambda/b$ (first dark). Always identify which "d" is slit separation and which "b" is slit width.</span>
+        <span class="zh">双缝：$s=\lambda D/d$（条纹间距）；光栅：$d\sin\theta=n\lambda$（级次角）；单缝：$\theta\approx\lambda/b$（第一暗纹）。先分清哪个是缝间距 $d$，哪个是缝宽 $b$。</span>
+      </div>
+    </section>
+
+    <!-- LAB 1 -->
+    <section class="lab" id="lab1">
+      <div class="labhead">
+        <div class="labnum">01</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Refraction &amp; total internal reflection</span><span class="zh">互动实验 · 折射与全反射</span></div>
+          <h3><span class="en">Change the media and angle — watch the ray bend, then refuse to leave</span><span class="zh">改变介质与入射角——看光线偏折，直至无法射出</span></h3>
+          <p><span class="en">Wavefronts on the rays show $\lambda$ shrinking in the denser medium (spacing $\propto1/n$). When $n_1&gt;n_2$ and $\theta_1&gt;\theta_c$, the refracted ray vanishes and all light reflects.</span><span class="zh">射线上的波前显示光密介质中 $\lambda$ 变小（间距 $\propto1/n$）。当 $n_1&gt;n_2$ 且 $\theta_1&gt;\theta_c$ 时折射光消失，全部反射。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv1"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b1mode">refracted</span><span class="badge" id="b1th2">θ₂ = 19.5°</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$\theta_1$ / °</label><input id="l1th" type="range" min="0" max="88" step="1" value="40"><span class="v" id="l1thv">40°</span></div>
+        <div class="ctl"><label><span class="en">medium 1 (top)</span><span class="zh">介质 1（上）</span></label><select id="l1n1"><option value="1.00">Air 1.00</option><option value="1.33">Water 1.33</option><option value="1.50">Glass 1.50</option><option value="2.42">Diamond 2.42</option></select></div>
+        <div class="ctl"><label><span class="en">medium 2 (bottom)</span><span class="zh">介质 2（下）</span></label><select id="l1n2"><option value="1.00">Air 1.00</option><option value="1.33" selected>Water 1.33</option><option value="1.50">Glass 1.50</option><option value="2.42">Diamond 2.42</option></select></div>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$\theta_2$</div><div class="rv" id="l1rth2">19.5 <small>°</small></div></div>
+        <div class="ro"><div class="rl">$v_2/v_1=n_1/n_2$</div><div class="rv" id="l1rv">0.75</div></div>
+        <div class="ro"><div class="rl">$\lambda_2/\lambda_1$</div><div class="rv" id="l1rl">0.75</div></div>
+        <div class="ro accent"><div class="rl">$\theta_c$ (<span class="en">if any</span><span class="zh">若有</span>)</div><div class="rv" id="l1rc">—</div></div>
+      </div>
+      <div class="labnote"><span class="en">Try: diamond → air and sweep $\theta_1$ past 24.4° to see total internal reflection; then swap media (air → diamond) and note TIR never happens.</span><span class="zh">试试：钻石 → 空气，把 $\theta_1$ 扫过 24.4° 观察全反射；再交换介质（空气 → 钻石），全反射不会发生。</span></div>
+    </section>
+
+    <!-- LAB 2 -->
+    <section class="lab" id="lab2">
+      <div class="labhead">
+        <div class="labnum">02</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Young's double slit</span><span class="zh">互动实验 · 杨氏双缝</span></div>
+          <h3><span class="en">Tune $\lambda$, $d$ and $D$ — the fringe spacing obeys $s=\lambda D/d$</span><span class="zh">调 $\lambda$、$d$、$D$——条纹间距服从 $s=\lambda D/d$</span></h3>
+          <p><span class="en">The screen shows the intensity pattern (color = wavelength). The double-slit fringes sit inside the single-slit envelope; the vertical scale is re-centred so about three fringes each side are visible, and the scale is printed on the screen.</span><span class="zh">屏幕显示强度图样（颜色 = 波长）。双缝条纹位于单缝包络内；纵轴自动缩放使两侧各约三条纹可见，屏上标出实际毫米刻度。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv2"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b2s">s = 5.06 mm</span><span class="badge" id="b2ang">θ₁ = 0.63°</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$\lambda$ / nm</label><input id="l2lam" type="range" min="400" max="700" step="5" value="633"><span class="v" id="l2lamv">633</span></div>
+        <div class="ctl"><label>$d$ / mm</label><input id="l2d" type="range" min="0.05" max="0.50" step="0.01" value="0.25"><span class="v" id="l2dv">0.25</span></div>
+        <div class="ctl"><label>$D$ / m</label><input id="l2D" type="range" min="0.5" max="3.0" step="0.1" value="2.0"><span class="v" id="l2Dv">2.0</span></div>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$s=\lambda D/d$</div><div class="rv" id="l2rs">5.06 <small>mm</small></div></div>
+        <div class="ro"><div class="rl">$\theta_1\approx\lambda/d$</div><div class="rv" id="l2rth">0.63 <small>°</small></div></div>
+        <div class="ro"><div class="rl">$\Delta x$ <span class="en">to 1st bright</span><span class="zh">到一级亮纹</span></div><div class="rv" id="l2rpd">1.00 <small>λ</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">fringe width on screen</span><span class="zh">屏上条纹宽</span></div><div class="rv" id="l2rpx">—</div></div>
+      </div>
+      <div class="labnote"><span class="en">Triple $D$ → triple $s$; double $d$ → half $s$; change blue to red → fringes spread out.</span><span class="zh">$D$ 变 3 倍 → $s$ 变 3 倍；$d$ 变 2 倍 → $s$ 减半；蓝光换红光 → 条纹变宽。</span></div>
+    </section>
+
+    <!-- LAB 3 -->
+    <section class="lab" id="lab3">
+      <div class="labhead">
+        <div class="labnum">03</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Diffraction grating</span><span class="zh">互动实验 · 衍射光栅</span></div>
+          <h3><span class="en">Orders at $d\sin\theta_n=n\lambda$ — white light becomes spectra</span><span class="zh">级次满足 $d\sin\theta_n=n\lambda$——白光展开成光谱</span></h3>
+          <p><span class="en">Switch between monochromatic light and white light. Only orders with $n\lambda/d\le1$ exist; the highest order disappears as $\lambda$ grows or the grating gets coarser (fewer lines per mm).</span><span class="zh">切换单色光与白光。只有 $n\lambda/d\le1$ 的级次存在；波长变长或光栅变疏（每毫米刻线变少）时最高级会消失。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv3"></canvas>
+          <div class="overlay" style="left:auto;right:12px"><span class="badge amber" id="b3d">d = 2.00 µm</span><span class="badge green" id="b3max">max n = 3</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label><span class="en">light</span><span class="zh">光源</span></label><select id="l3mode"><option value="mono">Monochromatic</option><option value="white">White light</option></select></div>
+        <div class="ctl"><label>$\lambda$ / nm <span class="en">(mono)</span><span class="zh">（单色）</span></label><input id="l3lam" type="range" min="400" max="700" step="5" value="589"><span class="v" id="l3lamv">589</span></div>
+        <div class="ctl"><label>$N$ / <span class="en">lines per mm</span><span class="zh">条每毫米</span></label><input id="l3N" type="range" min="100" max="600" step="10" value="500"><span class="v" id="l3Nv">500</span></div>
+        <button type="button" class="lbtn" id="l3sel">n = 1</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl">$d=1/N$</div><div class="rv" id="l3rd">2.00 <small>µm</small></div></div>
+        <div class="ro"><div class="rl">$\theta_1$</div><div class="rv" id="l3rth1">17.1 <small>°</small></div></div>
+        <div class="ro"><div class="rl" id="l3rlbl">$\theta_2$</div><div class="rv" id="l3rthn">36.1 <small>°</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">highest order</span><span class="zh">最高级次</span></div><div class="rv" id="l3rmax">3</div></div>
+      </div>
+      <div class="labnote"><span class="en">Click "n = 1" button to cycle the highlighted order; watch white-light orders overlap when only 100 lines/mm are used.</span><span class="zh">点 "n = 1" 按钮循环高亮级次；用 100 条/mm 时观察白光高级次相互重叠。</span></div>
+    </section>
+
+    <section class="lab" id="lab4">
+      <div class="labhead">
+        <div class="labnum">04</div>
+        <div class="labt">
+          <div class="labk"><span class="en">Interactive Lab · Required practical: single-slit diffraction</span><span class="zh">互动实验 · 必做实验：单缝衍射</span></div>
+          <h3><span class="en">Move the screen back, measure the central-maximum width, plot width against $D$</span><span class="zh">移动光屏、量中央极大宽度，作宽度–$D$ 图</span></h3>
+          <p><span class="en">For small angles the central maximum has width $W=2\lambda D/b$. Vary the slit–screen distance $D$ at fixed slit width $b$; the graph of $W$ against $D$ is a straight line through the origin with gradient $2\lambda/b$, so $\lambda=\dfrac{b}{2}\times$ gradient.</span><span class="zh">小角下中央极大宽 $W=2\lambda D/b$。固定缝宽 $b$，改变缝–屏距离 $D$：$W$–$D$ 图为过原点直线，斜率 $2\lambda/b$，故 $\lambda=\dfrac{b}{2}\times$斜率。</span></p>
+        </div>
+      </div>
+      <div class="stagewrap">
+        <div class="stage">
+          <canvas id="cv4"></canvas>
+          <div class="overlay"><span class="badge amber" id="b4lset">λ set = 663 nm</span><span class="badge green" id="b4lam">λ from slope</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="ctl"><label>$D$ / m</label><input id="l4D" type="range" min="0.5" max="4.0" step="0.1" value="2.0"><span class="v" id="l4Dv">2.0</span></div>
+        <div class="ctl"><label>$b$ / mm</label><input id="l4b" type="range" min="0.040" max="0.200" step="0.001" value="0.073"><span class="v" id="l4bv">0.073</span></div>
+        <button type="button" class="lbtn amber" id="l4rec">● <span class="en">Record $(D,W)$</span><span class="zh">记录 $(D,W)$</span></button>
+        <button type="button" class="lbtn ghost" id="l4clear">Clear</button>
+      </div>
+      <div class="readout">
+        <div class="ro"><div class="rl"><span class="en">Angle $\theta=\lambda/b$</span><span class="zh">衍射角 $\theta=\lambda/b$</span></div><div class="rv" id="l4th">9.08 <small>mrad</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">Width $W=2\lambda D/b$</span><span class="zh">宽度 $W=2\lambda D/b$</span></div><div class="rv" id="l4W">3.63 <small>cm</small></div></div>
+        <div class="ro"><div class="rl"><span class="en">First-minimum position</span><span class="zh">第一极小位置</span></div><div class="rv" id="l4half">1.82 <small>cm</small></div></div>
+        <div class="ro accent"><div class="rl"><span class="en">$\lambda$ from slope</span><span class="zh">斜率求 $\lambda$</span></div><div class="rv" id="l4lamf">— <small>nm</small></div></div>
+      </div>
+      <div class="labnote"><span class="en"><b>Experiment logic:</b> green laser $\lambda=663$ nm (the book's Worked example C3.5), slit $b=0.073$ mm. Record $D=1.0,2.0,3.0,4.0$ m; plot $W$ against $D$ (m): gradient $=2\lambda/b=0.0182$, so $\lambda=b\times\text{gradient}/2\approx663$ nm. <b>Do it yourself:</b> also halve $b$ and see the pattern double in width — $\theta\propto1/b$.</span><span class="zh"><b>实验逻辑：</b>绿色激光 $\lambda=663$ nm（即书中例题 C3.5），缝宽 $b=0.073$ mm。记录 $D=1.0,2.0,3.0,4.0$ m，作 $W$–$D$（m）图：斜率 $2\lambda/b=0.0182$，故 $\lambda=b\times$斜率$/2\approx663$ nm。<b>自己动手：</b>把 $b$ 减半，图样宽度加倍——$\theta\propto1/b$。</span></div>
+    </section>
+
+    <section class="card" id="derive">
+      <div class="k"><span class="en">Derivation &amp; usage</span><span class="zh">公式推导与用法</span></div>
+      <h2><span class="en">Snell's law, critical angle, double-slit and grating formulas</span><span class="zh">斯涅尔定律、临界角、双缝与光栅公式</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Derivation, line by line</span><span class="zh">逐步推导</span></h4><ol><li><span class="en">Refractive index: $n=c/v$; frequency is unchanged at a boundary, so $\lambda_1/\lambda_2=v_1/v_2=n_2/n_1$.</span><span class="zh">折射率 $n=c/v$；跨界频率不变，故 $\lambda_1/\lambda_2=v_1/v_2=n_2/n_1$。</span></li><li><span class="en">Snell: $n_1\sin\theta_1=n_2\sin\theta_2$; at the critical angle $\theta_2=90^\circ$ → $\sin\theta_c=n_2/n_1$ (only if $n_1>n_2$).</span><span class="zh">斯涅尔：$n_1\sin\theta_1=n_2\sin\theta_2$；临界角时 $\theta_2=90^\circ$ → $\sin\theta_c=n_2/n_1$（仅 $n_1>n_2$）。</span></li><li><span class="en">Double slit: path difference $\Delta x=d\sin\theta\approx dy/D$. Bright when $\Delta x=n\lambda$ → fringe spacing $s=\lambda D/d$.</span><span class="zh">双缝：光程差 $\Delta x=d\sin\theta\approx dy/D$。亮纹 $\Delta x=n\lambda$ → 间距 $s=\lambda D/d$。</span></li><li><span class="en">Grating: every slit contributes; maxima are sharp when adjacent slits are in phase: $d\sin\theta_n=n\lambda$, with $d=1/N$ and $n\le d/\lambda$.</span><span class="zh">光栅：所有缝叠加；相邻缝同相时极大锐利：$d\sin\theta_n=n\lambda$，$d=1/N$，$n\le d/\lambda$。</span></li></ol></div>
+        <div class="mini"><h4><span class="en">Using the formulas &amp; avoiding slips</span><span class="zh">公式用法与易错点</span></h4><ul><li><span class="en">Angles are always measured from the <em>normal</em>; the ray bends toward the normal when entering a denser medium ($n_2>n_1$).</span><span class="zh">角度一律从<em>法线</em>量；进入光密介质（$n_2>n_1$）时靠近法线。</span></li><li><span class="en">For TIR both conditions are needed: light in the denser medium AND $\theta_1>\theta_c$. Reverse the ray direction and TIR may disappear.</span><span class="zh">全反射需两个条件：光在光密介质且 $\theta_1>\theta_c$；反向则可能不再全反射。</span></li><li><span class="en">$N$ lines per mm → $d=\dfrac{10^{-3}}{N}$ m; per cm → $d=10^{-2}/N$. Double-slit $d$ is slit separation; single-slit uses slit width $b$ in $\theta\approx\lambda/b$.</span><span class="zh">每毫米 $N$ 条 → $d=10^{-3}/N$ m；每厘米用 $10^{-2}$。双缝 $d$ 是缝间距；单缝用缝宽 $b$ 于 $\theta\approx\lambda/b$。</span></li><li><span class="en">Coherent sources (same frequency, constant phase) are needed for a stable interference pattern; two lamps are not coherent.</span><span class="zh">稳定干涉需相干 sources（同频、恒定相位差）；两盏灯不相干。</span></li></ul></div>
+      </div>
+      <div class="eq"><span>$$n=\frac cv,\quad n_1\sin\theta_1=n_2\sin\theta_2,\quad \sin\theta_c=\frac{n_2}{n_1},\quad s=\frac{\lambda D}{d},\quad d\sin\theta_n=n\lambda,\quad d=\frac1N$$</span><span class="tag">derivation chain</span></div>
+      <p><span class="en">Two quick checks — cover the answer, solve, then compare.</span><span class="zh">两道即时自检——先遮住答案自己算，再对照。</span></p>
+      <div class="qlist"><div class="q"><div class="qhead"><span class="qno">C1</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">Light in glass ($n=1.60$) strikes a glass–air boundary. Find the critical angle and the angle of refraction for $\theta_1=30^\circ$.</span><span class="zh">玻璃（$n=1.60$）中光射向玻璃–空气界面。求临界角及 $\theta_1=30^\circ$ 时的折射角。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$\theta_c=\sin^{-1}(1/1.60)=38.7^\circ$; $\sin\theta_2=1.60\sin30^\circ=0.80$ → $\theta_2=53.1^\circ$.</span><span class="zh">$\theta_c=38.7^\circ$；$\sin\theta_2=0.80$ → $\theta_2=53.1^\circ$。</span></p></div></details></div><div class="q"><div class="qhead"><span class="qno">C2</span><span class="qtag">Quick check · 2 marks</span><span class="qtag ao">AO2</span></div><div class="qtext"><p><span class="en">A grating has 600 lines per mm and is illuminated by 500 nm light. Find $d$, $\theta_1$ and the maximum order.</span><span class="zh">光栅每毫米 600 条，用 500 nm 光照射。求 $d$、$\theta_1$ 与最高级次。</span></p></div><details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary><div class="solbody"><p><span class="ansline">Ans</span> <span class="en">$d=10^{-3}/600=1.67\times10^{-6}$ m; $\sin\theta_1=5.00\times10^{-7}/1.67\times10^{-6}=0.300$ → $17.5^\circ$; $n_{\max}=\lfloor d/\lambda\rfloor=3$.</span><span class="zh">$d=1.67\times10^{-6}$ m；$\theta_1=17.5^\circ$；$n_{\max}=3$。</span></p></div></details></div></div>
+    </section>
+
+        <section class="card bookex" id="bookex">
+      <div class="k"><span class="en">Allum · Worked examples</span><span class="zh">教材例题</span></div>
+      <h2><span class="en">The book's own worked examples</span><span class="zh">书中例题原解</span></h2>
+      <p><span class="en">Selected worked examples from <em>Physics for the IB Diploma</em> (Allum, 3rd ed.), kept in the book's order, data and method — Snell's law in plastic and glass, single-slit diffraction, and a double-slit measurement of laser wavelength.</span><span class="zh">《Physics for the IB Diploma》（Allum，第 3 版）本节精选例题，保留原书顺序、数据与解法——塑料与玻璃中的斯涅尔定律、单缝衍射、双缝测激光波长。</span></p>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example C3.1</span><span class="bexpage">p. 360</span></div>
+        <div class="bexq">
+          <p><span class="en">Consider Figure C3.26. If the angle of incidence on a plastic block was $48^\circ$, and the angle of refraction was $32^\circ$: <b>a</b> determine the refractive index of the plastic, and <b>b</b> calculate the speed of light in the plastic.</span><span class="zh">图 C3.26：光以 $48^\circ$ 入射塑料块，折射角 $32^\circ$。<b>a</b> 求塑料的折射率；<b>b</b> 求光在塑料中的速度。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $n_{\rm plastic}=\dfrac{\sin\theta_1}{\sin\theta_2}=\dfrac{\sin48^\circ}{\sin32^\circ}=\dfrac{0.743}{0.530}=1.40$</p>
+          <p><span class="part">b</span> $n_{\rm plastic}=1.40=\dfrac{c}{v_{\rm plastic}}=\dfrac{3.00\times10^8}{v_{\rm plastic}}$</p>
+          <p>$v_{\rm plastic}=2.14\times10^8$ m s⁻¹</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">For light entering from air, $n=\sin\theta_1/\sin\theta_2$ (air $n=1$). Then $v=c/n=3.00\times10^8/1.40$ — the frequency stays the same, the wavelength shrinks.</span><span class="zh">光从空气入射时 $n=\sin\theta_1/\sin\theta_2$（空气 $n=1$）。再由 $v=c/n=3.00\times10^8/1.40$——频率不变、波长变短。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example C3.2</span><span class="bexpage">p. 360</span></div>
+        <div class="bexq">
+          <p><span class="en">A light ray travelling in water of refractive index $1.33$ is incident upon a plane glass surface at an angle of $27^\circ$ to the normal. Calculate the angle of refraction if the glass has a refractive index of $1.63$.</span><span class="zh">光在折射率 $1.33$ 的水中以与法线成 $27^\circ$ 射向平面玻璃。玻璃折射率 $1.63$，求折射角。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p>$\dfrac{n_1}{n_2}=\dfrac{\sin\theta_2}{\sin\theta_1}$ → $\dfrac{1.33}{1.63}=\dfrac{\sin\theta_2}{\sin27^\circ}$</p>
+          <p>$\sin\theta_2=0.3704$ → $\theta_2=22^\circ$</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">General Snell: $n_1\sin\theta_1=n_2\sin\theta_2$. Here light goes from water ($n=1.33$) into denser glass ($1.63$), so it bends <em>towards</em> the normal: $22^\circ<27^\circ$.</span><span class="zh">一般形式 $n_1\sin\theta_1=n_2\sin\theta_2$。光由水（1.33）进入更密玻璃（1.63），所以<em>靠近</em>法线偏折：$22^\circ<27^\circ$。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example C3.5</span><span class="bexpage">p. 375</span></div>
+        <div class="bexq">
+          <p><span class="en">Monochromatic light of wavelength $663$ nm ($663\times10^{-9}$ m) is shone through a gap of width $0.0730$ mm. <b>a</b> Calculate the angle at which the first minimum of the diffraction pattern is formed. <b>b</b> If the pattern is observed on a screen that is $2.83$ m from the slit, determine the width of the central maximum.</span><span class="zh">波长 $663$ nm（$663\times10^{-9}$ m）的单色光通过宽 $0.0730$ mm 的缝。<b>a</b> 求第一极小对应的衍射角。<b>b</b> 若在距缝 $2.83$ m 的屏上观察，求中央极大宽度。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a</span> $\theta=\dfrac{\lambda}{b}=\dfrac{663\times10^{-9}}{7.30\times10^{-5}}=9.08\times10^{-3}$ radians</p>
+          <p><span class="part">b</span> $\theta\simeq\sin\theta=\dfrac{\text{half width of central maximum}}{\text{slit to screen distance}}$</p>
+          <p>$\text{half width}=(9.08\times10^{-3})\times2.83=0.0257$ m <span class="en">(0.02569… seen on calculator display)</span><span class="zh">（计算器显示 0.02569…）</span></p>
+          <p>$\text{width of central maximum}=0.02569\times2=0.0514$ m</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">First minimum of a single slit: $b\sin\theta=\lambda$; for small angles $\theta\approx\lambda/b$ in <em>radians</em>. The central maximum is <em>twice</em> the half-width — the most common factor-of-two slip.</span><span class="zh">单缝第一极小：$b\sin\theta=\lambda$；小角时 $\theta\approx\lambda/b$（<em>弧度</em>）。中央极大宽是半宽的<em>两倍</em>——最常漏的 2 倍。</span></div>
+      </div>
+
+      <div class="bex">
+        <div class="bexhead"><span class="bexno">Worked example C3.6</span><span class="bexpage">p. 378</span></div>
+        <div class="bexq">
+          <p><span class="en">After passing green laser light through a few parallel slits of spacing $0.059$ mm, an interference pattern was seen on a screen placed $3.12$ m from the slits. If the distance from the centre of the pattern to the centre of the third fringe was $8.42$ cm: <b>a</b> determine <b>i</b> tan and <b>ii</b> sin of the angle, $\theta_3$, between two rays from the slits going to the centre of the pattern and the centre of the third fringe. <b>b</b> What is this angle in <b>i</b> degrees <b>ii</b> radians? <b>c</b> Calculate a value for the wavelength of the laser light.</span><span class="zh">绿激光通过间距 $0.059$ mm 的几条平行缝，在距缝 $3.12$ m 的屏上成干涉图样。图样中心到第三级条纹中心距离 $8.42$ cm。求：<b>a</b> 到达第三级条纹中心的光线与中心光线的夹角 $\theta_3$ 的 <b>i</b> tan 与 <b>ii</b> sin；<b>b</b> 该角 <b>i</b> 角度 <b>ii</b> 弧度；<b>c</b> 激光波长。</span></p>
+        </div>
+        <div class="bexans">
+          <div class="bexal">Answer</div>
+          <p><span class="part">a i</span> $\tan\theta_3=\dfrac{8.42}{312}=0.0270$</p>
+          <p><span class="part">a ii</span> $\sin\theta_3=0.0270$ <span class="en">(same as tan)</span><span class="zh">（与 tan 相同）</span></p>
+          <p><span class="part">b i</span> $\theta_3=1.55^\circ$ <b>ii</b> $0.0270$ <span class="en">(same as tan and sin)</span><span class="zh">（与 tan、sin 相同）</span></p>
+          <p><span class="part">c</span> $n\lambda=d\sin\theta$ → $3\lambda=(0.059\times10^{-3})\times0.0270$ → $\lambda=5.3\times10^{-7}$ m</p>
+          <p><span class="en">Because the angles are small the same answer for the wavelength could have been determined from</span><span class="zh">因角度很小，也可用下式求波长：</span> $s=\dfrac{\lambda D}{d}$</p>
+        </div>
+        <div class="bexpunch"><b><span class="en">Method point.</span><span class="zh">方法要点。</span></b> <span class="en">For small $\theta$, $\sin\theta\approx\tan\theta\approx\theta$ (rad). Third fringe means $n=3$ — do not forget the order number. Convert cm → m and mm → m before substituting.</span><span class="zh">小角时 $\sin\theta\approx\tan\theta\approx\theta$（弧度）。第三级条纹 $n=3$——别漏级次。代入前 cm→m、mm→m。</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="exam">
+      <div class="k"><span class="en">Exam toolkit</span><span class="zh">考场工具箱</span></div>
+      <h2><span class="en">Wave-optics mark-scheme habits</span><span class="zh">波动光学题得分习惯</span></h2>
+      <div class="grid2">
+        <div class="mini"><h4><span class="en">Do</span><span class="zh">应该</span></h4>
+          <ol>
+            <li class="en">State that frequency is unchanged at a boundary and $\lambda$ changes because $v$ changes.</li>
+            <li class="en">Use $n=c/v$ with $c=3.00\times10^8$ m s⁻¹ and convert nm → m.</li>
+            <li class="en">For TIR, check both conditions explicitly: dense → less dense and $\theta_1&gt;\theta_c$.</li>
+            <li class="en">Quote path difference in wavelengths for interference; for double slit use $s=\lambda D/d$ with units consistent.</li>
+            <li class="en">For gratings, compute $d=1/N$ in metres: $N$ lines per mm → $d=10^{-3}/N$ m.</li>
+          </ol>
+          <ol class="zh">
+            <li>写明跨界面频率不变，$\lambda$ 随 $v$ 改变。</li>
+            <li>用 $n=c/v$，$c=3.00\times10^8$ m s⁻¹，nm 换成 m。</li>
+            <li>全反射要同时写清两个条件：光密→光疏且 $\theta_1&gt;\theta_c$。</li>
+            <li>干涉条件用「光程差是几个波长」表述；双缝 $s=\lambda D/d$ 单位统一。</li>
+            <li>光栅先算 $d$：每毫米 $N$ 条 → $d=10^{-3}/N$ m。</li>
+          </ol></div>
+        <div class="mini"><h4><span class="en">Traps</span><span class="zh">陷阱</span></h4>
+          <ol>
+            <li class="en">Measuring angle from the surface instead of the normal (90° error).</li>
+            <li class="en">Claiming TIR when going from air into glass.</li>
+            <li class="en">Using $s=\lambda D/d$ for a grating; gratings need $\theta_n$ via $d\sin\theta_n=n\lambda$.</li>
+            <li class="en">Forgetting that $d=1/N$ when $N$ is per mm (factor $10^{-3}$).</li>
+            <li class="en">Saying "destructive interference" where path difference is $n\lambda$ (that is constructive).</li>
+          </ol>
+          <ol class="zh">
+            <li>从界面量角而不是从法线量（差 90°）。</li>
+            <li>空气→玻璃也声称全反射。</li>
+            <li>把 $s=\lambda D/d$ 用在光栅上；光栅必须用 $d\sin\theta_n=n\lambda$。</li>
+            <li>$N$ 按每毫米给时忘记 $d=10^{-3}/N$。</li>
+            <li>光程差 $n\lambda$ 处说成相消（那是相长）。</li>
+          </ol></div>
+      </div>
+      <div class="eq"><span>$$n=\frac cv,\quad n_1\sin\theta_1=n_2\sin\theta_2,\quad \sin\theta_c=\frac{n_2}{n_1},\quad \theta\approx\frac{\lambda}{b},\quad s=\frac{\lambda D}{d},\quad d\sin\theta_n=n\lambda,\quad d=\frac1N$$</span><span class="tag">formula bank</span></div>
+    </section>
+
+    <section class="card" id="practice">
+      <div class="k"><span class="en">Practice</span><span class="zh">仿真练习</span></div>
+      <h2><span class="en">Six exam-style questions with full solutions</span><span class="zh">六道仿真题（含完整解答与评分点）</span></h2>
+      <div class="qlist">
+        <div class="q">
+          <div class="qhead"><span class="qno">Q1</span><span class="qtag">MCQ · 1 mark</span><span class="qtag ao">AO1</span></div>
+          <div class="qtext">
+            <p class="en">Light in air strikes a glass surface ($n=1.50$) at an angle of incidence of 30°. What is the angle of refraction?</p>
+            <p class="zh">空气中的光以 30° 入射到玻璃（$n=1.50$）表面，折射角是多少？</p>
+            <ul class="choices"><li><b>A</b> 14.5°</li><li><b>B</b> 19.5°</li><li><b>C</b> 30.0°</li><li><b>D</b> 48.6°</li></ul>
+          </div>
+          <details class="sol"><summary><span class="en">Show answer</span><span class="zh">查看答案</span></summary>
+            <div class="solbody"><p><span class="ansline">Ans B</span></p>
+              <p class="en">$1.00\sin30^\circ=1.50\sin\theta_2$ → $\sin\theta_2=0.333$ → $\theta_2=19.5^\circ$. Light bends toward the normal entering glass.</p>
+              <p class="zh">$1.00\sin30^\circ=1.50\sin\theta_2$ → $\sin\theta_2=0.333$ → $\theta_2=19.5^\circ$。进入玻璃靠拢法线。</p></div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q2</span><span class="qtag">Refraction · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A ray of light of frequency $5.00\times10^{14}$ Hz travels from air into a liquid of refractive index 1.30. The angle of incidence is 50.0°. Calculate (a) the angle of refraction, (b) the speed of light in the liquid, (c) the wavelength of the light in the liquid.</p>
+            <p class="zh">频率 $5.00\times10^{14}$ Hz 的光从空气射入折射率 1.30 的液体，入射角 50.0°。求 (a) 折射角；(b) 液体中的光速；(c) 液体中的波长。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $\sin\theta_2=\sin50.0^\circ/1.30=0.5893$ → $\theta_2=36.1^\circ$ [2].</p>
+              <p class="en">(b) $v=c/n=3.00\times10^8/1.30=2.31\times10^8$ m s⁻¹ [1].</p>
+              <p class="en">(c) Frequency is unchanged; $\lambda_{\text{air}}=c/f=6.00\times10^{-7}$ m, so $\lambda_{\text{liquid}}=\lambda_{\text{air}}/n=4.62\times10^{-7}$ m = 462 nm [1].</p>
+              <p class="zh">(a) $\sin\theta_2=\sin50.0^\circ/1.30$ → $\theta_2=36.1^\circ$；(b) $v=2.31\times10^8$ m s⁻¹；(c) 频率不变，$\lambda_{\text{air}}=600$ nm，$\lambda_{\text{液}}=600/1.30=462$ nm。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q3</span><span class="qtag">TIR · 4 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A ray travels inside a glass block ($n=1.52$) and strikes the flat glass–air boundary at 50.0° to the normal. (a) Calculate the critical angle. (b) Determine what happens to the ray, including the angle it makes with the normal afterwards. (c) State one condition that must hold for this to happen.</p>
+            <p class="zh">光线在玻璃块（$n=1.52$）内以与法线成 50.0° 射到玻璃–空气界面。(a) 求临界角；(b) 判断光线去向及之后与法线的夹角；(c) 写出发生此现象的一个必要条件。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $\sin\theta_c=1/1.52=0.6579$ → $\theta_c=41.1^\circ$ [2].</p>
+              <p class="en">(b) $50.0^\circ&gt;41.1^\circ$, so total internal reflection occurs; the ray is reflected back into the glass at 50.0° to the normal [1–2].</p>
+              <p class="en">(c) Light must be travelling from a denser to a less dense medium (and angle of incidence &gt; critical angle) [1].</p>
+              <p class="zh">(a) $\theta_c=41.1^\circ$；(b) $50.0^\circ&gt;41.1^\circ$，发生全反射，反射回玻璃、与法线成 50.0°；(c) 光从光密射向光疏（且入射角大于临界角）。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q4</span><span class="qtag">Double slit · 5 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">Monochromatic light of wavelength 633 nm passes through two slits separated by 0.250 mm and falls on a screen 2.00 m away. (a) Calculate the spacing between adjacent bright fringes. (b) Determine the distance between the first and third bright fringes on the same side of the central maximum. (c) Explain why the fringes are not visible when the two slits are illuminated by two separate filament lamps.</p>
+            <p class="zh">波长 633 nm 的单色光通过间距 0.250 mm 的双缝，落在 2.00 m 外的屏上。(a) 求相邻亮纹间距；(b) 求中央亮纹同侧第一与第三级亮纹的距离；(c) 解释用两盏独立白炽灯照亮双缝时看不到条纹的原因。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $s=\lambda D/d=(6.33\times10^{-7})(2.00)/(2.50\times10^{-4})=5.06\times10^{-3}$ m ≈ 5.1 mm [2].</p>
+              <p class="en">(b) First to third order = 2 fringe spacings = $2s=10.1$ mm ≈ 10 mm [1–2].</p>
+              <p class="en">(c) The two lamps are not coherent: their phases (and frequencies, for white light) vary randomly, so the interference pattern shifts rapidly and averages to a uniform illumination [1].</p>
+              <p class="zh">(a) $s=5.06\times10^{-3}$ m ≈ 5.1 mm；(b) 第一到第三级间隔 $2s=10.1$ mm；(c) 两灯不相干：相位（及白光频率）随机变化，图样快速移动平均为均匀照明。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q5</span><span class="qtag">Grating · 5 marks</span><span class="qtag ao">AO2</span></div>
+          <div class="qtext">
+            <p class="en">A diffraction grating has 500 lines per millimetre. It is illuminated normally by monochromatic light of wavelength 589 nm. (a) Calculate the slit spacing $d$. (b) Calculate the angle of the first-order maximum. (c) Determine the highest order visible and the angle of that maximum. (d) State how the pattern would change for red light of wavelength 650 nm.</p>
+            <p class="zh">衍射光栅每毫米 500 条刻线，用波长 589 nm 的单色光垂直照射。(a) 求缝距 $d$；(b) 求一级极大的角位置；(c) 求可见最高级次及其角度；(d) 说明改用 650 nm 红光时图样如何变化。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">(a) $d=1/(500\times10^3)=2.00\times10^{-6}$ m = 2.00 µm [1].</p>
+              <p class="en">(b) $\sin\theta_1=589\times10^{-9}/2.00\times10^{-6}=0.2945$ → $\theta_1=17.1^\circ$ [2].</p>
+              <p class="en">(c) $n\le d/\lambda=2.00\times10^{-6}/5.89\times10^{-7}=3.40$ → highest order $n=3$; $\sin\theta_3=3(0.2945)=0.8835$ → $\theta_3=62.1^\circ$ [2].</p>
+              <p class="en">(d) Larger $\lambda$ → larger $\theta$ for each order (fringes spread farther apart); the third order may still exist? Check: $3\times650/2000=0.975$ → yes, at 77.2°; but higher orders shift outward.</p>
+              <p class="zh">(a) $d=2.00$ µm；(b) $\theta_1=17.1^\circ$；(c) $n_{\max}=3$，$\theta_3=62.1^\circ$；(d) 波长变大，各级角变大（条纹更分开）；$3\times650/2000=0.975$，第三级仍在，约 77.2°。</p>
+            </div></details>
+        </div>
+        <div class="q">
+          <div class="qhead"><span class="qno">Q6</span><span class="qtag">Explain · 4 marks</span><span class="qtag ao">AO3</span></div>
+          <div class="qtext">
+            <p class="en">A student shines laser light through a single slit of width 0.10 mm and sees a broad central bright band. She then widens the slit to 1.0 mm and the central band becomes much narrower, with the same laser. Explain these observations in terms of diffraction, and state one change to the laser that would widen the band again.</p>
+            <p class="zh">学生用激光照宽 0.10 mm 的单缝，看到很宽的中央亮带；把缝加宽到 1.0 mm 后，同一激光下中央亮带窄了很多。用衍射解释这些现象，并说出一种能再次使亮带变宽的激光改动。</p>
+          </div>
+          <details class="sol"><summary><span class="en">Show mark scheme</span><span class="zh">查看评分标准</span></summary>
+            <div class="solbody">
+              <p class="en">Diffraction is the spreading of waves after passing through an aperture; it is significant when slit width $b$ is comparable to the wavelength $\lambda$ [1]. The half-width of the central maximum is at $\theta\approx\lambda/b$ [1]. With $b=0.10$ mm (≈200λ for 500 nm light) the angular spread is about $5\times10^{-3}$ rad, giving a broad central band [1]. Widening the slit by 10× makes $\theta$ ten times smaller, so the central band is about ten times narrower [1]. Increasing the wavelength (e.g. red instead of green/blue laser) increases $\lambda/b$ and widens the band again [1].</p>
+              <p class="zh">衍射是波过缝后的扩散，缝宽 $b$ 与波长 $\lambda$ 可比时显著。中央极大半角 $\theta\approx\lambda/b$。$b=0.10$ mm 时（约 200λ）角宽约 $5\times10^{-3}$ rad，中央亮带很宽；加宽 10 倍使 $\theta$ 缩小 10 倍，亮带约窄 10 倍。增大波长（如改用红光激光）可使 $\lambda/b$ 变大，亮带再次变宽。</p>
+            </div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="pastpapers">
+      <div class="k"><span class="en">Past-paper picks</span><span class="zh">真题精选</span></div>
+      <h2><span class="en">Real IB questions on wave phenomena</span><span class="zh">波的现象真题</span></h2>
+      <p class="en">New-syllabus questions from the 2025–2026 papers. Click a row to preview the original question-paper PDF right here (full-screen viewer, with a new-tab link inside).</p>
+      <p class="zh">取自 2025–2026 新大纲试卷，点击任意一行即在页面内全屏预览原卷 PDF（查看器右上角也可新标签打开）。</p>
+      <div class="pplist">
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ3 · Q19</span><span class="mk">1 mark</span><span class="ans">Ans D</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">19. A ray of light travels from medium 1 to medium 2. The angles between the ray and the interface are shown. diagram not to scale medium 2 medium 1…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ2.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ2 · Q20</span><span class="mk">1 mark</span><span class="ans">Ans A</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">20. Light is sent through two slits separated by 0.020 mm. An interference pattern is observed on a screen 1.0 m from the double slit. The pattern in…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q21</span><span class="mk">1 mark</span><span class="ans">Ans C</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">21. Two identical sources emit sound of wavelength L in phase. The sources are separated by a distance equal to L. source 1 source 2 L How many…</span></a>
+<a class="pp" href="../papers/2026-05_P1A_HL_TZ1.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P1A HL TZ1 · Q22</span><span class="mk">1 mark</span><span class="ans">Ans D</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">22. Monochromatic light is incident on two parallel slits. An interference pattern is formed on a screen. The slits are replaced by wider slits with…</span></a>
+<a class="pp" href="../papers/2026-05_P2_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2026-05</span><span class="code">P2 HL TZ3 · Q5</span><span class="mk">4 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">5. A diffraction grating has 400 lines per mm. Light, consisting of all wavelengths from 4.00 × 10⁻⁷ m to 7.00 × 10⁻⁷ m, is incident on the grating.…</span></a>
+<a class="pp" href="../papers/2025-11_P2_HL_TZ3.pdf" target="_blank" rel="noopener"><span class="sess new">2025-11</span><span class="code">P2 HL TZ3 · Q7</span><span class="mk">4 marks</span><span class="open">open paper ↗</span><span class="snip" style="flex:1 1 100%;font-size:12px;color:#667085;line-height:1.45">7. A monochromatic light beam is incident on a single slit. M is the point on a screen far from the slit, directly across from the mid-point of the…</span></a>
+      </div>
+      <p class="pastnote"><span class="en">Tip: for the grating question, first convert lines per mm to $d$ in metres before substituting.</span><span class="zh">提示：光栅题先把「每毫米条数」换算成以米为单位的 $d$ 再代入。</span></p>
+    </section>
+
+    <nav class="pagenav" id="pagenav"><!-- PAGENAV:START -->
+<a class="pv" href="c2-wave-model.html"><small>← Previous · 上一节</small><span class="en">§C.2 Wave model</span><span class="zh">§C.2 波模型</span></a>
+<a class="pv home" href="../index.html">Contents · 目录</a>
+<a class="pv next" href="c4-standing-waves-and-resonance.html"><small>Next · 下一节 →</small><span class="en">§C.4 Standing waves and resonance</span><span class="zh">§C.4 驻波与共振</span></a>
+<!-- PAGENAV:END --></nav>
+  </main>
+</div>
+
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../assets/ibphys.js"></script>
+<script>
+IBPInitTopic();
+
+/* ===== LAB 1 · Refraction & TIR ===== */
+(function(){
+  var cv=document.getElementById('cv1'), $=function(id){return document.getElementById(id)};
+  var thEl=$('l1th'), n1El=$('l1n1'), n2El=$('l1n2');
+  var W=820, H=430;
+  function P(){return {th:+thEl.value, n1:+n1El.value, n2:+n2El.value};}
+  function calc(){
+    var p=P(), s2=p.n1*Math.sin(p.th*Math.PI/180)/p.n2;
+    var tir = s2>1;
+    var th2 = tir ? null : Math.asin(Math.min(1,s2))*180/Math.PI;
+    var crit = p.n1>p.n2 ? Math.asin(p.n2/p.n1)*180/Math.PI : null;
+    return {p:p, tir:tir, th2:th2, crit:crit, ratio:p.n1/p.n2};
+  }
+  function update(){
+    var q=calc(), p=q.p;
+    $('l1thv').textContent=p.th+'°';
+    $('l1rth2').innerHTML = q.tir ? '— <small>(TIR)</small>' : q.th2.toFixed(1)+' <small>°</small>';
+    $('l1rv').textContent=q.ratio.toFixed(2);
+    $('l1rl').textContent=q.ratio.toFixed(2);
+    $('l1rc').textContent = q.crit===null ? '—' : q.crit.toFixed(1)+'°';
+    $('b1mode').textContent = q.tir ? IBP.t('total internal reflection','全反射') : IBP.t('refracted + reflected','折射 + 反射');
+    $('b1mode').className = 'badge '+(q.tir?'green':'amber');
+    $('b1th2').textContent = q.tir ? IBP.t('θ₂ does not exist','θ₂ 不存在') : 'θ₂ = '+q.th2.toFixed(1)+'°';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc(), p=q.p, O={x:410,y:215}, L=175;
+    var th=p.th*Math.PI/180;
+    // media background
+    c.fillStyle='rgba(56,189,248,.06)'; c.fillRect(30,30,W-60,O.y-30);
+    c.fillStyle='rgba(99,102,241,.10)'; c.fillRect(30,O.y,W-60,H-60-O.y+30);
+    // interface
+    c.strokeStyle='rgba(226,232,240,.75)'; c.lineWidth=2; c.beginPath(); c.moveTo(30,O.y); c.lineTo(W-30,O.y); c.stroke();
+    // normal
+    c.strokeStyle='rgba(148,163,184,.7)'; c.setLineDash([6,6]); c.lineWidth=1.4;
+    c.beginPath(); c.moveTo(O.x,40); c.lineTo(O.x,H-50); c.stroke(); c.setLineDash([]);
+    // medium labels
+    c.textAlign='left'; c.textBaseline='top';
+    c.font='600 13px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+    c.fillStyle='#bae6fd'; c.fillText(IBP.t('medium 1','介质 1')+'  n₁ = '+p.n1.toFixed(2), 46, 40);
+    c.fillStyle='#c7d2fe'; c.fillText(IBP.t('medium 2','介质 2')+'  n₂ = '+p.n2.toFixed(2), 46, O.y+14);
+    c.fillStyle='#94a3b8'; c.font='600 11.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+    c.fillText(IBP.t('normal','法线'), O.x+8, 46);
+    // wavefront helper along a ray
+    function wavefronts(x0,y0,x1,y1,color,spacing){
+      var dx=x1-x0, dy=y1-y0, len=Math.hypot(dx,dy); if(len<12) return;
+      var ux=dx/len, uy=dy/len, px=-uy, py=ux;
+      c.strokeStyle=color; c.lineWidth=1.6;
+      for(var s=spacing*0.6; s<len-4; s+=spacing){
+        var cx=x0+ux*s, cy=y0+uy*s, hw=7;
+        c.beginPath(); c.moveTo(cx-px*hw, cy-py*hw); c.lineTo(cx+px*hw, cy+py*hw); c.stroke();
+      }
+    }
+    // incident ray from upper-left
+    var Ax=O.x-L*Math.sin(th), Ay=O.y-L*Math.cos(th);
+    c.strokeStyle='#fbbf24'; c.lineWidth=3; c.beginPath(); c.moveTo(Ax,Ay); c.lineTo(O.x,O.y); c.stroke();
+    wavefronts(Ax,Ay,O.x,O.y,'rgba(251,191,36,.75)', 20);
+    IBP.arrow(c, O.x-L*0.92*Math.sin(th), O.y-L*0.92*Math.cos(th), O.x-L*0.78*Math.sin(th), O.y-L*0.78*Math.cos(th), '#fbbf24', 2.4, 9);
+    IBP.label(c, IBP.t('incident ray','入射光'), Ax-8, Ay+10, {color:'#fde68a',size:12,align:'right'});
+    // reflected ray (always present, opacity stronger if TIR)
+    var Cx=O.x+L*Math.sin(th), Cy=O.y-L*Math.cos(th);
+    c.strokeStyle=q.tir?'#34d399':'rgba(52,211,153,.38)'; c.lineWidth=q.tir?3:1.8;
+    c.beginPath(); c.moveTo(O.x,O.y); c.lineTo(Cx,Cy); c.stroke();
+    IBP.label(c, IBP.t('reflected','反射光')+(q.tir?' (100%)':''), Cx+6, Cy+2, {color:q.tir?'#6ee7b7':'rgba(110,231,183,.55)',size:11.5});
+    // refracted ray
+    if(!q.tir){
+      var t2=q.th2*Math.PI/180;
+      var Bx=O.x+L*Math.sin(t2), By=O.y+L*Math.cos(t2);
+      c.strokeStyle='#38bdf8'; c.lineWidth=3; c.beginPath(); c.moveTo(O.x,O.y); c.lineTo(Bx,By); c.stroke();
+      wavefronts(O.x,O.y,Bx,By,'rgba(56,189,248,.8)', 20*q.ratio);
+      IBP.arrow(c, O.x+L*0.72*Math.sin(t2), O.y+L*0.72*Math.cos(t2), O.x+L*0.86*Math.sin(t2), O.y+L*0.86*Math.cos(t2), '#38bdf8', 2.4, 9);
+      IBP.label(c, IBP.t('refracted ray','折射光'), Bx+6, By-4, {color:'#7dd3fc',size:12});
+    }
+    // critical angle marker
+    if(q.crit!==null){
+      var tc=q.crit*Math.PI/180;
+      c.strokeStyle='rgba(251,113,133,.85)'; c.setLineDash([4,5]); c.lineWidth=1.6;
+      var Ecx=O.x+L*Math.sin(tc), Ecy=O.y-L*Math.cos(tc);
+      c.beginPath(); c.moveTo(O.x,O.y); c.lineTo(Ecx,Ecy); c.stroke(); c.setLineDash([]);
+      IBP.label(c, 'θc = '+q.crit.toFixed(1)+'°', Ecx+4, Ecy-8, {color:'#fda4af',size:11.5});
+    }
+    // angle arcs
+    function arcLabel(ang, a0, a1, col, txt, r){
+      c.strokeStyle=col; c.lineWidth=1.8; c.beginPath(); c.arc(O.x,O.y,r,a0,a1); c.stroke();
+      var am=(a0+a1)/2;
+      IBP.label(c, txt, O.x+(r+16)*Math.cos(am), O.y+(r+16)*Math.sin(am), {color:col,size:12,align:'center'});
+    }
+    // canvas angles: +x right, +y down. Incident direction from A to O: angle = PI/2 - th (down-right). Upward vertical is -PI/2.
+    arcLabel(th, -Math.PI/2, -Math.PI/2+th, '#fbbf24', 'θ₁='+p.th+'°', 58);
+    if(!q.tir){ var t2r=q.th2*Math.PI/180; arcLabel(t2, Math.PI/2-t2r, Math.PI/2, '#38bdf8', 'θ₂='+q.th2.toFixed(1)+'°', 58); }
+    // point
+    c.fillStyle='#f8fafc'; c.beginPath(); c.arc(O.x,O.y,4.5,0,6.3); c.fill();
+    // Snell readout bottom
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    var line = q.tir ? IBP.t('n₁ sinθ₁ > n₂ → no refracted ray','n₁ sinθ₁ > n₂ → 无折射光') : 'n₁ sinθ₁ = n₂ sinθ₂ :  '+p.n1.toFixed(2)+' × '+Math.sin(th).toFixed(3)+' = '+p.n2.toFixed(2)+' × '+Math.sin(q.th2*Math.PI/180).toFixed(3);
+    c.fillText(line, 46, H-24);
+    if(q.tir){
+      c.fillStyle='#6ee7b7'; c.textAlign='right';
+      c.fillText(IBP.t('TIR · energy stays in medium 1','全反射 · 能量留在介质 1'), W-46, H-24);
+    }
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  [thEl,n1El,n2El].forEach(function(el){el.addEventListener('input',function(){update();redraw();}); el.addEventListener('change',function(){update();redraw();});});
+  IBP.onLang(function(){update();redraw();});
+  update();
+})();
+
+/* ===== LAB 2 · Young's double slit ===== */
+(function(){
+  var cv=document.getElementById('cv2'), $=function(id){return document.getElementById(id)};
+  var lamEl=$('l2lam'), dEl=$('l2d'), DEl=$('l2D');
+  var W=820, H=440;
+  function P(){return {lam:+lamEl.value*1e-9, d:+dEl.value*1e-3, D:+DEl.value};}
+  function toRGB(wl){
+    var r=0,g=0,b=0;
+    if(wl<440){r=-(wl-440)/60; b=1;}
+    else if(wl<490){g=(wl-440)/50; b=1;}
+    else if(wl<510){g=1; b=-(wl-510)/20;}
+    else if(wl<580){r=(wl-510)/70; g=1;}
+    else if(wl<645){r=1; g=-(wl-645)/65;}
+    else {r=1; g=0;}
+    function f(x){return Math.round(255*Math.max(0,Math.min(1,x)));}
+    return 'rgb('+f(r)+','+f(g)+','+f(b)+')';
+  }
+  function calc(){
+    var p=P(), s=p.lam*p.D/p.d, th=p.lam/p.d;
+    return {p:p, s:s, th:th};
+  }
+  function update(){
+    var q=calc(), p=q.p;
+    $('l2lamv').textContent=Math.round(p.lam*1e9);
+    $('l2dv').textContent=(p.d*1e3).toFixed(2);
+    $('l2Dv').textContent=p.D.toFixed(1);
+    $('l2rs').innerHTML=(q.s*1e3).toFixed(2)+' <small>mm</small>';
+    $('l2rth').innerHTML=(q.th*180/Math.PI).toFixed(2)+' <small>°</small>';
+    $('l2rpd').innerHTML='1.00 <small>λ</small>';
+    $('b2s').textContent='s = '+(q.s*1e3).toFixed(2)+' mm';
+    $('b2ang').textContent='θ₁ = '+(q.th*180/Math.PI).toFixed(2)+'°';
+    $('l2rpx').innerHTML='— <small>mm</small>';
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc(), p=q.p, col=toRGB(Math.round(p.lam*1e9));
+    // schematic: slits at x=150, screen x=640
+    var yc=220, slitX=150, screenX=620;
+    // incident plane waves
+    c.strokeStyle='rgba(148,163,184,.35)'; c.lineWidth=1.4;
+    for(var k=0;k<4;k++){ var x=70+k*18; c.beginPath(); c.moveTo(x,yc-80); c.lineTo(x,yc+80); c.stroke(); }
+    // barrier
+    c.strokeStyle='rgba(226,232,240,.8)'; c.lineWidth=3;
+    var gap=16;
+    c.beginPath(); c.moveTo(slitX,yc-110); c.lineTo(slitX,yc-gap); c.moveTo(slitX,yc+gap); c.lineTo(slitX,yc+110); c.stroke();
+    // slits glow
+    c.fillStyle=col; c.fillRect(slitX-3,yc-4,6,4); c.fillRect(slitX-3,yc+0,6,4);
+    IBP.label(c, IBP.t('double slit','双缝'), slitX-6, yc-124, {color:'#cbd5e1',size:11.5,align:'center'});
+    // screen
+    c.fillStyle='rgba(148,163,184,.16)'; c.fillRect(screenX+70,yc-190,14,380);
+    // intensity pattern on screen: vertical coordinate y_mm, window ± max(3.5s, 5 mm)
+    var half=Math.max(2.5*q.s*1e3, 5); // mm
+    var yPix=180; // px from centre
+    var b=p.d/4; // assumed slit width = d/4 for envelope
+    function I(y_mm){
+      var y=y_mm*1e-3;
+      var beta=Math.PI*b*y/(p.lam*p.D);
+      var sinc=Math.abs(beta)<1e-9?1:Math.sin(beta)/beta;
+      var dphi=Math.PI*p.d*y/(p.lam*p.D);
+      return Math.cos(dphi)*Math.cos(dphi)*sinc*sinc;
+    }
+    var maxSample=0;
+    // draw coloured strip + bright line intensity curve
+    for(var py=-yPix;py<=yPix;py++){
+      var mm=py/yPix*half, Ii=I(mm);
+      var yy=yc+py;
+      c.fillStyle='rgba(2,6,23,.9)'; c.fillRect(screenX+72, yy, 12, 1);
+      c.fillStyle=col.replace('rgb(','rgba(').replace(')',','+(0.08+0.9*Ii).toFixed(3)+')');
+      c.fillRect(screenX+72, yy, 14, 1);
+    }
+    // intensity curve to the right
+    var x0=screenX+100, x1=W-40;
+    c.strokeStyle='rgba(148,163,184,.35)'; c.beginPath(); c.moveTo(x0,yc-yPix); c.lineTo(x0,yc+yPix); c.moveTo(x0,yc); c.lineTo(x1,yc); c.stroke();
+    c.beginPath();
+    for(var py2=-yPix;py2<=yPix;py2+=1){
+      var mm2=py2/yPix*half, v=I(mm2);
+      var xx=x0+v*(x1-x0), yy2=yc+py2;
+      if(py2===-yPix) c.moveTo(xx,yy2); else c.lineTo(xx,yy2);
+    }
+    c.strokeStyle=col; c.lineWidth=2; c.stroke();
+    // axis ticks/labels
+    c.fillStyle='#94a3b8'; c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textBaseline='middle'; c.textAlign='right';
+    c.fillText('+'+half.toFixed(1)+' mm', screenX+66, yc-yPix);
+    c.fillText('−'+half.toFixed(1)+' mm', screenX+66, yc+yPix);
+    c.fillText('0', screenX+66, yc);
+    IBP.label(c, IBP.t('screen','屏'), screenX+78, yc-yPix-18, {color:'#cbd5e1',size:12,align:'center'});
+    IBP.label(c, IBP.t('intensity','强度'), x1-30, yc-yPix-18, {color:'#cbd5e1',size:12,align:'center'});
+    // fringe spacing bracket near screen between central and first max
+    var s_px=q.s*1e3/half*yPix;
+    var y1=yc - Math.min(s_px, yPix-8);
+    c.strokeStyle='rgba(251,191,36,.9)'; c.lineWidth=2;
+    c.beginPath(); c.moveTo(screenX+50,yc); c.lineTo(screenX+50,y1); c.stroke();
+    c.beginPath(); c.moveTo(screenX+44,yc); c.lineTo(screenX+56,yc); c.moveTo(screenX+44,y1); c.lineTo(screenX+56,y1); c.stroke();
+    IBP.label(c, 's = '+(q.s*1e3).toFixed(2)+' mm', screenX+44, (yc+y1)/2, {color:'#fde68a',size:11.5,align:'right'});
+    // layout annotation
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('λ = '+Math.round(p.lam*1e9)+' nm   d = '+(p.d*1e3).toFixed(2)+' mm   D = '+p.D.toFixed(1)+' m', 60, H-22);
+    // show slit separation dimension near barrier
+    c.strokeStyle='rgba(148,163,184,.65)'; c.lineWidth=1.4;
+    c.beginPath(); c.moveTo(slitX+18,yc-gap); c.lineTo(slitX+18,yc+gap); c.stroke();
+    c.fillStyle='#94a3b8'; c.textAlign='left';
+    c.fillText('d', slitX+24, yc+2);
+    // D arrow
+    c.beginPath(); c.moveTo(slitX+40,yc+150); c.lineTo(screenX-10,yc+150); c.stroke();
+    IBP.arrow(c, screenX-30,yc+150, screenX-10,yc+150, 'rgba(148,163,184,.65)',1.4,7);
+    IBP.label(c, 'D', (slitX+screenX)/2, yc+158, {color:'#94a3b8',size:11.5,align:'center'});
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  [lamEl,dEl,DEl].forEach(function(el){el.addEventListener('input',function(){update();redraw();});});
+  IBP.onLang(function(){update();redraw();});
+  update(); redraw();
+})();
+
+/* ===== LAB 3 · Diffraction grating ===== */
+(function(){
+  var cv=document.getElementById('cv3'), $=function(id){return document.getElementById(id)};
+  var modeEl=$('l3mode'), lamEl=$('l3lam'), NEl=$('l3N'), selBtn=$('l3sel');
+  var W=820, H=440, sel=1;
+  function toRGB(wl){
+    var r=0,g=0,b=0;
+    if(wl<440){r=-(wl-440)/60; b=1;}
+    else if(wl<490){g=(wl-440)/50; b=1;}
+    else if(wl<510){g=1; b=-(wl-510)/20;}
+    else if(wl<580){r=(wl-510)/70; g=1;}
+    else if(wl<645){r=1; g=-(wl-645)/65;}
+    else {r=1; g=0;}
+    function f(x){return Math.round(255*Math.max(0,Math.min(1,x)));}
+    return 'rgb('+f(r)+','+f(g)+','+f(b)+')';
+  }
+  function P(){return {mode:modeEl.value, lam:+lamEl.value, N:+NEl.value};}
+  function calc(){
+    var p=P(), d=1e-3/p.N, lam=p.lam*1e-9;
+    var maxN=Math.floor(d/lam);
+    var th1=Math.asin(Math.min(1,lam/d))*180/Math.PI;
+    var thn=sel*lam/d<=1?Math.asin(sel*lam/d)*180/Math.PI:null;
+    return {p:p, d:d, lam:lam, maxN:maxN, th1:th1, thn:thn};
+  }
+  function update(){
+    var q=calc(), p=q.p;
+    $('l3lamv').textContent=p.lam;
+    $('l3Nv').textContent=p.N;
+    selBtn.textContent='n = '+sel;
+    $('l3rd').innerHTML=(q.d*1e6).toFixed(2)+' <small>µm</small>';
+    $('l3rth1').innerHTML=q.th1.toFixed(1)+' <small>°</small>';
+    $('l3rlbl').innerHTML='θ<sub>'+sel+'</sub>';
+    $('l3rthn').innerHTML=q.thn===null?'—':q.thn.toFixed(1)+' <small>°</small>';
+    $('l3rmax').textContent=q.maxN;
+    $('b3d').textContent='d = '+(q.d*1e6).toFixed(2)+' µm';
+    $('b3max').textContent='max n = '+q.maxN;
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=calc(), p=q.p, d=q.d, lam=q.lam;
+    var gx=330, yc=220, screenX=750;
+    // grating plane
+    c.strokeStyle='rgba(226,232,240,.7)'; c.lineWidth=3;
+    c.beginPath(); c.moveTo(gx,40); c.lineTo(gx,H-54); c.stroke();
+    // slits marks
+    c.strokeStyle='rgba(148,163,184,.7)'; c.lineWidth=1;
+    for(var y=50;y<H-60;y+=10){ c.beginPath(); c.moveTo(gx-4,y); c.lineTo(gx+4,y); c.stroke(); }
+    // normal
+    c.strokeStyle='rgba(148,163,184,.55)'; c.setLineDash([6,6]); c.beginPath(); c.moveTo(gx,yc); c.lineTo(screenX,yc); c.stroke(); c.setLineDash([]);
+    // incoming beam
+    c.strokeStyle='rgba(226,232,240,.8)'; c.lineWidth=3; c.beginPath(); c.moveTo(60,yc); c.lineTo(gx,yc); c.stroke();
+    IBP.arrow(c, gx-40,yc, gx-10,yc, '#e2e8f0', 2.4, 9);
+    IBP.label(c, IBP.t('incoming light','入射光'), 60, yc-18, {color:'#cbd5e1',size:12});
+    // screen
+    c.fillStyle='rgba(148,163,184,.10)'; c.fillRect(screenX,yc-195,14,390);
+    // draw orders for n=-maxN..maxN (skip 0 separately)
+    var Lx=screenX-gx;
+    function drawOrder(n, wl, col, alpha, width, onlyHint){
+      var ratio=n*wl/d; if(Math.abs(ratio)>1) return;
+      var ang=Math.asin(ratio); // signed angle from normal, + up
+      var tx=gx+Lx, ty=yc - Lx*Math.tan(ang);
+      if(ty<20||ty>H-30) { ty=Math.max(18,Math.min(H-30,ty)); }
+      c.strokeStyle=col; c.globalAlpha=alpha; c.lineWidth=width;
+      c.beginPath(); c.moveTo(gx,yc); c.lineTo(tx,ty); c.stroke(); c.globalAlpha=1;
+      // spot on screen
+      c.fillStyle=col; c.globalAlpha=alpha;
+      c.beginPath(); c.arc(screenX+7,ty,2.6+width*0.5,0,6.3); c.fill(); c.globalAlpha=1;
+    }
+    if(p.mode==='mono'){
+      var col=toRGB(p.lam);
+      for(var n=q.maxN;n>=1;n--){
+        // ±n
+        for(var sgn=-1;sgn<=1;sgn+=2){
+          var ratio=n*lam/d, ang=Math.asin(ratio), ty=yc - Lx*Math.tan(ang)*sgn; // sgn +1 => up
+          if(ty<30||ty>H-44) continue;
+          drawOrder(n*sgn, lam, n===sel?col:'rgba(148,163,184,.55)', n===sel?0.95:(n===sel?0.8:0.35), n===sel?2.6:1.3);
+        }
+      }
+      // zero order bright
+      c.fillStyle=col; c.beginPath(); c.arc(screenX+7,yc,5,0,6.3); c.fill();
+    } else {
+      // white light: draw each order as a fan of wavelengths
+      for(var n=q.maxN;n>=1;n--){
+        for(var sgn=-1;sgn<=1;sgn+=2){
+          for(var wl=400;wl<=700;wl+=10){
+            var ratio=n*(wl*1e-9)/d; if(Math.abs(ratio)>1) continue;
+            var ang2=Math.asin(ratio), ty2=yc - Lx*Math.tan(ang2)*sgn;
+            if(ty2<30||ty2>H-44) continue;
+            drawOrder(n*sgn, wl*1e-9, toRGB(wl), n===sel?0.8:0.45, 1.3);
+          }
+        }
+      }
+      // zero order white
+      c.fillStyle='#f8fafc'; c.beginPath(); c.arc(screenX+7,yc,5,0,6.3); c.fill();
+    }
+    // order labels on normal side
+    c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif';
+    c.textAlign='center'; c.textBaseline='middle';
+    // annotation
+    c.fillStyle='#94a3b8'; c.font='600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('d = '+(d*1e6).toFixed(2)+' µm   N = '+p.N+' lines/mm   '+(p.mode==='mono'?('λ = '+p.lam+' nm'):IBP.t('white light 400–700 nm','白光 400–700 nm')), 60, H-22);
+    c.textAlign='right'; c.fillStyle='#cbd5e1';
+    c.fillText(IBP.t('grating','光栅'), gx-12, 38);
+    c.fillText(IBP.t('screen','屏'), screenX-4, 62);
+    // order notes
+    if(q.maxN===0){ c.fillStyle='#fda4af'; c.textAlign='center'; c.fillText('nλ > d → no orders', W/2, 60); }
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  modeEl.addEventListener('change',function(){ update(); redraw(); });
+  lamEl.addEventListener('input',function(){ update(); redraw(); });
+  NEl.addEventListener('input',function(){ update(); redraw(); });
+  selBtn.addEventListener('click',function(){
+    var q=calc(); sel=sel+1; if(sel>Math.max(1,q.maxN)) sel=1; update(); redraw();
+  });
+  IBP.onLang(function(){update();redraw();});
+  update(); redraw();
+})();
+
+/* ============================================================
+   LAB 4 · Single-slit diffraction: central maximum vs D
+   ============================================================ */
+(function(){
+  var cv=document.getElementById('cv4'), $=function(id){return document.getElementById(id)};
+  var DEl=$('l4D'), bEl=$('l4b'), W=820, H=455;
+  var LAM=663e-9;
+  var runs=[];
+  function sim(D,bmm){ var b=bmm/1000, th=LAM/b, Wc=2*LAM*D/b; return {D:D, b:b, bmm:bmm, th:th, W:Wc, half:Wc/2}; }
+  function fit(){
+    if(runs.length<2) return null;
+    var sxx=0,sxy=0;
+    runs.forEach(function(o){ sxx+=o.D*o.D; sxy+=o.D*o.W; });
+    return sxx?sxy/sxx:null;
+  }
+  function update(){
+    var q=sim(+DEl.value,+bEl.value), g=fit();
+    $('l4Dv').textContent=(+DEl.value).toFixed(1); $('l4bv').textContent=(+bEl.value).toFixed(3);
+    $('l4th').innerHTML=(q.th*1000).toFixed(2)+' <small>mrad</small>';
+    $('l4W').innerHTML=(q.W*100).toFixed(2)+' <small>cm</small>';
+    $('l4half').innerHTML=(q.half*100).toFixed(2)+' <small>cm</small>';
+    if(g){ var lam=q.b*g/2; $('l4lamf').innerHTML=(lam*1e9).toFixed(0)+' <small>nm</small>'; $('b4lam').textContent='λ = '+(lam*1e9).toFixed(0)+' nm'; }
+    else { $('l4lamf').innerHTML='— <small>nm</small>'; $('b4lam').textContent='record points'; }
+  }
+  function draw(){
+    var c=cv.getContext('2d');
+    IBP.bg(c,W,H,{grid:40});
+    var q=sim(+DEl.value,+bEl.value), g=fit();
+    // ---- optical bench schematic (top-left, left 330 px)
+    var y0=210, sxL=56, slitX=150, scrX=318;
+    // laser
+    c.fillStyle='#1e293b'; c.beginPath(); c.roundRect(sxL,y0-12,46,24,5); c.fill();
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1.4; c.stroke();
+    c.fillStyle='#34d399'; c.beginPath(); c.arc(sxL+36,y0,5,0,6.3); c.fill();
+    c.strokeStyle='rgba(52,211,153,.7)'; c.lineWidth=2;
+    c.beginPath(); c.moveTo(sxL+42,y0); c.lineTo(slitX-3,y0); c.stroke();
+    // slit plate
+    c.fillStyle='#94a3b8';
+    c.fillRect(slitX,y0-64,7,58); c.fillRect(slitX,y0+6,7,58);
+    c.fillStyle='#cbd5e1'; c.font='600 10px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='bottom';
+    c.fillText('b = '+q.bmm.toFixed(3)+' mm', slitX+3, y0-68);
+    // screen
+    c.fillStyle='rgba(148,163,184,.55)'; c.fillRect(scrX,y0-70,6,140);
+    c.fillStyle='#94a3b8'; c.textAlign='center'; c.textBaseline='top';
+    c.fillText(IBP.t('screen','屏'), scrX+3, y0+76);
+    // cone of light: central max half-angle px scale
+    var pxPerM = 32; // screen pattern px per cm? choose: W=3.63cm -> 116 px
+    var Wpx=Math.min(150, q.W*100*pxPerM);
+    var half=Wpx/2;
+    // draw intensity bands on screen
+    for(var i=0;i<Math.ceil(70/Math.max(1,half*0.5));i++){
+      var yA=y0+ (i===0?0: (i%2? 1:-1)*Math.floor((i+1)/2)*half*1.0);
+      var inten=i===0?0.95: Math.pow(Math.sin((i*Math.PI/2))/(i*Math.PI/2||1),2)*0.45;
+      // simpler: compute I for offsets at discrete px
+    }
+    for(var py=-70;py<=70;py++){
+      var yy=y0+py;
+      var rel=py/(half||1); // in units of half-width → first min at 1
+      var I = rel===0?1:Math.pow(Math.sin(Math.PI*rel)/(Math.PI*rel),2);
+      if(I>0.02){
+        c.fillStyle='rgba(251,113,133,'+(I*0.95).toFixed(3)+')';
+        c.fillRect(scrX+6,yy-1,34,2);
+        c.fillStyle='rgba(251,113,133,'+(I*0.5).toFixed(3)+')';
+        c.beginPath(); c.arc(scrX+23,yy,3.2*I+0.6,0,6.3); c.fill();
+      }
+    }
+    // beams to first minima
+    c.strokeStyle='rgba(251,113,133,.45)'; c.lineWidth=1.3; c.setLineDash([4,3]);
+    c.beginPath(); c.moveTo(slitX+4,y0); c.lineTo(scrX,y0-half); c.moveTo(slitX+4,y0); c.lineTo(scrX,y0+half); c.stroke(); c.setLineDash([]);
+    // width bracket
+    c.strokeStyle='#fbbf24'; c.lineWidth=1.5;
+    c.beginPath(); c.moveTo(scrX+44,y0-half); c.lineTo(scrX+44,y0+half); c.stroke();
+    c.beginPath(); c.moveTo(scrX+40,y0-half); c.lineTo(scrX+48,y0-half); c.moveTo(scrX+40,y0+half); c.lineTo(scrX+48,y0+half); c.stroke();
+    c.fillStyle='#fde68a'; c.font='700 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='middle';
+    c.fillText('W = '+(q.W*100).toFixed(2)+' cm', scrX+52, y0);
+    // D bracket
+    c.strokeStyle='rgba(148,163,184,.65)'; c.lineWidth=1.4;
+    var yb=330;
+    c.beginPath(); c.moveTo(slitX+3,yb); c.lineTo(scrX+3,yb); c.stroke();
+    c.beginPath(); c.moveTo(slitX+3,yb-5); c.lineTo(slitX+3,yb+5); c.moveTo(scrX+3,yb-5); c.lineTo(scrX+3,yb+5); c.stroke();
+    c.fillStyle='#94a3b8'; c.font='600 11px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='center'; c.textBaseline='top';
+    c.fillText('D = '+q.D.toFixed(1)+' m', (slitX+scrX)/2+3, yb+8);
+    // text readout
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+    c.fillText(IBP.t('central maximum width grows with D; side bands are dimmer','中央极大宽随 D 增大；侧带更暗'), 52, 372);
+    // ---- graph W vs D (right)
+    var gx=438, gy=72, gw=330, gh=280;
+    c.strokeStyle='rgba(148,163,184,.5)'; c.lineWidth=1.2;
+    c.beginPath(); c.moveTo(gx,gy); c.lineTo(gx,gy+gh); c.lineTo(gx+gw,gy+gh); c.stroke();
+    var dmax=4.2, wmax=0.09;
+    function X(D){return gx+gw*D/dmax;} function Y(w){return gy+gh-(gh-8)*w/wmax;}
+    for(var j=1;j<=4;j++){
+      c.strokeStyle='rgba(148,163,184,.12)'; c.lineWidth=1;
+      c.beginPath(); c.moveTo(gx,Y(j*wmax/4)); c.lineTo(gx+gw,Y(j*wmax/4)); c.stroke();
+      c.beginPath(); c.moveTo(X(j*dmax/4),gy); c.lineTo(X(j*dmax/4),gy+gh); c.stroke();
+      c.fillStyle='#64748b'; c.font='600 9.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='right'; c.textBaseline='middle';
+      c.fillText((j*wmax/4*100).toFixed(1), gx-5, Y(j*wmax/4));
+      c.textAlign='center'; c.textBaseline='top';
+      c.fillText((j*dmax/4).toFixed(1), X(j*dmax/4), gy+gh+4);
+    }
+    c.fillStyle='#94a3b8'; c.font='600 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='bottom';
+    c.fillText('W / cm', gx+6, gy-6);
+    c.textAlign='right'; c.textBaseline='top'; c.fillText('D / m', gx+gw, gy+gh+20);
+    if(g){
+      var lam=q.b*g/2;
+      var dEnd=Math.min(dmax, wmax/g);
+      c.strokeStyle='rgba(251,191,36,.95)'; c.lineWidth=2.2;
+      c.beginPath(); c.moveTo(X(0),Y(0)); c.lineTo(X(dEnd),Y(g*dEnd)); c.stroke();
+      c.fillStyle='#fde68a'; c.font='700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'; c.textAlign='left'; c.textBaseline='top';
+      c.fillText('slope = 2λ/b → λ = '+(lam*1e9).toFixed(0)+' nm', gx+12, gy+10);
+    }
+    runs.forEach(function(o){
+      c.fillStyle='#38bdf8'; c.beginPath(); c.arc(X(o.D),Y(o.W),4.4,0,6.3); c.fill();
+      c.strokeStyle='rgba(15,23,42,.6)'; c.lineWidth=1; c.stroke();
+    });
+    var lx=X(q.D), ly=Y(q.W);
+    c.strokeStyle='rgba(255,255,255,.8)'; c.lineWidth=1.3;
+    c.beginPath(); c.moveTo(lx-7,ly); c.lineTo(lx+7,ly); c.moveTo(lx,ly-7); c.lineTo(lx,ly+7); c.stroke();
+  }
+  var redraw=IBP.stage(cv,W,H,draw);
+  $('l4rec').addEventListener('click',function(){
+    var q=sim(+DEl.value,+bEl.value);
+    if(!runs.some(function(o){return Math.abs(o.D-q.D)<1e-6;})) runs.push(q);
+    update(); redraw();
+  });
+  $('l4clear').addEventListener('click',function(){ runs=[]; update(); redraw(); });
+  [DEl,bEl].forEach(function(el){ el.addEventListener('input',function(){ update(); redraw(); }); });
+  IBP.onLang(function(){ update(); redraw(); });
+  [1.0,2.0,3.0,4.0].forEach(function(D){ runs.push(sim(D,0.073)); });
+  update(); redraw();
+})();
+</script>
+</body>
+</html>
